@@ -39,6 +39,15 @@ Connected systems registry: `connections.md`.
 - `~/dbt-projects`, `~/dbt-jobs` (stale checkouts; canonical is `~/dbt-job`)
 - Copies of dbt repos nested inside `~/dbt/` — real checkouts live at `~/dbt-job`, `~/dbt-analysts-jobs`
 
+## Google accounts
+
+Two accounts, both authorized for the workspace-mcp server (pass
+`user_google_email` explicitly on every call):
+- `thomas@novel-experience.com` — DEFAULT; business, ventures, calendar of record
+- `thomas.cortebeeck93@gmail.com` — personal (mail/drive/calendar)
+The Gmail/Calendar/Drive *connectors* only see the novel-experience account.
+When a request is ambiguous about which account, ask.
+
 ## Me
 
 - Profile: `brain/me/profile.md`
