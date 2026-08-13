@@ -19,6 +19,9 @@
       "C:\\Users\\ThomasCortebeeck\\dbt-claude-sdk-agent"
     ],
     "deny": [
+      "mcp__google_workspace__send_gmail_message",
+      "mcp__google_workspace__reply_gmail_message",
+      "mcp__google_workspace__forward_gmail_message",
       "mcp__notion__notion-create-pages",
       "mcp__notion__notion-update-page",
       "mcp__notion__notion-move-pages",
