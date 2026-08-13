@@ -1,0 +1,52 @@
+# tommy-2 — Thomas's Second Brain / AI OS
+
+Command center + Obsidian vault. Design & build phases: `PLAN.md`.
+Connected systems registry: `connections.md`.
+
+## Prime rules
+
+1. **Router rule:** before working in any world, `Read` that project's own
+   CLAUDE.md first (paths in the table below). They are NOT auto-loaded.
+2. Vault files follow `.claude/rules/vault-conventions.md`; anything committed
+   follows `.claude/rules/pii-policy.md`.
+3. Never work in the do-not-use folders below (stale copies).
+4. **Streamz (employer) material is read-only context — never copy content,
+   data, or credentials from Streamz repos/systems into this vault.**
+5. Meaningful decisions → append to `brain/decisions/log.md`. Superseded notes
+   → move to `brain/archives/`, never delete.
+6. Email is read-only everywhere. Never send email (enforced by global hook).
+
+## Worlds
+
+| World | Canonical path | Project CLAUDE.md | What it is |
+|---|---|---|---|
+| novel-experience | `~/novel-experience-paperclip` | `~/novel-experience-paperclip/CLAUDE.md` | Main venture — monorepo (React/Vite, Express, Postgres). Worktrees: `~/novel-experience-comm-flows`, `~/novel-experience-flowfix` |
+| luwte | `~/luwte` | `~/luwte/CLAUDE.md` | Dutch mental-health recovery PWA — SENSITIVE, extra PII care |
+| ora-retreats | `~/ora-retreats` | `~/ora-retreats/CLAUDE.md` | Static marketing site for ora-retreats.com |
+| wolfoil | `~/wolfoil` | `~/wolfoil/CLAUDE.md` | Wrapper: video-localization + wolf-match-it-up game |
+| waypoint | `~/waypoint` | `~/waypoint/CLAUDE.md` | Flutter trekking/offline-nav app (also see its AGENTS.md) |
+| techwolf | `~/techwolf` | `~/techwolf/CLAUDE.md` | Account Insight Engine case + `~/techwolf-presentation` deck |
+| korea | `~/korea` | `~/korea/CLAUDE.md` | Korea trip Oct 2026 — Office docs, not code |
+| momento | `~/momento` | `~/momento/CLAUDE.md` | Flutter + Firebase local-event discovery app |
+| aiwebatelier | `~/aiwebatelier` | `~/aiwebatelier/CLAUDE.md` | Next.js production code; brand/spec in `~/aiwebatelier-spec` |
+| dbt (Streamz) | `~/dbt-job` | `~/dbt-job/CLAUDE.md` | Employer dbt work — canonical checkout on `main`; index at `~/dbt/CLAUDE.md`. Rule 4 applies |
+
+(`~` = `C:\Users\ThomasCortebeeck`)
+
+## Do NOT use — stale copies
+
+- `~/novel-experience` (old clone; active repo is `-paperclip`)
+- `~/dbt-projects`, `~/dbt-jobs` (stale checkouts; canonical is `~/dbt-job`)
+- Copies of dbt repos nested inside `~/dbt/` — real checkouts live at `~/dbt-job`, `~/dbt-analysts-jobs`
+
+## Me
+
+- Profile: `brain/me/profile.md`
+- Voice: `brain/me/voice/master.md` + per-brand overlays + `language-notes.md`
+  (mined in phase 4 — until then, ask before assuming tone)
+- Daily notes / morning briefing: `brain/daily/YYYY-MM-DD.md`
+
+## Commands
+
+`/brief` (day plan + AI radar) · `/capture` (inbox anything) ·
+`/voice` (draft in Thomas's voice) · `/route` (enter a world with context)

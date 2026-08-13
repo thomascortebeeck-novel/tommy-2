@@ -1,0 +1,23 @@
+# Raw pulls & PII corpus — never committed (PII policy: .claude/rules/pii-policy.md)
+brain/inbox/*
+!brain/inbox/.gitkeep
+
+# Secrets & credentials
+.env
+*.env
+client_secret*.json
+.credentials/
+*.pem
+*.key
+
+# Local-only Claude config
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Obsidian workspace state (keep vault config shareable, not window state)
+.obsidian/workspace*
+.obsidian/cache
+
+# OS noise
+Thumbs.db
+Desktop.ini

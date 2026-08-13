@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "C:\\Users\\ThomasCortebeeck\\novel-experience-paperclip",
+      "C:\\Users\\ThomasCortebeeck\\novel-experience-comm-flows",
+      "C:\\Users\\ThomasCortebeeck\\novel-experience-flowfix",
+      "C:\\Users\\ThomasCortebeeck\\luwte",
+      "C:\\Users\\ThomasCortebeeck\\ora-retreats",
+      "C:\\Users\\ThomasCortebeeck\\wolfoil",
+      "C:\\Users\\ThomasCortebeeck\\waypoint",
+      "C:\\Users\\ThomasCortebeeck\\techwolf",
+      "C:\\Users\\ThomasCortebeeck\\techwolf-presentation",
+      "C:\\Users\\ThomasCortebeeck\\korea",
+      "C:\\Users\\ThomasCortebeeck\\momento",
+      "C:\\Users\\ThomasCortebeeck\\aiwebatelier",
+      "C:\\Users\\ThomasCortebeeck\\aiwebatelier-spec",
+      "C:\\Users\\ThomasCortebeeck\\dbt-job",
+      "C:\\Users\\ThomasCortebeeck\\dbt-analysts-jobs",
+      "C:\\Users\\ThomasCortebeeck\\dbt-claude-sdk-agent"
+    ],
+    "deny": [
+      "mcp__notion__notion-create-pages",
+      "mcp__notion__notion-update-page",
+      "mcp__notion__notion-move-pages",
+      "mcp__notion__notion-duplicate-page",
+      "mcp__notion__notion-create-database",
+      "mcp__notion__notion-update-database",
+      "mcp__notion__notion-create-comment",
+      "mcp__slack__chat_postMessage",
+      "mcp__slack__slack_post_message",
+      "mcp__slack__conversations_add_message"
+    ]
+  }
+}
