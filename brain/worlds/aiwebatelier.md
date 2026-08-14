@@ -20,6 +20,12 @@ Brand folder is a mining source for the [[aiwebatelier]] voice overlay.
 - (fill in — consider: git-init aiwebatelier-spec so planning is versioned)
 
 ## Log
+- 2026-08-14 — **RESOLVED same day:** Thomas opened new billing account
+  "Firebase Payment" (0192CF-DD9004-4324A4); linked to `aiwebatelier-spine`
+  (with OK) → apex + dev back to HTTP 200 within a minute, correct content
+  served. Old closed account 01E9E5… left unlinked. Follow-up: check
+  thomas@aiwebatelier.com mailbox for why the old account closed (card?), and
+  consider a billing budget alert on the new account.
 - 2026-08-14 — **aiwebatelier.com down (uniform 404): root cause = billing.**
   Billing account "My Billing Account" (01E9E5-9F76A0-77C7F3) is CLOSED →
   `aiwebatelier-spine` has billingEnabled=False → Firebase App Hosting stopped
