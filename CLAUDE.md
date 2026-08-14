@@ -1,7 +1,11 @@
 # tommy-2 — Thomas's Second Brain / AI OS
 
 Command center + Obsidian vault. Design & build phases: `PLAN.md`.
-Connected systems registry: `connections.md`.
+Connected systems registry: `connections.md` (live 2026-08-13: Gmail,
+Calendar, Drive, Slack, Notion connectors; workspace-mcp for multi-account).
+Morning briefing: scheduled task "morning-briefing", daily ~07:00 →
+`brain/daily/YYYY-MM-DD.md` (day plan from both accounts + top-5 AI radar).
+Build status: phases 0–3 done · next: voice mining (4) → GitHub push (7).
 
 ## Prime rules
 
