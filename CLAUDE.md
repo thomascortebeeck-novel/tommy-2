@@ -30,6 +30,7 @@ Build status: phases 0–3 done · next: voice mining (4) → GitHub push (7).
 | wolfoil | `~/wolfoil` | `~/wolfoil/CLAUDE.md` | Wrapper: video-localization + wolf-match-it-up game |
 | waypoint | `~/waypoint` | `~/waypoint/CLAUDE.md` | Flutter trekking/offline-nav app (also see its AGENTS.md) |
 | techwolf | `~/techwolf` | `~/techwolf/CLAUDE.md` | Account Insight Engine case + `~/techwolf-presentation` deck |
+| kidsnovel | `~/kidsnovel` | `~/kidsnovel/CLAUDE.md` | Personalized children's books — web + Capacitor, Firebase |
 | korea | `~/korea` | `~/korea/CLAUDE.md` | Korea trip Oct 2026 — Office docs, not code |
 | momento | `~/momento` | `~/momento/CLAUDE.md` | Flutter + Firebase local-event discovery app |
 | aiwebatelier | `~/aiwebatelier` | `~/aiwebatelier/CLAUDE.md` | Next.js production code; brand/spec in `~/aiwebatelier-spec` |
