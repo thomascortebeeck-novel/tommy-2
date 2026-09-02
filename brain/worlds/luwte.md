@@ -15,7 +15,10 @@ recovery. Node/pnpm web PWA. Branch `feat/insights-report` (2026-08-10).
 data, testimonials, or personal health details in this vault, ever.
 
 ## Next actions
-- (fill in)
+- Quiet since 2026-08-10. Project CLAUDE.md records pilot readiness and the
+  remaining gaps — read it there before picking this back up.
 
 ## Log
+- 2026-09-02 — machine re-survey: clean tree, still on `feat/insights-report`,
+  no commits since 2026-08-10.
 - 2026-08-13 — world note created from machine survey.

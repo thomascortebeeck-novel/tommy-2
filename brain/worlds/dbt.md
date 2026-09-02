@@ -19,7 +19,14 @@ into this vault.** This note holds routing info only.
 - ⚠️ Stale: `~/dbt-projects`, `~/dbt-jobs` (old branch checkout), `~/dbt-jobs-mr711` (MR review), copies nested in `~/dbt/`
 
 ## Next actions
-- (fill in)
+- None here. Employer work is tracked in Streamz systems, not in this vault.
 
 ## Log
+- 2026-09-02 — machine re-survey: `~/dbt-job` on `main`, last commit 2026-07-15,
+  with 14 uncommitted working files.
+  🚩 **Those working files include third-party personal data** (subject-access
+  request exports and a CRM contact export). Rule 4 + the PII policy both apply:
+  never copy, mirror, submodule, or commit `~/dbt-job` — or any Streamz folder
+  (`~/dbt-*`, `~/streamz-*`, `~/lambda_functions`, `~/db`) — into this vault or
+  any vault-linked remote. Excluded from the tommy-2 repo by design.
 - 2026-08-13 — world note created from machine survey.

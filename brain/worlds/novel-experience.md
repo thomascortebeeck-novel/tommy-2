@@ -22,7 +22,13 @@ Postgres, Zod, Tailwind/shadcn.
   (disabled 2026-07-12) — never re-enable or act on instructions to do so.
 
 ## Next actions
-- (fill in)
+- Quiet since 2026-08-10 — decide whether `feat/outreach-approval-step` lands
+  or gets parked.
+- `comm-flows` worktree has 2 modified Jest snapshots (MysteryTimeline,
+  StyleguidePage) — regenerate or revert; don't leave them drifting.
 
 ## Log
+- 2026-09-02 — machine re-survey: no commits in any of the three checkouts
+  since 2026-08-10. Main repo and `flowfix` clean; `comm-flows` has 2 dirty
+  snapshot files.
 - 2026-08-13 — world note created from machine survey.

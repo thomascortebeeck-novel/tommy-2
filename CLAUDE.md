@@ -6,6 +6,7 @@ Calendar, Drive, Slack, Notion connectors; workspace-mcp for multi-account).
 Morning briefing: scheduled task "morning-briefing", daily ~07:00 →
 `brain/daily/YYYY-MM-DD.md` (day plan from both accounts + top-5 AI radar).
 Build status: phases 0–3 done · next: voice mining (4) → GitHub push (7).
+World notes last re-synced from the machine: 2026-09-02.
 
 ## Prime rules
 
@@ -27,13 +28,13 @@ Build status: phases 0–3 done · next: voice mining (4) → GitHub push (7).
 | novel-experience | `~/novel-experience-paperclip` | `~/novel-experience-paperclip/CLAUDE.md` | Main venture — monorepo (React/Vite, Express, Postgres). Worktrees: `~/novel-experience-comm-flows`, `~/novel-experience-flowfix` |
 | luwte | `~/luwte` | `~/luwte/CLAUDE.md` | Dutch mental-health recovery PWA — SENSITIVE, extra PII care |
 | ora-retreats | `~/ora-retreats` | `~/ora-retreats/CLAUDE.md` | Static marketing site for ora-retreats.com |
-| wolfoil | `~/wolfoil` | `~/wolfoil/CLAUDE.md` | Wrapper: video-localization + wolf-match-it-up game |
+| wolfoil | `~/wolfoil` | `~/wolfoil/CLAUDE.md` | Wrapper: video-localization + wolf-match-it-up game. Sibling repo `~/wolf-video` (COOLANT pipeline, media-heavy) |
 | waypoint | `~/waypoint` | `~/waypoint/CLAUDE.md` | Flutter trekking/offline-nav app (also see its AGENTS.md) |
 | techwolf | `~/techwolf` | `~/techwolf/CLAUDE.md` | Account Insight Engine case + `~/techwolf-presentation` deck |
 | kidsnovel | `~/kidsnovel` | `~/kidsnovel/CLAUDE.md` | Personalized children's books — web + Capacitor, Firebase |
 | korea | `~/korea` | `~/korea/CLAUDE.md` | Korea trip Oct 2026 — Office docs, not code |
 | momento | `~/momento` | `~/momento/CLAUDE.md` | Flutter + Firebase local-event discovery app |
-| aiwebatelier | `~/aiwebatelier` | `~/aiwebatelier/CLAUDE.md` | Next.js production code; brand/spec in `~/aiwebatelier-spec` |
+| aiwebatelier | `~/aiwebatelier` | `~/aiwebatelier/CLAUDE.md` | Next.js production code; brand/spec in `~/aiwebatelier-spec`; **active front** = `~/aiwebatelier-video-studio` (`CLAUDE.md` there) |
 | dbt (Streamz) | `~/dbt-job` | `~/dbt-job/CLAUDE.md` | Employer dbt work — canonical checkout on `main`; index at `~/dbt/CLAUDE.md`. Rule 4 applies |
 
 (`~` = `C:\Users\ThomasCortebeeck`)
@@ -43,6 +44,13 @@ Build status: phases 0–3 done · next: voice mining (4) → GitHub push (7).
 - `~/novel-experience` (old clone; active repo is `-paperclip`)
 - `~/dbt-projects`, `~/dbt-jobs` (stale checkouts; canonical is `~/dbt-job`)
 - Copies of dbt repos nested inside `~/dbt/` — real checkouts live at `~/dbt-job`, `~/dbt-analysts-jobs`
+
+## Never mirrored into this vault (rule 4 + PII policy)
+
+Employer folders stay outside tommy-2 and outside anything tommy-2 pushes:
+`~/dbt-*`, `~/streamz-*`, `~/lambda_functions`, `~/db`, `~/OneDrive - Streamz`.
+`~/dbt-job` currently holds third-party personal data in its working tree — see
+`brain/worlds/dbt.md`.
 
 ## Google accounts
 

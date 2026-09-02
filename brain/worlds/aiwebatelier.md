@@ -8,18 +8,32 @@ path: C:/Users/ThomasCortebeeck/aiwebatelier
 
 # AI Web Atelier
 
-Two-folder world:
+Three-folder world:
 - Code: `~/aiwebatelier` — Next.js, Firebase App Hosting (remote confusingly
-  named `aios.git`, branch `develop`, 2026-06-05)
-- Brand/spec: `~/aiwebatelier-spec` — `spec/`, `brand/`, `aios/`, `blog/`
-  (⚠️ not under git — planning work is unversioned)
+  named `aios.git`, branch `develop`, 2026-06-05). 3 uncommitted (CLAUDE.md,
+  `.claude/`, a superpowers spec).
+- Video studio: `~/aiwebatelier-video-studio` — **newest active work**
+  (2026-08-26). Monorepo (`apps/`, `packages/`, `infra/`), Firebase App
+  Hosting, Docker. Shares the same `aios.git` remote. Clean tree.
+- Brand/spec: `~/aiwebatelier-spec` — `spec/`, `brand/`, `aios/`, `blog/`,
+  plus `docs/design/` and `docs/runbooks/` (⚠️ still not under git — planning
+  work is unversioned)
 
 Brand folder is a mining source for the [[aiwebatelier]] voice overlay.
 
 ## Next actions
-- (fill in — consider: git-init aiwebatelier-spec so planning is versioned)
+- git-init `aiwebatelier-spec` so the design docs and runbooks are versioned.
+- Resolve the App Hosting repo-link breakage documented in
+  `aiwebatelier-spec/docs/runbooks/apphosting-repo-link-broken.md` (2026-08-26).
 
 ## Log
+- 2026-09-02 — machine re-survey. New sibling repo `~/aiwebatelier-video-studio`
+  became the active front (last commit 2026-08-26, `fix(auth): keep @types/node
+  in prod deps so the admin build survives --prod`; PRs #2/#3 merged 2026-08-25
+  from `develop` and `feat/video-studio`). `aiwebatelier-spec` gained
+  `docs/design/` (video data architecture, AI video service import spec,
+  client-platform & lead-capture plan) and `docs/runbooks/` (video-studio
+  deploy, apphosting repo-link broken), 2026-08-25/26. Added both to the router.
 - 2026-08-14 — **RESOLVED same day:** Thomas opened new billing account
   "Firebase Payment" (0192CF-DD9004-4324A4); linked to `aiwebatelier-spine`
   (with OK) → apex + dev back to HTTP 200 within a minute, correct content
