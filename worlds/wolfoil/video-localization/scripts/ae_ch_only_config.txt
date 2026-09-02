@@ -1,0 +1,9 @@
+# CH PRODUCT ONLY -- generated 10 Aug for the Champion-first plan.
+# Excludes CH_Product_Motion_graphics (the auto-save 30 duplicate, see
+# DROPBOX-ACCESS-MAP.md) and every Wolf service project.
+
+CH_e_pulse|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_LINKED.aep
+CH_Product_Pro_Racing|C:/Users/ThomasCortebeeck/Downloads/CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep
+CH_Product_Coolant_Gear|C:/Users/ThomasCortebeeck/Downloads/CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep
+CH_Product_Engine_oil_HD|C:/Users/ThomasCortebeeck/Downloads/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep
+CH_Product_OEM_Specific|C:/Users/ThomasCortebeeck/Downloads/CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep

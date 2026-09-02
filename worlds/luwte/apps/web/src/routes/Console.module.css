@@ -1,0 +1,100 @@
+.empty {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+/* A write failure, shared with ConsolePatient.tsx, which imports this
+   stylesheet too. */
+.note {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+.sectionTitle {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: 500;
+  color: var(--text);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  align-items: flex-start;
+}
+
+.name {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  color: var(--text);
+}
+
+.quiet {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+}
+
+/*
+ * Something the person asked for. BRAND 3.4 — --amber is where another human
+ * has been, and from the clinician's side that is exactly what this is: the
+ * patient reaching into the console. Never used for the app's own voice.
+ */
+.pending {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  align-items: flex-start;
+  padding-left: var(--space-2);
+  border-left: 2px solid var(--human);
+}
+
+.decide {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+/*
+ * What accepting would let this person see. The app's own voice describing a
+ * grant, so sans and quiet — never --amber, which is reserved for the place
+ * another human actually reached in (the .pending rule it sits inside).
+ */
+.sentences {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+}
+
+/* Matches the reminder-hour picker in onboarding; no new shape introduced. */
+.select {
+  width: 100%;
+  min-height: var(--tap-min);
+  padding: 0 var(--space-2);
+  font: inherit;
+  font-family: var(--font-ui);
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-input);
+}

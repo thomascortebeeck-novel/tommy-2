@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "{{PROJECT_ID}}",
+    "production": "{{PROJECT_ID}}",
+    "development": "{{PROJECT_ID}}-dev"
+  }
+}

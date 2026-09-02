@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="luwte">
+  <!-- Maskable variant of icon.svg. A launcher crops this to a shape of its
+       own choosing — circle, squircle, rounded square — so unlike icon.svg
+       this fills every pixel with the brand background: no transparent
+       corners for a mask to turn into a hole, and no pre-drawn rounding of
+       its own to fight the launcher's.
+
+       The windline is untouched — same path, same weight, same colour, per
+       BRAND: this is the recognisable mark, not a redraw. It didn't need to
+       move. apps/web/src/pwa-icons.test.ts renders it and measures its true
+       bounding box (stroke included): the farthest point from centre is
+       ~165.6px against a ~204.8px safe-zone radius (web.dev/articles/
+       maskable-icon — a centred circle of diameter 80% of the icon's
+       minimum dimension), about 19% of margin to spare. The art already sat
+       inside the safe zone by design; only the background was the defect.
+
+       Same source also serves apple-touch-icon.png: iOS accepts no SVG
+       there and refuses a transparent PNG (it fills transparent pixels with
+       solid black), so "full-bleed background, no self-rounding, let the OS
+       apply its own corner treatment" is the correct shape for both. -->
+  <rect width="512" height="512" fill="#131A19" />
+  <path
+    d="M96 256c12-26 20 26 32 0s20 26 32 0 20 22 32 4 22 14 34 2 24 4 36 0 44 0 76 0 116 0"
+    fill="none"
+    stroke="#8FC4AE"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,8 @@
+# Auto-generated from gitleaks-history.json on 2026-05-29.
+# Each entry is a known historical finding waiting for owner remediation
+# (see docs/security/SECURITY_AUDIT.md → F1 / F9).
+# Format: <commit>:<file>:<rule>:<startline>
+
+98a60df3fa4711709dac878981fbb855fe2aaaf0:docs/superpowers/runbooks/2026-05-12-image-quality-review-runbook.md:generic-api-key:426
+d1257d967c09587b304d980042e8510bddea203a:.env.development:gcp-api-key:2
+d1257d967c09587b304d980042e8510bddea203a:.env.production:gcp-api-key:2

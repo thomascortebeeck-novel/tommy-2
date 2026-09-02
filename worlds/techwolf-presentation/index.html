@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechWolf Growth Case</title>
+
+<link rel="stylesheet" href="_ds/techwolf-design-system-acad3282-e5b3-4ae4-8f94-b0d71af5f6a0/tokens/colors.css">
+<link rel="stylesheet" href="_ds/techwolf-design-system-acad3282-e5b3-4ae4-8f94-b0d71af5f6a0/tokens/typography.css">
+<link rel="stylesheet" href="_ds/techwolf-design-system-acad3282-e5b3-4ae4-8f94-b0d71af5f6a0/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/techwolf-design-system-acad3282-e5b3-4ae4-8f94-b0d71af5f6a0/tokens/effects.css">
+<link rel="stylesheet" href="_ds/techwolf-design-system-acad3282-e5b3-4ae4-8f94-b0d71af5f6a0/tokens/base.css">
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+<style>
+  deck-stage:not(:defined) { visibility: hidden; }
+  html, body { margin: 0; background: #05070C; }
+
+  /* ====================== SLIDE SYSTEM ====================== */
+  .slide {
+    width: 100%; height: 100%;
+    position: relative;
+    overflow: hidden;
+    background: var(--tw-white);
+    color: var(--tw-ink-900);
+    font-family: var(--tw-font-sans);
+  }
+  .slide__pad {
+    position: absolute; inset: 0;
+    padding: 76px 100px 64px;
+    display: flex; flex-direction: column;
+  }
+  /* dark register */
+  .slide--dark { background: var(--tw-ink-900); color: var(--tw-white); }
+  .slide--dark.tw-dark { background-color: var(--tw-ink-900); }
+  .slide--dark .slide__glow {
+    position: absolute; inset: 0; pointer-events: none;
+    background:
+      radial-gradient(70% 60% at 18% -6%, rgba(22,216,176,0.16) 0%, rgba(10,14,23,0) 55%),
+      radial-gradient(80% 70% at 92% 8%, rgba(86,103,242,0.18) 0%, rgba(10,14,23,0) 58%);
+  }
+  .slide--paper { background: var(--tw-paper-50); }
+
+  /* header row */
+  .s-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 15px; font-weight: 600; letter-spacing: var(--tw-tracking-overline);
+    text-transform: uppercase; color: var(--tw-text-muted);
+  }
+  .slide--dark .eyebrow { color: var(--tw-slate-300); }
+  .eyebrow .tick { width: 7px; height: 7px; border-radius: 50%; background: var(--tw-mint-500); box-shadow: 0 0 9px rgba(22,216,176,0.7); }
+  .s-num { font-size: 15px; font-weight: 600; letter-spacing: 0.14em; color: var(--tw-slate-300); font-variant-numeric: tabular-nums; }
+  .slide--dark .s-num { color: var(--tw-slate-400); }
+
+  .headline { font-weight: 600; letter-spacing: var(--tw-tracking-display); line-height: 1.05; }
+  .h-xl { font-size: 76px; }
+  .h-lg { font-size: 52px; }
+  .h-md { font-size: 42px; }
+  .accent { color: var(--tw-mint-500); }
+  .slide--paper .accent, .slide:not(.slide--dark) .accent { color: var(--tw-mint-600); }
+
+  .caption {
+    font-size: 19px; color: var(--tw-text-muted); line-height: 1.4;
+  }
+  .slide--dark .caption { color: var(--tw-slate-300); }
+  .s-foot { margin-top: auto; display: flex; align-items: center; gap: 12px; padding-top: 24px; }
+  .s-foot .bar { width: 28px; height: 3px; border-radius: 2px; background: var(--tw-mint-500); }
+
+  /* wordmark */
+  .wm { display: inline-flex; align-items: center; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+  .wm .dot { width: 0.6em; height: 0.6em; margin: 0 0.05em; border-radius: 50%; background: var(--tw-mint-500); box-shadow: 0 0 0.6em rgba(22,216,176,0.6); }
+
+  /* logo tile */
+  .tile {
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 28%; font-weight: 700; line-height: 1; flex: none;
+  }
+  .tile--dark { background: var(--tw-ink-900); color: #fff; }
+  .tile--light { background: #fff; color: var(--tw-ink-900); box-shadow: var(--tw-shadow-md); }
+  .tile--mint { background: var(--tw-mint-500); color: var(--tw-ink-900); }
+
+  /* pills */
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 16px; border-radius: 999px; font-size: 15px; line-height: 1; white-space: nowrap;
+    background: var(--tw-surface-2); border: 1px solid var(--tw-border); color: var(--tw-text);
+  }
+  .pill .k { color: var(--tw-text-muted); font-weight: 400; }
+  .pill .v { font-weight: 400; }
+  .slide--dark .pill { background: var(--tw-ink-700); border-color: rgba(255,255,255,0.09); color: #fff; }
+  .slide--dark .pill .k { color: var(--tw-slate-300); }
+  .pill--accent { background: var(--tw-mint-100); border-color: var(--tw-mint-200); color: var(--tw-mint-600); }
+  .slide--dark .pill--accent { background: rgba(22,216,176,0.14); border-color: rgba(22,216,176,0.4); color: var(--tw-mint-400); }
+  .pill--mint { background: var(--tw-mint-500); border-color: var(--tw-mint-500); color: var(--tw-ink-900); font-weight: 600; }
+
+  /* cards */
+  .card {
+    background: var(--tw-white); border: 1px solid var(--tw-border);
+    border-radius: var(--tw-radius-lg); box-shadow: var(--tw-shadow-sm);
+  }
+  .card--dark {
+    background: var(--tw-ink-750); border: 1px solid rgba(255,255,255,0.09);
+    border-radius: var(--tw-radius-lg); box-shadow: var(--tw-glow-soft); color: #fff;
+  }
+  .card--glass {
+    background: rgba(19,26,39,0.5); border: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(16px); border-radius: var(--tw-radius-lg); color: #fff;
+  }
+
+  /* source / product mark tile */
+  .mark { display: flex; align-items: center; gap: 14px; }
+  .mark__ic {
+    width: 52px; height: 52px; border-radius: 14px; flex: none;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(150deg, rgba(22,216,176,0.18), rgba(86,103,242,0.16));
+    border: 1px solid rgba(22,216,176,0.35); color: var(--tw-mint-400);
+  }
+  .slide:not(.slide--dark) .mark__ic { background: linear-gradient(150deg, var(--tw-mint-100), #E7ECFB); border-color: var(--tw-mint-200); color: var(--tw-mint-600); }
+  .mark__name { font-weight: 600; font-size: 19px; line-height: 1.15; }
+  .mark__sub { font-size: 14px; color: var(--tw-text-muted); }
+  .slide--dark .mark__sub { color: var(--tw-slate-300); }
+
+  .lucide { width: 26px; height: 26px; stroke-width: 1.6; }
+
+  /* connectors */
+  .arrow-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+
+  /* stat */
+  .stat-num { font-weight: 600; letter-spacing: -0.02em; line-height: 0.95; }
+
+  /* generic flex helpers */
+  .row { display: flex; }
+  .col { display: flex; flex-direction: column; }
+  .grow { flex: 1; min-height: 0; }
+
+  /* entrance: base = visible; animate from hidden only when active */
+  @media (prefers-reduced-motion: no-preference) {
+    [data-deck-active] .anim { animation: fadeRise 0.6s var(--tw-ease) both; }
+    [data-deck-active] .anim-2 { animation: fadeRise 0.6s var(--tw-ease) 0.08s both; }
+    [data-deck-active] .anim-3 { animation: fadeRise 0.6s var(--tw-ease) 0.16s both; }
+    [data-deck-active] .anim-4 { animation: fadeRise 0.6s var(--tw-ease) 0.24s both; }
+  }
+  @keyframes fadeRise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+
+<deck-stage width="1920" height="1080">
+
+  <!-- ============================ 1 · TITLE ============================ -->
+  <section data-label="Title" data-screen-label="01 Title">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="wm" style="font-size:22px;">TECHW<span class="dot"></span>LF</div>
+          <div class="s-num">GROWTH CASE</div>
+        </div>
+
+        <div class="row" style="gap:64px; align-items:center; margin-top:48px;">
+          <!-- left: copy -->
+          <div class="col" style="width:46%;">
+            <div class="eyebrow anim" style="margin-bottom:26px;"><span class="tick"></span>A 90 day plan, built &amp; run with Claude</div>
+            <h1 class="headline h-xl anim" style="margin-bottom:28px;">Turn the data layer into a <span class="accent">demand&nbsp;layer.</span></h1>
+            <p class="anim-2" style="font-size:23px; line-height:1.5; color:var(--tw-slate-300); max-width:560px; margin:0;">
+              Claude turns TechWolf's own data into on-brand assets across channels for single accounts and whole markets. A working prototype.
+            </p>
+          </div>
+
+          <!-- right: two-into-one-into-many merge -->
+          <div class="grow anim-3" style="position:relative; height:560px;">
+            <svg class="arrow-svg" viewBox="0 0 760 560" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="mflow" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#16D8B0" stop-opacity="0.25"/>
+                  <stop offset="1" stop-color="#16D8B0" stop-opacity="0.9"/>
+                </linearGradient>
+              </defs>
+              <path d="M150,150 C250,150 250,280 330,280" fill="none" stroke="url(#mflow)" stroke-width="3"/>
+              <path d="M150,410 C250,410 250,280 330,280" fill="none" stroke="url(#mflow)" stroke-width="3"/>
+              <path d="M430,280 C520,280 520,280 600,280" fill="none" stroke="#16D8B0" stroke-width="3" stroke-opacity="0.6"/>
+            </svg>
+
+            <!-- two sources -->
+            <div class="card--glass" style="position:absolute; left:0; top:118px; width:200px; padding:18px;">
+              <div class="mark">
+                <div class="mark__ic"><i data-lucide="compass"></i></div>
+                <div><div class="mark__name" style="font-size:16px;">Market<br>Intelligence</div></div>
+              </div>
+            </div>
+            <div class="card--glass" style="position:absolute; left:0; top:378px; width:200px; padding:18px;">
+              <div class="mark">
+                <div class="mark__ic"><i data-lucide="activity"></i></div>
+                <div><div class="mark__name" style="font-size:16px;">Work<br>Intelligence</div></div>
+              </div>
+            </div>
+
+            <!-- claude node -->
+            <div style="position:absolute; left:300px; top:218px; width:128px; height:128px; border-radius:30px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; background:linear-gradient(150deg,#16D8B0,#0FB99A); color:var(--tw-ink-900); box-shadow:0 0 60px rgba(22,216,176,0.55); font-weight:700;">
+              <i data-lucide="sparkles" style="width:30px;height:30px;stroke-width:2;"></i>
+              <span style="font-size:19px; letter-spacing:-0.01em;">Claude</span>
+            </div>
+
+            <!-- account grid -->
+            <div style="position:absolute; left:590px; top:60px; display:grid; grid-template-columns:repeat(4,1fr); gap:11px; width:170px;">
+              <!-- 20 tiles, BoA highlighted -->
+              <div class="acct"></div><div class="acct"></div><div class="acct"></div><div class="acct"></div>
+              <div class="acct"></div><div class="acct acct--boa"><span>BoA</span></div><div class="acct"></div><div class="acct"></div>
+              <div class="acct"></div><div class="acct"></div><div class="acct"></div><div class="acct"></div>
+              <div class="acct"></div><div class="acct"></div><div class="acct"></div><div class="acct"></div>
+              <div class="acct"></div><div class="acct"></div><div class="acct"></div><div class="acct"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="s-foot">
+          <span class="bar"></span>
+          <span style="font-size:17px; color:var(--tw-slate-300);">Thomas Cortebeeck&nbsp;&nbsp;·&nbsp;&nbsp;Growth Marketeer case&nbsp;&nbsp;·&nbsp;&nbsp;22/06/2026</span>
+          <span style="margin-left:auto; font-size:17px; color:var(--tw-slate-400);">Two assets, combined by Claude, delivered to ~700 accounts.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2 · THE CHALLENGE & SUCCESS ==================== -->
+  <section data-label="The challenge" data-screen-label="02 Challenge">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>The opportunity &amp; the 2026 challenge</div>
+          <div class="s-num">02 / 11</div>
+        </div>
+        <h1 class="headline h-lg anim" style="margin-top:22px;">AI is rewriting <span class="accent">what work is.</span></h1>
+        <p class="anim" style="font-size:20px; color:var(--tw-slate-300); margin-top:14px; max-width:1100px;">
+~700 of the world's largest employers (30k+ people, on Workday or SAP SuccessFactors). The buyers: CHRO, CLO, people-analytics and Chief AI / Transformation leaders.
+        </p>
+
+        <div class="row grow" style="gap:40px; margin-top:36px;">
+          <!-- LEFT: the proof (TechWolf study) -->
+          <div class="card--dark anim-2 col" style="width:48%; padding:34px;">
+            <div class="eyebrow" style="color:var(--tw-mint-400); margin-bottom:18px;"><span class="tick"></span>The opportunity for TechWolf</div>
+            <div class="row" style="gap:22px; margin-top:2px;">
+              <div style="flex:1;">
+                <div class="stat-num" style="font-size:52px; color:#fff;">18<span style="font-size:30px;">%</span></div>
+                <div style="font-size:14.5px; color:var(--tw-slate-300); line-height:1.35; margin-top:4px;">of tasks fully <strong style="color:#fff;">automatable</strong></div>
+              </div>
+              <div style="flex:1; padding-left:22px; border-left:1px solid rgba(255,255,255,0.12);">
+                <div class="stat-num accent" style="font-size:52px;">38<span style="font-size:30px;">%</span></div>
+                <div style="font-size:14.5px; color:var(--tw-slate-300); line-height:1.35; margin-top:4px;"><strong style="color:#fff;">augmentable</strong>, where AI boosts people</div>
+              </div>
+              <div style="flex:1; padding-left:22px; border-left:1px solid rgba(255,255,255,0.12);">
+                <div class="stat-num" style="font-size:52px; color:#fff;">62<span style="font-size:30px;">%</span></div>
+                <div style="font-size:14.5px; color:var(--tw-slate-300); line-height:1.35; margin-top:4px;">stays <strong style="color:#fff;">fully human</strong></div>
+              </div>
+            </div>
+            <p class="grow" style="font-size:20px; color:#fff; line-height:1.45; margin-top:26px; font-weight:500;">
+              Work is being redrawn, not erased. WEF agrees: 39% of core skills change by 2030 and skill gaps are the #1 barrier to transformation. <span class="accent">That shift and the gap it creates is exactly what TechWolf closes.</span>
+            </p>
+            <div style="font-size:13px; color:var(--tw-slate-300); margin-top:12px;">Sources: TechWolf study (1,500 enterprises, 2B+ postings, 2015 to 2025) &middot; WEF Future of Jobs 2025</div>
+          </div>
+
+          <!-- RIGHT: the goal + metric -->
+          <div class="card--dark tw-dark anim-3 col" style="width:52%; padding:34px; position:relative; overflow:hidden;">
+            <div class="slide__glow" style="opacity:0.8;"></div>
+            <div style="position:relative;">
+              <div class="eyebrow" style="color:var(--tw-slate-300); margin-bottom:14px;"><span class="tick"></span>The challenge for 2026</div>
+              <div class="row" style="align-items:center; gap:12px;">
+                <span class="pill pill--mint" style="font-size:15px;">2&times; revenue, repeatably</span>
+                <span style="font-size:16px; color:var(--tw-slate-300);">the goal TechWolf set</span>
+              </div>
+              <p style="font-size:16px; color:var(--tw-slate-300); margin-top:12px; line-height:1.45; max-width:580px;">
+                Double revenue through marketing, outbound and partners. The metric: <strong style="color:#fff;">more engaged accounts and leads</strong>, feeding sales.
+              </p>
+              <div style="position:relative; height:128px; margin-top:14px;">
+                <svg viewBox="0 0 620 128" preserveAspectRatio="none" style="width:100%; height:100%;">
+                  <defs><linearGradient id="goalFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16D8B0" stop-opacity="0.30"/><stop offset="1" stop-color="#16D8B0" stop-opacity="0"/></linearGradient></defs>
+                  <line x1="0" y1="114" x2="620" y2="114" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+                  <path d="M0,102 C220,96 380,70 620,16 L620,114 L0,114 Z" fill="url(#goalFill)"/>
+                  <path d="M0,102 C220,96 380,70 620,16" fill="none" stroke="#16D8B0" stroke-width="3"/>
+                  <circle cx="620" cy="16" r="5" fill="#16D8B0"/>
+                </svg>
+                <span style="position:absolute; right:0; top:2px; font-size:13px; font-weight:600; color:var(--tw-mint-400);">Goal: engaged leads / month &nearr;</span>
+              </div>
+              <div class="eyebrow" style="color:var(--tw-slate-300); margin-top:18px; margin-bottom:10px;"><span class="tick"></span>What counts as an engaged lead</div>
+              <div class="col" style="gap:7px;">
+                <div class="row" style="align-items:center; gap:14px; padding:9px 16px; border-radius:10px; background:rgba(255,255,255,0.04); border-left:3px solid var(--tw-slate-400);">
+                  <span style="font-weight:700; font-size:13.5px; color:var(--tw-slate-300); width:150px;">COLD &middot; below 50</span>
+                  <span style="font-size:13px; color:var(--tw-slate-400);">keep monitoring</span>
+                </div>
+                <div class="row" style="align-items:center; gap:14px; padding:9px 16px; border-radius:10px; background:rgba(22,216,176,0.12); border-left:3px solid var(--tw-mint-500);">
+                  <span style="font-weight:700; font-size:13.5px; color:var(--tw-mint-300); width:150px;">WARM &middot; 50 to 100</span>
+                  <span style="font-size:13px; color:#fff;">add to outreach, nurture</span>
+                </div>
+                <div class="row" style="align-items:center; gap:14px; padding:9px 16px; border-radius:10px; background:rgba(255,255,255,0.04); border-left:3px solid #fff;">
+                  <span style="font-weight:700; font-size:13.5px; color:#fff; width:150px;">STRONG &middot; above 100</span>
+                  <span style="font-size:13px; color:var(--tw-slate-300);">act now, hand to sales</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="s-foot"><span class="bar"></span><span class="caption">The opportunity is clear. The challenge is converting it, repeatably.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3 · THE OPPORTUNITY ==================== -->
+  <section data-label="The opportunity" data-screen-label="03 Opportunity">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>One connected system</div>
+          <div class="s-num">03 / 11</div>
+        </div>
+        <h1 class="headline h-md anim" style="margin-top:14px; max-width:1500px;">Three layers nobody else can combine, <span class="accent">in one connected system.</span></h1>
+
+        <div class="col grow" style="justify-content:center; gap:20px; margin-top:20px;">
+        <!-- forward flow: sources -> engine -> channels -->
+        <div class="row anim-2" style="gap:18px; align-items:stretch;">
+          <!-- SOURCES: the three layers -->
+          <div class="col" style="width:33%; gap:10px; justify-content:center;">
+            <div class="eyebrow" style="color:var(--tw-slate-300); margin-bottom:2px;">Three layers of data</div>
+            <div class="card--dark row" style="padding:15px 18px; align-items:center; gap:14px;">
+              <div class="mark__ic" style="width:42px;height:42px;"><i data-lucide="compass" style="width:21px;height:21px;"></i></div>
+              <div style="flex:1;"><div class="mark__name" style="font-size:17px;">Market Intelligence Agent</div><div class="mark__sub" style="margin-top:2px; font-size:13px;">Where the market is heading.</div></div>
+              <span style="font-size:12px; color:var(--tw-mint-400); font-weight:600;">Public</span>
+            </div>
+            <div class="card--dark row" style="padding:15px 18px; align-items:center; gap:14px;">
+              <div class="mark__ic" style="width:42px;height:42px;"><i data-lucide="activity" style="width:21px;height:21px;"></i></div>
+              <div style="flex:1;"><div class="mark__name" style="font-size:17px;">Work Intelligence Layer</div><div class="mark__sub" style="margin-top:2px; font-size:13px;">What AI does to each role: automate / augment / boost.</div></div>
+              <span style="font-size:12px; color:var(--tw-mint-400); font-weight:600;">Public</span>
+            </div>
+            <div class="card--dark row" style="padding:15px 18px; align-items:center; gap:14px;">
+              <div class="mark__ic" style="width:42px;height:42px;"><i data-lucide="lock" style="width:21px;height:21px;"></i></div>
+              <div style="flex:1;"><div class="mark__name" style="font-size:17px;">Skill Engine</div><div class="mark__sub" style="margin-top:2px; font-size:13px;">What a workforce can actually do. The reason to buy.</div></div>
+              <span style="font-size:12px; color:var(--tw-mint-400); font-weight:600;">Private</span>
+            </div>
+          </div>
+
+          <!-- chevron -->
+          <div class="col" style="justify-content:center; align-items:center; color:var(--tw-mint-400); flex:none;"><i data-lucide="chevron-right" style="width:32px;height:32px;"></i></div>
+
+          <!-- ENGINE -->
+          <div class="col" style="flex:1; gap:12px; justify-content:center;">
+            <div class="card--glass" style="padding:20px; border-color:rgba(22,216,176,0.35); box-shadow:0 0 50px rgba(22,216,176,0.2);">
+              <div class="row" style="align-items:center; gap:10px; margin-bottom:16px;">
+                <i data-lucide="sparkles" class="accent" style="width:20px;height:20px;"></i>
+                <span style="font-weight:700; font-size:18px;">Claude engine</span>
+                <span class="pill pill--accent" style="padding:4px 12px; font-size:12.5px; white-space:nowrap;"><i data-lucide="terminal" style="width:13px;height:13px;"></i>Claude Code</span>
+              </div>
+              <div class="row" style="gap:12px;">
+                <div class="eng-step" style="flex:1;"><span class="eng-n">1</span><i data-lucide="search"></i><div><b>Analyse</b><span>what to say</span></div></div>
+                <div class="eng-step" style="flex:1;"><span class="eng-n">2</span><i data-lucide="pen-tool"></i><div><b>Generate</b><span>assets</span></div></div>
+                <div class="eng-step" style="flex:1;"><span class="eng-n">3</span><i data-lucide="send"></i><div><b>Publish</b><span>every channel</span></div></div>
+              </div>
+            </div>
+            <span style="font-size:12px; color:var(--tw-slate-400); text-align:center;">Market and Work feed the engine. Skills is the reason to talk.</span>
+          </div>
+
+          <!-- chevron -->
+          <div class="col" style="justify-content:center; align-items:center; color:var(--tw-mint-400); flex:none;"><i data-lucide="chevron-right" style="width:32px;height:32px;"></i></div>
+
+          <!-- CHANNELS: PESO -->
+          <div class="col" style="width:31%; gap:10px; justify-content:center;">
+            <div class="eyebrow" style="color:var(--tw-slate-300); margin-bottom:2px;">Channels</div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+              <div class="peso"><b>Paid</b><span>ads, paid social, paid search, retargeting</span></div>
+              <div class="peso"><b>Owned</b><span>account &amp; market pages, email, notifications</span></div>
+              <div class="peso"><b>Shared</b><span>organic posts, communities, webinars</span></div>
+              <div class="peso"><b>Earned</b><span>partners, PR, SEO / GEO</span>
+                <div class="row" style="gap:6px; margin-top:8px;"><span class="brandchip">Workday</span><span class="brandchip">SAP</span><span class="brandchip">Visier</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LEARN loop: flows back -->
+        <div class="row anim-3" style="align-items:center; gap:14px; padding:14px 22px; border-radius:14px; background:rgba(22,216,176,0.08); border:1px solid rgba(22,216,176,0.3);">
+          <i data-lucide="repeat" class="accent" style="width:22px;height:22px;"></i>
+          <div><b style="font-size:16px;">Learn</b> <span style="font-size:13px; color:var(--tw-slate-300);">reads engagement and behaviour from every channel and improves the next run</span></div>
+        </div>
+        </div>
+        <!-- PRESENTER NOTE (not shown on slide): Public data earns the conversation. Skills Intelligence is the reason to buy. -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4 · THE 4 C's ==================== -->
+  <section data-label="The 4 C's" data-screen-label="04 The 4 Cs">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>How it's engineered</div>
+          <div class="s-num">04 / 11</div>
+        </div>
+        <h1 class="headline h-lg anim" style="margin-top:20px;">Built on the <span class="accent">4 C's.</span></h1>
+
+        <div class="grow anim-2" style="display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:20px; margin-top:24px;">
+          <!-- CONTEXT -->
+          <div class="card--dark cquad col" style="padding:26px 30px;">
+            <div class="cq-head"><i data-lucide="brain"></i><div><b>Context</b><span>what the AI knows: you, your team, tools, voice, money</span></div></div>
+            <div class="cq-chips">
+              <span class="pill">CLAUDE.md memory</span>
+              <span class="pill">Brand voice &amp; tone</span>
+              <span class="pill">Design system &middot; on-brand images</span>
+              <span class="pill">Engagement Scoring V2</span>
+              <span class="pill">ICP &middot; ~700 accounts</span>
+              <span class="pill">Guardrails &amp; claim discipline</span>
+              <span class="pill">The codebase itself</span>
+            </div>
+          </div>
+          <!-- CAPABILITIES -->
+          <div class="card--dark cquad col" style="padding:26px 30px;">
+            <div class="cq-head"><i data-lucide="wrench"></i><div><b>Capabilities</b><span>skills that act &middot; account &amp; market versions</span></div></div>
+            <div class="cq-chips">
+              <span class="pill"><span class="k">skill</span><span class="v">analyse</span></span>
+              <span class="pill"><span class="k">skill</span><span class="v">generate</span></span>
+              <span class="pill"><span class="k">skill</span><span class="v">publish</span></span>
+              <span class="pill"><span class="k">skill</span><span class="v">learn</span></span>
+            </div>
+          </div>
+          <!-- CONNECTIONS -->
+          <div class="card--dark cquad col" style="padding:26px 30px; gap:8px;">
+            <div class="cq-head"><i data-lucide="plug"></i><div><b>Connections</b><span>wired to your data, tools &amp; channels</span></div></div>
+            <div class="cq-grp">Sources</div>
+            <div class="cq-chips"><span class="pill">Market Intelligence</span><span class="pill">Work Intelligence Index</span></div>
+            <div class="cq-grp">Tools</div>
+            <div class="cq-chips"><span class="pill">HubSpot</span><span class="pill">Higgsfield</span><span class="pill">Local files</span></div>
+            <div class="cq-grp">Channels &amp; partners</div>
+            <div class="cq-chips"><span class="pill">LinkedIn</span><span class="pill">Meta</span><span class="pill">Google Ads</span><span class="pill">Email</span><span class="pill">Webinars</span><span class="pill">Workday / SAP / Visier</span></div>
+          </div>
+          <!-- CADENCE (no glow) -->
+          <div class="card--dark cquad col" style="padding:26px 30px;">
+            <div class="cq-head"><i data-lucide="zap" class="accent"></i><div><b>Cadence</b><span>when it runs: cron, triggers, human gates</span></div></div>
+            <div class="cq-chips">
+              <span class="pill"><span class="k">schedule</span><span class="v">analyse-market, daily</span></span>
+              <span class="pill"><span class="k">event</span><span class="v">signup &rarr; analyse &rarr; assets</span></span>
+              <span class="pill"><span class="k">event</span><span class="v">activation &rarr; sales and AE alert</span></span>
+              <span class="pill"><span class="k">event</span><span class="v">clicks scored (+25 / +120)</span></span>
+              <span class="pill"><span class="k">manual</span><span class="v">approve before publish</span></span>
+              <span class="pill"><span class="k">schedule</span><span class="v">weekly learn, monthly budget</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="s-foot"><span class="bar"></span><span class="caption">Context remembers, Capabilities act, Connections reach, Cadence triggers.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5 · THE SKILLS MATRIX ==================== -->
+  <section data-label="The skills" data-screen-label="05 The skills">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>The skills &middot; the playbooks</div>
+          <div class="s-num">05 / 11</div>
+        </div>
+        <h1 class="headline h-lg anim" style="margin-top:18px;">Four jobs, two scopes. <span class="accent">Eight documented skills.</span></h1>
+
+        <div class="col grow anim-2" style="margin-top:24px; justify-content:center;">
+          <div class="mtx" style="margin-bottom:18px; align-items:start;">
+            <div></div>
+            <div><div class="mtx-h accent">account &middot; 1:1</div><div style="font-size:16px; color:var(--tw-slate-300); font-weight:400; text-transform:none; letter-spacing:0; margin-top:6px; line-height:1.45; padding:0 4px;">One named company. Triggered on a hand-raise, nurtured to the score, then handed to sales.</div></div>
+            <div><div class="mtx-h accent">market &middot; 1:many</div><div style="font-size:16px; color:var(--tw-slate-300); font-weight:400; text-transform:none; letter-spacing:0; margin-top:6px; line-height:1.45; padding:0 4px;">A whole sector or region. Always-on awareness that also arms sales.</div></div>
+          </div>
+          <div class="col" style="gap:14px;">
+            <!-- Analyse -->
+            <div class="mtx">
+              <div class="mtx-rowlbl"><i data-lucide="search" class="lucide" style="width:22px;height:22px;color:var(--tw-mint-400);margin-right:10px;"></i>Analyse</div>
+              <div class="mtx-cell"><code>analyse-account</code><p>Reads the Market Intelligence file and pulls the company's live Work Intelligence Index, then writes the 3-layer insight brief, the so-what for that account.</p><span class="mtx-tag mtx-tag--bolt"><i data-lucide="zap"></i>on acquisition</span></div>
+              <div class="mtx-cell"><code>analyse-market</code><p>Reads the sector Market Intelligence file and writes a brief of the most publishable insights, the content hooks for a whole sector or region.</p><span class="mtx-tag mtx-tag--clock"><i data-lucide="clock"></i>daily cron</span></div>
+            </div>
+            <!-- Generate -->
+            <div class="mtx">
+              <div class="mtx-rowlbl"><i data-lucide="pencil" class="lucide" style="width:22px;height:22px;color:var(--tw-mint-400);margin-right:10px;"></i>Generate</div>
+              <div class="mtx-cell"><code>asset-account</code><p>Turns the brief into a nurture email, a branded account landing page and a data-in-image, all UTM-tagged, with the tone and claim review built in.</p></div>
+              <div class="mtx-cell"><code>asset-market</code><p>Turns the brief into a branded sector landing page, a LinkedIn post, a Google Ads plan and a data-in-image, all UTM-tagged, with the tone and claim review built in.</p></div>
+            </div>
+            <!-- Publish -->
+            <div class="mtx">
+              <div class="mtx-rowlbl"><i data-lucide="send" class="lucide" style="width:22px;height:22px;color:var(--tw-mint-400);margin-right:10px;"></i>Publish</div>
+              <div class="mtx-cell"><code>publish-account</code><p>Prepares the approved nurture email as a ready-to-send file pointed at the account page and writes the account to HubSpot. A human presses send.</p></div>
+              <div class="mtx-cell"><code>publish-market</code><p>Pushes the approved sector page live and prepares the LinkedIn post and Google Ads, with copy, image and link ready. A human posts.</p></div>
+            </div>
+            <!-- Learn -->
+            <div class="mtx">
+              <div class="mtx-rowlbl"><i data-lucide="repeat" class="lucide" style="width:22px;height:22px;color:var(--tw-mint-400);margin-right:10px;"></i>Learn</div>
+              <div class="mtx-cell"><code>learn-account</code><p>Reads the captured engagement events, page views and Let's-talk clicks, reports the activation signal with attribution and feeds it into the next run.</p></div>
+              <div class="mtx-cell"><code>learn-market</code><p>Reads the sector events, reports page views, conversions and score by channel, then recommends which insight to make next.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="s-foot"><span class="bar"></span><span class="caption">One engine, four jobs, two scopes. The learn skills are what make it self-improving.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6 · ASSET SEQUENCE ==================== -->
+  <section data-label="Asset sequence" data-screen-label="06 Asset sequence">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>The asset sequence &middot; right channel, right moment</div>
+          <div class="s-num">06 / 11</div>
+        </div>
+        <h1 class="headline h-md anim" style="margin-top:14px;">Every behaviour triggers the next move, <span class="accent">all the way to sales.</span></h1>
+
+        <div class="col grow anim-2" style="margin-top:32px; justify-content:center; gap:22px;">
+          <!-- AWARENESS (market 1:many) -->
+          <div class="seq-grid">
+            <div class="seq-phase seq-phase--market"><i data-lucide="radar"></i><div><b>Awareness</b><span>market &middot; 1:many</span></div></div>
+            <div class="seq-chans">
+              <div class="snode"><i data-lucide="layout-template"></i>Market page</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="message-square"></i>Market post</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="circle-dollar-sign"></i>Market ads</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="video"></i>Webinar</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="file-text"></i>Account page</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="more-horizontal"></i>and more</div>
+            </div>
+          </div>
+
+          <!-- ACQUIRE (account 1:1) -->
+          <div class="seq-grid">
+            <div class="seq-phase seq-phase--mint"><i data-lucide="download"></i><div><b>Acquire</b><span>account &middot; 1:1</span></div></div>
+            <div class="seq-chans">
+              <div class="snode"><i data-lucide="mail"></i>Lead capture email</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="mails"></i>Account email</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="layout-template"></i>Account page</div>
+            </div>
+          </div>
+
+          <!-- ACTIVATE (account 1:1) -->
+          <div class="seq-grid">
+            <div class="seq-phase seq-phase--ink"><i data-lucide="briefcase"></i><div><b>Activate</b><span>account &middot; 1:1</span><span style="display:block; font-size:12px; color:var(--tw-mint-400); font-weight:700; opacity:1; margin-top:2px;">helps sellers sell</span></div></div>
+            <div class="seq-chans">
+              <div class="snode"><i data-lucide="briefcase"></i>AE kit</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="linkedin"></i>LinkedIn connect</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="message-square"></i>Market post</div>
+            </div>
+          </div>
+
+          <!-- COLD -->
+          <div class="seq-grid">
+            <div class="seq-phase seq-phase--cold"><i data-lucide="snowflake"></i><div><b>Cold</b><span>no engagement</span></div></div>
+            <div class="seq-chans">
+              <div class="snode"><i data-lucide="mail"></i>Re-engage email</div><i data-lucide="chevron-right" class="schev"></i>
+              <div class="snode"><i data-lucide="megaphone"></i>Retarget ads</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="s-foot"><span class="bar"></span><span class="caption">Each phase fires its own channels, triggered by behaviour. Every touch across every channel feeds one engagement score, so the account moves phase as the score climbs. Activation hands engaged accounts to sales: the whole point is to help sellers sell.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7 · BoA INSIGHT ==================== -->
+  <section data-label="BoA insight" data-screen-label="07 BoA insight">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>Bank of America &middot; the insight</div>
+          <div class="s-num">07 / 11</div>
+        </div>
+        <h1 class="headline h-lg anim" style="margin-top:16px;">The story their data tells. <span class="accent">A Bank of America case study.</span></h1>
+        <p class="anim" style="font-size:16px; color:var(--tw-slate-300); margin-top:8px; max-width:980px;">Bank of America: ~213,000 employees, a risk-first US megabank and a live TechWolf pipeline target.</p>
+
+        <div class="row grow" style="gap:32px; margin-top:20px;">
+          <!-- left: 3 layer card -->
+          <div class="col anim-2" style="width:58%; gap:14px;">
+            <!-- market -->
+            <div class="boa-layer" style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.09);">
+              <div class="boa-ic" style="background:linear-gradient(150deg,rgba(22,216,176,0.2),rgba(86,103,242,0.18)); border:1px solid rgba(22,216,176,0.35); color:var(--tw-mint-400);"><i data-lucide="compass" class="lucide"></i></div>
+              <div style="flex:1;">
+                <div class="boa-src">Market Intelligence Agent</div>
+                <div style="font-size:18px; font-weight:600; margin-top:3px;">JPMorgan is hiring AI &amp; ML at <span class="accent">5&times; BoA's rate</span></div>
+                <div style="font-size:14px; color:var(--tw-slate-300); margin-top:3px;">JPM 5.4% vs BoA 1.1% combined AI &amp; ML. A third of the megabanks.</div>
+              </div>
+            </div>
+            <!-- work -->
+            <div class="boa-layer" style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.09);">
+              <div class="boa-ic" style="background:linear-gradient(150deg,rgba(22,216,176,0.2),rgba(86,103,242,0.18)); border:1px solid rgba(22,216,176,0.35); color:var(--tw-mint-400);"><i data-lucide="activity" class="lucide"></i></div>
+              <div style="flex:1;">
+                <div class="boa-src">Work Intelligence Index</div>
+                <div style="font-size:18px; font-weight:600; margin-top:3px;">Risk-first: risk management <span class="accent">+14pp to 31%</span></div>
+                <div style="font-size:14px; color:var(--tw-slate-300); margin-top:3px;">The biggest move of any peer; automation above market is their edge.</div>
+              </div>
+              <a href="https://work-intelligence.demo.techwolf.ai/onboarding?company=Bank%20of%20America&step=1" style="display:flex; align-items:center; gap:8px; padding:9px 14px; border-radius:10px; background:rgba(22,216,176,0.14); border:1px solid rgba(22,216,176,0.4); color:var(--tw-mint-400); font-size:13px; font-weight:600;"><i data-lucide="external-link" style="width:15px;height:15px;"></i>Live BoA Index</a>
+            </div>
+            <!-- skills locked -->
+            <div class="boa-layer" style="background:rgba(255,255,255,0.02); border:1px dashed rgba(255,255,255,0.18);">
+              <div class="boa-ic" style="background:rgba(255,255,255,0.06); color:var(--tw-slate-400);"><i data-lucide="lock" class="lucide"></i></div>
+              <div style="flex:1;">
+                <div class="boa-src">Skills Intelligence &middot; the gap</div>
+                <div style="font-size:18px; font-weight:600; margin-top:3px; color:var(--tw-slate-300);">Do their people actually have the skills to deliver?</div>
+                <div style="font-size:14px; color:var(--tw-slate-400); margin-top:3px;">Public data can't show what their ~213k people <em>already</em> have. That gap is the call.</div>
+              </div>
+              <span class="pill pill--mint" style="font-size:14px;">Let's talk</span>
+            </div>
+          </div>
+
+          <!-- right: the working product + demo -->
+          <div class="col anim-3" style="flex:1; gap:12px;">
+            <div class="eyebrow" style="color:var(--tw-mint-400);"><span class="tick"></span>We built it. We'll demo it live.</div>
+            <div class="shot">
+              <img src="assets/demo-1.png" alt="The cockpit: the generated Bank of America account page" onerror="this.remove()">
+              <div class="shot-ph">Save your screenshot to <code>assets/demo-1.png</code></div>
+            </div>
+            <div class="shot">
+              <img src="assets/demo-2.png" alt="The accounts dashboard: lead scoring and bands" onerror="this.remove()">
+              <div class="shot-ph">Save your screenshot to <code>assets/demo-2.png</code></div>
+            </div>
+            <a class="gh-link" href="https://github.com/thomascortebeeck-novel/techwolf.git"><i data-lucide="github"></i>github.com/thomascortebeeck-novel/techwolf</a>
+          </div>
+        </div>
+
+        <div class="s-foot">
+          <span class="bar"></span>
+          <span class="caption">Flattering, then provocative. The gap is the call.</span>
+          <span style="margin-left:auto; font-size:13px; color:var(--tw-slate-400);">Sources: Market Intelligence Agent pull (52,367 BoA postings 2024 to 2025, &plusmn;0.2pp, from 564M+ corpus) &middot; Work Intelligence Index</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== 8 · HOW IT'S BUILT (METHOD + TRACK RECORD) ==================== -->
+  <section data-label="How it's built" data-screen-label="08 How it's built">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>How it's built &middot; AI in practice</div>
+          <div class="s-num">08 / 11</div>
+        </div>
+        <h1 class="headline h-md anim" style="margin-top:14px;">Not a mockup. A working system, <span class="accent">engineered with Claude Code.</span></h1>
+
+        <div class="row grow" style="gap:28px; margin-top:22px;">
+          <!-- LEFT: the method (card) -->
+          <div class="card--dark anim-2 col" style="width:54%; padding:26px 30px; gap:13px; justify-content:center;">
+            <div class="eyebrow" style="color:var(--tw-slate-300);">The method</div>
+            <div class="row" style="align-items:flex-start; gap:14px;">
+              <div class="mark__ic" style="width:40px;height:40px;"><i data-lucide="brain" style="width:19px;height:19px;"></i></div>
+              <div><div style="font-weight:600; font-size:16px;">Token-lean <code>CLAUDE.md</code> as memory</div><div style="font-size:12.5px; color:var(--tw-slate-300);">the context, rules &amp; voice every run obeys</div></div>
+            </div>
+            <div class="row" style="align-items:flex-start; gap:14px;">
+              <div class="mark__ic" style="width:40px;height:40px;"><i data-lucide="search" style="width:19px;height:19px;"></i></div>
+              <div><div style="font-weight:600; font-size:16px;">Research &amp; <code>/grill-me</code> before a line of code</div><div style="font-size:12.5px; color:var(--tw-slate-300);">pressure-test the plan before building, for far better results</div></div>
+            </div>
+            <div class="row" style="align-items:flex-start; gap:14px;">
+              <div class="mark__ic" style="width:40px;height:40px;"><i data-lucide="file-text" style="width:19px;height:19px;"></i></div>
+              <div><div style="font-weight:600; font-size:16px;">Spec-first: PRD, ADRs &amp; a glossary</div><div style="font-size:12.5px; color:var(--tw-slate-300);">decisions written down, so the AI and the team stay aligned</div></div>
+            </div>
+            <div class="row" style="align-items:flex-start; gap:14px;">
+              <div class="mark__ic" style="width:40px;height:40px;"><i data-lucide="layers" style="width:19px;height:19px;"></i></div>
+              <div><div style="font-weight:600; font-size:16px;">One architecture, many verticals</div><div style="font-size:12.5px; color:var(--tw-slate-300);">the same skills &amp; tone of voice reused across every channel</div></div>
+            </div>
+            <div class="row" style="align-items:flex-start; gap:14px;">
+              <div class="mark__ic" style="width:40px;height:40px;"><i data-lucide="boxes" style="width:19px;height:19px;"></i></div>
+              <div><div style="font-weight:600; font-size:16px;">Skills, subagents &amp; automations</div><div style="font-size:12.5px; color:var(--tw-slate-300);">reusable playbooks, parallel agents, loops / scheduled tasks / cloud</div></div>
+            </div>
+            <div class="row" style="align-items:flex-start; gap:14px;">
+              <div class="mark__ic" style="width:40px;height:40px;"><i data-lucide="shield-check" style="width:19px;height:19px;"></i></div>
+              <div><div style="font-weight:600; font-size:16px;">Guardrails + human-in-the-loop &rarr; automate</div><div style="font-size:12.5px; color:var(--tw-slate-300);">approve first; a lint + review gate; automate only what's proven</div></div>
+            </div>
+            <div class="row" style="align-items:flex-start; gap:14px;">
+              <div class="mark__ic" style="width:40px;height:40px;"><i data-lucide="repeat" style="width:19px;height:19px;"></i></div>
+              <div><div style="font-weight:600; font-size:16px;">Self-learning skills</div><div style="font-size:12.5px; color:var(--tw-slate-300);">each run reads engagement and improves the next one</div></div>
+            </div>
+          </div>
+
+          <!-- RIGHT: principle + track record -->
+          <div class="col anim-3" style="flex:1; gap:18px; justify-content:center;">
+            <div class="card--dark" style="padding:22px 24px; border-color:rgba(22,216,176,0.45); box-shadow:var(--tw-glow-mint);">
+              <div class="row" style="align-items:center; gap:10px; margin-bottom:14px;">
+                <i data-lucide="cpu" class="accent" style="width:22px;height:22px;"></i><span style="font-weight:700; font-size:18px;">Brain vs Hands</span>
+              </div>
+              <div class="row" style="gap:12px; align-items:flex-start; margin-bottom:10px;">
+                <span class="pill pill--accent" style="font-size:12px; flex:none; min-width:134px; justify-content:center;">Brain &middot; AI agent</span>
+                <span style="font-size:14px; color:var(--tw-slate-300); line-height:1.4;">non-deterministic by design. Decides <strong style="color:#fff;">what to say</strong>, creative, varies per account.</span>
+              </div>
+              <div class="row" style="gap:12px; align-items:flex-start;">
+                <span class="pill" style="font-size:12px; flex:none; min-width:134px; justify-content:center;">Hands &middot; workflows</span>
+                <span style="font-size:14px; color:var(--tw-slate-300); line-height:1.4;">deterministic scripts. Do what <strong style="color:#fff;">must not fail live</strong>: data fetch, lint, email, image, click capture.</span>
+              </div>
+            </div>
+            <div class="card--glass" style="padding:22px 24px;">
+              <div class="eyebrow" style="color:var(--tw-slate-300); margin-bottom:13px;"><span class="tick"></span>Where I learned it</div>
+              <div class="col" style="gap:10px;">
+                <div class="row" style="gap:12px; align-items:flex-start;"><span class="pill" style="font-size:12px; flex:none; min-width:84px; justify-content:center;">Le Wagon</span><span style="font-size:13px; color:var(--tw-slate-300); line-height:1.4;">coding foundations &amp; modern frameworks</span></div>
+                <div class="row" style="gap:12px; align-items:flex-start;"><span class="pill" style="font-size:12px; flex:none; min-width:84px; justify-content:center;">Kayzr</span><span style="font-size:13px; color:var(--tw-slate-300); line-height:1.4;">growth hacking principles</span></div>
+                <div class="row" style="gap:12px; align-items:flex-start;"><span class="pill" style="font-size:12px; flex:none; min-width:84px; justify-content:center;">BossData</span><span style="font-size:13px; color:var(--tw-slate-300); line-height:1.4;">performance marketing: tracking, analytics &amp; campaigning</span></div>
+                <div class="row" style="gap:12px; align-items:flex-start;"><span class="pill pill--accent" style="font-size:12px; flex:none; min-width:84px; justify-content:center;">Kidsnovel</span><span style="font-size:13px; color:var(--tw-slate-300); line-height:1.4;">built my own marketing automation and CRM, orchestrating channels via API and MCP</span></div>
+                <div class="row" style="gap:12px; align-items:flex-start;"><span class="pill pill--accent" style="font-size:12px; flex:none; min-width:84px; justify-content:center;">Streamz</span><span style="font-size:13px; color:var(--tw-slate-300); line-height:1.4;">Copilot to automate business processes; databases &amp; engineering on AWS and Google Cloud; git, CI/CD &amp; clean PRs</span></div>
+                <div class="row" style="gap:12px; align-items:flex-start;"><span class="pill" style="font-size:12px; flex:none; min-width:84px; justify-content:center;">Nate Herk</span><span style="font-size:13px; color:var(--tw-slate-300); line-height:1.4;">agentic Claude Code patterns &amp; workflow design</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="s-foot"><span class="bar"></span><span class="caption">The case asked for AI in practice. This is how I actually work. Not a prompt, a system.</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== 9 · THE 90 DAY PLAN ==================== -->
+  <section data-label="90 day plan" data-screen-label="09 90 day plan">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>The 90 day plan &middot; one vertical: financial services (incl. BoA)</div>
+          <div class="s-num">09 / 11</div>
+        </div>
+        <h1 class="headline h-md anim" style="margin-top:14px;">Go deep in one vertical, automate it. <span class="accent">Then repeat.</span></h1>
+
+        <div class="col grow anim-2" style="justify-content:center; gap:18px; margin-top:20px;">
+          <!-- 3 phases -->
+          <div class="row" style="gap:18px; align-items:stretch;">
+            <div class="card--dark col" style="flex:1; padding:22px 24px; gap:12px;">
+              <div class="ph-head"><span class="ph-days">DAYS 1 to 30</span><span class="ph-name">Prove</span></div>
+              <div class="ph-line"><span class="ph-lbl">Scope</span><span>1 sector (banking, incl. BoA), a few high-fit accounts; warm the named accounts</span></div>
+              <div class="ph-line"><span class="ph-lbl">Channels</span><div class="ph-bul"><span>Landing pages</span><span>SEO foundations</span></div></div>
+              <div class="ph-line"><span class="ph-lbl">Engine</span><span>HubSpot wired (700 accounts and scoring); human-in-the-loop and guardrails; learn from the Work Intelligence Index and the Market Intelligence Agent</span></div>
+              <div class="ph-line"><span class="ph-lbl">Goal</span><span>First engaged accounts in banking, proof the loop runs end to end</span></div>
+            </div>
+            <div class="card--dark col" style="flex:1; padding:22px 24px; gap:12px;">
+              <div class="ph-head"><span class="ph-days">DAYS 31 to 60</span><span class="ph-name">Expand</span></div>
+              <div class="ph-line"><span class="ph-lbl">Scope</span><span>more accounts; nurture warm leads; AEs reuse the sector content to convince</span></div>
+              <div class="ph-line"><span class="ph-lbl">Channels</span><div class="ph-bul"><span>Owned email nurture</span><span>LinkedIn (organic)</span></div></div>
+              <div class="ph-line"><span class="ph-lbl">Engine</span><span>HITL shrinking on low-risk steps; feed GA + behavioural data + HubSpot signals back</span></div>
+              <div class="ph-line"><span class="ph-lbl">Goal</span><span>Engaged accounts per week, plus AE-sourced meetings</span></div>
+            </div>
+            <div class="card--dark col" style="flex:1; padding:22px 24px; gap:12px; border-color:rgba(22,216,176,0.4);">
+              <div class="ph-head"><span class="ph-days">DAYS 61 to 90</span><span class="ph-name">Automate &amp; scale</span></div>
+              <div class="ph-line"><span class="ph-lbl">Scope</span><span>prove it's repeatable; prep the next vertical</span></div>
+              <div class="ph-line"><span class="ph-lbl">Channels</span><div class="ph-bul"><span>Paid (the last lever)</span><span>Retargeting</span></div></div>
+              <div class="ph-line"><span class="ph-lbl">Engine</span><span>automate proven steps (human-on-the-loop); auto-generate the landing pages at scale; self-improving</span></div>
+              <div class="ph-line"><span class="ph-lbl">Goal</span><span>A repeatable, falling cost per engaged account, ready for the next vertical</span></div>
+            </div>
+          </div>
+
+          <!-- beyond 90 days -->
+          <div class="card--dark" style="padding:18px 24px;">
+            <div class="row" style="align-items:center; gap:10px; margin-bottom:12px;">
+              <i data-lucide="rocket" class="accent" style="width:20px;height:20px;"></i><span style="font-weight:700; font-size:17px;">Beyond 90 days</span>
+            </div>
+            <div class="cq-chips">
+              <span class="pill">New verticals, learnings baked in</span>
+              <span class="pill">Scale to thousands; new regions</span>
+              <span class="pill">ABM + anonymous-intent (de-anonymise demand)</span>
+              <span class="pill">Partner co-marketing &middot; Workday / SAP / Visier / ServiceNow</span>
+              <span class="pill">Move to the cloud: always-on runs and a self-serve tool for the team</span>
+              <span class="pill">A recurring "State of Work" report (inbound + PR)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="s-foot">
+          <span class="bar"></span>
+          <span class="caption">Owned first, paid last. Depth first, then breadth. A skill is never finished, it keeps improving.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 10 · THE GROWTH ENGINE (PULL / PUSH / AMPLIFY) ==================== -->
+  <section data-label="Growth engine" data-screen-label="10 Growth engine">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>What's next &middot; content as the lead engine</div>
+          <div class="s-num">10 / 11</div>
+        </div>
+        <h1 class="headline h-md anim" style="margin-top:12px; max-width:1520px;">Own the conversation on AI and work. <span class="accent">Make content our biggest lead source.</span></h1>
+        <p class="anim" style="font-size:17px; color:var(--tw-slate-300); margin-top:10px; max-width:1280px;">Every buyer is already asking how AI changes their work. We have the only data that answers it, by company, by sector, by country. Three ways to turn that answer into demand.</p>
+
+        <!-- answer-the-public hero: the demand signal -->
+        <div class="anim-2" style="margin-top:18px; display:flex; align-items:center; gap:18px; padding:18px 24px; border-radius:16px; background:rgba(22,216,176,0.08); border:1px solid rgba(22,216,176,0.3);">
+          <i data-lucide="search" class="accent" style="width:26px;height:26px;flex:none;"></i>
+          <div style="flex:1;">
+            <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--tw-slate-400);">The demand signal &middot; already typed into Google and ChatGPT</div>
+            <div style="font-size:23px; font-weight:600; color:#fff; margin-top:3px;">"How is AI really changing the work at <span class="accent">my company, sector, location etc ...</span>"</div>
+          </div>
+        </div>
+
+        <!-- pull / push / amplify -->
+        <div class="row grow anim-3" style="gap:18px; margin-top:20px; align-items:stretch;">
+          <!-- PULL -->
+          <div class="card--dark col" style="flex:1; padding:24px 26px; gap:18px; justify-content:center;">
+            <div class="row" style="align-items:center; gap:12px;">
+              <div class="mark__ic" style="width:44px;height:44px;"><i data-lucide="magnet"></i></div>
+              <div><div style="font-weight:700; font-size:22px;">Pull</div><div style="font-size:13px; color:var(--tw-mint-400); font-weight:600;">answer it publicly, at scale &middot; Owned</div></div>
+            </div>
+            <div class="col" style="gap:13px;">
+              <div class="be-item"><i data-lucide="globe"></i><div><b>A public page per topic</b><span>Programmatic SEO so we own the Google result, per account, per sector, per role.</span></div></div>
+              <div class="be-item"><i data-lucide="sparkles"></i><div><b>GEO</b><span>Engineer pages so ChatGPT and Perplexity cite us on AI and work.</span></div></div>
+              <div class="be-item"><i data-lucide="calculator"></i><div><b>Free AI-readiness tool</b><span>Type a company, get an instant Index result, ungated so SEO and GEO compound.</span></div></div>
+              <div class="be-item"><i data-lucide="users"></i><div><b>You vs your peers</b><span>Rank a company against its named peer set, using the Market Intelligence Agent.</span></div></div>
+            </div>
+          </div>
+          <!-- PUSH (the close) -->
+          <div class="card--dark col" style="flex:1; padding:24px 26px; gap:18px; justify-content:center;">
+            <div class="row" style="align-items:center; gap:12px;">
+              <div class="mark__ic" style="width:44px;height:44px;"><i data-lucide="send"></i></div>
+              <div><div style="font-weight:700; font-size:22px;">Push</div><div style="font-size:13px; color:var(--tw-mint-400); font-weight:600;">answer it privately, per account &middot; Sales</div></div>
+            </div>
+            <div class="col" style="gap:13px;">
+              <div class="be-item"><i data-lucide="mail"></i><div><b>Account microsite, sent ahead</b><span>A one-pager plus a live microsite for top target accounts.</span></div></div>
+              <div class="be-item"><i data-lucide="utensils"></i><div><b>Exec roundtables</b><span>Invite-only CHRO tables on a private preview of their sector's data.</span></div></div>
+              <div class="be-item"><i data-lucide="radar"></i><div><b>Visits into sales signals</b><span>De-anonymise visitors so a repeat visit pings the right AE.</span></div></div>
+              <div class="be-item"><i data-lucide="briefcase"></i><div><b>The AE walks in with their data</b><span>A personalised workforce briefing for the buying group.</span></div></div>
+            </div>
+          </div>
+          <!-- AMPLIFY -->
+          <div class="card--dark col" style="flex:1; padding:24px 26px; gap:18px; justify-content:center;">
+            <div class="row" style="align-items:center; gap:12px;">
+              <div class="mark__ic" style="width:44px;height:44px;"><i data-lucide="megaphone"></i></div>
+              <div><div style="font-weight:700; font-size:22px;">Amplify</div><div style="font-size:13px; color:var(--tw-mint-400); font-weight:600;">get others to cite our answer &middot; Earned</div></div>
+            </div>
+            <div class="col" style="gap:13px;">
+              <div class="be-item"><i data-lucide="bar-chart-3"></i><div><b>Annual State of Work report</b><span>Aggregate the Index across every company into one flagship, press-led study.</span></div></div>
+              <div class="be-item"><i data-lucide="layers"></i><div><b>Quarterly sector reports</b><span>A State of AI in banking, pharma, insurance, refreshed each quarter.</span></div></div>
+              <div class="be-item"><i data-lucide="zap"></i><div><b>Newsjacking</b><span>When an AI and jobs headline breaks, a same-day, data-backed take.</span></div></div>
+              <div class="be-item"><i data-lucide="handshake"></i><div><b>Analysts and partners</b><span>Feed Josh Bersin and Fosway; co-market with SAP, Workday, Visier.</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="s-foot"><span class="bar"></span><span class="caption">One question every buyer is asking. One dataset that can answer it, by company, by sector, by country. <span class="accent">Pull it in, push it out, amplify it.</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 11 · THE VISION ==================== -->
+  <section data-label="The vision" data-screen-label="11 The vision">
+    <div class="slide slide--dark tw-dark">
+      <div class="slide__glow"></div>
+      <div class="slide__pad">
+        <div class="s-head">
+          <div class="eyebrow"><span class="tick"></span>The vision &amp; the start</div>
+          <div class="s-num">11 / 11</div>
+        </div>
+
+        <div class="row grow" style="gap:60px; align-items:center;">
+          <div class="col" style="width:56%;">
+            <span class="pill pill--mint anim" style="align-self:flex-start; font-size:13px; margin-bottom:14px;"><i data-lucide="check" style="width:15px;height:15px;"></i>The first version is built and running</span>
+            <h1 class="headline h-lg anim" style="margin-top:0;">Marketing that scales like <span class="accent">software.</span></h1>
+            <div class="eyebrow" style="color:var(--tw-slate-300); margin-top:24px;">The brief, checked</div>
+            <div class="col anim-2" style="gap:11px; margin-top:14px; max-width:660px;">
+              <div class="row" style="align-items:flex-start; gap:12px;"><i data-lucide="check-circle" class="accent" style="width:20px;height:20px; flex:none; margin-top:1px;"></i><span style="font-size:15.5px; color:var(--tw-slate-300);"><b style="color:#fff;">Helps sellers sell</b> &middot; engaged accounts and air cover handed to AEs</span></div>
+              <div class="row" style="align-items:flex-start; gap:12px;"><i data-lucide="check-circle" class="accent" style="width:20px;height:20px; flex:none; margin-top:1px;"></i><span style="font-size:15.5px; color:var(--tw-slate-300);"><b style="color:#fff;">700 to thousands</b> &middot; accounts, verticals, regions, partners (1:1 and 1:many)</span></div>
+              <div class="row" style="align-items:flex-start; gap:12px;"><i data-lucide="check-circle" class="accent" style="width:20px;height:20px; flex:none; margin-top:1px;"></i><span style="font-size:15.5px; color:var(--tw-slate-300);"><b style="color:#fff;">Both golden assets</b> &middot; Work Intelligence Index and Market Intelligence Agent</span></div>
+              <div class="row" style="align-items:flex-start; gap:12px;"><i data-lucide="check-circle" class="accent" style="width:20px;height:20px; flex:none; margin-top:1px;"></i><span style="font-size:15.5px; color:var(--tw-slate-300);"><b style="color:#fff;">Engaged accounts measured</b> &middot; the KPI, no product demo needed</span></div>
+              <div class="row" style="align-items:flex-start; gap:12px;"><i data-lucide="check-circle" class="accent" style="width:20px;height:20px; flex:none; margin-top:1px;"></i><span style="font-size:15.5px; color:var(--tw-slate-300);"><b style="color:#fff;">Deep on tacticals</b> &middot; channels, assets, sequencing, success metrics</span></div>
+              <div class="row" style="align-items:flex-start; gap:12px;"><i data-lucide="check-circle" class="accent" style="width:20px;height:20px; flex:none; margin-top:1px;"></i><span style="font-size:15.5px; color:var(--tw-slate-300);"><b style="color:#fff;">AI in practice</b> &middot; built and run with Claude Code, repeatable skills</span></div>
+            </div>
+          </div>
+
+          <!-- loop -> pipeline -->
+          <div class="grow anim-3" style="position:relative; height:440px;">
+            <div style="position:absolute; left:0; top:140px; width:150px; height:150px; border-radius:34px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; background:linear-gradient(150deg,#16D8B0,#0FB99A); color:var(--tw-ink-900); box-shadow:0 0 70px rgba(22,216,176,0.5); font-weight:700;">
+              <i data-lucide="repeat" style="width:34px;height:34px;stroke-width:2;"></i>
+              <span style="font-size:17px;">The engine</span>
+            </div>
+            <svg class="arrow-svg" viewBox="0 0 600 440" preserveAspectRatio="none">
+              <defs><marker id="ahv" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#16D8B0"/></marker></defs>
+              <path d="M155,215 C260,215 240,215 320,215" fill="none" stroke="#16D8B0" stroke-width="3" marker-end="url(#ahv)"/>
+            </svg>
+            <!-- growing pipeline bars -->
+            <div class="row" style="position:absolute; left:340px; top:60px; bottom:60px; right:0; align-items:flex-end; gap:14px;">
+              <div style="flex:1; height:30%; background:rgba(22,216,176,0.25); border-radius:8px 8px 0 0;"></div>
+              <div style="flex:1; height:48%; background:rgba(22,216,176,0.4); border-radius:8px 8px 0 0;"></div>
+              <div style="flex:1; height:68%; background:rgba(22,216,176,0.6); border-radius:8px 8px 0 0;"></div>
+              <div style="flex:1; height:100%; background:var(--tw-mint-500); border-radius:8px 8px 0 0; box-shadow:0 0 30px rgba(22,216,176,0.5);"></div>
+            </div>
+            <span style="position:absolute; right:0; bottom:24px; font-size:14px; font-weight:600; color:var(--tw-mint-400);">Pipeline &nearr;</span>
+            <span style="position:absolute; left:340px; top:24px; font-size:14px; color:var(--tw-slate-400);">700 &rarr; thousands</span>
+          </div>
+        </div>
+
+        <div class="s-foot" style="border-top:1px solid rgba(255,255,255,0.1); margin-top:0;">
+          <span class="bar"></span>
+          <span class="anim-4" style="font-size:25px; font-weight:600; letter-spacing:-0.01em; color:#fff;">The first version exists. <span class="accent">Where do we point it first and when do we start building?</span></span>
+          <div style="margin-left:auto; display:flex; align-items:center; gap:13px; flex:none;">
+            <img src="assets/thomas.png" alt="Thomas Cortebeeck" style="width:94px; height:94px; border-radius:50%; object-fit:cover; border:2px solid rgba(22,216,176,0.5);">
+            <div style="line-height:1.3;"><div style="font-size:15px; font-weight:600; color:#fff;">Thomas Cortebeeck</div><div style="font-size:13px; color:var(--tw-slate-400);">Growth Marketeer case</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</deck-stage>
+
+<style>
+  .acct { aspect-ratio:1; border-radius:9px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.09); }
+  .acct--boa { background:var(--tw-mint-500); border-color:var(--tw-mint-500); display:flex; align-items:center; justify-content:center; box-shadow:0 0 22px rgba(22,216,176,0.6); }
+  .acct--boa span { font-size:11px; font-weight:700; color:var(--tw-ink-900); }
+
+  /* slide 4 engine */
+  .live-dot { width:9px; height:9px; border-radius:50%; background:var(--tw-mint-500); box-shadow:0 0 0 0 rgba(22,216,176,0.6); animation:pulse 2s infinite; }
+  @keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(22,216,176,0.5);} 70%{box-shadow:0 0 0 8px rgba(22,216,176,0);} 100%{box-shadow:0 0 0 0 rgba(22,216,176,0);} }
+  .eng-step { display:flex; align-items:center; gap:11px; padding:14px; border-radius:12px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.08); position:relative; }
+  .eng-step .lucide { width:22px; height:22px; color:var(--tw-mint-400); flex:none; }
+  .eng-step b { display:block; font-size:16px; }
+  .eng-step span:not(.eng-n) { font-size:12px; color:var(--tw-slate-300); }
+  .eng-step div { line-height:1.2; }
+  .eng-n { position:absolute; top:-8px; left:-8px; width:22px; height:22px; border-radius:50%; background:var(--tw-mint-500); color:var(--tw-ink-900); font-size:12px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .eng-step--learn { border-color:rgba(22,216,176,0.4); background:rgba(22,216,176,0.1); }
+  .peso { padding:16px 18px; border-radius:12px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.08); }
+  .peso b { display:block; font-size:17px; margin-bottom:3px; }
+  .peso span { font-size:12.5px; color:var(--tw-slate-300); line-height:1.3; display:block; }
+  .brandchip { font-size:11px; font-weight:700; letter-spacing:0.04em; padding:4px 9px; border-radius:6px; background:rgba(255,255,255,0.1); color:#fff; }
+  .loop-lbl { font-size:13px; font-weight:600; padding:5px 12px; border-radius:999px; white-space:nowrap; }
+  .loop-lbl--indigo { background:rgba(86,103,242,0.18); color:#9aa9fb; border:1px solid rgba(86,103,242,0.4); }
+  .loop-lbl--mint { background:rgba(22,216,176,0.14); color:var(--tw-mint-400); border:1px solid rgba(22,216,176,0.4); }
+
+  /* slide 5 funnel */
+  .fs-band { text-align:center; font-size:13px; font-weight:700; letter-spacing:0.06em; padding:11px; border-radius:12px 12px 0 0; color:#fff; }
+  .fs-cold { background:var(--tw-slate-400); }
+  .fs-warm { background:var(--tw-mint-500); color:var(--tw-ink-900); }
+  .fs-strong { background:var(--tw-ink-900); }
+  .fs-title { font-size:24px; font-weight:600; letter-spacing:-0.01em; }
+  .fs-scope { font-size:14px; font-weight:600; color:var(--tw-text-muted); margin-top:6px; }
+  .fs-body { font-size:15px; color:var(--tw-text-muted); line-height:1.45; margin-top:14px; flex:1; }
+  .fs-assets { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+  .fs-arrow { display:flex; align-items:center; color:var(--tw-slate-300); }
+  .fs-arrow .lucide { width:30px; height:30px; }
+  code { font-family:var(--tw-font-mono); font-size:0.9em; background:rgba(10,14,23,0.06); padding:1px 6px; border-radius:5px; }
+  .slide--dark code { background:rgba(255,255,255,0.1); }
+
+  /* slide 6 branches */
+  .branch { display:flex; align-items:center; gap:14px; }
+  .branch-trig { display:flex; align-items:center; gap:12px; padding:14px 18px; border-radius:14px; color:#fff; width:230px; flex:none; }
+  .branch-trig .lucide { width:24px; height:24px; flex:none; }
+  .branch-trig b { display:block; font-size:16px; }
+  .branch-trig span { font-size:12.5px; opacity:0.85; }
+  .branch-trig div { line-height:1.2; }
+  .branch-trig--mint { background:var(--tw-mint-500); color:var(--tw-ink-900); }
+  .branch-trig--ink { background:var(--tw-ink-700); border:1px solid rgba(255,255,255,0.12); }
+  .branch-trig--market { background:linear-gradient(150deg, rgba(22,216,176,0.22), rgba(86,103,242,0.22)); border:1px solid rgba(22,216,176,0.4); }
+  .branch-trig--cold { background:var(--tw-slate-600, #3a4254); border:1px solid rgba(255,255,255,0.1); }
+  .bnode { padding:13px 16px; border-radius:12px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); font-size:14.5px; font-weight:500; color:#fff; display:flex; align-items:center; gap:9px; position:relative; }
+  .bnode--accent { border:1.5px solid var(--tw-mint-500); background:rgba(22,216,176,0.14); font-weight:600; padding-right:18px; }
+  .bnode--win { border:1.5px solid var(--tw-mint-500); background:var(--tw-mint-500); color:var(--tw-ink-900); font-weight:700; }
+  .bnode--win .lucide { color:var(--tw-ink-900); }
+  .bnode-tag { position:absolute; top:-11px; right:12px; font-size:10.5px; font-weight:700; letter-spacing:0.03em; text-transform:uppercase; background:var(--tw-mint-500); color:var(--tw-ink-900); padding:2px 9px; border-radius:999px; }
+  .bscore { margin-left:6px; font-size:12px; font-weight:700; padding:2px 9px; border-radius:999px; background:rgba(22,216,176,0.18); color:var(--tw-mint-400); }
+  .bnode--win .bscore { background:rgba(10,14,23,0.18); color:var(--tw-ink-900); }
+  .bchev { color:var(--tw-slate-400); width:20px; height:20px; flex:none; }
+  .bnode .lucide { color:var(--tw-mint-400); width:17px; height:17px; }
+
+  /* slide 5 sequence grid */
+  .seq-grid { display:grid; grid-template-columns:230px 1fr; gap:18px; align-items:center; }
+  .seq-h { font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--tw-slate-400); padding:0 4px; }
+  .seq-phase { display:flex; align-items:center; gap:12px; padding:15px 18px; border-radius:14px; }
+  .seq-phase .lucide { width:24px; height:24px; flex:none; }
+  .seq-phase b { display:block; font-size:16px; line-height:1.15; }
+  .seq-phase span { font-size:12.5px; opacity:0.82; }
+  .seq-phase div { line-height:1.2; }
+  .seq-phase--market { background:linear-gradient(150deg, rgba(22,216,176,0.22), rgba(86,103,242,0.22)); border:1px solid rgba(22,216,176,0.4); color:#fff; }
+  .seq-phase--mint { background:var(--tw-mint-500); color:var(--tw-ink-900); }
+  .seq-phase--ink { background:var(--tw-ink-700); border:1px solid rgba(255,255,255,0.12); color:#fff; }
+  .seq-phase--cold { background:#3a4254; border:1px solid rgba(255,255,255,0.1); color:#fff; }
+  .seq-chans { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .snode { display:flex; align-items:center; gap:10px; padding:14px 18px; border-radius:12px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:#fff; font-size:15px; font-weight:500; position:relative; }
+  .snode .lucide { width:18px; height:18px; color:var(--tw-mint-400); flex:none; }
+  .snode--accent { border:1.5px solid var(--tw-mint-500); background:rgba(22,216,176,0.14); font-weight:600; }
+  .snode-tag { position:absolute; top:-11px; left:14px; font-size:10px; font-weight:700; letter-spacing:0.03em; text-transform:uppercase; background:var(--tw-mint-500); color:var(--tw-ink-900); padding:2px 9px; border-radius:999px; }
+  .schev { color:var(--tw-slate-400); width:18px; height:18px; flex:none; }
+  .seq-trig { display:flex; align-items:center; gap:10px; padding:11px 16px; border-radius:12px; background:rgba(255,255,255,0.03); border:1px dashed rgba(255,255,255,0.25); color:var(--tw-slate-300); }
+  .seq-trig .lucide { width:17px; height:17px; color:var(--tw-slate-400); flex:none; }
+  .seq-trig b { display:block; font-size:13.5px; font-weight:700; }
+  .seq-trig span { display:block; font-size:11.5px; color:var(--tw-slate-400); margin-top:1px; }
+  .seq-trig div { line-height:1.2; }
+  .seq-trig--win { border-style:solid; border-color:rgba(22,216,176,0.5); background:rgba(22,216,176,0.1); color:#fff; }
+  .seq-trig--win .lucide { color:var(--tw-mint-400); }
+
+  /* slide 7 quads */
+  .cquad { gap:20px; }
+  .cq-head { display:flex; align-items:center; gap:14px; }
+  .cq-head .lucide { width:38px; height:38px; stroke-width:1.6; color:var(--tw-mint-500); flex:none; }
+  .slide--dark .cq-head .lucide:not(.accent) { color:var(--tw-mint-400); }
+  .cq-head b { display:block; font-size:32px; font-weight:600; letter-spacing:-0.01em; }
+  .cq-head span { font-size:14px; color:var(--tw-text-muted); }
+  .slide--dark .cq-head span { color:var(--tw-slate-300); }
+  .cq-head div { line-height:1.2; }
+  .cq-chips { display:flex; flex-wrap:wrap; gap:9px; }
+  .cq-grp { font-size:11.5px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--tw-slate-400); margin-top:4px; }
+
+  /* slide 8 matrix */
+  .mtx { display:grid; grid-template-columns:150px 1fr 1fr; gap:14px; }
+  .mtx-h { font-size:21px; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; padding:0 4px 4px; }
+  .mtx-rowlbl { display:flex; align-items:center; font-weight:600; font-size:22px; }
+  .mtx-cell { padding:22px 26px; border-radius:14px; background:var(--tw-ink-750); border:1px solid rgba(255,255,255,0.09); display:flex; flex-direction:column; justify-content:center; }
+  .mtx-cell code { font-size:17px; font-weight:600; color:var(--tw-mint-400); background:none; padding:0; }
+  .mtx-cell p { font-size:15px; color:var(--tw-slate-300); margin-top:6px; line-height:1.4; }
+  .mtx-tag { display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; padding:3px 9px; border-radius:999px; margin-top:9px; }
+  .mtx-tag--clock { background:rgba(255,255,255,0.08); color:var(--tw-slate-300); }
+  .mtx-tag--bolt { background:rgba(22,216,176,0.14); color:var(--tw-mint-400); }
+  .mtx-tag .lucide { width:13px; height:13px; }
+
+  /* slide 9 BoA insight */
+  .boa-layer { display:flex; gap:24px; align-items:center; padding:24px 28px; border-radius:16px; }
+  .boa-ic { width:54px; height:54px; border-radius:14px; display:flex; align-items:center; justify-content:center; flex:none; }
+  .boa-src { font-size:12px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:var(--tw-slate-400); }
+  .shot { position:relative; aspect-ratio:20/9; border-radius:12px; overflow:hidden; border:1px solid rgba(255,255,255,0.14); background:#0b1018; box-shadow:var(--tw-shadow-md); display:flex; align-items:center; justify-content:center; }
+  .shot img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:top; }
+  .shot-ph { color:var(--tw-slate-400); font-size:13px; text-align:center; padding:16px; line-height:1.5; }
+  .gh-link { display:inline-flex; align-items:center; gap:9px; padding:11px 16px; border-radius:10px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12); color:#fff; font-size:13.5px; font-weight:600; align-self:flex-start; }
+  .gh-link .lucide { width:17px; height:17px; color:var(--tw-mint-400); }
+
+  /* slide 10 email */
+  .email { background:#fff; border:1px solid var(--tw-border); border-radius:16px; box-shadow:var(--tw-shadow-lg); overflow:hidden; display:flex; flex-direction:column; }
+  .email-bar { padding:16px 24px; border-bottom:1px solid var(--tw-border); display:flex; align-items:center; gap:10px; }
+  .email-dot { width:11px; height:11px; border-radius:50%; }
+  .email-body { padding:24px 30px; font-size:15px; line-height:1.5; color:var(--tw-ink-900); overflow:hidden; }
+  .email-body p { margin-bottom:11px; }
+  .timeline-item { display:flex; gap:14px; align-items:flex-start; position:relative; padding-bottom:18px; }
+  .timeline-item::before { content:''; position:absolute; left:11px; top:24px; bottom:0; width:2px; background:var(--tw-border); }
+  .timeline-item:last-child::before { display:none; }
+  .tl-dot { width:24px; height:24px; border-radius:50%; background:var(--tw-mint-500); color:var(--tw-ink-900); display:flex; align-items:center; justify-content:center; flex:none; z-index:1; }
+  .tl-dot .lucide { width:14px; height:14px; }
+
+  /* slide 11 demo */
+  .term { background:#0B1018; border:1px solid rgba(255,255,255,0.1); border-radius:14px; font-family:var(--tw-font-mono); font-size:14px; overflow:hidden; }
+  .term-bar { padding:11px 16px; border-bottom:1px solid rgba(255,255,255,0.08); display:flex; gap:7px; align-items:center; }
+  .term-body { padding:18px 20px; line-height:1.7; }
+  .term .c-mint { color:var(--tw-mint-400); }
+  .term .c-mut { color:var(--tw-slate-400); }
+  .term .c-ind { color:#9aa9fb; }
+  .flow-step { display:flex; align-items:center; gap:14px; padding:14px 18px; border-radius:12px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.09); }
+  .flow-step .lucide { width:22px; height:22px; color:var(--tw-mint-400); flex:none; }
+  .flow-step b { font-size:15px; } .flow-step span { font-size:12.5px; color:var(--tw-slate-300); display:block; }
+  .flow-conn { width:2px; height:14px; background:rgba(255,255,255,0.2); margin-left:27px; }
+
+  /* slide 12 swimlane */
+  .lane { flex:1; border-radius:16px; padding:24px; background:#fff; border:1px solid var(--tw-border); display:flex; flex-direction:column; }
+  .lane-h { display:flex; align-items:baseline; gap:10px; margin-bottom:6px; }
+  .lane-days { font-size:13px; font-weight:700; letter-spacing:0.06em; color:var(--tw-mint-600); white-space:nowrap; }
+  .lane-title { font-size:21px; font-weight:600; }
+  .lane li { font-size:14px; color:var(--tw-text-muted); line-height:1.4; margin-top:10px; padding-left:18px; position:relative; }
+  .lane li::before { content:''; position:absolute; left:0; top:8px; width:6px; height:6px; border-radius:50%; background:var(--tw-mint-500); }
+  .gate { display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; color:var(--tw-slate-400); margin-top:auto; padding-top:14px; }
+  .gate .lucide { width:14px; height:14px; }
+  .fs-meter { margin-top:20px; }
+  .fs-track { height:9px; border-radius:5px; background:var(--tw-slate-100); position:relative; overflow:hidden; }
+  .fs-fill { position:absolute; top:0; bottom:0; border-radius:5px; }
+  .fs-scale { display:flex; justify-content:space-between; font-size:11px; color:var(--tw-slate-300); margin-top:6px; font-variant-numeric:tabular-nums; }
+
+  /* slide 13 plan grid */
+  .plan-ph { padding:11px 16px; border-radius:12px; background:var(--tw-ink-700); color:#fff; border:1px solid rgba(255,255,255,0.1); font-weight:700; font-size:13.5px; letter-spacing:0.03em; text-align:center; }
+  .plan-row { display:flex; flex-direction:column; justify-content:center; padding-right:6px; }
+  .plan-row .lucide { width:24px; height:24px; color:var(--tw-mint-400); stroke-width:1.7; margin-bottom:6px; }
+  .plan-row span { font-weight:600; font-size:18px; line-height:1.1; color:#fff; }
+  .plan-row em { font-style:normal; font-size:12px; color:var(--tw-slate-300); margin-top:2px; }
+  .plan-cell { padding:16px 18px; border-radius:14px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); font-size:13.5px; color:var(--tw-slate-300); line-height:1.45; display:flex; align-items:center; }
+  .plan-cell b { color:#fff; font-weight:600; }
+
+  /* slide 9 · 90-day phases + channel ladder */
+  .ph-head { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:2px; }
+  .ph-days { font-size:21px; font-weight:700; letter-spacing:0.03em; color:var(--tw-mint-400); }
+  .ph-name { font-size:21px; font-weight:600; }
+  .ph-stage { font-size:10.5px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--tw-slate-400); border:1px solid rgba(255,255,255,0.16); border-radius:999px; padding:2px 9px; }
+  .ph-line { display:flex; gap:12px; align-items:flex-start; }
+  .ph-lbl { font-size:11px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--tw-slate-400); min-width:72px; padding-top:2px; flex:none; }
+  .ph-line > span:last-child { font-size:14px; color:var(--tw-slate-300); line-height:1.4; }
+  .ph-line b { color:#fff; font-weight:600; }
+  .ph-bul { display:flex; flex-direction:column; gap:3px; }
+  .ph-bul span { font-size:14px; color:var(--tw-slate-300); line-height:1.35; padding-left:15px; position:relative; }
+  .ph-bul span::before { content:'\2022'; position:absolute; left:0; color:var(--tw-mint-400); font-weight:700; }
+  .ladder-step { flex:1; display:flex; align-items:center; gap:12px; padding:14px 16px; border-radius:12px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); }
+  .ladder-step--last { border-style:dashed; opacity:0.9; }
+  .ladder-n { width:26px; height:26px; border-radius:50%; background:var(--tw-mint-500); color:var(--tw-ink-900); font-size:13px; font-weight:700; display:flex; align-items:center; justify-content:center; flex:none; }
+  .ladder-step--last .ladder-n { background:#5a6478; color:#fff; }
+  .ladder-step b { display:block; font-size:14.5px; color:#fff; }
+  .ladder-step span:not(.ladder-n) { font-size:12px; color:var(--tw-slate-400); }
+  .ladder-step div { line-height:1.25; }
+  .ladder-chev { color:var(--tw-slate-400); width:18px; height:18px; flex:none; align-self:center; }
+
+  /* slide 10 · growth engine (three bets) */
+  .be-row { display:flex; align-items:center; gap:10px; font-size:14px; color:var(--tw-slate-300); line-height:1.35; }
+  .be-row .lucide { width:18px; height:18px; color:var(--tw-mint-400); flex:none; }
+  .be-item { display:flex; align-items:flex-start; gap:11px; }
+  .be-item .lucide { width:19px; height:19px; color:var(--tw-mint-400); flex:none; margin-top:2px; }
+  .be-item b { display:block; font-size:15px; color:#fff; font-weight:600; line-height:1.3; }
+  .be-item span { display:block; font-size:12.5px; color:var(--tw-slate-400); line-height:1.4; margin-top:2px; }
+  .be-item div { line-height:1.2; }
+  .be-metric { margin-top:auto; padding-top:14px; border-top:1px solid rgba(255,255,255,0.1); font-size:12px; color:var(--tw-slate-400); display:flex; align-items:center; gap:9px; line-height:1.3; }
+  .be-metric span { font-size:10px; font-weight:700; letter-spacing:0.08em; color:var(--tw-mint-400); border:1px solid rgba(22,216,176,0.4); border-radius:999px; padding:2px 8px; flex:none; }
+</style>
+
+<script type="application/json" id="speaker-notes">
+[
+  "I'll show how TechWolf's own data plus Claude becomes a repeatable machine that produces engaged accounts and feeds sales. Not slideware. I'll build a live example for Bank of America in front of you.",
+  "The world shifted, and I want to open with your own number, not a borrowed one. Your landmark study of 1,500 enterprises and over two billion job postings found that AI will not take all our jobs: only 18 percent of tasks are fully automatable, 38 percent are augmentable where AI boosts people, and 62 percent stay fully human. The WEF backs the urgency, 39 percent of core skills change by 2030 and the skill gap is the number one barrier to transformation, not budget or culture. That is exactly what TechWolf solves. Against that backdrop you set a hard goal: double revenue, proven repeatable, feeding sales more engaged leads. So here is how I define winning: one number, two directions, engaged accounts rising while cost per account falls. A rough sizing, illustrative not promised: 700 target accounts, aim for low double digits reaching engaged each quarter, call it 12 to 15 percent, so roughly 85 to 105 engaged accounts a quarter, about 30 a month at steady state. If a quarter of those raise a hand, that is six to nine sales conversations a month from marketing alone. Cost per engaged account starts in the high hundreds of euros while we lean on paid, then falls toward zero as owned, SEO and GEO compound, because a programmatic page costs almost nothing to make. Enterprise deals are six figures and up, so we do not need many: double the engaged accounts feeding pipeline, hold the win rate, and the two times revenue goal is in reach. If that curve holds, the machine scales.",
+  "Most vendors sell one layer. You have three, and the opportunity is combining them. Market reads where a company and its market are heading; Work shows what AI does to its roles. Together that is a per account story no competitor can tell, and Claude generates it for all 700 accounts, personalised. The third layer, Skills, is what the workforce can actually do, invisible from public data, so the first two earn the conversation and the third is the reason to buy. And it is one connected system, not separate campaigns: Claude analyses, generates and publishes across every channel, then learns, and engagement flows back so each cycle gets smarter.",
+  "I engineered it the way a reliable agent system should be, and the trigger logic is what connects it all. Context is the memory every run obeys. Capabilities are the skills, an account and a market version of each. Connections wire it to your sources, HubSpot and the channels like LinkedIn. And Cadence is the triggers: trend research runs daily on a schedule; a new acquisition triggers the account skills; reaching activation triggers the sales assets. That is how every piece stays connected.",
+  "Two ways to create communication, both feeding one score. Market is one to many: a whole sector or segment, sliced by industry, region or location, always on, building awareness, warming the named 700, and arming sales with sector proof. Account is one to one: a single named company like Bank of America, triggered the moment they raise a hand, nurtured toward the score and handed to sales. Under the hood that is four jobs, analyse, generate, publish and learn, each in an account and a market version, so eight small documented skills the team owns. Analyse market runs daily for trends; analyse account fires when we capture a lead. The generate skills make text and an image with the tone of voice check built in, so there is no separate gate. The learn skills are what make it self improving.",
+  "Now the sequence those skills run, not a dump but a flow triggered by behaviour. The moment a lead is acquired, we tailor the first email to the form they used, then send the combination no competitor can: their own Work Intelligence score plus a personalised insight from their own job trends. If they move to sales, the engine arms the AE with what the buyer cared about. If they go cold, we retarget. Every branch is a trigger.",
+  "This is real, and it comes from your own two assets. From the Market Intelligence Agent: JPMorgan is building AI and ML at roughly five times BoA's rate. From the Work Intelligence Index: BoA's own bet is risk first and automation led, the biggest risk move of any peer. Both are defensible, but public data cannot tell them whether their people actually have the skills to execute the plan, and they sit below market on compliance too. That limitation is the sales argument, and it points straight at your product. And this is not a mockup: it is the working product I built, here are two screens of it, and in a moment I will run it live. The full project is on GitHub. For context, the questions we put to the Market Intelligence Agent for BoA were: which skills are growing and declining fastest in US financial services; how AI, ML and data demand compares to other industries; what new job titles are emerging; BoA's own hiring profile by volume, seniority and location; how BoA's skill mix shifted, which surfaced the risk-first move; where BoA under-invests versus the market, the gap that becomes the sales argument; which senior roles signal who owns AI, for persona targeting; and how BoA stacks up against JPMorgan, Citi and Wells Fargo, with an AI and data ranking across the large US banks.",
+  "Before I run it live, a word on how it's built, because the case asked to see AI in practice, not hidden under the blanket. This is not a prompt, it is a system. I research and grill the plan before writing code, capture it in a PRD, and give Claude a token-lean memory file plus reusable skills, subagents and guardrails. The key engineering choice: the brain, the AI skills, decides what to say, while deterministic scripts, the hands, do anything that must not fail live, like fetching the data, linting the claims, and preparing the email. That is why the live demo is safe. I learned this building my own marketing automation and CRM at kidsnovel, and git, CI/CD, databases and cloud at Streamz, sharpened by following Nate Herk on agentic Claude Code. What I changed along the way: I used to build before researching; now I research and grill first, and the results are far better for it.",
+  "I start narrow and deep, one sector, a few accounts, and the channels that compound first. This is crawl, walk, run, the standard way to ramp account-based marketing. We prove it, then expand, then automate. Awareness comes first because the one to many sector content both pulls in leads and gives the AEs something to convince warm accounts with. On channels I go owned first: landing pages and SEO, because we control them, they compound, and they are reusable everywhere. Then LinkedIn organic, then owned email nurture, and paid is the last lever because it stops the moment you stop paying. A skill is never finished, it keeps improving as we feed in engagement and behavioural data like analytics. On automation we begin with a human in the loop and heavy guardrails, then move to human on the loop as steps prove safe, so the system scales with less manual work. And we do not start from zero on proof: HSBC mapped 250,000 employees in five months, Ericsson gave 100,000 people skill signatures and upskilled 75 percent in critical skills, and TechWolf is backed by SAP, Workday and ServiceNow, with ISO 42001 and a Fosway Strategic Challenger badge. Those are the use cases the AEs reuse to show the skills story actually works. Depth first, then breadth.",
+  "Before the vision, the bigger play. Think of it like Answer The Public, the tool that surfaces what people are already typing into search. Every buyer is already asking the same question, how is AI really changing the work at my company, and we are the only ones who can answer it, by company, by sector, by country, because we have the data that scores it. Today TechWolf mostly markets with product and engineering content and is lighter on demand for the buying group, so this is the unfair advantage to lean into. There are three ways to deliver that answer. Pull, answer it publicly at scale, a public page for every account so we own the Google result, GEO so ChatGPT cites us, a free AI-readiness tool, and you-versus-your-peers reports. This is the part the Claude engine is built for, generate and govern hundreds of personalised, data-backed surfaces. Push, answer it privately per named account, an account microsite sent ahead that only they see, exec roundtables on a private sector preview, page visits turned into sales signals, and the AE walking in already holding their data. Amplify, get others to repeat our answer, an annual State of Work report, quarterly sector reports, same-day newsjacking when AI hits the headlines, and feeding analysts like Josh Bersin and Fosway plus partner co-marketing through SAP, Workday and Visier. By the way Julius already fronts the SAP webinar, so that channel is warm. One question, one dataset that answers it, pulled in, pushed out and amplified, with a human gate on the high-stakes outputs.",
+  "So let me close by checking it against your own brief. Helps sellers sell: yes, every account ends handed to an AE with air cover. From 700 to thousands across accounts, verticals, regions and partners: yes, account one to one and market one to many. Both golden assets, Work and Market Intelligence: yes. Engaged accounts as the measured KPI, no product demo needed: yes. Deep on the tacticals, channels, assets, sequencing and metrics: yes. And AI in practice, built and run with Claude Code: yes. The point is this is not a deck, the first version already exists and runs. So the real question is not whether to build it, it is where we point it first and when we start. Which vertical, which twenty accounts, and can we begin?"
+]
+</script>
+
+<script src="deck-stage.js"></script>
+<script>
+  if (window.lucide) window.lucide.createIcons();
+  document.querySelector('deck-stage').addEventListener('slidechange', () => { if (window.lucide) window.lucide.createIcons(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "name": "Food For Foodies",
+  "groupSize": {
+    "couplesOk": true,
+    "minGroup": 1,
+    "capacityMin": 1,
+    "capacityMax": null,
+    "notes": "Scheduled workshops sold as 'individual participation' via a per-seat webshop (BOOK NOW -> shop-buy.aspx?EventID=...), so a party of 2 simply buys 2 seats at a communal dining table. The min-8 requirement applies ONLY to tailored/private events (team, family-and-friends), not to the scheduled program. Source: homepage 'scheduled program for individual participation ... Weekdays and evenings are available for tailored events (min 8 persons)' + event detail pages."
+  },
+  "bookingLeadTime": {
+    "shortNoticeOk": true,
+    "minNoticeHours": 0,
+    "notes": "Instant online per-seat purchase; no minimum-notice / advance-booking requirement stated on the venue's own pages. Practical short-notice booking is gated by two things rather than a lead-time rule: (a) a scheduled session must fall within the ~48h window (sessions only run Tue dinner + weekend lunch), and (b) open seats must remain. Note: as of 2026-07-26 the nearest listed sessions are early September (Sep 1 & Sep 5), suggesting a summer break in late July/August."
+  },
+  "availability": {
+    "type": "scheduled_sessions",
+    "sessionCalendarUrl": "https://www.foodforfoodies.be/en/program.aspx",
+    "recurringPattern": "Every Tuesday for dinner (~18:30-22:30) and every weekend for lunch (~10:00-14:00); themed cooking workshop content changes per dated session.",
+    "upcomingSessions": [
+      {
+        "title": "Authentic Thai",
+        "date": "2026-09-01",
+        "day": "Tue",
+        "time": "18:30-22:30",
+        "pricePerPerson": "EUR 70.00",
+        "url": "https://www.foodforfoodies.be/en/program-detail.aspx?EventID=2068"
+      },
+      {
+        "title": "Fantastic Korean",
+        "date": "2026-09-05",
+        "day": "Sat",
+        "time": "10:00-14:00",
+        "pricePerPerson": "EUR 70.00",
+        "url": "https://www.foodforfoodies.be/en/program-detail.aspx?EventID=2069"
+      }
+    ],
+    "notes": "Public dated calendar of workshops at program.aspx; each session has a detail page with a BOOK NOW button leading to per-seat webshop checkout. Full session list on program.aspx is JS-rendered; upcoming sessions above captured from the homepage 'Upcoming workshops' block and confirmed via event-detail pages."
+  },
+  "verdict": "keep",
+  "reason": "Scheduled cooking workshops accept individual/couple participation via per-seat online booking (min-8 only for private tailored events); public dated session calendar, recurring Tue dinner + weekend lunch. Short-notice feasible when a session falls in the window with open seats, though a summer gap (next sessions early Sept) currently applies."
+}

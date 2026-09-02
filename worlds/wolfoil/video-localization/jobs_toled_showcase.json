@@ -1,0 +1,20 @@
+{
+  "languages": ["NL"],
+  "num_jobs": 1,
+  "note": "Toled-placeholder showcase for Wolf Oil feedback (Thomas, 11 Aug): EN_CH_COOLANT_8 was blocked only by the three toled display graphics, now proxied to transparent. One NL render as the example.",
+  "jobs": [
+    {
+      "project": "CH_Product_Coolant_Gear",
+      "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_Coolant_Gear_LINKED.aep",
+      "comp": "EN_CH_COOLANT_8",
+      "lang": "NL",
+      "width": 1920,
+      "height": 1707,
+      "duration": 10.56,
+      "fps": 25,
+      "frames": 264,
+      "est_seconds": 120,
+      "state": "pending"
+    }
+  ]
+}

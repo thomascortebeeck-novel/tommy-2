@@ -1,0 +1,35 @@
+{
+ "languages": [
+  "NL",
+  "ES"
+ ],
+ "num_jobs": 2,
+ "jobs": [
+  {
+   "project": "CH_e_pulse",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_LINKED.aep",
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+   "lang": "NL",
+   "width": 1920,
+   "height": 1707,
+   "duration": 18.32,
+   "fps": 25,
+   "frames": 458,
+   "est_seconds": 207.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_e_pulse",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_LINKED.aep",
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+   "lang": "ES",
+   "width": 1920,
+   "height": 1707,
+   "duration": 18.32,
+   "fps": 25,
+   "frames": 458,
+   "est_seconds": 207.1,
+   "state": "pending"
+  }
+ ]
+}

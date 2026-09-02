@@ -1,0 +1,22 @@
+{
+  "name": "City Golf Tours Antwerpen",
+  "groupSize": {
+    "min": 10,
+    "max": null,
+    "couplesOk": false,
+    "note": "Own Tarieven page: 'aanvaarden wij groepen pas vanaf 10 personen' — base tour is 260 EUR for a group of 10 (6 holes), +22 EUR p.p. per extra. Min can vary per city but no join-in/open sessions exist for individuals or pairs. A party of 2 cannot book. Teambuilding/group product only."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": null,
+    "shortNoticeOk": false,
+    "note": "Antwerp page: 'op aanvraag dus vooraf reserveren is vereist.' Booked ahead via quote/offerte request (contact for gratis offerte). Not an instant/same-day online booking. Free reschedule allowed up to 24h before start."
+  },
+  "availability": {
+    "type": "fixed_timeslots",
+    "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    "timeslots": ["10:00", "14:00", "17:30"],
+    "note": "Daily Mon-Sun, on request. Fixed start times: 10u, 14u, 17.30u (other times only if planning allows). By appointment, not fixed opening hours."
+  },
+  "verdict": "drop",
+  "reason": "Group teambuilding product, min 10 people; a party of 2 cannot book, no open/join-in sessions."
+}

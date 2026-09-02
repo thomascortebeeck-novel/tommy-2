@@ -1,0 +1,18 @@
+{
+  "_comment": "Draft NL translations pending Wolf Oil official copy. Keys = block ids from manifests.",
+  "champion-epulse-12": {
+    "title_kb": "BELANGRIJKSTE VOORDELEN",
+    "body1": "BREED SPECTRUM AAN TOEPASSINGEN",
+    "body2": "HET GAMMA DEKT",
+    "body3": "TRANSMISSIES, BATTERIJKOELING,",
+    "body4": "REMMEN EN WIELNAVEN"
+  },
+  "wolf-api-feed-1": {
+    "badge": "API FEED INTEGRATIE",
+    "title": "API FEED INTEGRATIE",
+    "bullet1": "**Product- en/of voertuigdata** stroomt rechtstreeks naar **uw ERP en/of webshop**.",
+    "bullet2": "Houdt **klanten** op uw **site**.",
+    "bullet3": "**Geen e-commerce conversieverlies** door verouderde content.",
+    "menu": "Hoofdmenu"
+  }
+}

@@ -1,0 +1,12 @@
+﻿[08-17 00:40:38] === wave_langs starting: NL,FR,ES,IT,DE  (scope from run-logs\wavefit_20260816_151705) ===
+[08-17 00:40:38] TOTAL                                    872    10
+[08-17 00:40:39] previous wave clear -- starting render
+[08-17 00:40:39]     python.exe :   R9.3 CLIP page 0 list_UHPD (NL) -> EN_CH_OEM SPECIFIC 5W-30 UHPD_0  [held per-language at the jobs step]
+[08-17 00:40:39]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_langs.ps1:88 char:10
+[08-17 00:40:39]     +   $inc = & python scripts\build_render_scope.py $scopeDir $proj 2>"$d ...
+[08-17 00:40:39]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 00:40:39]         + CategoryInfo          : NotSpecified: (  R9.3 CLIP pag... the jobs step]:String) [], RemoteException
+[08-17 00:40:39]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 00:40:39]      
+[08-17 00:40:40]     CH_Product_Engine_oil_HD: 0 changed, 15 refit, 0 rebuilt, 0 missing -> 15 comp(s)
+[08-17 00:40:40] CH_Product_Engine_oil_HD : 64 job(s) queued across DE,ES,FR,IT,NL

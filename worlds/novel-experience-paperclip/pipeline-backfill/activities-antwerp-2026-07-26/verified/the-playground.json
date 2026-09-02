@@ -1,0 +1,29 @@
+{
+  "name": "The Playground - Board Game Cafe",
+  "groupSize": {
+    "min": 1,
+    "max": null,
+    "couplesOk": true,
+    "note": "Drop-in board-game cafe; party of 2 always fine, no minimum. Verified via the-playground.be."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": 0,
+    "shortNoticeOk": true,
+    "note": "Walk-in cafe, no online reservation system (reservations page 404s). Same-day / spontaneous visits welcome; large groups may call +32 3 336 03 05."
+  },
+  "availability": {
+    "type": "opening_hours",
+    "openHours": {
+      "mon": "14:00-22:00",
+      "tue": "closed",
+      "wed": "14:00-00:00",
+      "thu": "14:00-00:00",
+      "fri": "14:00-01:00",
+      "sat": "14:00-01:00",
+      "sun": "14:00-22:00"
+    },
+    "note": "Open 6 days/week, closed Tuesdays. Hours from venue's own contact page (the-playground.be/contact)."
+  },
+  "verdict": "keep",
+  "reason": "Walk-in board-game cafe, party of 2 welcome, open 6 days/wk (closed Tue)."
+}

@@ -1,0 +1,23 @@
+<!-- @dsCard group="Colors" viewport="700x200" name="Semantic — light & dark" subtitle="Surface, text, border aliases for both contexts" -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;font-family:var(--tw-font-sans)}
+  .split{display:grid;grid-template-columns:1fr 1fr;height:100%}
+  .pane{padding:18px;display:flex;flex-direction:column;gap:10px}
+  .pane.light{background:var(--tw-bg);color:var(--tw-text)}
+  .card{border-radius:12px;padding:14px;border:1px solid var(--tw-border);background:var(--tw-surface)}
+  .t{font-size:15px;font-weight:600}
+  .m{font-size:12px;color:var(--tw-text-muted)}
+  .lbl{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--tw-text-subtle)}
+</style></head><body>
+<div class="split">
+  <div class="pane light">
+    <span class="lbl">Light</span>
+    <div class="card"><div class="t">Surface / text</div><div class="m">Muted secondary copy</div></div>
+  </div>
+  <div class="pane light tw-dark">
+    <span class="lbl">Dark · .tw-dark</span>
+    <div class="card"><div class="t">Surface / text</div><div class="m">Muted secondary copy</div></div>
+  </div>
+</div>
+</body></html>

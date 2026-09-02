@@ -1,0 +1,35 @@
+{
+ "languages": [
+  "NL",
+  "FR"
+ ],
+ "num_jobs": 2,
+ "jobs": [
+  {
+   "project": "CH_e_pulse",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_LINKED.aep",
+   "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+   "lang": "NL",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_e_pulse",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_LINKED.aep",
+   "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+   "lang": "FR",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  }
+ ]
+}

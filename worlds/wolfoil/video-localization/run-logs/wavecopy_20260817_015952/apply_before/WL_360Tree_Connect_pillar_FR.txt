@@ -1,0 +1,1247 @@
+PROJECT|WL_360Tree_Connect_pillar|C:/wolfpkg/WL_360Tree/WL_AMF_2026_360 Tree_Connect pillar.aep|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/WL_360Tree_Connect_pillar_FR.aep
+LANG|FR
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|6|api feed integration
+TEXT|INT\u00c9GRATION\u000dDU FLUX D\u2019API
+SRC|api feed\u000dintegration
+RUN|0|25|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|246.934|1|0.80|2.20|0.62|2.20|976.924
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|10|Let's explore how this service can benefit you.
+TEXT|Donn\u00e9es correspondant au produit et/ou au v\u00e9hicule int\u00e9gr\u00e9es directement dans votre ERP et/ou webshop..
+SRC|Product and/ or vehicle-fit data flowing straight into your ERP and/ or webshop.
+RUN|0|7|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|7|22|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|22|50|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|50|73|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|73|102|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|102|103|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+BOX|981.857
+FIT|405.738|0|1.00|1.00|0.62|2.20|946.802
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|8|Let's explore how this service can benefit you. 3
+TEXT|Aucune perte de conversion de la boutique en ligne \u00e0 cause d\u2019un contenu d\u00e9pass\u00e9.
+SRC|No e-commerce conversion loss to outdated content. 
+RUN|0|26|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|26|80|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+BOX|943.396
+FIT|276.820|0|1.00|1.00|0.62|2.20|648.018
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|9|Let's explore how this service can benefit you. 2
+TEXT|Garde les clients\u000dsur votre site..
+SRC|Keeps customers \u000don your site.
+RUN|0|10|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|10|17|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|17|22|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|22|33|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|33|34|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+BOX|841.843
+FIT|187.014|1|0.80|2.20|0.62|2.20|607.676
+ENDLAYER
+LAYER|Button_Main menu_EN|1|Main menu
+TEXT|Menu principal
+SRC|Main menu
+RUN|0|14|65.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+FIT|46.021|0|1.00|1.00|0.69|1.00|296.689
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|4|One API key,
+TEXT|ACC\u00c8S \u00c0 LA BASE
+SRC|Database access
+RUN|0|15|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|246.934|0|1.00|1.00|0.62|2.20|748.809
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|5|higher coverage 
+TEXT|DE DONN\u00c9ES PAR CL\u00c9 API
+SRC|granted per API Key
+RUN|0|22|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1038.491
+FIT|244.814|0|1.00|1.00|0.62|2.20|1001.191
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|13|Let's explore how this service can benefit you.
+TEXT|D\u00e9tails sur\u00a0: donn\u00e9es du produit et recommandations de v\u00e9hicules.
+SRC|Details on: Product Data and Vehicle recommendations.
+RUN|0|13|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|13|65|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1128.909
+FIT|171.853|0|1.00|1.00|0.62|2.20|1039.175
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|11|Let's explore how this service can benefit you. 2
+TEXT|Format JSON.
+SRC|Provided in JSON-format.
+RUN|0|7|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|7|12|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1128.909
+FIT|63.853|0|0.80|2.20|0.62|2.20|939.551
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|7|Let's explore how this service can benefit you. 3
+TEXT|Possibilit\u00e9 d\u2019int\u00e9gration pour un usage back-end et front-end..
+SRC|Can be integrated for back-end and front-end usage.
+RUN|0|12|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|12|25|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|25|40|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|40|62|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|62|63|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1203.301
+FIT|189.914|0|1.00|1.00|0.62|2.20|1111.509
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|4|Two APIs
+TEXT|DEUX
+SRC|Two API
+RUN|0|4|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|588.574
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|5|product lookup and vehicle matching
+TEXT|FONCTIONS API DISPONIBLES
+SRC|functionalities available
+RUN|0|25|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|246.934|0|1.00|1.00|0.62|2.20|1295.684
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|28|Let's explore how this service can benefit you. 3
+TEXT|Trouver une correspondance entre les v\u00e9hicules et les codes produit.
+SRC|Find match between vehicles and product codes.
+RUN|0|68|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1141.318
+FIT|189.738|0|1.00|1.00|0.62|2.20|1042.559
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|29|Let's explore how this service can benefit you.
+TEXT|Recommandations API
+SRC|Recommendations API
+RUN|0|19|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|957.544
+FIT|63.721|0|0.80|2.20|0.62|2.20|828.677
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|22|Recommended
+TEXT|RECOMMAND\u00c9
+SRC|RECOMMENDED
+RUN|0|10|60.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+BOX|676.688
+FIT|41.543|0|0.80|2.20|0.75|2.20|466.699
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|23|Alternative 1
+TEXT|ALTERNATIVE
+SRC|ALTERNATIVE
+RUN|0|11|60.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+BOX|676.688
+FIT|41.543|0|0.80|2.20|0.75|2.20|402.568
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|16|Let's explore how this service can benefit you. 4
+TEXT|Produit API
+SRC|Product API
+RUN|0|11|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|957.544
+FIT|63.721|0|0.80|2.20|0.62|2.20|438.838
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|15|Let's explore how this service can benefit you. 5
+TEXT|Extraire des informations d\u00e9taill\u00e9es sur les produits et les\u000dr\u00e9f\u00e9rences correspondantes.
+SRC|Retrieve detailed information on products and related \u000dpart numbers.
+RUN|0|88|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1141.318
+FIT|297.738|1|1.00|1.00|0.62|2.20|1059.521
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|14|Alternative 3
+TEXT|Sp\u00e9cifications du produit
+SRC|Product specifications
+RUN|0|25|60.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|60.00|NORMAL
+BOX|356.714
+FIT|114.492|0|1.00|1.00|0.75|2.20|326.777
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|12|Alternative 4
+TEXT|Fiche technique
+SRC|Technical data sheet
+RUN|0|15|60.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|60.00|NORMAL
+BOX|574.696
+FIT|42.480|0|0.80|2.20|0.75|2.20|483.809
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|10|Alternative 5
+TEXT|R\u00e9f\u00e9rences
+SRC|Part numbers
+RUN|0|10|60.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|60.00|NORMAL
+BOX|356.714
+FIT|42.480|0|0.80|2.20|0.75|2.20|315.176
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|8|Alternative 6
+TEXT|Formats disponibles
+SRC|Available sizes
+RUN|0|19|60.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|60.00|NORMAL
+BOX|574.696
+FIT|42.480|0|0.80|2.20|0.75|2.20|357.832
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|5|Two APIs
+TEXT|ADAPT\u00c9 AUX
+SRC|Embedded 
+RUN|0|10|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|92.695|0|0.80|2.20|0.62|2.20|803.975
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|6|product lookup and vehicle matching
+TEXT|HABITUDES D\u2019ACHAT DE VOS CLIENTS
+SRC|where your customers buy
+RUN|0|17|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+RUN|17|32|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|247.002|0|1.00|1.00|0.62|2.20|1215.293
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|11|Let's explore how this service can benefit you.
+TEXT|Activation sur votre webshop, la tablette,\u000dPOS de votre commerce ou les deux.
+SRC|Plug into your webshop, \u000dyour retail POS tablet, or both.
+RUN|0|21|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|21|64|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|64|77|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1219.438
+FIT|189.914|1|0.80|2.20|0.62|2.20|1100.435
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|8|Let's explore how this service can benefit you. 3
+TEXT|Qu\u2019il recherche un produit sur son mobile, sur son PC ou en magasin, le client obtient la m\u00eame pr\u00e9cision de r\u00e9ponse..
+SRC|Mobile, desktop or in-store, the same accurate answer wherever the customer asks.
+RUN|0|87|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|87|116|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|116|117|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1100.254
+FIT|279.721|0|1.00|1.00|0.62|2.20|1012.676
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|4|Benefits 
+TEXT|AVANTAGES
+SRC|Benefits 
+RUN|0|9|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|API Feed_Benefits_EN|6|Keeps customers on your site.
+TEXT|Donn\u00e9es en ligne, pas d\u2019informations d\u00e9pass\u00e9es
+SRC|Live data, no outdated information
+RUN|0|17|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|17|46|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|855.048
+FIT|153.721|0|1.00|1.00|0.62|2.20|803.145
+ENDLAYER
+LAYER|API Feed_Benefits_EN|10|Removes manual product-data maintenance
+TEXT|\u00c9vite la maintenance manuelle des donn\u00e9es relatives aux produits
+SRC|Removes manual product-data maintenance
+RUN|0|29|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|29|64|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|1105.000
+FIT|153.721|0|1.00|1.00|0.62|2.20|1098.721
+ENDLAYER
+LAYER|API Feed_Benefits_EN|14|Range reviews backed by parc data, not gut feel.
+TEXT|Garde les clients sur votre site
+SRC|Keeps customers on your site
+RUN|0|10|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|10|17|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|17|22|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|22|32|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|689.000
+FIT|169.014|0|1.00|1.00|0.62|2.20|607.676
+ENDLAYER
+LAYER|API Feed_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.
+TEXT|Favorise les commandes en ligne et les conversions sur le webshop
+SRC|Boosts e-ordering and webshop conversions
+RUN|0|65|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|1024.000
+FIT|171.738|0|1.00|1.00|0.62|2.20|794.487
+ENDLAYER
+LAYER|API Feed_Benefits_EN|22|Reduces wrong-oil returns and claims
+TEXT|R\u00e9duit les retours dus \u00e0 des erreurs de commande et les r\u00e9clamations
+SRC|Reduces wrong-oil returns and claims
+RUN|0|6|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|6|68|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|878.000
+FIT|153.721|0|1.00|1.00|0.62|2.20|679.922
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|4| to return to the main menu
+TEXT|POUR REVENIR AU MENU PRINCIPAL
+SRC| to return to the main menu
+RUN|0|13|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|13|30|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|5|tap here
+TEXT|APPUYEZ ICI
+SRC|tap here
+RUN|0|8|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|8|11|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|9|of the lubricants demand in the world
+TEXT|DE LA DEMANDE DE LUBRIFIANTS DANS LE MONDE
+SRC|of the lubricants demand in the world
+RUN|0|42|125.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|135.00|ALL
+BOX|1197.316
+FIT|491.548|0|1.00|1.00|0.62|2.20|1022.644
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|6|representing
+TEXT|REPR\u00c9SENTANT
+SRC|representing
+RUN|0|12|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1679.838
+FIT|96.934|0|0.80|2.20|0.62|2.20|1084.248
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|4|countries
+TEXT|PAYS
+SRC|countries
+RUN|0|4|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1679.838
+FIT|97.002|0|0.80|2.20|0.62|2.20|812.383
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|5|Counter 2
+TEXT|76
+SRC|76
+RUN|0|2|340.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|660.171
+FIT|234.414|0|0.80|2.20|0.62|2.20|291.318
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|23|region 2
+TEXT|R\u00c9GION
+SRC|region
+RUN|0|6|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|549.063
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|20|Total addressable market sizing by
+TEXT|TAILLE DU MARCH\u00c9 POTENTIEL TOTAL PAR
+SRC|Total addressable market sizing by
+RUN|0|36|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1706.875
+FIT|246.934|0|1.00|1.00|0.62|2.20|1536.924
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|22|segment
+TEXT|SEGMENT
+SRC|segment
+RUN|0|7|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|678.398
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|4|Demand split  by application 
+TEXT|DEMANDE INDIQU\u00c9E\u000dPAR APPLICATION
+SRC|Demand split \u000dby application 
+RUN|0|32|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1706.875
+FIT|246.934|1|0.80|2.20|0.62|2.20|1173.594
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|9|engine oil
+TEXT|HUILE MOTEUR
+SRC|engine oil
+RUN|0|12|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|822.705
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|8|transmission fluid
+TEXT|LIQUIDE DE TRANSMISSION
+SRC|transmission fluid
+RUN|0|23|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|97.002|0|0.80|2.20|0.62|2.20|1551.006
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|7|segment 2
+TEXT|HUILE POUR ENGRENAGES
+SRC|gear oil
+RUN|0|21|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|670.947
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|6|grease
+TEXT|GRAISSE
+SRC|grease
+RUN|0|7|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|560.957
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|5|viscosity grade
+TEXT|GRADE DE VISCOSIT\u00c9
+SRC|viscosity grade
+RUN|0|18|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|1302.725
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|20|Lubricants market evolution by
+TEXT|\u00c9VOLUTION DU MARCH\u00c9 DES LUBRIFIANTS PAR
+SRC|Lubricants market evolution by
+RUN|0|39|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1706.875
+FIT|247.002|0|1.00|1.00|0.62|2.20|1572.607
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|18|segment
+TEXT|SEGMENT
+SRC|segment
+RUN|0|7|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|678.398
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|17|product category
+TEXT|CAT\u00c9GORIE DE PRODUITS
+SRC|product category
+RUN|0|21|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|97.002|0|0.80|2.20|0.62|2.20|1489.414
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|4|Country
+TEXT|Rep\u00e9rez l\u2019\u00e9volution du march\u00e9, les points \u00e0 corriger-\u000ddans votre offre et les tendances haussi\u00e8res et baissi\u00e8res de la demande.
+SRC|See where the market is shifting, where you're over- \u000dor under-exposed, and where the growth and decline trends are pulling demand.
+RUN|0|8|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|8|29|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|29|78|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|78|87|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|87|88|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|88|98|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|98|102|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|102|112|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|112|127|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1153.814
+FIT|513.914|1|1.00|1.00|0.62|2.20|1060.620
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|13|mapped against the addressable market
+TEXT|VOS PROPRES VENTES PAR RAPPORT AU MARCH\u00c9 POTENTIEL
+SRC|mapped against the addressable market
+RUN|0|50|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1761.507
+FIT|246.934|0|1.00|1.00|0.62|2.20|1703.721
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|12|Your own sales
+TEXT|LA CARTOGRAPHIE DE
+SRC|Your own sales
+RUN|0|18|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|246.934|0|1.00|1.00|0.62|2.20|792.285
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|15|Let's explore how this service can benefit you.
+TEXT|Mise en \u00e9vidence des \u00e9carts de parts de march\u00e9 et de la marge de croissance par segment.
+SRC|Exposing share gaps and growth headroom by segment.
+RUN|0|46|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|46|56|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|56|75|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|75|88|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|919.261
+FIT|297.914|0|1.00|1.00|0.62|2.20|890.684
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|4|Country
+TEXT|R\u00e9sultats fournis sur un tableau de bord interactif et des \u00e9valuations commerciales communes, avec des rapports nationaux personnalis\u00e9s sur les march\u00e9s prioritaires.
+SRC|Delivered through an interactive dashboard and joint commercial reviews, with tailored country reports on priority markets.
+RUN|0|22|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|22|51|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|51|55|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|55|93|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|93|99|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|99|135|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|135|165|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1148.265
+FIT|513.914|0|1.00|1.00|0.62|2.20|1112.563
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|4|Benefits 
+TEXT|AVANTAGES
+SRC|Benefits 
+RUN|0|9|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|6|Replaces gut-feel planning with data.
+TEXT|Remplacement de la planification instinctive par une planification factuelle
+SRC|Replaces gut-feel planning with data
+RUN|0|49|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|49|76|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|995.048
+FIT|153.721|0|1.00|1.00|0.62|2.20|962.446
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|10|Sharper annual business reviews, shared fact base.
+TEXT|\u00c9valuations de l\u2019activit\u00e9 annuelle plus pr\u00e9cise, base factuelle partag\u00e9e
+SRC|Sharper annual business reviews, shared fact base
+RUN|0|34|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|34|72|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|1065.667
+FIT|167.476|0|1.00|1.00|0.62|2.20|896.440
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|14|Surfaces under-served segments and growth headroom.
+TEXT|Mise en \u00e9vidence des segments mal couverts et de la marge de croissance
+SRC|Surfaces under-served segments and growth headroom
+RUN|0|16|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|16|30|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|30|42|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|42|49|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|49|71|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|1049.000
+FIT|243.721|0|1.00|1.00|0.62|2.20|799.980
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|18|De-risks investment in declining or saturated categories.
+TEXT|Att\u00e9nuation du risque d\u2019investissement dans les cat\u00e9gories en recul ou satur\u00e9es
+SRC|De-risks investment in declining or saturated categories
+RUN|0|38|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|38|79|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|1024.000
+FIT|261.914|0|1.00|1.00|0.62|2.20|812.944
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|22|Faster ramp for new sales managers and country leads.
+TEXT|Familiarisation plus rapide des nouveaux responsables commerciaux et directeurs nationaux
+SRC|Faster ramp for new sales managers and country leads
+RUN|0|27|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|27|89|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|972.667
+FIT|243.721|0|1.00|1.00|0.62|2.20|920.786
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|4| to return to the main menu
+TEXT|POUR REVENIR AU MENU PRINCIPAL
+SRC| to return to the main menu
+RUN|0|13|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|13|30|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|5|tap here
+TEXT|APPUYEZ ICI
+SRC|tap here
+RUN|0|8|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|8|11|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|10|Let's explore how this service can benefit you.
+TEXT|Rep\u00e9rez les \u00e9carts qui vous co\u00fbtent des ventes
+SRC|Find the gaps costing you sales
+RUN|0|12|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|12|46|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+BOX|798.092
+FIT|189.914|0|1.00|1.00|0.62|2.20|765.308
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|9|Let's explore how this service can benefit you. 2
+TEXT|Identifiez les produits qui s\u2019\u00e9ternisent dans votre stock et immobilisent votre argent
+SRC|Find the slow-movers tying up cash
+RUN|0|24|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|24|86|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+BOX|900.452
+FIT|189.914|0|1.00|1.00|0.62|2.20|780.908
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|8|Let's explore how this service can benefit you. 3
+TEXT|Trouvez les nouveaux v\u00e9hicules pour lesquels vous devriez faire des stocks de produits en priorit\u00e9
+SRC|Find the new vehicles you should stock for first
+RUN|0|21|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|21|44|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|44|68|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|68|77|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|77|98|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+BOX|974.710
+FIT|171.721|0|1.00|1.00|0.62|2.20|943.242
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|24|Let's explore how this service can benefit you.
+TEXT|L\u2019application indique o\u00f9 le lubrifiant se situe dans le parc automobile circulant.
+SRC|It shows where the lubricant fits in the circulating car parc.
+RUN|0|14|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|14|21|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|21|25|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|25|47|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|47|56|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|56|82|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1059.974
+FIT|297.738|0|1.00|1.00|0.62|2.20|1020.146
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|32|Legend bars
+TEXT|Meilleure couverture de produit
+SRC|Top product coverage
+RUN|0|31|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|929.535
+FIT|81.914|0|0.80|2.20|0.75|2.20|778.096
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|30|Legend circle
+TEXT|Meilleure couverture de produit\u00a02019
+SRC|Top product coverage 2019
+RUN|0|36|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1159.873
+FIT|81.914|0|0.80|2.20|0.75|2.20|979.277
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|27|Shows vehicles with high car parc coverage in your country. 2
+TEXT|Indique les v\u00e9hicules bien repr\u00e9sent\u00e9s dans le parc automobile de votre pays.
+SRC|Shows vehicles with high car parc coverage in your country.
+RUN|0|77|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1341.378
+FIT|189.914|0|1.00|1.00|0.62|2.20|1223.613
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|22|Let's explore how this service can benefit you. 2
+TEXT|Identifie les nouveaux v\u00e9hicules des constructeurs.
+SRC|Identifies new vehicles from the manufacturers.
+RUN|0|51|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1033.317
+FIT|171.721|0|1.00|1.00|0.62|2.20|1025.859
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|11|Car park 2
+TEXT|Parc total:
+SRC|Total Parc:
+RUN|0|11|80.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|56.641|0|0.80|2.20|0.62|2.20|338.594
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|18|Car park
+TEXT|Parc total:
+SRC|Total Parc:
+RUN|0|11|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|63.721|0|0.80|2.20|0.62|2.20|380.918
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|16|Let's explore how this service can benefit you. 3
+TEXT|Indique les v\u00e9hicules anciens ou les \u00e9carts.
+SRC|Indicates old vehicles or gaps.
+RUN|0|44|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|776.274
+FIT|189.914|0|1.00|1.00|0.62|2.20|595.195
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|13|Percentage
+TEXT|+ 58,42\u00a0%
+SRC|+ 58,42 %
+RUN|0|9|80.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|150.00|ALL
+BOX|1665.199
+FIT|71.240|0|0.80|2.20|0.62|2.20|313.240
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|8|Percentage coverage fitted coutner
+TEXT|05,47\u00a0%
+SRC|05.47%
+RUN|0|7|80.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|660.171
+FIT|56.367|0|0.80|2.20|0.62|2.20|221.577
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|7|Percentage coverage fitted
+TEXT|Pourcentage de couverture:
+SRC|Percentage Coverage Fitted:
+RUN|0|26|80.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|662.689
+FIT|160.234|0|1.00|1.00|0.62|2.20|525.938
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|9|Unique links
+TEXT|Liens uniques:
+SRC|Unique Links:
+RUN|0|14|80.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|72.656|0|0.80|2.20|0.62|2.20|452.930
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|5|Average age
+TEXT|\u00c2ge moyen:
+SRC|Average Age:
+RUN|0|10|80.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|71.445|0|0.80|2.20|0.62|2.20|428.867
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|17|Let's explore how this service can benefit you.
+TEXT|\u00c9cart et couverture de la gamme par \u00e9quipementier, segment et march\u00e9.
+SRC|Range gap and coverage reporting by OEM, segment, and market.
+RUN|0|8|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|8|20|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|20|35|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|35|69|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1013.903
+FIT|297.914|0|1.00|1.00|0.62|2.20|878.950
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|5|Car park
+TEXT|Parc total:
+SRC|Total Parc:
+RUN|0|11|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|63.721|0|0.80|2.20|0.62|2.20|380.918
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|14|ATF
+TEXT|HUILE DE BO\u00ceTE AUTOMATIQUE
+SRC|automatic transmission fluid
+RUN|0|26|45.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|121.179|0|1.00|1.00|1.00|2.20|330.557
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|13|Engine oil
+TEXT|HUILE MOTEUR
+SRC|Engine oil
+RUN|0|12|45.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|31.157|0|0.80|2.20|1.00|2.20|251.785
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|12|Brake fluid
+TEXT|LIQUIDE DE FREIN
+SRC|Brake fluid
+RUN|0|16|45.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|31.179|0|0.80|2.20|1.00|2.20|293.796
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|10|Antifreeze
+TEXT|ANTIGEL
+SRC|antifreeze
+RUN|0|7|45.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|45.00|ALL
+BOX|317.570
+FIT|30.959|0|0.80|2.20|1.00|2.20|271.077
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|6|CARPARK Counter
+TEXT|246 569 122
+SRC|246,569,122
+RUN|0|11|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|150.00|ALL
+BOX|1665.199
+FIT|75.806|0|0.80|2.20|0.62|2.20|407.485
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|7|Let's explore how this service can benefit you. 2
+TEXT|V\u00e9rifiez avec pr\u00e9cision les correspondances entre votre gamme, les v\u00e9hicules en circulation et le parc automobile \u00e9mergent.
+SRC|Check exactly where your range fits the vehicles on the road and emerging car parc.
+RUN|0|123|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1141.779
+FIT|297.914|0|1.00|1.00|0.62|2.20|1029.023
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|4|Title graphic
+TEXT|R\u00e9capitulatif de la couverture du parc
+SRC|Parc Coverage Summary
+RUN|0|38|60.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1186.647
+FIT|54.609|0|0.80|2.20|0.75|2.20|851.309
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|4|FEWER SKUs,
+TEXT|MOINS DE,
+SRC|FEWER SKUs,
+RUN|0|9|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|NORMAL
+BOX|1285.876
+FIT|118.125|0|0.80|2.20|0.62|2.20|869.600
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|5|higher coverage 
+TEXT|SKU, MEILLEURE COUVERTURE
+SRC|higher coverage 
+RUN|0|25|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|96.934|0|0.80|2.20|0.62|2.20|1384.414
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|8|Let's explore how this service can benefit you.
+TEXT|Identifie les produits qui immobilisent l\u2019argent et les SKU tr\u00e8s demand\u00e9s dont la disponibilit\u00e9 doit \u00eatre am\u00e9lior\u00e9e.
+SRC|Identify products tying up cash and high-demand SKUs that need better availability.
+RUN|0|26|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|26|40|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|40|48|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|48|52|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|52|73|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|73|116|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1128.909
+FIT|297.914|0|1.00|1.00|0.62|2.20|1118.672
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|11|Title graphic
+TEXT|Constructeurs de v\u00e9hicules \u00e0 suivre
+SRC|Top vehicle manufacturers
+RUN|0|35|60.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1186.647
+FIT|54.492|0|0.80|2.20|0.75|2.20|634.922
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|7|Let's explore how this service can benefit you. 2
+TEXT|Moins de SKU, couverture am\u00e9lior\u00e9e - rationalisation du stock dans le point de vente.
+SRC|Fewer SKUs, higher coverage - smarter inventory at point of sale. 
+RUN|0|36|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|36|85|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1093.184
+FIT|279.721|0|1.00|1.00|0.62|2.20|1089.888
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|4|Be ready before competitors catch up
+TEXT|DEVANCEZ VOS CONCURRENTS
+SRC|Be ready before competitors catch up
+RUN|0|24|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|547.002|0|1.00|1.00|0.62|2.20|1006.455
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|5|Let's explore how this service can benefit you.
+TEXT|Rep\u00e9rez les nouveaux v\u00e9hicules en circulation et les lubrifiants n\u00e9cessaires \u00e0 leur entretien.
+SRC|Track new vehicles entering the parc and the lubricants needed to service them. 
+RUN|0|20|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|20|46|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|46|76|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|76|94|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1128.909
+FIT|279.721|0|1.00|1.00|0.62|2.20|1011.709
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|8|Title graphic
+TEXT|\u00c9volution annuelle du type de carburant
+SRC|Yearly Evolution of Fuel Type
+RUN|0|39|60.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1186.647
+FIT|54.609|0|0.80|2.20|0.75|2.20|726.299
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|9|ATF
+TEXT|HYBRIDE\u000dESSENCE
+SRC|petrol\u000delectric
+RUN|0|15|45.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|76.157|1|0.80|2.20|0.92|2.20|214.761
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|10|Engine oil
+TEXT|\u00c9LECTRIQUE
+SRC|electric
+RUN|0|10|45.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|31.157|0|0.80|2.20|0.92|2.20|212.498
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|11|Brake fluid
+TEXT|HYBRIDE\u000dDIESEL
+SRC|diesel \u000delectric
+RUN|0|14|45.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|76.157|1|0.80|2.20|0.92|2.20|214.761
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6|4|Benefits 
+TEXT|AVANTAGES
+SRC|Benefits 
+RUN|0|9|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|6|Recovers the sales you're losing to range gaps.
+TEXT|Suppression des ventes perdues en raison de produits manquants dans l\u2019assortiment
+SRC|Recovers the sales you're losing to range gaps
+RUN|0|81|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|991.714
+FIT|171.914|0|1.00|1.00|0.62|2.20|904.307
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|10|Cash back from rationalised stock.
+TEXT|R\u00e9cup\u00e9ration d\u2019argent gr\u00e2ce au stock rationalis\u00e9
+SRC|Cash back from rationalised stock
+RUN|0|12|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|12|48|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|959.000
+FIT|153.721|0|1.00|1.00|0.62|2.20|632.285
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|14|Range reviews backed by parc data, not gut feel.
+TEXT|\u00c9valuations de la gamme soutenues par les donn\u00e9es du parc
+SRC|Range reviews backed by parc data
+RUN|0|24|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|24|57|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|827.100
+FIT|171.914|0|1.00|1.00|0.62|2.20|810.088
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.
+TEXT|Augmentation du revenu par client gr\u00e2ce aux ventes suppl\u00e9mentaires et aux ventes crois\u00e9es
+SRC|More revenue per customer through up-sell and cross-sell
+RUN|0|51|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|51|66|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|66|74|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|74|89|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|1024.000
+FIT|240.820|0|1.00|1.00|0.62|2.20|991.758
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|22|Ready for new vehicles before competitors are.
+TEXT|Offre adapt\u00e9e aux nouveaux v\u00e9hicules avant la concurrence
+SRC|Ready for new vehicles before competitors are
+RUN|0|26|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|26|57|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|1046.000
+FIT|171.738|0|1.00|1.00|0.62|2.20|844.233
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|4| to return to the main menu
+TEXT|POUR REVENIR AU MENU PRINCIPAL
+SRC| to return to the main menu
+RUN|0|13|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|13|30|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|5|tap here
+TEXT|APPUYEZ ICI
+SRC|tap here
+RUN|0|8|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|8|11|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|6|Right product, right vehicle,
+TEXT|BON PRODUIT, BON V\u00c9HICULE, \u00c0,
+SRC|Right product, right vehicle,
+RUN|0|29|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|268.125|0|1.00|1.00|0.62|2.20|1185.352
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|5|and where it doesn't.
+TEXT|TOUT MOMENT.
+SRC|every time.
+RUN|0|12|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|913.117
+FIT|94.814|0|0.80|2.20|0.62|2.20|892.363
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|8|Let's explore how this service can benefit you. 3
+TEXT|Conseil plus avis\u00e9 du personnel au comptoir
+SRC|Allows counter staff to advise with confidence
+RUN|0|8|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|8|18|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|18|22|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|22|31|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|31|35|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|35|43|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+BOX|1024.772
+FIT|171.721|0|1.00|1.00|0.62|2.20|826.436
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|10|Let's explore how this service can benefit you.
+TEXT|Disponible 24/7 sur notre site web
+SRC|24/7 available on our website
+RUN|0|15|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|15|34|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+BOX|772.877
+FIT|171.721|0|1.00|1.00|0.62|2.20|762.275
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|9|Let's explore how this service can benefit you. 2
+TEXT|R\u00e9duit les retours dus \u00e0 des erreurs de commande
+SRC|Reduces wrong-oil returns
+RUN|0|10|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|10|48|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+BOX|817.274
+FIT|171.721|0|1.00|1.00|0.62|2.20|679.922
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|37|Right product
+TEXT|LE BON PRODUIT
+SRC|Right product
+RUN|0|14|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|97.002|0|0.80|2.20|0.62|2.20|1161.904
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|38|for any vehicle,  in seconds 
+TEXT|POUR CHAQUE V\u00c9HICULE, EN,\u000dQUELQUES SECONDES
+SRC|for any vehicle, \u000din seconds 
+RUN|0|25|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+RUN|25|43|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|246.934|1|0.80|2.20|0.62|2.20|1316.123
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|34|manual selection
+TEXT|PAR S\u00c9LECTION MANUELLE
+SRC|manual selection
+RUN|0|22|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|97.002|0|0.80|2.20|0.62|2.20|1470.957
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|31|Lubricants market evolution by
+TEXT|CORRESPONDANCE V\u00c9HICULE-PRODUIT
+SRC|Vehicle-to-product matching by
+RUN|0|31|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1706.875
+FIT|246.934|0|1.00|1.00|0.62|2.20|1598.652
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|35|dropdown menu
+TEXT|PAR MENU D\u00c9ROULANT
+SRC|dropdown menu
+RUN|0|18|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|97.002|0|0.80|2.20|0.62|2.20|1306.348
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|15|covers all
+TEXT|COUVRE TOUS
+SRC|covers all
+RUN|0|11|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1946.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|883.066
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|13|segments
+TEXT|LES SEGMENTS
+SRC|segments
+RUN|0|12|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|96.934|0|0.80|2.20|0.62|2.20|757.148
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|4|Let's explore how this service can benefit you.
+TEXT|Moteurs, transmissions, freins, liquides de refroidissement, etc.
+SRC|Across engines, transmission, brakes, coolant, and more. 
+RUN|0|65|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1056.404
+FIT|293.476|0|1.00|1.00|0.62|2.20|752.124
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|4|Everything the workshop needs to
+TEXT|TOUT CE DONT L\u2019ATELIER A BESOIN
+SRC|Everything the workshop needs to
+RUN|0|31|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1746.034
+FIT|246.934|0|1.00|1.00|0.62|2.20|1544.785
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|5|complete the service
+TEXT|POUR EFFECTUER L\u2019ENTRETIEN
+SRC|complete the service
+RUN|0|26|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1918.962
+FIT|96.934|0|0.80|2.20|0.62|2.20|1726.074
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|7|Let's explore how this service can benefit you.
+TEXT|Les recommandations proviennent de la derni\u00e8re base de donn\u00e9es de produits en fonction de diff\u00e9rents crit\u00e8res:
+SRC|Recommendations are drawn from the latest product database with:
+RUN|0|110|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1431.417
+FIT|189.738|0|1.00|1.00|0.62|2.20|1375.444
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|15|Let's explore how this service can benefit you. 5
+TEXT|conditions d\u2019utilisation
+SRC|Usage Conditions
+RUN|0|24|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|613.040
+FIT|168.952|0|1.00|1.00|0.62|2.20|391.421
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|16|Let's explore how this service can benefit you. 2
+TEXT|capacit\u00e9s
+SRC|Capacities
+RUN|0|9|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|894.791
+FIT|81.738|0|0.80|2.20|0.62|2.20|368.438
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|17|Let's explore how this service can benefit you. 3
+TEXT|intervalles de vidange
+SRC|Drain Intervals
+RUN|0|22|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|407.767
+FIT|171.721|0|1.00|1.00|0.62|2.20|310.166
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|18|Let's explore how this service can benefit you. 4
+TEXT|positionnement du produit
+SRC|Product Ranking
+RUN|0|25|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|486.370
+FIT|189.914|0|1.00|1.00|0.62|2.20|301.860
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4|4|Benefits 
+TEXT|AVANTAGES
+SRC|Benefits 
+RUN|0|9|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5|4| to return to the main menu
+TEXT|POUR REVENIR AU MENU PRINCIPAL
+SRC| to return to the main menu
+RUN|0|13|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|13|30|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5|5|tap here
+TEXT|APPUYEZ ICI
+SRC|tap here
+RUN|0|8|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|8|11|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|5|The Foundation  of Product Cataloguing Data that powers everything else.
+TEXT|LES BASES DU\u000dCATALOGAGE DE PRODUITS DES\u000dDONN\u00c9ES QUI ALIMENTENT TOUT LE RESTE
+SRC|The Foundation \u000dof Product Cataloguing\u000dData that powers everything else
+RUN|0|39|130.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|135.00|ALL
+RUN|39|76|130.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|135.00|ALL
+BOX|1289.329
+FIT|765.010|1|1.00|1.00|0.62|2.20|1227.256
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|6|Let's explore how this service can benefit you.
+TEXT|Les donn\u00e9es TecDoc, fournies via Data Package si le contrat d\u2019assistance technique le pr\u00e9voit, peuvent \u00eatre utilis\u00e9es pour votre ERP,\u000dvotre webshop ou tout autre syst\u00e8me en aval.
+SRC|TecDoc data, deliverable via data package if under TA contract, can be used for your ERP, \u000dyour webshop or any other system downstream.
+RUN|0|94|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|94|178|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+BOX|1259.220
+FIT|495.721|1|1.00|1.00|0.62|2.20|1236.357
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|5|The highest data quality recognition by TecAlliance
+TEXT|LE LABEL DE QUALIT\u00c9 DE DONN\u00c9ES SUP\u00c9RIEURE DE TECALLIANCE
+SRC|The highest data quality recognition by TecAlliance
+RUN|0|3|120.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|130.00|ALL
+RUN|3|41|120.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|130.00|ALL
+RUN|41|56|120.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|130.00|ALL
+BOX|1761.507
+FIT|343.086|0|1.00|1.00|0.62|2.20|1750.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|4|Your own sales
+TEXT|PREMIER DATA SUPPLIER
+SRC|Premier data supplier
+RUN|0|21|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1761.303
+FIT|247.002|0|1.00|1.00|0.62|2.20|1049.180
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|7|Let's explore how this service can benefit you.
+TEXT|Premier Data Supplier avec TecAlliance \u2014 la plus haute distinction du secteur d\u00e9cern\u00e9e pour l\u2019exhaustivit\u00e9, la pr\u00e9cision et la qualit\u00e9 de chaque enregistrement de donn\u00e9es.
+SRC|Premier Data Supplier with TecAlliance \u2014 the highest tier of industry recognition, earned record-by-record for completeness, accuracy, and quality.
+RUN|0|40|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|-|NORMAL
+RUN|40|171|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+BOX|1518.144
+FIT|405.914|0|1.00|1.00|0.62|2.20|1513.477
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|6|of building on the same data
+TEXT|D\u2019UNE BASE DE DONN\u00c9ES COMMUNE
+SRC|of building on the same data
+RUN|0|29|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1221.421
+FIT|246.934|0|1.00|1.00|0.62|2.20|1174.961
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|5|Benefits 
+TEXT|AVANTAGES
+SRC|Benefits 
+RUN|0|9|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|14|Let's explore how this service can benefit you. 2
+TEXT|Des informations pr\u00e9cises sur les produits facilitent la prise de d\u00e9cision rapide au point de vente.
+SRC|Accurate product information facilitates faster decision-making at Point Of Sale.
+RUN|0|54|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|54|81|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|81|82|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|82|100|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1294.544
+FIT|279.853|0|1.00|1.00|0.62|2.20|1278.633
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|8|Let's explore how this service can benefit you. 3
+TEXT|Des erreurs au niveau des pi\u00e8ces peuvent occasionner des frais de retour inutiles, des \u00e9changes, des immobilisations et des plaintes.
+SRC|Incorrect parts can trigger unnecessary costs of return, replacement, downtime and claims.
+RUN|0|21|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|21|133|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1420.568
+FIT|279.721|0|1.00|1.00|0.62|2.20|1398.911
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|4|Two consultation modes
+TEXT|DEUX MODES DE CONSULTATION POUR
+SRC|Two consultation modes
+RUN|0|31|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1895.292
+FIT|246.934|0|1.00|1.00|0.62|2.20|1457.900
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|5|for one data source
+TEXT|UNE SOURCE DE DONN\u00c9ES
+SRC|for one data source
+RUN|0|21|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1803.831
+FIT|97.002|0|0.80|2.20|0.62|2.20|1640.146
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|12|Let's explore how this service can benefit you.
+TEXT|Besoin de consulter des donn\u00e9es en temps r\u00e9el?
+SRC|Need a live lookup?
+RUN|0|46|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1417.942
+FIT|81.738|0|0.80|2.20|0.62|2.20|719.824
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|16|Let's explore how this service can benefit you. 3
+TEXT|Utilisez la plateforme TecDoc.
+SRC|Use the TecDoc platform.
+RUN|0|30|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|818.434
+FIT|189.738|0|1.00|1.00|0.62|2.20|568.389
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|8|Let's explore how this service can benefit you. 2
+TEXT|Envie d\u2019int\u00e9grer les donn\u00e9es TecDoc dans vos propres syst\u00e8mes?
+SRC|Integrating TecDoc data into your own systems?
+RUN|0|62|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1161.871
+FIT|189.914|0|1.00|1.00|0.62|2.20|1023.794
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|9|Let's explore how this service can benefit you. 4
+TEXT|Signez un contrat avec TecAlliance pour acc\u00e9der au pack de donn\u00e9es num\u00e9rot\u00e9 DS et importer ces donn\u00e9es dans votre ERP et/ou webshop.
+SRC|Sign a contract with TecAlliance to get access to DS-numbered data package and import this data into your ERP and/or webshop.
+RUN|0|132|70.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1122.363
+FIT|315.574|0|1.00|1.00|0.72|2.20|1085.854
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|18|One source, two delivery mode,
+TEXT|UNE SOURCE,\u000dDEUX MODES DE CONSULTATION
+SRC|One source,\u000dtwo consultation modes
+RUN|0|38|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1572.498
+FIT|396.934|1|0.80|2.20|0.62|2.20|1457.900
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|19|the choice  is yours.
+TEXT|\u00c0 VOUS\u000dDE CHOISIR.
+SRC|the choice \u000dis yours.
+RUN|0|18|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1230.072
+FIT|247.002|1|0.80|2.20|0.62|2.20|860.166
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|4|FEWER SKUs,
+TEXT|DONN\u00c9ES ACTUALIS\u00c9ES EN PERMANENCE
+SRC|Data refreshed continuously
+RUN|0|33|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1736.816
+FIT|247.002|0|1.00|1.00|0.62|2.20|1241.953
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|5|for one data source
+TEXT|VIA INSTANT DATA PROCESSING
+SRC|via Instant Data Processing
+RUN|0|27|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1803.831
+FIT|246.934|0|1.00|1.00|0.62|2.20|1319.473
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|9|Let's explore how this service can benefit you.
+TEXT|L\u2019IDP (Instant Data Processing) permet de mettre \u00e0 jour en continu les sp\u00e9cifications des produits et les compatibilit\u00e9s avec les v\u00e9hicules.
+SRC|IDP (Instant Data Processing) allows continuous updates on product specifications and vehicle linkages.
+RUN|0|2|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|2|5|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|5|39|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|39|41|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|41|51|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|51|70|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|70|140|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+BOX|1429.440
+FIT|297.914|0|1.00|1.00|0.62|2.20|1329.346
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|8|Let's explore how this service can benefit you. 2
+TEXT|Les fiches techniques, les FDS et les homologations des \u00e9quipementiers sont \u00e9galement reli\u00e9es aux produits lorsque des packshots sont disponibles\u000dpour des r\u00e9f\u00e9rences.
+SRC|Also TDS, MSDS and OEM approval documents are linked to products, where packshots are available \u000don part numbers.
+RUN|0|11|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|11|70|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|70|151|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|151|166|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|1429.440
+FIT|405.738|1|1.00|1.00|0.62|2.20|1362.437
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|11|One source, two delivery mode,
+TEXT|COMPLET, ACTUEL ET PR\u00caT \u00c0 L\u2019EMPLOI
+SRC|Complete, current, and ready to use
+RUN|0|34|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1572.498
+FIT|247.002|0|1.00|1.00|0.62|2.20|1546.084
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|12|the moment it lands in your system.
+TEXT|D\u00c8S SON INT\u00c9GRATION DANS VOTRE SYST\u00c8ME
+SRC|the moment it lands in your system
+RUN|0|38|140.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|1431.757
+FIT|396.934|0|1.00|1.00|0.62|2.20|1135.449
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6|4|Benefits 
+TEXT|AVANTAGES
+SRC|Benefits 
+RUN|0|9|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|TecDoc_Benefits-2_EN|6|Reduce wrong-oil returns and warranty risk.
+TEXT|Limite les retours pour erreur de commande et le risque de garantie
+SRC|Reduce wrong-oil returns and warranty risk
+RUN|0|67|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|991.714
+FIT|171.914|0|1.00|1.00|0.62|2.20|915.029
+ENDLAYER
+LAYER|TecDoc_Benefits-2_EN|10|Integration in weeks, not quarters.
+TEXT|Int\u00e9gration en semaines, pas en trimestres
+SRC|Integration in weeks, not quarters
+RUN|0|28|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|28|42|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|885.667
+FIT|171.738|0|1.00|1.00|0.62|2.20|752.168
+ENDLAYER
+LAYER|TecDoc_Benefits-2_EN|14|Removes manual product-data work.
+TEXT|\u00c9vite le traitement manuel des donn\u00e9es des produits
+SRC|Removes manual product-data work
+RUN|0|51|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+BOX|1009.000
+FIT|171.738|0|1.00|1.00|0.62|2.20|663.091
+ENDLAYER
+LAYER|TecDoc_Benefits-2_EN|18|One data source under every Wolf service.
+TEXT|Une seule source de donn\u00e9es pour tous les entretiens Wolf
+SRC|One data source under every Wolf service
+RUN|0|19|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|90.00|NORMAL
+RUN|19|57|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+BOX|1024.000
+FIT|171.914|0|1.00|1.00|0.62|2.20|804.551
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7|4| to return to the main menu
+TEXT|POUR REVENIR AU MENU PRINCIPAL
+SRC| to return to the main menu
+RUN|0|13|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|13|30|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7|5|tap here
+TEXT|APPUYEZ ICI
+SRC|tap here
+RUN|0|8|140.00|0|TitilliumWeb-Light;Titillium-Light|#ffffff|0.00|150.00|ALL
+RUN|8|11|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|11|MTF
+TEXT|HUILE DE BO\u00ceTE MANUELLE
+SRC|Manual transmission oil
+RUN|0|23|45.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|45.00|ALL
+BOX|317.570
+FIT|121.157|0|1.00|1.00|1.00|2.20|299.399
+ENDLAYER

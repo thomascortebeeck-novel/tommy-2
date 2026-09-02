@@ -1,0 +1,35 @@
+{
+ "CH_Product_Coolant_Gear|EN_CH_COOLANT_8|NL": {
+  "comp": "EN_CH_COOLANT_8",
+  "lang": "NL",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 264,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_COOLANT_8_NL.mp4",
+  "qc": "reference",
+  "seconds": 76.9,
+  "awake_seconds": 76.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_13|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_13",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_13_DE.mp4",
+  "qc": "reference",
+  "seconds": 178.9,
+  "awake_seconds": 178.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_0_RU.mp4",
+  "qc": "reference",
+  "seconds": 180.8,
+  "awake_seconds": 180.8
+ }
+}

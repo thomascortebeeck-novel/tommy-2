@@ -1,0 +1,110 @@
+{
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|NL": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5",
+  "lang": "NL",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "failed",
+  "frames": 218,
+  "error": "incomplete render: 218 of 375"
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|FR": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5",
+  "lang": "FR",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "failed",
+  "frames": 209,
+  "error": "incomplete render: 209 of 375"
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|ES": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5",
+  "lang": "ES",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "failed",
+  "frames": 249,
+  "error": "incomplete render: 249 of 375"
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|IT": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5",
+  "lang": "IT",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "failed",
+  "frames": 207,
+  "error": "incomplete render: 207 of 375"
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|DE": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5",
+  "lang": "DE",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "failed",
+  "frames": 229,
+  "error": "incomplete render: 229 of 375"
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|RU": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5",
+  "lang": "RU",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "failed",
+  "frames": 210,
+  "error": "incomplete render: 210 of 375"
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|NL": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5",
+  "lang": "NL",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "done",
+  "frames": 375,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5_NL.mp4",
+  "qc": "reference",
+  "seconds": 671.6
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|FR": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5",
+  "lang": "FR",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "done",
+  "frames": 375,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 842.7
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|ES": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5",
+  "lang": "ES",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "done",
+  "frames": 375,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 952.6
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|IT": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5",
+  "lang": "IT",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "done",
+  "frames": 375,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 771.4
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|DE": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5",
+  "lang": "DE",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "done",
+  "frames": 375,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 764.8
+ },
+ "WL_360Tree_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|RU": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5",
+  "lang": "RU",
+  "project": "WL_360Tree_Connect_pillar",
+  "state": "done",
+  "frames": 375,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 714.7
+ }
+}

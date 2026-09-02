@@ -1,0 +1,265 @@
+PROJECT CH_Product_Coolant_Gear  lang=RU  layers=81
+CHAPTER|EN_CH_COOLANT_6-ESSENTIALS|4|125|the essentials to push BOUNDARIES 
+  [chapter] EN_CH_COOLANT_6-ESSENTIALS[4] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_COOLANT_20-TECHNICALITIES|3|125|product TECHNICALITIES
+  [chapter] EN_CH_COOLANT_20-TECHNICALITIES[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO MTF 80W90_1-PURPOSE|1|125|ONE GEAR OIL.  
+  [chapter] EN_CH_PRO MTF 80W90_1-PURPOSE[1] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO MTF 80W90_3-ESSENTIALS|4|125|EXTREME-PRESSURE RESISTANCE
+  [chapter] EN_CH_PRO MTF 80W90_3-ESSENTIALS[4] all runs -> 125 pt (R9.2 one size per section card)
+      [accent-leading] ONE COOLANT FOR MAXIMUM   1 row(s) opened, block +28 pt at x1.00
+  EN_CH_COOLANT_0[2] ONE COOLANT FOR MAXIMUM VE  x0.68  h=113/EN 136  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold
+      [widen] Extreme wide coverage  box 830 -> 1203
+      [boxfit] shrunk to x0.60 -- whole text inside the EN design's space
+  page 0_coolant[5] Extreme wide coverage  x0.60  h=26/EN 42  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [widen] ZF TE-ML 05N (approved)   box 830 -> 874
+  page 0_coolant[7] ZF TE-ML 05N (approved)   x1.00  h=44/EN 42  NotoSans-SemiBold,Geogrotesque-Rg
+  page 0_coolant[6] Multi-segment  x0.84  h=44/EN 42  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] WHAT MAKES OUR COOLANT R  3 row(s) opened, block +104 pt at x1.00
+      [widen] WHAT MAKES OUR COOLANT R  box 1021 -> 1724
+  EN_CH_COOLANT_1-PURPOSE[6] WHAT MAKES OUR COOLANT RAN  x1.00  h=614/EN 595  NotoSans-SemiBoldItalic
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +12 pt at x1.00
+ROWWARN|EN_CH_COOLANT_2|9|3|4|471|474|TEXT BLOCK
+  EN_CH_COOLANT_2[9] TEXT BLOCK  x0.76  h=471/EN 474  NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold
+      [accent-leading] Our range is engineered   1 row(s) opened, block +10 pt at x1.00
+      [boxfit] shrunk to x0.44 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_2|4|Our range is engineered to do both, longer|1|1|67.8|127.0|НАША ЛИНЕЙКА ЭФФЕКТИВНО РЕШАЕТ ОБЕ ЗАДАЧИ / И ОБЕСПЕЧИВАЕТ ДЛИТЕЛЬНУЮ ЗАЩИТУ
+  OVER  EN_CH_COOLANT_2[4] Our range is engineered to  x0.44  h=68/EN 127  lines=1/1  NotoSans-Light,NotoSans-SemiBold
+      [accent-leading] ENGINEERED to OUTPERFORM  2 row(s) opened, block +29 pt at x1.00
+      [widen] ENGINEERED to OUTPERFORM  box 1620 -> 1816
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_COOLANT_3-COMPOSITION[17] ENGINEERED to OUTPERFORM  x0.84  h=233/EN 258  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [accent-leading] two formats one purpose  2 row(s) opened, block +36 pt at x1.00
+  EN_CH_COOLANT_3-COMPOSITION[4] two formats one purpose  x0.88  h=223/EN 213  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.81 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_3-COMPOSITION|7|Additives|1|1|42.6|42.1|ПРИСАДКИ
+  OVER  EN_CH_COOLANT_3-COMPOSITION[7] Additives  x0.81  h=43/EN 42  lines=1/1  NotoSans-SemiBold
+      [boxfit] shrunk to x0.65 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_3-COMPOSITION|11|Glycol|1|1|28.7|42.1|ГЛИКОЛЬ
+  OVER  EN_CH_COOLANT_3-COMPOSITION[11] Glycol  x0.65  h=29/EN 42  lines=1/1  NotoSans-SemiBold
+      [boxfit] shrunk to x0.81 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_3-COMPOSITION|9|Water|1|1|42.6|41.1|ВОДА
+  OVER  EN_CH_COOLANT_3-COMPOSITION[9] Water  x0.81  h=43/EN 41  lines=1/1  NotoSans-SemiBold
+      [accent-leading] Inside every bottle a pr  1 row(s) opened, block +43 pt at x1.00
+      [widen] Inside every bottle a pr  box 1391 -> 1394
+  EN_CH_COOLANT_4[12] Inside every bottle a prec  x1.00  h=241/EN 213  NotoSans-Italic,NotoSans-SemiBoldItalic,Geogrotesque-RgIt,NotoSans-SemiBoldItalic
+      [accent-leading] WATER  1 row(s) opened, block +1 pt at x1.00
+      [boxfit] shrunk to x0.67 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_4|9|WATER|1|1|85.7|127.3|СМЕСЬ / ВОДА ДЛЯ ТЕПЛООБМЕНА
+  OVER  EN_CH_COOLANT_4[9] WATER  x0.67  h=86/EN 127  lines=1/1  NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold
+  EN_CH_COOLANT_4[7] GLYCOL  x0.76  h=106/EN 128  NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,Geogrotesque-Lt
+      [accent-leading] ADDITIVES  1 row(s) opened, block +12 pt at x1.00
+  EN_CH_COOLANT_4[5] ADDITIVES  x0.96  h=133/EN 128  NotoSans-SemiBold,NotoSans-Regular,NotoSans-Regular
+      [accent-leading] OAT 2  1 row(s) opened, block +15 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|CH_Coolant Technology_Infographic_|6|2|3|90|86|OAT 2
+OVERFLOW|CH_Coolant Technology_Infographic_|6|OAT 2|2|3|89.7|85.5|ЛУЧШЕЕ ИЗ ДВУХ ТЕХНОЛОГИЙ
+  OVER  CH_Coolant Technology_Infographic_[6] OAT 2  x0.96  h=90/EN 86  lines=2/3  NotoSans-SemiBold
+      [boxfit] shrunk to x0.46 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Coolant Technology_Infographic_|3|*ORGANIC ACID TECHNOLOGY|1|1|24.8|50.6|*ТЕХНОЛОГИЯ НА ОСНОВЕ ОРГАНИЧЕСКИХ КИСЛОТ
+  OVER  CH_Coolant Technology_Infographic_[3] *ORGANIC ACID TECHNOLOGY  x0.46  h=25/EN 51  lines=1/1  NotoSans-Regular
+      [boxfit] shrunk to x0.42 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Coolant Technology_Infographic_01|1|*ORGANIC ACID TECHNOLOGY|1|1|26.0|49.1|ТРАДИЦИОННАЯ ОХЛАЖДАЮЩАЯ ЖИДКОСТЬ
+  OVER  CH_Coolant Technology_Infographic_01[1] *ORGANIC ACID TECHNOLOGY  x0.42  h=26/EN 49  lines=1/1  NotoSans-Regular
+  CH_Coolant Technology_Infographic_03[1] PSi-OAT**  x1.00  h=51/EN 51  Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_02[1] OAT*  x1.00  h=51/EN 51  Geogrotesque-Rg
+      [accent-leading] Traditional coolant tech  2 row(s) opened, block +31 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Coolant Technology_Infographic_|8|Traditional coolant technology|1|1|86.2|85.5|ЗАЩИТНЫЙ СЛОЙ / ПО ВСЕЙ ПОВЕРХНОСТИ
+  OVER  CH_Coolant Technology_Infographic_[8] Traditional coolant techno  x0.84  h=86/EN 86  lines=1/1  NotoSans-SemiBold
+      [accent-leading] the essentials to push B  3 row(s) opened, block +54 pt at x1.00
+      [widen] the essentials to push B  box 1021 -> 1546
+  EN_CH_COOLANT_6-ESSENTIALS[4] the essentials to push BOU  x0.92  h=347/EN 338  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [accent-leading] Gxx codes  1 row(s) opened, block +23 pt at x1.00
+  EN_CH_COOLANT_7[4] Gxx codes  x1.00  h=141/EN 112  NotoSans-SemiBoldItalic
+      [accent-leading] reflect VAG Group  OEM s  2 row(s) opened, block +28 pt at x1.00
+  EN_CH_COOLANT_7[7] reflect VAG Group  OEM spe  x0.68  h=346/EN 330  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] borates above 0.3%  and   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.36 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_COOLANT_8|6|2|1|96|330|borates above 0.3%  and 2-EHA (2-ethylhe
+OVERFLOW|EN_CH_COOLANT_8|6|borates above 0.3%  and 2-EHA (2-ethylhexanoic acid) compounds are no longer permitted in europe|2|1|96.3|330.1|ГОДА В ЕВРОПЕ БОЛЬШЕ НЕ ДОПУСКАЮТСЯ БОРАТЫ В КОНЦЕНТРАЦИИ СВЫШЕ 0,3% / И / СОЕДИНЕНИЯ 2-ЭГК (2-ЭТИЛГЕКСАНОВОЙ
+  OVER  EN_CH_COOLANT_8[6] borates above 0.3%  and 2-  x0.36  h=96/EN 330  lines=2/1  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] Our entire range  is ful  1 row(s) opened, block +24 pt at x1.00
+  EN_CH_COOLANT_8[7] Our entire range  is fully  x0.48  h=74/EN 128  NotoSans-Light,NotoSans-SemiBold
+      [accent-leading] EU 2024 LEGISLATION  2 row(s) opened, block +39 pt at x1.00
+  EN_CH_COOLANT_8[4] EU 2024 LEGISLATION  x0.52  h=132/EN 230  NotoSans-SemiBoldItalic
+  EN_CH_COOLANT_9[6] HOW TO REPLENISH  x0.84  h=59/EN 56  NotoSans-SemiBold
+  EN_CH_COOLANT_9[2] miscibility 2  x0.60  h=71/EN 112  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.37 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|8|first fill|1|1|21.8|56.1|ПЕРВИЧНАЯ ЗАЛИВКА
+  OVER  EN_CH_COOLANT_9[8] first fill  x0.37  h=22/EN 56  lines=1/1  NotoSans-SemiBold
+      [accent-leading] miscible, but decreased   1 row(s) opened, block +1 pt at x1.00
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|4|miscible, but decreased corrosion protection|1|1|35.4|42.6|СМЕШИВАЮТСЯ, НО ЗАЩИТА / ОТ КОРРОЗИИ СНИЖАЕТСЯ
+  OVER  EN_CH_COOLANT_9[4] miscible, but decreased co  x0.80  h=35/EN 43  lines=1/1  NotoSans-SemiBold
+      [boxfit] shrunk to x0.48 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|5|miscible in any ratio|1|1|22.6|42.6|СМЕШИВАЮТСЯ В / ЛЮБЫХ ПРОПОРЦИЯХ
+  OVER  EN_CH_COOLANT_9[5] miscible in any ratio  x0.48  h=23/EN 43  lines=1/1  NotoSans-SemiBold
+      [boxfit] shrunk to x0.48 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|3|not miscible|1|1|20.7|42.6|НЕ / СМЕШИВАЮТСЯ
+  OVER  EN_CH_COOLANT_9[3] not miscible  x0.48  h=21/EN 43  lines=1/1  NotoSans-SemiBold
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_COOLANT_10-KEYBENEFITS[5] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+  EN_CH_COOLANT_11[6] key benefits  x1.00  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] Efficient HEAT TRANSFER   1 row(s) opened, block +20 pt at x1.00
+ROWWARN|EN_CH_COOLANT_11|9|3|6|128|258|Efficient HEAT TRANSFER AND corrosion pr
+OVERFLOW|EN_CH_COOLANT_11|9|Efficient HEAT TRANSFER AND corrosion protection across the full operating temperature window|3|6|127.6|258.1|ПРЕИМУЩЕСТВА ЭФФЕКТИВНЫЙ ТЕПЛООБМЕН И ЗАЩИТА ОТ КОРРОЗИИ ВО ВСЁМ ДИАПАЗОНЕ РАБОЧИХ ТЕМПЕРАТУР
+  OVER  EN_CH_COOLANT_11[9] Efficient HEAT TRANSFER AN  x0.57  h=128/EN 258  lines=3/6  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_COOLANT_12[2] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] Dependable cold-weather   1 row(s) opened, block +21 pt at x1.00
+ROWWARN|EN_CH_COOLANT_12|5|5|8|318|330|Dependable cold-weather performance thro
+  EN_CH_COOLANT_12[5] Dependable cold-weather pe  x0.84  h=318/EN 330  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] OUTSTANDING MATERIAL PRO  1 row(s) opened, block +9 pt at x1.00
+  EN_CH_COOLANT_13[6] OUTSTANDING MATERIAL PROTE  x0.92  h=104/EN 114  NotoSans-SemiBold
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_COOLANT_13[3] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] safeguards aluminium, al  1 row(s) opened, block +12 pt at x1.00
+  EN_CH_COOLANT_13[2] safeguards aluminium, allo  x0.96  h=190/EN 186  NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_COOLANT_14[4] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] FULLY COMPLIANT WITH EU   2 row(s) opened, block +17 pt at x1.00
+      [widen] FULLY COMPLIANT WITH EU   box 567 -> 1247
+  EN_CH_COOLANT_14[7] FULLY COMPLIANT WITH EU 20  [R4 word 630 > box 567 -> 1247, cap x1.00]  x1.00  h=327/EN 330  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] product application  1 row(s) opened, block +25 pt at x1.00
+      [widen] product application  box 1021 -> 1138
+  EN_CH_COOLANT_15-APPLICATION[5] product application  [R4 word 1115 > box 1021 -> 1138, cap x1.00]  x0.96  h=329/EN 289  NotoSans-SemiBoldItalic
+      [accent-leading] ready to use 2  2 row(s) opened, block +84 pt at x1.00
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 4 of 9 keys replaced; the rest hold different copy
+  EN_CH_COOLANT_16[3] ready to use 2  x0.60  h=245/EN 286  NotoSans-SemiBoldItalic,NotoSans-LightItalic,NotoSans-SemiBoldItalic
+      [widen] No dilution required:   box 647 -> 831
+  EN_CH_COOLANT_16[6] No dilution required:   x1.00  h=44/EN 53  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] pour straight into the c  2 row(s) opened, block +14 pt at x1.00
+  EN_CH_COOLANT_16[5] pour straight into the coo  x0.84  h=261/EN 258  NotoSans-Regular
+      [accent-leading] A premium, cross-segment  1 row(s) opened, block +19 pt at x1.00
+      [boxfit] shrunk to x0.42 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_COOLANT_17|8|1|1|125|698|A premium, cross-segment PSi-OAT solutio
+OVERFLOW|EN_CH_COOLANT_17|8|A premium, cross-segment PSi-OAT solution which is broadly compatible across passenger car and heavy-duty applications|1|1|125.0|698.4|ПРЕМИАЛЬНОЕ УНИВЕРСАЛЬНОЕ РЕШЕНИЕ НА ОСНОВЕ PSI-OAT ДЛЯ ШИРОКОГО СПЕКТРА ЛЕГКОВЫХ И ГРУЗОВЫХ АВТОМОБИЛЕЙ
+  OVER  EN_CH_COOLANT_17[8] A premium, cross-segment P  x0.42  h=125/EN 698  lines=1/1  NotoSans-Regular
+      [accent-leading] VW GROUP G12 EVO — the l  1 row(s) opened, block +19 pt at x1.00
+      [widen] VW GROUP G12 EVO — the l  box 1186 -> 1583
+  EN_CH_COOLANT_18[4] VW GROUP G12 EVO — the lat  x0.92  h=291/EN 263  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] Covers more than  188 mi  2 row(s) opened, block +30 pt at x1.00
+  EN_CH_COOLANT_18[6] Covers more than  188 mill  x0.68  h=140/EN 186  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [widen] BROAD COMPATIBILITY  box 1103 -> 1566
+  EN_CH_COOLANT_19[4] BROAD COMPATIBILITY  x1.00  h=217/EN 244  NotoSans-SemiBoldItalic
+  EN_CH_COOLANT_19[6] usable in applications req  x1.00  h=260/EN 258  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] Streamlines coolant  sel  2 row(s) opened, block +35 pt at x1.00
+  EN_CH_COOLANT_19[7] Streamlines coolant  selec  x0.72  h=221/EN 259  NotoSans-SemiBold,NotoSans-Regular
+  EN_CH_COOLANT_20-TECHNICALITIES[3] product TECHNICALITIES  x0.80  h=174/EN 213  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [accent-leading] PSi-OAT corrosion protec  1 row(s) opened, block +18 pt at x1.00
+      [widen] PSi-OAT corrosion protec  box 888 -> 1797
+ROWWARN|EN_CH_COOLANT_21|5|2|4|253|339|PSi-OAT corrosion protection
+  EN_CH_COOLANT_21[5] PSi-OAT corrosion protecti  [R4 word 1300 > box 888 -> 1797, cap x1.00]  x1.00  h=253/EN 339  NotoSans-SemiBoldItalic
+      [accent-leading] Borate and 2-EHA free, f  1 row(s) opened, block +2 pt at x1.00
+      [boxfit] shrunk to x0.56 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_21|8|Borate and 2-EHA free, fully in line with EU legislation|2|2|74.5|119.1|НЕ СОДЕРЖИТ БОРАТОВ И 2-ЭГК И ПОЛНОСТЬЮ СООТВЕТСТВУЕТ ЗАКОНОДАТЕЛЬСТВУ ЕС
+  OVER  EN_CH_COOLANT_21[8] Borate and 2-EHA free, ful  x0.56  h=74/EN 119  lines=2/2  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] ZF TE-ML 05N (approved)   1 row(s) opened, block +2 pt at x1.00
+ROWWARN|page 0_80W-90|7|2|3|138|162|ZF TE-ML 05N (approved) 
+  page 0_80W-90[7] ZF TE-ML 05N (approved)   x0.60  h=138/EN 162  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +11 pt at x1.00
+  EN_CH_PRO MTF 80W90_0[3] ONE GEAR OIL FOR LIMITED-S  x0.40  h=65/EN 136  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] Officially approved ZF T  1 row(s) opened, block +9 pt at x1.00
+  page 0_80W-90[5] Officially approved ZF TE-  x0.68  h=83/EN 111  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] Limited slip (LS) proper  1 row(s) opened, block +12 pt at x1.00
+  page 0_80W-90[6] Limited slip (LS) properti  x0.60  h=82/EN 107  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] ONE GEAR OIL.    1 row(s) opened, block +18 pt at x1.00
+      [widen] ONE GEAR OIL.    box 912 -> 1563
+  EN_CH_PRO MTF 80W90_1-PURPOSE[1] ONE GEAR OIL.    [R4 word 1217 > box 912 -> 1563, cap x1.00]  x0.72  h=79/EN 88  NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [accent-leading]     wide AXLE AND HYPOID  1 row(s) opened, block +23 pt at x1.00
+  EN_CH_PRO MTF 80W90_1-PURPOSE[3]     wide AXLE AND HYPOID G  x0.68  h=276/EN 337  Geogrotesque-RgIt,NotoSans-SemiBoldItalic
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +25 pt at x1.00
+      [widen] TEXT BLOCK 2  box 759 -> 1671
+ROWWARN|EN_CH_PRO MTF 80W90_2|4|2|10|491|440|TEXT BLOCK 2
+  EN_CH_PRO MTF 80W90_2[4] TEXT BLOCK 2  [R4 word 796 > box 759 -> 1671, cap x1.00]  x1.00  h=491/EN 440  NotoSans-Light,NotoSans-SemiBold,NotoSans-Light
+      [accent-leading] a single all-rounder for  1 row(s) opened, block +9 pt at x1.00
+      [boxfit] shrunk to x0.59 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_2|5|a single all-rounder for a wide range of axles and hypoid gears|1|1|71.5|114.1|УНИВЕРСАЛЬНОЕ РЕШЕНИЕ ДЛЯ ШИРОКОГО СПЕКТРА / МОСТОВ И ГИПОИДНЫХ ПЕРЕДАЧ
+  OVER  EN_CH_PRO MTF 80W90_2[5] a single all-rounder for a  x0.59  h=71/EN 114  lines=1/1  NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold
+      [widen] EXTREME-PRESSURE RESISTA  box 1021 -> 1743
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_PRO MTF 80W90_3-ESSENTIALS[4] EXTREME-PRESSURE RESISTANC  [R4 word 1079 > box 1021 -> 1603, cap x1.00]  x0.84  h=384/EN 409  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_PRO MTF 80W90_4-KEYBENEFITS[4] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_PRO MTF 80W90_5[4] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] FEWER SKUs, LOWER INVENT  1 row(s) opened, block +1 pt at x1.00
+      [widen] FEWER SKUs, LOWER INVENT  box 838 -> 1173
+  EN_CH_PRO MTF 80W90_5[6] FEWER SKUs, LOWER INVENTOR  x0.92  h=37/EN 37  NotoSans-SemiBold,Geogrotesque-Rg
+  EN_CH_PRO MTF 80W90_6[8]     Gears and differential  x1.00  h=89/EN 143  NotoSans-Regular
+ROWWARN|EN_CH_PRO MTF 80W90_6|7|0|0|33|143| 2000 ppm phosphorus delivers extreme-pr
+  EN_CH_PRO MTF 80W90_6[7]  2000 ppm phosphorus deliv  x1.00  h=33/EN 143  NotoSans-Regular
+      [accent-leading] LONGER COMPONENT LIFE:   1 row(s) opened, block +6 pt at x1.00
+      [widen] LONGER COMPONENT LIFE:   box 721 -> 1137
+      [boxfit] shrunk to x0.66 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_6|6|LONGER COMPONENT LIFE: |1|1|26.7|32.2|ШЕСТЕРНИ И ДИФФЕРЕНЦИАЛЫ ДОЛЬШЕ ОСТАЮТСЯ В ЭКСПЛУАТАЦИИ: / 
+  OVER  EN_CH_PRO MTF 80W90_6[6] LONGER COMPONENT LIFE:   x0.66  h=27/EN 32  lines=1/1  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] key benefits 2  1 row(s) opened, block +76 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2402
+      [boxfit] shrunk to x0.36 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_6|5|key benefits 2|1|1|374.8|157.0|КЛЮЧЕВОЕ ПРЕИМУЩЕСТВО УВЕЛИЧЕННЫЙ СРОК СЛУЖБЫ КОМПОНЕНТОВ: 2000 PPM ФОСФОРА ОБЕСПЕЧИВАЮТ СТОЙКОСТЬ К ЭКСТРЕМАЛЬНЫМ ДАВЛЕНИЯМ ПРИ ТЯЖЁЛЫХ УДАРНЫХ НАГРУЗКАХ
+  OVER  EN_CH_PRO MTF 80W90_6[5] key benefits 2  [R4 word 1856 > box 1524 -> 2402, cap x1.00]  x0.36  h=375/EN 157  lines=1/1  NotoSans-LightItalic
+      [accent-leading] LESS UNPLANNED DOWNTIME:  1 row(s) opened, block +9 pt at x1.00
+      [widen] LESS UNPLANNED DOWNTIME:  box 1006 -> 1234
+      [boxfit] shrunk to x0.38 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_7|8|LESS UNPLANNED DOWNTIME:|1|1|16.4|32.2|МЕНЬШЕ ГАРАНТИЙНЫХ СПОРОВ — МЕНЬШЕ ПОЛОМОК В ПУТИ — БОЛЬШЕ ВРЕМЕНИ В РАБОТЕ И БОЛЬШЕ ВЫРУЧКИ:
+  OVER  EN_CH_PRO MTF 80W90_7[8] LESS UNPLANNED DOWNTIME:  x0.38  h=16/EN 32  lines=1/1  NotoSans-SemiBold
+  EN_CH_PRO MTF 80W90_7[4] ONE OIL, EVERY AXLE  x1.00  h=0/EN 73  NotoSans-SemiBold
+      [accent-leading] component-cleaning chemi  1 row(s) opened, block +7 pt at x1.00
+ROWWARN|EN_CH_PRO MTF 80W90_7|7|0|0|41|143|component-cleaning chemistry protects cl
+  EN_CH_PRO MTF 80W90_7[7] component-cleaning chemist  x1.00  h=41/EN 143  NotoSans-Regular
+  NOTE unlocked EN_CH_PRO MTF 80W90_7[3] key benefits
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2611
+      [boxfit] shrunk to x0.36 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_7|3|key benefits|1|1|300.6|157.0|КЛЮЧЕВОЕ ПРЕИМУЩЕСТВО МЕНЬШЕ НЕЗАПЛАНИРОВАННЫХ ПРОСТОЕВ: МОЮЩЕ-ДИСПЕРГИРУЮЩАЯ ФОРМУЛА ЗАЩИЩАЕТ ФРИКЦИОННЫЕ ДИСКИ И ШЕСТЕРНИ, СВОДЯ К МИНИМУМУ ОТЛОЖЕНИЯ И СНИЖАЯ ИЗНОС
+  OVER  EN_CH_PRO MTF 80W90_7[3] key benefits  [R4 word 2982 > box 1524 -> 2402, cap x0.87]  x0.36  h=301/EN 157  lines=1/1  NotoSans-LightItalic
+      [accent-leading] Specs & Approvals  1 row(s) opened, block +25 pt at x1.00
+      [widen] Specs & Approvals  box 1021 -> 2247
+ROWWARN|EN_CH_PRO MTF 80W90_8-SPECS|4|1|2|60|289|Specs & Approvals
+OVERFLOW|EN_CH_PRO MTF 80W90_8-SPECS|4|Specs & Approvals|1|2|60.0|289.2|СПЕЦИФИКАЦИИ И ДОПУСКИ
+  OVER  EN_CH_PRO MTF 80W90_8-SPECS[4] Specs & Approvals  [R4 word 1366 > box 1021 -> 2247, cap x1.00]  x0.40  h=60/EN 289  lines=1/2  NotoSans-SemiBoldItalic
+      [accent-leading]  broad ZF coverage means  1 row(s) opened, block +10 pt at x1.00
+  EN_CH_PRO MTF 80W90_9[7]  broad ZF coverage means o  x0.68  h=233/EN 268  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] ZF TE-ML 05N (approved)   1 row(s) opened, block +11 pt at x1.00
+      [widen] ZF TE-ML 05N (approved)   box 830 -> 910
+  check approved[5] ZF TE-ML 05N (approved)   x1.00  h=64/EN 56  NotoSans-Regular
+      [accent-leading]  ZF TE-ML 21N (approved)  1 row(s) opened, block +11 pt at x1.00
+      [widen]  ZF TE-ML 21N (approved)  box 830 -> 1097
+  check approved[4]  ZF TE-ML 21N (approved)   x0.92  h=59/EN 56  NotoSans-Regular
+  [chapter] EN_CH_COOLANT_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_COOLANT_6-ESSENTIALS  one size x0.92 across 1 part(s)
+  [chapter] EN_CH_COOLANT_10-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_COOLANT_15-APPLICATION  one size x0.96 across 1 part(s)
+  [chapter] EN_CH_COOLANT_20-TECHNICALITIES  one size x0.80 across 1 part(s)
+  [chapter] EN_CH_PRO MTF 80W90_1-PURPOSE  one size x0.68 across 2 part(s)
+  [chapter] EN_CH_PRO MTF 80W90_3-ESSENTIALS  one size x0.84 across 1 part(s)
+  [chapter] EN_CH_PRO MTF 80W90_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO MTF 80W90_8-SPECS  one size x0.40 across 1 part(s)
+  harmonized 17 layer(s) down to their screen cohort's shrink factor
+  cleared 3 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Coolant_Gear_RU__fit.aep  exists=true
+SUMMARY applied=81 missed=0 shrunk=38 overflow=23 font-substituted=0 row-mismatch=12 row-forced=1 box-clipped=0 shape-wide=0 frame-clipped=0 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=4 frame-deep-shrunk=0 accent-leading=70 row-gap=0
+ROWWARN 12 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

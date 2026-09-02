@@ -1,0 +1,81 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Tamo",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.tamorestaurant.com/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "moshi",
+      "bookingUrl": "https://app.askmoshi.com/tamo/reserve"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Tamo",
+      "phone": "+3236899949",
+      "email": "info@tamorestaurant.com",
+      "website": "https://www.tamorestaurant.com/",
+      "description": "Contemporary Thai fusion restaurant in Antwerp's 't Zuid, serving authentic Thai flavours with a modern touch in a cosy, vintage-styled dining room.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "moshi",
+        "bookingUrl": "https://app.askmoshi.com/tamo/reserve"
+      }
+    },
+    "restaurant": {
+      "name": "Tamo",
+      "lat": 51.2109,
+      "lng": 4.3928,
+      "priceTier": 2,
+      "address": "Volkstraat 44, 2000 Antwerp",
+      "descriptionEn": "Thai fusion restaurant in 't Zuid pairing authentic Thai flavours with contemporary cuisine, served in a cosy, vintage-styled space.",
+      "foodTypes": ["thai", "asian"],
+      "themeTags": ["cozy", "vintage"]
+    },
+    "imageSourceUrls": [
+      "https://framerusercontent.com/images/FrSPCBzCyQqVytJuocunfHGNhTA.webp",
+      "https://framerusercontent.com/images/wBUR4kw6QVNunrC1GdPAhQJRgYg.jpg",
+      "https://framerusercontent.com/images/vr1FghtW1zIV0mUAYSQRagJmU.webp"
+    ],
+    "priceBand": "€€",
+    "openingHours": {
+      "wed": "17:30-23:00",
+      "thu": "17:30-23:00",
+      "fri": "17:30-23:00",
+      "sat": "17:30-23:00",
+      "sun": "17:30-23:00"
+    },
+    "notes": "Bookable online via Moshi widget (app.askmoshi.com/tamo/reserve) with no upfront payment observed. Official site (tamorestaurant.com) shows Mon+Tue closed, Wed-Sun 17:30-23:00 dinner service; older aggregator listings (restaurantguru) show daytime 10:00-18:00 hours — concept appears to have shifted to Thai fusion dinner; trust official site. priceTier/priceBand estimated (€€) from segment, not confirmed from a priced menu — food menu PDF is image-only, so no dish names/prices extractable (gameMenu omitted). No Google rating captured. accessibilityFlags omitted (unconfirmed). Coordinates approximate from Volkstraat 44 address. resto.be lists Tamo under a generic brasserie kitchen-type filter — this is a stale/mismatched listing, not the venue's actual cuisine."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Seated dinner restaurant, relaxed cosy dining rather than high-energy"
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Fully served meal, no guest participation"
+    },
+    "novelty_comfort": {
+      "value": -0.1,
+      "confidence": 0.4,
+      "rationale": "Thai fusion adds a contemporary twist, but Thai cuisine is broadly familiar"
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward Thai spices, indulgent sensory dining experience"
+    },
+    "lively_intimate": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Small cosy vintage-styled room, intimate rather than buzzy"
+    }
+  }
+}

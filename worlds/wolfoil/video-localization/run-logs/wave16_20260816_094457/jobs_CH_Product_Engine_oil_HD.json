@@ -1,0 +1,125 @@
+{
+ "languages": [
+  "RU"
+ ],
+ "num_jobs": 9,
+ "jobs": [
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 12,
+   "fps": 25,
+   "frames": 300,
+   "est_seconds": 135.7,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 18.32,
+   "fps": 25,
+   "frames": 458,
+   "est_seconds": 207.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 18.32,
+   "fps": 25,
+   "frames": 458,
+   "est_seconds": 207.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_2",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 12,
+   "fps": 25,
+   "frames": 300,
+   "est_seconds": 135.7,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 18.32,
+   "fps": 25,
+   "frames": 458,
+   "est_seconds": 207.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_6",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 18.32,
+   "fps": 25,
+   "frames": 458,
+   "est_seconds": 207.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 18.32,
+   "fps": 25,
+   "frames": 458,
+   "est_seconds": 207.1,
+   "state": "pending"
+  }
+ ]
+}

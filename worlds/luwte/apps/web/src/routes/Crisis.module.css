@@ -1,0 +1,102 @@
+/*
+ * BRAND 4.4 — the one surface where the voice becomes direct. No softness,
+ * no metaphor, no luwte. Numbers, names, and one action.
+ *
+ * No accent colour is used here. This is not the person's own data and it is
+ * not another human being present, so neither --self nor --human applies.
+ */
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  /*
+   * WCAG 1.4.10 — wraps rather than overflowing.
+   *
+   * At 320px the row has 224px inside its padding. "Centre de Prévention du
+   * Suicide" beside a 186px `nowrap` number does not fit, so this screen
+   * scrolled sideways by 4px — on the one screen somebody opens when they are
+   * in trouble, on the smallest phone they might own.
+   *
+   * Wrapping rather than shrinking the number, because the number is the
+   * whole point: it has to be readable and unmistakable at a glance. When
+   * both fit they stay on one line; when they do not, the name sits above and
+   * the number keeps its size.
+   */
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  /* Deliberately larger than the 48px floor. Fine motor control is affected
+     by sedating medication, and this is the screen where a mis-tap costs most. */
+  min-height: 72px;
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  text-decoration: none;
+  color: var(--text);
+}
+
+.name {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+}
+
+.number {
+  font-size: var(--text-xl);
+  line-height: var(--leading-xl);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/*
+ * The plan's `help` and `professional` steps, surfaced here — first in the
+ * DOM now, and visually first too, so no `order` is needed to fake it: see
+ * the comment in Crisis.tsx on why source order was moved to match rather
+ * than staying national-first behind `order: -1`. `.row`, `.list`, `.name`
+ * and `.number` above are reused rather than redeclared, which is what
+ * carries the 320px wrapping fix over for free: a long name beside a long
+ * number wraps here exactly as it does in the national list, because it is
+ * the same rule.
+ */
+.personal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.personalTitle {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: 500;
+  color: var(--text);
+}
+
+/*
+ * BRAND 3.4 — sans for what the app says, serif for what a person wrote.
+ * `.name` here holds the label the person typed for this contact ("mijn
+ * zus", "dokter Peeters"): their own word for who this is, the same field
+ * Plan.module.css's `.sign` already renders in the serif. Scoped to
+ * `.personal` rather than added to the bare `.name` rule above, because
+ * that rule is shared with the national list, where it holds translated
+ * system copy ("Zelfmoordlijn", "Noodgeval") that must stay in the sans.
+ *
+ * `.number` is deliberately left alone: a phone number is a quantity to
+ * dial, not prose, and this is "the screen where a mis-tap costs most" (see
+ * the comment on `.row` above) — every number on it, national or personal,
+ * stays in the tabular sans that makes it fast to read and hard to
+ * mis-tap. See packages/ui/src/typeface.test.ts for the allowlist this
+ * selector was added to.
+ */
+.personal .name {
+  font-family: var(--font-human);
+}

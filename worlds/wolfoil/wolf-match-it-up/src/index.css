@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  html, body { overflow: hidden; }
+  body {
+    @apply bg-wolf-primary text-white font-sans antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+    /* Stop iOS Safari rubber-banding while dragging bottles */
+    touch-action: manipulation;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center w-full rounded-2xl bg-wolf-cyan px-6 py-4 text-lg font-bold tracking-wide text-wolf-primary shadow-lg shadow-wolf-cyan/25 transition active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center w-full rounded-2xl border-2 border-white/30 bg-white/5 px-6 py-4 text-base font-semibold text-white transition active:scale-[0.97];
+  }
+  .input-wolf {
+    @apply w-full rounded-xl border-2 border-white/20 bg-white/10 px-4 py-3 text-lg text-white placeholder-white/50 focus:border-wolf-cyan focus:outline-none focus:ring-2 focus:ring-wolf-cyan/40;
+  }
+}
+
+@layer utilities {
+  /* Hide native scrollbars while keeping scroll behaviour. Used on the
+     Landing scroll container so we don't get the pale grey/white scrollbar
+     over the navy background. */
+  .scrollbar-hide {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

@@ -1,0 +1,43 @@
+<!--
+TEMPLATE for asset-market -> output/market/<slug>/landing-page.html
+The TECHWOLF-BRANDED SECTOR landing page body (market scope, 1:many).
+The interface (/market/<slug>) serves this inside the branded shell and ADDS the tracked
+CTA + the hero image — do NOT add a button or the image here.
+This is the SECTOR read (no single company, no Work Intelligence): the standout, publishable
+market movers from the Market Intelligence Insight Brief. Real numbers, directional (vacancy data).
+Do NOT print "2026" (claim discipline: exclude partial 2026; linter flags it).
+Use the brand classes below; the stylesheet styles them from the /brand/design-system/ tokens
+(ink navy #0A0E17, mint accent #16D8B0, periwinkle eyebrows, General Sans). Do not add inline
+colours or styles — the classes carry the brand. Pair this look with brand/voice.md for the copy:
+confident, evidence-led, quietly anti-hype, never "lagging".
+-->
+<section class="account-hero">
+  <p class="eyebrow"><!-- SECTOR SKILLS RADAR, e.g. BANKING SKILLS RADAR --></p>
+  <h1><!-- Headline: the sector move in one line. --></h1>
+  <p class="lead"><!-- One sentence: where the market is going, framed as evidence not alarm. --></p>
+</section>
+
+<section class="layer-cards">
+  <article class="layer-card market">
+    <p class="eyebrow">THE MOVERS</p>
+    <h2>What changed this year</h2>
+    <ul class="stat-row">
+      <li><span class="stat-num"><!-- e.g. +449% --></span><span class="stat-label"><!-- e.g. RAG mentions --></span></li>
+      <li><span class="stat-num"><!-- e.g. -2.0pp --></span><span class="stat-label"><!-- e.g. Excel share --></span></li>
+      <li><span class="stat-num"><!-- e.g. +3.3pp --></span><span class="stat-label"><!-- e.g. Compliance since 2021 --></span></li>
+    </ul>
+    <p class="source">Source: TechWolf Market Intelligence — directional, from public job-posting data.</p>
+  </article>
+
+  <article class="layer-card work">
+    <p class="eyebrow">INSIGHT</p>
+    <h2><!-- Insight #1 headline, e.g. GenAI is arriving in hiring --></h2>
+    <p><!-- The standout insight with real numbers; label emerging/thin signals as such. --></p>
+  </article>
+
+  <article class="layer-card skills">
+    <p class="eyebrow">INSIGHT</p>
+    <h2><!-- Insight #2 headline, e.g. The competitive picture --></h2>
+    <p><!-- Second insight. Neutral framing for any named company — both can win, never "lagging". --></p>
+  </article>
+</section>

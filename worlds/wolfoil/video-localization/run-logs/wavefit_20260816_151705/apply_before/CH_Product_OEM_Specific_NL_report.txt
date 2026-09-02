@@ -1,0 +1,128 @@
+PROJECT CH_Product_OEM_Specific  lang=NL  layers=44
+CHAPTER|EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE|3|125|why  OEM-SPECIFIC ENGINE OILS? 
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE|1|125|why  OEM-SPECIFIC ENGINE OILS? 
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE[1] all runs -> 125 pt (R9.2 one size per section card)
+      [accent-leading] Suitable for a wide rang  1 row(s) opened, block +10 pt at x1.00
+  page 0 list_5W30[8] Suitable for a wide range   x1.00  h=112/EN 102  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_5W30|7|Protects modern after-treatment systems |2|2|69.4|102.1|EUROPESE VOERTUIGEN BESCHERMT MODERNE NABEHANDELINGSSYSTEMEN OFFICIEEL
+  OVER  page 0 list_5W30[7] Protects modern after-trea  x0.68  h=69/EN 102  lines=2/2  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_5W30|6|Officially approved BMW LL-04  |2|2|93.9|102.1|GOEDGEKEURD VOLGENS BMW LL-04
+  OVER  page 0 list_5W30[6] Officially approved BMW LL  x0.92  h=94/EN 102  lines=2/2  Geogrotesque-Rg,Geogrotesque-SmBd
+  page 0 list_5W30[9] Meets the latest API SQ   x1.00  h=42/EN 53  Geogrotesque-Rg,Geogrotesque-SmBd
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_0|2|C2/C3 ENGINE OIL WITH WIDE COVERAGE   |2|2|115.0|137.0|C2/C3-MOTOROLIE MET BREDE DEKKING VOLDOET / 
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_0[2] C2/C3 ENGINE OIL WITH WIDE  x0.84  h=115/EN 137  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] why  OEM-SPECIFIC ENGINE  box 1095 -> 1417
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE[3] why  OEM-SPECIFIC ENGINE O  x1.00  h=470/EN 660  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_2|2|TEXT BLOCK 3|5|5|228.0|329.1|DE VLOEISTOFFEN VAN HET OEM SPECIFIC-GAMMA VOLDOEN AAN DIE PRECIEZE VEREISTEN, MET MEERDERE OEM-GOEDKEURINGEN
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_2[2] TEXT BLOCK 3  x0.88  h=228/EN 329  lines=5/5  Geogrotesque-Rg,Geogrotesque-SmBd
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_2|4|TEXT BLOCK 2|4|4|173.9|189.1|MODERNE MOTOREN VEREISEN SPECIFICATIES DIE DOOR DE FABRIKANT ZELF NAUWKEURIG ZIJN AFGESTEMD
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_2[4] TEXT BLOCK 2  x0.92  h=174/EN 189  lines=4/4  Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS|2|ENGINEERED TO SPECIFIC OEM REQUIREMENTS |5|4|278.5|396.1|ONTWIKKELD VOOR SPECIFIEKE OEM-VEREISTEN / 
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS[2] ENGINEERED TO SPECIFIC OEM  x0.68  h=279/EN 396  lines=5/4  Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [widen] key benefits  box 1021 -> 1984
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS[4] key benefits  [R4 word 1195 > box 1021 -> 1984, cap x1.00]  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+ROWWARN|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|4|1|4|32|143|Formulated to meet the latest API SQ ser
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_5[4] Formulated to meet the lat  x1.00  h=32/EN 143  Geogrotesque-SmBd
+      [accent-leading]  reduced-ash chemistry p  1 row(s) opened, block +4 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|6| reduced-ash chemistry protects exhaust after-treatment devices|0|0|62.5|87.4| / LANGERE LEVENSDUUR; DE ASARME SAMENSTELLING BESCHERMT UITLAATGASNABEHANDELINGSSYSTEMEN
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_5[6]  reduced-ash chemistry pro  x0.76  h=62/EN 87  lines=0/0  Geogrotesque-Rg
+ROWWARN|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|5|0|0|37|93| Combines fuel economy with extended ser
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_5[5]  Combines fuel economy wit  x1.00  h=37/EN 93  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] key benefits  1 row(s) opened, block +78 pt at x1.00
+      [widen] key benefits  box 1524 -> 2611
+      [boxfit] shrunk to x0.38 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|2|key benefits|1|1|263.7|157.0|BELANGRIJKSTE VOORDELEN SAMENGESTELD OM TE VOLDOEN AAN DE NIEUWSTE API SQ-SERVICECATEGORIE VOOR KATALYSATOR-COMPATIBELE MOTOROLIËN
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_5[2] key benefits  [R4 word 2674 > box 1524 -> 2402, cap x0.97]  x0.38  h=264/EN 157  lines=1/1  Geogrotesque-LtIt
+      [widen] recommended when  box 985 -> 1121
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_6[7] recommended when  x1.00  h=53/EN 53  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_6[8]  Dexos™ 2 specification is  x1.00  h=143/EN 155  Geogrotesque-Rg
+      [widen] key benefits 2  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_6[6] key benefits 2  x0.84  h=132/EN 157  Geogrotesque-LtIt
+      [accent-leading] ONE OIL,    1 row(s) opened, block +28 pt at x1.00
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_7[2] ONE OIL,    x0.92  h=139/EN 122  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]  MULTIPLE OEMs  1 row(s) opened, block +10 pt at x1.00
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_7|4| MULTIPLE OEMs|0|0|242.4|253.9| / MEERDERE OEM’S
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_7[4]  MULTIPLE OEMs  x0.92  h=242/EN 254  lines=0/0  Geogrotesque-SmBd
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_8[5] Suitable for   x0.88  h=46/EN 53  Geogrotesque-SmBd
+      [accent-leading]  a wide variety of Germa  1 row(s) opened, block +3 pt at x1.00
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_8[6]  a wide variety of German   x1.00  h=131/EN 143  Geogrotesque-Rg
+      [widen] key benefits 2  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_8[4] key benefits 2  x0.84  h=132/EN 157  Geogrotesque-LtIt
+      [widen] Specs & Approvals  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS[4] Specs & Approvals  [R4 word 1219 > box 1021 -> 2247, cap x1.00]  x1.00  h=289/EN 289  Geogrotesque-SmBdIt
+      [accent-leading]  Low carbon footprint wi  2 row(s) opened, block +13 pt at x1.00
+      [widen]  Low carbon footprint wi  box 710 -> 1562
+  page 0 list_0W30[6]  Low carbon footprint with  x1.00  h=175/EN 162  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_0|1|ENGINE OIL FOR STELLANTIS LIGHT COMMERCIAL VEHICLES  |2|2|108.9|136.1|MOTOROLIE VOOR STELLANTIS LICHTE BEDRIJFSVOERTUIGEN VOLDOET AAN /  / 
+  OVER  EN_CH_OEM SPECIFIC 0W-30_0[1] ENGINE OIL FOR STELLANTIS   x0.80  h=109/EN 136  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]  Extreme  wide coverage   1 row(s) opened, block +16 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_0W30|5| Extreme  wide coverage 2|0|0|171.0|162.1| / VISCOSITEIT 0W-30, ONTWIKKELD VOOR BRANDSTOF- EFFICIËNTIE / 
+  OVER  page 0 list_0W30[5]  Extreme  wide coverage 2  x0.88  h=171/EN 162  lines=0/0  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_0W30|7|ZF TE-ML 05N (approved) 2|2|2|98.0|102.1|STELLANTIS FPW9.55535-DH1 ONTWIKKELD VOOR / 
+  OVER  page 0 list_0W30[7] ZF TE-ML 05N (approved) 2  x0.96  h=98/EN 102  lines=2/2  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] why  OEM-SPECIFIC ENGINE  box 1095 -> 1417
+  EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE[1] why  OEM-SPECIFIC ENGINE O  x1.00  h=470/EN 660  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_2|4|TEXT BLOCK 2|4|4|173.9|189.1|MODERNE MOTOREN VEREISEN SPECIFICATIES DIE DOOR DE FABRIKANT ZELF NAUWKEURIG ZIJN AFGESTEMD.
+  OVER  EN_CH_OEM SPECIFIC 0W-30_2[4] TEXT BLOCK 2  x0.92  h=174/EN 189  lines=4/4  Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_2|2|TEXT BLOCK 3|4|3|121.0|201.0|DE VLOEISTOFFEN VAN HET OEM SPECIFIC-GAMMA VOLDOEN AAN DIE PRECIEZE VEREISTEN.
+  OVER  EN_CH_OEM SPECIFIC 0W-30_2[2] TEXT BLOCK 3  x0.64  h=121/EN 201  lines=4/3  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS|2|ENGINEERED TO EXACT OEM REQUIREMENTS |5|4|327.7|396.1|ONTWIKKELD VOOR EXACTE OEM-VEREISTEN / 
+  OVER  EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS[2] ENGINEERED TO EXACT OEM RE  x0.80  h=328/EN 396  lines=5/4  Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [widen] key benefits  box 1021 -> 1984
+  EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS[4] key benefits  [R4 word 1195 > box 1021 -> 1984, cap x1.00]  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+  EN_CH_OEM SPECIFIC 0W-30_5[5] Meets the requirements of   x1.00  h=143/EN 143  Geogrotesque-Rg
+      [accent-leading]  the most recent oil in   1 row(s) opened, block +4 pt at x1.00
+  EN_CH_OEM SPECIFIC 0W-30_5[6]  the most recent oil in th  x1.00  h=87/EN 87  Geogrotesque-Rg,Geogrotesque-SmBd
+  EN_CH_OEM SPECIFIC 0W-30_5[3] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_OEM SPECIFIC 0W-30_6[6] Highly advanced base oil  x1.00  h=42/EN 42  Geogrotesque-SmBd
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_6|7| delivers exceptional turbocharger cleanliness and low-wear performance under high thermal load|0|0|264.0|258.1| / BASISOLIE ZORGT VOOR EEN UITZONDERLIJK SCHONE TURBOCOMPRESSOR EN MINIMALE SLIJTAGE BIJ HOGE THERMISCHE BELASTING
+  OVER  EN_CH_OEM SPECIFIC 0W-30_6[7]  delivers exceptional turb  x0.80  h=264/EN 258  lines=0/0  Geogrotesque-Rg
+      [widen] key benefits 2  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 0W-30_6[5] key benefits 2  x0.84  h=132/EN 157  Geogrotesque-LtIt
+  EN_CH_OEM SPECIFIC 0W-30_7[7]  — predominantly light com  x1.00  h=114/EN 114  Geogrotesque-Rg
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_7|5|Suitable for |1|1|26.9|42.1|VOORDELEN GESCHIKT
+  OVER  EN_CH_OEM SPECIFIC 0W-30_7[5] Suitable for   x0.64  h=27/EN 42  lines=1/1  Geogrotesque-SmBd
+      [accent-leading]  2.2L BlueHDi Stellantis  1 row(s) opened, block +5 pt at x1.00
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_7|6| 2.2L BlueHDi Stellantis diesel engines 2|0|0|124.1|114.1| / VOOR 2,2-LITER BLUEHDI-DIESELMOTOREN VAN STELLANTIS
+  OVER  EN_CH_OEM SPECIFIC 0W-30_7[6]  2.2L BlueHDi Stellantis d  x0.72  h=124/EN 114  lines=0/0  Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 0W-30_7[4] key benefits 2  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [widen] Specs & Approvals  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 0W-30_8-SPECS[4] Specs & Approvals  [R4 word 1219 > box 1021 -> 2247, cap x1.00]  x1.00  h=289/EN 289  Geogrotesque-SmBdIt
+  EN_CH_OEM SPECIFIC 0W-30_9[2] StellantisFPW9.55535/DH1  x1.00  h=105/EN 105  Geogrotesque-SmBd,Geogrotesque-Rg
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS  one size x0.64 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_7  one size x0.92 across 2 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS  one size x1.00 across 1 part(s)
+FRAMECLIP|page 0 list_0W30|6|2358|1853|0.88| Low carbon footprint without compromisi|harmonized
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS  one size x0.76 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_8-SPECS  one size x1.00 across 1 part(s)
+  harmonized 15 layer(s) down to their screen cohort's shrink factor
+  cleared 3 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_OEM_Specific_NL__fit.aep  exists=true
+SUMMARY applied=44 missed=0 shrunk=5 overflow=18 font-substituted=0 row-mismatch=2 row-forced=0 box-clipped=0 shape-wide=0 frame-clipped=1 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=2 frame-deep-shrunk=0 accent-leading=11 row-gap=0
+ROWWARN 2 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.
+FRAMEWARN 1 layer(s) still render past the comp frame edge after the rescue -- see FRAMECLIP| lines above.  BLOCKING under R9.3 (Wolf Oil, 13 Aug: text off screen "should never be the case"): the floor has already yielded to 0.20 and the copy still does not fit.  Do not ship this output.

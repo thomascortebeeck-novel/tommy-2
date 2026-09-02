@@ -1,0 +1,42 @@
+---
+description: Mapbox is deprecated; check for dead code and look for optimizations.
+globs: lib/**/*.dart
+---
+# Mapbox deprecated, dead code, and optimizations
+
+## Mapbox is deprecated (dead)
+
+- **Do not add new Mapbox code or references.** Mapbox integration is considered **dead/deprecated**. The active map stack is **Google Maps** (web) and the app’s current map implementation; Mapbox is legacy.
+- **Do not** introduce new dependencies on `lib/integrations/mapbox_service.dart`, `lib/integrations/mapbox_config.dart`, or Mapbox-specific widgets (e.g. `mapbox_web_widget.dart`) in new features. Prefer Google Maps, flutter_map, or existing adaptive map paths.
+- **Existing Mapbox code** may remain for backward compatibility or gradual removal. When touching related code (e.g. map feature, route builder), prefer paths that do not rely on Mapbox. Do not document Mapbox as the recommended or primary option in new or updated docs/rules.
+- In **architecture** and **security** rules, Mapbox is mentioned only as legacy/optional; do not suggest it for new work.
+
+## Dead code checks
+
+When implementing or refactoring, **check for dead code** and remove or refactor it:
+
+- **Unused imports:** Remove imports that are no longer used after your changes. Run the analyzer; it reports unused imports in Dart.
+- **Unused methods, classes, or files:** If you replace a behavior or extract code, check that the old implementation is no longer referenced (search the codebase for the name). Delete or deprecate unused code rather than leaving it “just in case.”
+- **Unreachable code:** Remove branches that can never run (e.g. after a refactor that makes a condition always true/false).
+- **Commented-out blocks:** Prefer deleting over large commented-out blocks; history lives in git. Leave only short, explanatory comments where needed.
+- **Dead feature flags or toggles:** If a feature flag (e.g. dart-define or config) is no longer used or always one value, remove the flag and the dead branch.
+
+**How to check:** Run `dart analyze` (reports unused code); search for references to a symbol before deleting it; use “Find All References” (or grep) for the name of the method/class/file you are removing.
+
+## Search for optimizations
+
+When touching a feature or a file, **look for simple optimizations**:
+
+- **Duplication:** Same logic or UI in multiple places? Consider extracting to a shared function, widget, or constant. Do not over-abstract; prefer one clear reuse point.
+- **Heavy work on the main isolate:** Large lists, heavy parsing, or expensive computation that can block the UI? Consider `compute()` or moving work off the main isolate where it’s safe and worth the complexity.
+- **Unnecessary rebuilds:** Large widget trees that rebuild often? Consider `const` constructors, splitting widgets so only the changing part rebuilds, or `RepaintBoundary` where it helps (use sparingly).
+- **Lists and iteration:** Very long lists (e.g. 100+ items) that are all built at once? Consider lazy loading, pagination, or list view builders so only visible items are built.
+- **Assets and network:** Unnecessarily large images or repeated network calls? Prefer caching, resizing, or batching where the app already has patterns for it.
+
+Do not sacrifice readability or maintainability for micro-optimizations. Focus on clear wins: remove dead code first, then reduce obvious duplication or expensive work.
+
+## Summary
+
+1. **Mapbox:** Treat as dead; do not add new Mapbox code or recommend it.
+2. **Dead code:** Remove unused imports, methods, classes, and files; clean unreachable or commented-out code.
+3. **Optimizations:** Look for duplication, heavy main-thread work, unnecessary rebuilds, and large lists or repeated work; apply only when the benefit is clear.

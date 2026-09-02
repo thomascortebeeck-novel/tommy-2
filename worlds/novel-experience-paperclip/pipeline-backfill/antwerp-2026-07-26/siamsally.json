@@ -1,0 +1,72 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Siam Sally",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.siamsally.be/nl",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "tablebooker",
+      "bookingUrl": "https://www.tablebooker.com/restaurant/00078642/Siam-Sally",
+      "notes": "Tablebooker restaurantId 00078642; Tablebooker is migrating to Zenchef, so the widget/provider may present as Zenchef. Standard table reservation, no prepayment."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Siam Sally",
+      "phone": "+3234349969",
+      "email": "siamsally@hotmail.com",
+      "website": "https://www.siamsally.be",
+      "description": "Thai street food restaurant and cooking studio near Antwerp Central Station, run by Sally-Jane Van Horenbeeck and her husband Robert de la Haye.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "tablebooker",
+        "bookingUrl": "https://www.tablebooker.com/restaurant/00078642/Siam-Sally"
+      }
+    },
+    "restaurant": {
+      "name": "Siam Sally",
+      "lat": 51.212006,
+      "lng": 4.4268388,
+      "priceTier": 2,
+      "address": "Bleekhofstraat 11a, 2018 Antwerp",
+      "descriptionNl": "Thais streetfood-restaurant en kookstudio van Sally-Jane Van Horenbeeck, vlak bij het Centraal Station van Antwerpen.",
+      "descriptionEn": "Thai street food restaurant and cooking studio by Sally-Jane Van Horenbeeck, located near Antwerp Central Station.",
+      "foodTypes": ["thai", "asian"]
+    },
+    "funFact": "Siam Sally was opened by Flemish actress Sally-Jane Van Horenbeeck (Peggy in the TV series 'Thuis'), who paused her acting career to open a Thai street food restaurant and cooking studio after 20 years of learning Thai cooking from locals during her travels through Thailand.",
+    "priceBand": "€€",
+    "googleRating": { "value": 4.6, "count": 510 },
+    "notes": "Address street number appears as both 'Bleekhofstraat 11' (resto.be) and '11a' (Yelp/Google) - unconfirmed which is exact; geo 51.212006,4.4268388 from resto.be Google Maps link. priceTier/priceBand estimated from street-food/shared-dining positioning - NOT confirmed from a menu; verify. googleRating value 4.6 from search snippet, count 510 from RestaurantGuru vote total (may differ from live Google count) - treat as approximate. Opening hours NOT confirmed (official site + resto.be did not expose a machine-readable schedule; siamsally.be/nl/reserveer and /contact returned 404) - leave for human. Bookable online via Tablebooker widget (restaurantId 00078642), no upfront payment for a standard table booking; Tablebooker is migrating reservations to Zenchef. accessibilityFlags omitted - none confirmed. gameMenu omitted - no confirmed dish list found (Thai street food; typical candidates like pad thai / green curry / mango sticky rice NOT verified against this venue's menu). capacityMax unknown."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.2,
+      "confidence": 0.4,
+      "rationale": "Casual Thai street-food restaurant; seated dining leans calm but street-food/social vibe adds some energy. Low confidence, no on-site observation."
+    },
+    "handson_spectator": {
+      "value": 0.5,
+      "confidence": 0.5,
+      "rationale": "Restaurant slot is a served meal (spectator/served). Venue also runs a cooking studio, but that is a separate hands-on offering, not the dine-in experience."
+    },
+    "novelty_comfort": {
+      "value": -0.3,
+      "confidence": 0.4,
+      "rationale": "Authentic Thai street food is moderately novel for an Antwerp audience, though Thai cuisine itself is broadly familiar. Modest novelty lean."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Thai street food is flavour-forward, aromatic and spice-driven - strongly sensory/indulgent rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.3,
+      "confidence": 0.35,
+      "rationale": "Street-food concept reads as casual and social/lively rather than intimate, but venue size/ambiance unconfirmed - low confidence."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+PROJECT CH_360Tree_Connect_pillar  lang=FR  layers=3
+  CH_Reco Tool_Benefits_EN[6] Recovers the sales you're   x1.00  h=154/EN 172  Geogrotesque-SmBd
+  CH_Reco Tool_Benefits_EN[14] Range reviews backed by pa  x0.84  h=145/EN 172  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  CH_Reco Tool_Benefits_EN[18] More revenue per customer   x0.68  h=179/EN 172  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  harmonized 2 layer(s) down to their screen cohort's shrink factor
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_360Tree_Connect_pillar_FR__fit.aep  exists=true
+SUMMARY applied=3 missed=0 shrunk=2 overflow=0 font-substituted=0

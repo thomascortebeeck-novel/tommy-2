@@ -1,0 +1,79 @@
+REBUILD C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_NL.aep
+  CH_E-PULSE_9_TITLE [id 8428]: 1 outline solid(s) held at opacity 0 -- not rows, not rebuilt
+  outline-art comps: 10
+  CH_E-PULSE_5_TITLE  solids=3  words='PROPER ELECTRICAL CHARACTERISTICS'  EN box 135.4,473.9 1240.6x432.1
+      embedded in: EN_CH_E-PULSE LC COOLANT_5, EN_CH_E-PULSE MULTI E-ATF FLUID_5   [comp id 7403]
+      copy from the sidecar (NL), split over 3 row(s): JUISTE / ELEKTRISCHE / EIGENSCHAPPEN
+      copy from 'outline_heading_copy.json :: EN_CH_E-PULSE LC COOLANT_5' :: JUISTE / ELEKTRISCHE / EIGENSCHAPPEN
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1385/1912
+      rebuilt: masks=34 verts=597 effects=3  box 135.4,473.9 1134.8x432.1   dL=0.00 dT=0.00 dW=-105.81 dH=-0.00
+  CH_E-PULSE_6_TITLE  solids=3  words='GREAT
+CORROSION
+PROTECTION'  EN box 135.4,473.9 846.7x432.1
+      embedded in: EN_CH_E-PULSE LC COOLANT_6   [comp id 7425]
+      copy OVERRIDE from the sidecar (NL): 'SUPERIEURE CORROSIEBESCHERMING' -> 'UITSTEKENDE CORROSIEBESCHERMING'
+      copy from 'outline_heading_copy.json :: EN_CH_E-PULSE LC COOLANT_6' :: UITSTEKENDE / CORROSIEBESCHERMING
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 150 pt   edge 1822/1912
+      rebuilt: masks=38 verts=623 effects=3  box 135.4,473.9 1572.1x255.8   dL=0.00 dT=0.00 dW=725.36 dH=-176.33
+  CH_E-PULSE_7_TITLE  solids=3  words='EFFECTIVE THERMAL MANAGEMENT'  EN box 135.4,473.9 951.3x432.1
+      embedded in: EN_CH_E-PULSE LC COOLANT_7   [comp id 7447]
+      copy from 'EN_CH_E-PULSE LC COOLANT_7' :: EFFECTIEF / THERMISCH BEHEER
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1609/1912
+      rebuilt: masks=28 verts=480 effects=3  box 135.7,473.9 1358.5x272.1   dL=0.32 dT=0.00 dW=407.25 dH=-160.00
+  CH_E-PULSE_8_TITLE  solids=2  words='MATERIAL COMPATIBILITY'  EN box 135.4,635.2 1034.4x270.9
+      embedded in: EN_CH_E-PULSE LC COOLANT_8   [comp id 7469]
+      copy from 'EN_CH_E-PULSE LC COOLANT_8' :: MATERIAALCOMPATIBILITEIT
+      style: font=Geogrotesque-SmBdIt size=137.441818237305 lead=137.441818237305 track=0
+      frame fit: 137 -> 137 pt   edge 1873/1912
+      rebuilt: masks=33 verts=398 effects=3  box 135.7,635.2 1621.9x96.3   dL=0.28 dT=-0.00 dW=587.51 dH=-174.52
+  CH_E-PULSE_9_TITLE  solids=3  words='SMOOTH FRICTION PERFORMANCE'  EN box 133.8,473.9 1020.9x432.1
+      embedded in: EN_CH_E-PULSE LC COOLANT_9   [comp id 7490]
+      copy from 'EN_CH_E-PULSE LC COOLANT_9' :: SOEPELE / WRIJVINGSPRESTATIES
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1820/1912
+      rebuilt: masks=32 verts=531 effects=3  box 133.8,473.9 1571.3x272.1   dL=-0.00 dT=0.00 dW=550.44 dH=-160.00
+  CH_E-PULSE_5_TITLE  solids=3  words='PROPER ELECTRICAL CHARACTERISTICS'  EN box 135.4,473.9 1240.6x432.1
+      embedded in: (nothing)   [comp id 8293]
+      SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+  CH_E-PULSE_6_TITLE  solids=3  words='SUPERIOR CORROSION PROTECTION'  EN box 133.8,473.9 848.3x432.1
+      embedded in: EN_CH_E-PULSE MULTI E-ATF FLUID_6   [comp id 8327]
+      copy from the sidecar (NL), split over 3 row(s): SUPERIEURE / CORROSIEBESCHERMING
+      copy from 'outline_heading_copy.json :: EN_CH_E-PULSE MULTI E-ATF FLUID_6' :: SUPERIEURE / CORROSIEBESCHERMING
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 150 pt   edge 1823/1912
+      rebuilt: masks=39 verts=621 effects=3  box 133.8,473.9 1574.4x255.8   dL=0.00 dT=0.00 dW=726.03 dH=-176.33
+  CH_E-PULSE_7_TITLE  solids=3  words='EFFECTIVE THERMAL MANAGEMENT'  EN box 135.4,473.9 951.3x432.1
+      embedded in: EN_CH_E-PULSE MULTI E-ATF FLUID_7   [comp id 8361]
+      copy from 'EN_CH_E-PULSE MULTI E-ATF FLUID_7' :: EFFECTIEF / THERMISCH BEHEER
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1609/1912
+      rebuilt: masks=28 verts=480 effects=3  box 135.7,473.9 1358.5x272.1   dL=0.32 dT=0.00 dW=407.25 dH=-160.00
+  CH_E-PULSE_8_TITLE  solids=2  words='MATERIAL COMPATIBILITY'  EN box 135.4,635.2 1034.4x270.9
+      embedded in: EN_CH_E-PULSE MULTI E-ATF FLUID_8   [comp id 8395]
+      copy from 'EN_CH_E-PULSE MULTI E-ATF FLUID_8' :: MATERIAALCOMPATIBILITEIT
+      style: font=Geogrotesque-SmBdIt size=137.441818237305 lead=137.441818237305 track=0
+      frame fit: 137 -> 137 pt   edge 1873/1912
+      rebuilt: masks=33 verts=398 effects=3  box 135.7,635.2 1621.9x96.3   dL=0.28 dT=-0.00 dW=587.51 dH=-174.52
+  CH_E-PULSE_9_TITLE  solids=2  words='SMOOTH FRICTION PERFORMANCE'  EN box 135.4,633.9 1019.3x272.1
+      embedded in: EN_CH_E-PULSE MULTI E-ATF FLUID_9   [comp id 8428]
+      copy from the sidecar (NL), split over 2 row(s): WRIJVINGSPRESTATIES
+      copy from 'outline_heading_copy.json :: EN_CH_E-PULSE MULTI E-ATF FLUID_9' :: WRIJVINGSPRESTATIES
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1816/1912
+      rebuilt: masks=23 verts=390 effects=3  box 135.7,633.9 1565.3x112.1   dL=0.32 dT=0.00 dW=546.09 dH=-160.00
+  cleared 6 PAINTFAIL|OUTLINEART line(s) in the apply report -- those headings now carry the translation
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_NL__rebuild.aep  exists=true
+REBUILT|CH_E-PULSE_5_TITLE|34|597|3|0.00|0.00|-105.81|-0.00|JUISTE / ELEKTRISCHE / EIGENSCHAPPEN|EN_CH_E-PULSE LC COOLANT_5+EN_CH_E-PULSE MULTI E-ATF FLUID_5|sidecar
+REBUILT|CH_E-PULSE_6_TITLE|38|623|3|0.00|0.00|725.36|-176.33|UITSTEKENDE / CORROSIEBESCHERMING|EN_CH_E-PULSE LC COOLANT_6|sidecar
+REBUILT|CH_E-PULSE_7_TITLE|28|480|3|0.32|0.00|407.25|-160.00|EFFECTIEF / THERMISCH BEHEER|EN_CH_E-PULSE LC COOLANT_7|bound
+REBUILT|CH_E-PULSE_8_TITLE|33|398|3|0.28|-0.00|587.51|-174.52|MATERIAALCOMPATIBILITEIT|EN_CH_E-PULSE LC COOLANT_8|bound
+REBUILT|CH_E-PULSE_9_TITLE|32|531|3|-0.00|0.00|550.44|-160.00|SOEPELE / WRIJVINGSPRESTATIES|EN_CH_E-PULSE LC COOLANT_9|bound
+REBUILD-SKIP|CH_E-PULSE_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+REBUILT|CH_E-PULSE_6_TITLE|39|621|3|0.00|0.00|726.03|-176.33|SUPERIEURE / CORROSIEBESCHERMING|EN_CH_E-PULSE MULTI E-ATF FLUID_6|sidecar
+REBUILT|CH_E-PULSE_7_TITLE|28|480|3|0.32|0.00|407.25|-160.00|EFFECTIEF / THERMISCH BEHEER|EN_CH_E-PULSE MULTI E-ATF FLUID_7|bound
+REBUILT|CH_E-PULSE_8_TITLE|33|398|3|0.28|-0.00|587.51|-174.52|MATERIAALCOMPATIBILITEIT|EN_CH_E-PULSE MULTI E-ATF FLUID_8|bound
+REBUILT|CH_E-PULSE_9_TITLE|23|390|3|0.32|0.00|546.09|-160.00|WRIJVINGSPRESTATIES|EN_CH_E-PULSE MULTI E-ATF FLUID_9|sidecar
+SUMMARY rebuilt=9 failed=0 skipped=1

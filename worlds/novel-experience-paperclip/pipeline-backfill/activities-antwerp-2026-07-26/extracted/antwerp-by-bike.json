@@ -1,0 +1,118 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "Antwerp by Bike - Guided City Bike Tours",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.antwerpbybike.be/en/",
+    "bookableOnline": true,
+    "upfrontPayment": true,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "fareharbor",
+      "bookingUrl": "https://fareharbor.com/embeds/book/antwerpbybike/items/204064/?full-items=yes&flow=328507&language=en"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Antwerp by Bike",
+      "phone": "+32497185345",
+      "email": "info@antwerpbybike.be",
+      "website": "https://www.antwerpbybike.be/en/",
+      "description": "Locally guided city bike tours of Antwerp on comfortable rental bikes. The public 'Highlights of Antwerp' tour is a 2-hour scheduled ride past the historic centre's must-see landmarks, led by an enthusiastic local guide who shares stories and insider tips along the way.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "fareharbor",
+        "bookingUrl": "https://fareharbor.com/embeds/book/antwerpbybike/items/204064/?full-items=yes&flow=328507&language=en"
+      }
+    },
+    "activity": {
+      "name": "Antwerp by Bike - Highlights of Antwerp (Guided City Bike Tour)",
+      "lat": 51.2198631,
+      "lng": 4.4037695,
+      "priceTier": 2,
+      "durationMin": 120,
+      "capacityMin": 1,
+      "capacityMax": 15,
+      "indoorOutdoor": "outdoor",
+      "weatherSensitive": true,
+      "language": "English, Dutch",
+      "address": "Vleminckstraat 15a, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Ontdek het historische centrum van Antwerpen tijdens een begeleide fietstour van 2 uur. Je fietst langs alle hoogtepunten: het Steen, het stadhuis en de Grote Markt, de kathedraal, het Centraal Station en het oude havenkwartier 'het Eilandje' met het MAS. Een lokale gids deelt onderweg verhalen en weetjes. Ideaal voor een eerste bezoek of om in korte tijd de mooiste plekken te zien. Vertrek vanuit Vleminckstraat 15a, op vijf minuten wandelen van de kathedraal. Comfortabele huurfietsen inbegrepen; e-bikes en eigen fiets mogelijk.",
+      "descriptionEn": "Explore Antwerp's historic centre on a fun 2-hour guided bike tour. You pedal past the must-see landmarks - the medieval Steen castle, the city hall and Grote Markt, the cathedral, the cathedral-like Central Station and the old port 'Het Eilandje' with the MAS museum - while a friendly local guide makes plenty of stops to share stories and insider tips. Ideal for a first visit or to see the city's highlights in a short time. Departs from Vleminckstraat 15a, a five-minute walk from the cathedral. Comfortable rental bikes included; e-bikes and own-bike options available.",
+      "accessibilityFlags": [],
+      "themeTags": ["sightseeing", "guided-tour", "cycling", "city-tour", "local-guide", "outdoor"],
+      "categories": [
+        { "category": "sightseeing", "weight": 0.9 },
+        { "category": "tour", "weight": 0.85 },
+        { "category": "outdoor", "weight": 0.7 },
+        { "category": "active_sport", "weight": 0.45 },
+        { "category": "adventure", "weight": 0.3 }
+      ]
+    },
+    "imageSourceUrls": [
+      "https://www.antwerpbybike.be/wp-content/uploads/2020/01/ABB_Grote-Markt-495x400.jpg",
+      "https://www.antwerpbybike.be/wp-content/uploads/2020/01/ABB_Centraal-Station_IMG_2911-495x400.jpg",
+      "https://www.antwerpbybike.be/wp-content/uploads/2020/01/ABB_MAS_IMG_2919-495x400.jpg",
+      "https://www.antwerpbybike.be/wp-content/uploads/2017/07/Klassiekers-Publiek-Bestseller-1-260x185.jpg"
+    ],
+    "funFact": "Guides ride out in bright yellow 'Antwerp by Bike' jackets, and the 2-hour Highlights route strings together Antwerp's icons in one loop - from the medieval Steen on the Scheldt to Central Station, often called one of the world's most beautiful railway stations, and the modern MAS museum in the revived 'Eilandje' old-port district.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "10:00-18:00",
+      "tue": "10:00-18:00",
+      "wed": "10:00-18:00",
+      "thu": "10:00-18:00",
+      "fri": "10:00-18:00",
+      "sat": "10:00-18:00",
+      "sun": "10:00-18:00"
+    },
+    "googleRating": { "value": 4.9 },
+    "phobiaAttributes": [],
+    "groupSize": {
+      "min": 1,
+      "max": 15,
+      "couplesOk": true,
+      "note": "Public 'Highlights of Antwerp' tour is sold per person (adult €33) as 'Join a scheduled tour', so individuals and couples can book onto a public departure. Only the PRIVATE version requires groups of 8+. max=15 is an estimate for a guided public departure (not stated on site) - verify."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 0,
+      "shortNoticeOk": true,
+      "note": "Bookable online via the FareHarbor widget ('Check the availability and book'), subject to seats on a scheduled departure. Free cancellation / reschedule up to 24h in advance. No stated minimum advance-booking requirement."
+    },
+    "availability": {
+      "type": "scheduled_sessions",
+      "days": [],
+      "sessionCalendarUrl": "https://fareharbor.com/embeds/book/antwerpbybike/items/204064/?full-items=yes&flow=328507&language=en",
+      "note": "Public tours run on SET DAYS in English or Dutch; concrete dates and start times live in the JS-rendered FareHarbor calendar and were not enumerable from static HTML (days left empty). Departs from Vleminckstraat 15a; arrive ~10 min early. If no listed public date fits, a private tour (8+) is offered instead."
+    },
+    "notes": "Booking constraint: bookable online via FareHarbor widget on the official site (item 204064). Set upfrontPayment=true because direct FareHarbor booking typically takes card/prepayment at reservation; free cancellation/reschedule up to 24h before, so risk to the guest is low - confirm exact payment timing with the operator. (Note: OTA resellers GetYourGuide/Viator advertise 'reserve now, pay later', but that is their policy, not necessarily the direct FareHarbor flow.) Public Highlights tour: 2h, adult €33 pp (teen €30, child €23; e-bike €43; own bike €26); a 3h variant also exists (€39 adult). priceTier=2 / €€ inferred from €33 pp mid-range. lat/lng 51.2198631,4.4037695 from GetYourGuide meeting-point Google Maps pin (provider office, Vleminckstraat 15a). googleRating 4.9 is the operator's stated Google rating; cross-checks vary (GetYourGuide 4.7/566, revieweuro/RestaurantGuru ~4.8/186) - count omitted, verify. capacityMax=15 estimated. Weather-sensitive outdoor cycling; operator provides free ponchos and adjusts route in rain, free cancel 24h. accessibilityFlags omitted: requires ability to cycle ~2h and is not wheelchair-accessible (e-bikes available for lower effort). phobiaAttributes empty: city-traffic cycling may bother very anxious riders but maps to no listed phobia token. Other tours by same operator (Port, Beer culture, Zuid & Zurenborg, Parks, Modern architecture, Tailor-made) not extracted here - this row is the public Highlights tour only."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.6,
+      "confidence": 0.8,
+      "rationale": "A 2-hour guided city bike ride - physically active, outdoor pedalling over a moving route rather than a relaxed sit-down experience"
+    },
+    "handson_spectator": {
+      "value": 0.3,
+      "confidence": 0.5,
+      "rationale": "Guests pedal themselves (some physical participation) but follow a guide who leads the route and narrates the sights; it is sightseeing/served rather than a skill you actively perform"
+    },
+    "novelty_comfort": {
+      "value": 0.4,
+      "confidence": 0.5,
+      "rationale": "A classic guided city-highlights sightseeing tour - a familiar, low-risk, well-trodden format with a friendly guide"
+    },
+    "heady_sensory": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "Balances learning Antwerp's history and stories from the guide (cerebral) with the outdoor, in-motion sensory experience of seeing the city by bike"
+    },
+    "lively_intimate": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "A social small-group public departure out in the busy city leans lively, though quiet dates can leave a couple riding almost privately with the guide"
+    }
+  }
+}

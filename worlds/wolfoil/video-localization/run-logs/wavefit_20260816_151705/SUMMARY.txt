@@ -1,0 +1,2 @@
+﻿[08-16 15:17:05] === wave_fit starting (MIN_FIT_FACTOR 1.00 -> 0.40, clamped by MIN_RUN_PX 45) ===
+[08-16 15:17:06] TOTAL                                    872    10

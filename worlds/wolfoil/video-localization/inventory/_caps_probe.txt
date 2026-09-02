@@ -1,0 +1,12 @@
+text: een boraatgehalte boven|0,3% en 2-EHA-verbindingen (2-ethylh
+enum ALL=11014 SMALL=11013 NORMAL=11012
+ch 0 'e' size=60 caps=11013 font=Geogrotesque-SmBd
+ch 5 'o' size=60 caps=11013 font=Geogrotesque-SmBd
+ch 24 '0' size=60 caps=11013 font=Geogrotesque-SmBd
+ch 27 '%' size=60 caps=11013 font=Geogrotesque-SmBd
+ch 33 '-' size=60 caps=11013 font=Geogrotesque-SmBd
+ch 45 'i' size=60 caps=11013 font=Geogrotesque-Rg
+ch 55 't' size=40 caps=11013 font=Geogrotesque-Rg
+ch 75 ' ' size=60 caps=11013 font=Geogrotesque-Rg
+ch 90 ' ' size=60 caps=11013 font=Geogrotesque-SmBd
+after set: ch5 caps=11014 ch33 caps=11014

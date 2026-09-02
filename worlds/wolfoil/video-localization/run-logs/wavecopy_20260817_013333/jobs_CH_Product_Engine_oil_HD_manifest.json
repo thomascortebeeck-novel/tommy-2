@@ -1,0 +1,93 @@
+{
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_0|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_0",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_2|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_2",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_5|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_7|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_7",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_8|NL FR ES IT DE RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "failed",
+  "error": "apply failed"
+ }
+}

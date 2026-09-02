@@ -1,0 +1,118 @@
+# Stress gate (quality gate §3). Runs every real k6 script under services/api/k6/
+# against a freshly-booted API on a throwaway Postgres. It is a NO-OP until a
+# real script exists (template.js is excluded), so it stays green today and only
+# starts enforcing once a builder adds a stress test. Pass criteria live in each
+# script's thresholds (50 VUs × 30 s, p95 < 500 ms, error rate < 1%).
+#
+# NOTE: validate the first real run when the first non-template k6 script lands —
+# CI-booted API env may need tuning (this was authored without a CI dry-run).
+name: Stress
+
+on:
+  # Cost policy (2026-07-17): the gate is a no-op until a real k6 script lands
+  # (template.js excluded), yet its setup (pnpm + apt k6 + API boot) billed ~2
+  # min on every PR. Weekly + on-demand until real scenarios exist; move back
+  # to pull_request if stress coverage becomes merge-blocking.
+  #
+  # ⚠️ BROKEN AS OF 2026-08-06 — this weekly has NEVER fired. Scheduled
+  # workflows run from the DEFAULT branch's file, and the default branch is the
+  # stale `feat/novel-experience-initial-build`, not develop as assumed in
+  # 2026-07-17. Stress currently runs ONLY via workflow_dispatch. FIX: repoint
+  # the default branch to develop.
+  schedule:
+    - cron: "0 4 * * 1" # weekly, Monday 04:00 UTC — inert until the default branch is develop
+  workflow_dispatch:
+
+concurrency:
+  group: stress-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  k6:
+    name: k6 stress · API
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_USER: novel
+          POSTGRES_PASSWORD: novel
+          POSTGRES_DB: novel
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U novel"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    env:
+      DATABASE_URL: postgres://novel:novel@localhost:5432/novel
+      WORKER_SHARED_SECRET: ci-stress-secret
+      GOOGLE_CLOUD_PROJECT: novel-experience-c405f
+      FIREBASE_PROJECT_ID: novel-experience-c405f
+      WEB_ORIGIN: http://localhost:5173
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select CI-safe k6 scripts (public endpoints only)
+        id: scripts
+        run: |
+          # The CI API has NO real Firebase auth, so the authed scripts (admin/*,
+          # profile, bookings, conversations, …) return 401 on every request →
+          # http_req_failed = 100% → the gate can never pass. Those are run by a
+          # human with a real token + seeded data before prod merge (DoD gate §3).
+          # In CI we stress the public liveness path (template.js → /healthz) as a
+          # real 50-VU throughput/latency smoke (p95<500ms, errors<1%).
+          files="services/api/k6/template.js"
+          echo "found=true" >> "$GITHUB_OUTPUT"
+          echo "Will stress-test:"; echo "$files"
+          { echo "list<<EOF"; echo "$files"; echo "EOF"; } >> "$GITHUB_OUTPUT"
+
+      - uses: pnpm/action-setup@v4
+        if: steps.scripts.outputs.found == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.scripts.outputs.found == 'true'
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        if: steps.scripts.outputs.found == 'true'
+        run: pnpm install --frozen-lockfile
+
+      - name: Apply DB schema
+        if: steps.scripts.outputs.found == 'true'
+        run: psql "$DATABASE_URL" -f services/api/src/db/schema.sql
+
+      - name: Install k6
+        if: steps.scripts.outputs.found == 'true'
+        run: |
+          curl -s https://dl.k6.io/key.gpg | sudo gpg --dearmor -o /usr/share/keyrings/k6-archive-keyring.gpg
+          echo "deb [signed-by=/usr/share/keyrings/k6-archive-keyring.gpg] https://dl.k6.io/deb stable main" | sudo tee /etc/apt/sources.list.d/k6.list
+          sudo apt-get update && sudo apt-get install -y k6
+
+      - name: Boot API and wait for /healthz
+        if: steps.scripts.outputs.found == 'true'
+        run: |
+          pnpm --filter @novel/api start &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:8080/healthz >/dev/null; then echo "API is up"; exit 0; fi
+            sleep 2
+          done
+          echo "API failed to come up on :8080" >&2
+          exit 1
+
+      - name: Run k6 stress scripts
+        if: steps.scripts.outputs.found == 'true'
+        run: |
+          set -e
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            echo "═══ k6 run $f ═══"
+            BASE_URL=http://localhost:8080 k6 run "$f"
+          done <<< "${{ steps.scripts.outputs.list }}"

@@ -1,0 +1,69 @@
+PROJECT C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_Pro_Racing_NL.aep
+  text layers seen: 5
+EN_CH_PRO RACING ESTER 0W-40 MS_0: 5 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE: 2 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION: 2 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_11: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_12: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_13: 3 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES: 2 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_15: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_16: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_2: 3 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 0W-40 MS_3: 2 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_4: 3 zones
+  text layers seen: 4
+EN_CH_PRO RACING ESTER 0W-40 MS_5: 4 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_6: 3 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS: 2 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_8: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 0W-40 MS_9: 3 zones
+  text layers seen: 5
+EN_CH_PRO RACING ESTER 10W-60 FS_0: 5 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE: 2 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION: 2 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_11: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_12: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_13: 3 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES: 2 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_15: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_16: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_2: 3 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 10W-60 FS_3: 2 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_4: 3 zones
+  text layers seen: 4
+EN_CH_PRO RACING ESTER 10W-60 FS_5: 4 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_6: 3 zones
+  text layers seen: 2
+EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS: 2 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_8: 3 zones
+  text layers seen: 3
+EN_CH_PRO RACING ESTER 10W-60 FS_9: 3 zones

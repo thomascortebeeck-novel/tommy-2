@@ -1,0 +1,201 @@
+PROJECT WL_360Tree_Connect_pillar  lang=RU  layers=130
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1[10] Let's explore how this ser  x1.00  h=410/EN 406  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|8|Let's explore how this service can benefit you. 3|0|0|301.9|276.8|Исключает потери онлайн-продаж из-за устаревшей информации.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1[8] Let's explore how this ser  x1.00  h=302/EN 277  lines=0/0  NotoSans-SemiBold,NotoSans-Regular
+      [widen] Let's explore how this s  box 842 -> 1395
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1[9] Let's explore how this ser  x1.00  h=173/EN 187  NotoSans-SemiBold
+  Button_Main menu_EN[1] Main menu  x1.00  h=47/EN 46  NotoSans-SemiBold
+  Button_Main menu_EN_dark[2] Main menu  x1.00  h=47/EN 46  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|13|Let's explore how this service can benefit you.|0|0|199.0|171.9|Подробная информация: данные о продуктах и рекомендации по подбору для автомобилей.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2[13] Let's explore how this ser  x1.00  h=199/EN 172  lines=0/0  NotoSans-SemiBold,NotoSans-Regular
+      [widen] Let's explore how this s  box 1129 -> 1417
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|11|Let's explore how this service can benefit you. 2|0|0|72.0|63.9|Предоставляется в формате JSON.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2[11] Let's explore how this ser  x0.80  h=72/EN 64  lines=0/0  NotoSans-Regular,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2[7] Let's explore how this ser  x1.00  h=194/EN 190  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+      [widen] Recommended  box 677 -> 875
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|22|Recommended|0|0|51.6|41.5|РЕКОМЕНДУЕМЫЙ ПРОДУКТ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[22] Recommended  x0.80  h=52/EN 42  lines=0/0  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[23] Alternative 1  x1.00  h=44/EN 42  NotoSans-SemiBold
+      [widen] Alternative 3  box 357 -> 728
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[14] Alternative 3  [R4 word 430 > box 357 -> 728, cap x1.00]  x1.00  h=60/EN 114  NotoSans-Regular
+      [widen] Alternative 4  box 575 -> 634
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|12|Alternative 4|0|0|47.0|42.5|Технический паспорт
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[12] Alternative 4  x0.80  h=47/EN 42  lines=0/0  NotoSans-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|10|Alternative 5|0|0|45.9|42.5|Артикулы
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[10] Alternative 5  x0.80  h=46/EN 42  lines=0/0  NotoSans-Regular
+      [widen] Alternative 6  box 575 -> 795
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|8|Alternative 6|0|0|48.5|42.5|Доступные объёмы упаковки
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[8] Alternative 6  x0.80  h=48/EN 42  lines=0/0  NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4[5] Two APIs  x0.80  h=97/EN 93  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|6|product lookup and vehicle matching|0|0|272.6|247.0|С ВАШИМИ КАНАЛАМИ ПРОДАЖ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4[6] product lookup and vehicle  x1.00  h=273/EN 247  lines=0/0  NotoSans-Light,NotoSans-SemiBold
+      [widen] Let's explore how this s  box 1219 -> 1768
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4[11] Let's explore how this ser  x1.00  h=194/EN 190  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|8|Let's explore how this service can benefit you. 3|0|0|501.7|279.7|На смартфоне, компьютере или в магазине клиент всегда получает одинаково точный ответ.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4[8] Let's explore how this ser  x1.00  h=502/EN 280  lines=0/0  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5[4] Benefits   x0.80  h=99/EN 97  NotoSans-SemiBold
+OVERFLOW|API Feed_Benefits_EN|6|Keeps customers on your site.|0|0|167.1|153.7|Актуальные данные без устаревшей информации
+  OVER  API Feed_Benefits_EN[6] Keeps customers on your si  x1.00  h=167/EN 154  lines=0/0  NotoSans-SemiBold
+OVERFLOW|API Feed_Benefits_EN|10|Removes manual product-data maintenance|0|0|172.0|153.7|Не требует ручного обновления данных о продуктах
+  OVER  API Feed_Benefits_EN[10] Removes manual product-dat  x1.00  h=172/EN 154  lines=0/0  NotoSans-SemiBold
+  API Feed_Benefits_EN[14] Range reviews backed by pa  x1.00  h=155/EN 169  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+OVERFLOW|API Feed_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.|0|0|265.9|171.7|Повышает число онлайн-заказов и конверсию интернет-магазина
+  OVER  API Feed_Benefits_EN[18] More revenue per customer   x1.00  h=266/EN 172  lines=0/0  NotoSans-SemiBold
+  TecDoc_Benefits-2_EN[22] Boosts e-ordering and webs  x1.00  h=155/EN 172  NotoSans-SemiBold
+OVERFLOW|API Feed_Benefits_EN|22|Reduces wrong-oil returns and claims|0|0|176.8|153.7|Сокращает возвраты и претензии из-за неправильно подобранного масла
+  OVER  API Feed_Benefits_EN[22] Reduces wrong-oil returns   x1.00  h=177/EN 154  lines=0/0  NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6[4]  to return to the main men  x1.00  h=403/EN 397  NotoSans-Light,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6[5] tap here  x0.80  h=98/EN 95  NotoSans-Light,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1[9] of the lubricants demand i  x1.00  h=497/EN 492  NotoSans-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1[6] representing  x0.96  h=99/EN 97  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1[4] countries  x1.00  h=103/EN 97  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1[5] Counter 2  x1.00  h=232/EN 234  TitilliumWeb-SemiBold
+      [widen] Demand split  by applica  box 1707 -> 2277
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[4] Demand split  by applicati  x1.00  h=253/EN 247  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[9] engine oil  x0.96  h=99/EN 97  NotoSans-SemiBold
+      [widen] transmission fluid  box 1707 -> 2202
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[8] transmission fluid  x0.80  h=98/EN 97  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[7] segment 2  x0.80  h=98/EN 97  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[6] grease  x0.96  h=99/EN 97  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[5] viscosity grade  x0.96  h=99/EN 97  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|20|Lubricants market evolution by|0|0|401.9|247.0|ДИНАМИКА РЫНКА СМАЗОЧНЫХ МАТЕРИАЛОВ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3[20] Lubricants market evolutio  x1.00  h=402/EN 247  lines=0/0  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3[18] segment  x0.96  h=99/EN 97  NotoSans-SemiBold
+      [widen] product category  box 1707 -> 1937
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3[17] product category  x0.80  h=98/EN 97  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4[13] mapped against the address  x1.00  h=123/EN 247  NotoSans-Light
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|12|Your own sales|0|0|272.8|246.9|СОПОСТАВЛЕНИЕ ВАШИХ ПРОДАЖ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4[12] Your own sales  x1.00  h=273/EN 247  lines=0/0  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4[15] Let's explore how this ser  x1.00  h=293/EN 298  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4[4] Country  x1.00  h=497/EN 514  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5[4] Benefits   x0.80  h=99/EN 97  NotoSans-SemiBold
+OVERFLOW|Market analyzer_Benefits_EN|6|Replaces gut-feel planning with data.|0|0|166.9|153.7|Планирование на основе данных, а не интуиции
+  OVER  Market analyzer_Benefits_EN[6] Replaces gut-feel planning  x1.00  h=167/EN 154  lines=0/0  NotoSans-SemiBold
+  Market analyzer_Benefits_EN[10] Sharper annual business re  x1.00  h=167/EN 167  NotoSans-SemiBold,NotoSans-Regular
+  Market analyzer_Benefits_EN[14] Surfaces under-served segm  x1.00  h=245/EN 244  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+  Market analyzer_Benefits_EN[18] De-risks investment in dec  x1.00  h=267/EN 262  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,TitilliumWeb-Regular,NotoSans-SemiBold,NotoSans-Regular
+OVERFLOW|Market analyzer_Benefits_EN|22|Faster ramp for new sales managers and country leads.|0|0|265.9|243.7|Быстрая адаптация новых руководителей отделов продаж и региональных менеджеров
+  OVER  Market analyzer_Benefits_EN[22] Faster ramp for new sales   x1.00  h=266/EN 244  lines=0/0  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6[4]  to return to the main men  x1.00  h=403/EN 397  NotoSans-Light,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6[5] tap here  x0.80  h=98/EN 95  NotoSans-Light,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1[10] Let's explore how this ser  x1.00  h=199/EN 190  NotoSans-Regular,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1[9] Let's explore how this ser  x1.00  h=194/EN 190  NotoSans-Regular,NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|8|Let's explore how this service can benefit you. 3|0|0|185.9|171.7|Определите новые модели автомобилей, продукты для которых нужно ввести в ассортимент в первую очередь
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1[8] Let's explore how this ser  x1.00  h=186/EN 172  lines=0/0  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[24] Let's explore how this ser  x1.00  h=304/EN 298  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+      [widen] Legend bars  box 930 -> 1755
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[32] Legend bars  x1.00  h=86/EN 82  NotoSans-SemiBold
+      [widen] Legend circle  box 1160 -> 1993
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[30] Legend circle  x0.96  h=83/EN 82  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|27|Shows vehicles with high car parc coverage in your country. 2|0|0|307.0|189.9|Показывает автомобили с высокой долей в автопарке вашей страны.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[27] Shows vehicles with high c  x1.00  h=307/EN 190  lines=0/0  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|22|Let's explore how this service can benefit you. 2|0|0|301.9|171.7|Выявляет новые модели автопроизводителей.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[22] Let's explore how this ser  x1.00  h=302/EN 172  lines=0/0  NotoSans-SemiBold,TitilliumWeb-SemiBold,NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|16|Let's explore how this service can benefit you. 3|0|0|409.9|189.9|Указывает на старые автомобили и пробелы в ассортименте.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[16] Let's explore how this ser  x1.00  h=410/EN 190  lines=0/0  NotoSans-SemiBold,TitilliumWeb-SemiBold,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[8] Percentage coverage fitted  x1.00  h=55/EN 56  TitilliumWeb-Light
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|7|Percentage coverage fitted|0|0|256.3|160.2|Доля охваченного автопарка:
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[7] Percentage coverage fitted  x1.00  h=256/EN 160  lines=0/0  NotoSans-SemiBold
+      [widen] Unique links  box 739 -> 1094
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[9] Unique links  x1.00  h=58/EN 73  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[5] Average age  x0.92  h=74/EN 71  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[17] Let's explore how this ser  x1.00  h=304/EN 298  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [widen] Engine oil  box 388 -> 441
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[13] Engine oil  x0.96  h=32/EN 31  NotoSans-SemiBold
+      [widen] Brake fluid  box 388 -> 573
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[12] Brake fluid  x0.80  h=32/EN 31  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[10] Antifreeze  x0.96  h=32/EN 31  NotoSans-SemiBold
+      [widen] Car park  box 739 -> 800
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|5|Car park|0|0|72.8|63.7|Общий автопарк:
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[5] Car park  x0.80  h=73/EN 64  lines=0/0  NotoSans-SemiBold
+      style ERR Error: After Effects error: Character index range is outside of TextDocument bounds.
+      style ERR Error: After Effects error: Character index range is outside of TextDocument bounds.
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[6] CARPARK Counter  x1.00  h=71/EN 76  
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|7|Let's explore how this service can benefit you. 2|0|0|508.9|297.9|Точно определите, для каких автомобилей на дорогах и для каких новых моделей подходит ваш ассортимент.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[7] Let's explore how this ser  x1.00  h=509/EN 298  lines=0/0  NotoSans-SemiBold,TitilliumWeb-SemiBold,NotoSans-SemiBold
+      NOTE keyframed: 1 of 3 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 3 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 3 keys replaced; the rest hold different copy
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[4] Title graphic  x0.96  h=56/EN 54  NotoSans-SemiBold
+      [widen] FEWER SKUs,  box 1286 -> 1516
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4[4] FEWER SKUs,  x1.00  h=103/EN 118  NotoSans-SemiBold
+      [widen] higher coverage   box 1497 -> 1630
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4[5] higher coverage   x0.96  h=99/EN 97  NotoSans-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4[8] Let's explore how this ser  x1.00  h=306/EN 298  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,TitilliumWeb-Regular,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4[11] Title graphic  x1.00  h=57/EN 54  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|5|Let's explore how this service can benefit you.|0|0|306.0|279.7|Отслеживайте новые автомобили, поступающие в эксплуатацию, и смазочные материалы, необходимые для их обслуживания.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[5] Let's explore how this ser  x1.00  h=306/EN 280  lines=0/0  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[8] Title graphic  x1.00  h=57/EN 55  NotoSans-SemiBold
+      [widen] ATF  box 388 -> 553
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[9] ATF  x1.00  h=39/EN 76  NotoSans-SemiBold
+      [widen] Engine oil  box 388 -> 414
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[10] Engine oil  [R4 word 406 > box 388 -> 414, cap x1.00]  x0.96  h=32/EN 31  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6[4] Benefits   x0.80  h=99/EN 97  NotoSans-SemiBold
+  Range analyzer_Benefits_EN[6] Recovers the sales you're   x1.00  h=176/EN 172  NotoSans-SemiBold
+OVERFLOW|Range analyzer_Benefits_EN|10|Cash back from rationalised stock.|0|0|181.0|153.7|Высвобождает средства за счёт оптимизации складских запасов
+  OVER  Range analyzer_Benefits_EN[10] Cash back from rationalise  x1.00  h=181/EN 154  lines=0/0  NotoSans-SemiBold,NotoSans-Regular
+OVERFLOW|Range analyzer_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.|0|0|265.9|240.8|Увеличивает выручку с одного клиента благодаря дополнительным и перекрёстным продажам
+  OVER  Range analyzer_Benefits_EN[18] More revenue per customer   x1.00  h=266/EN 241  lines=0/0  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+  Range analyzer_Benefits_EN[22] Ready for new vehicles bef  x1.00  h=167/EN 172  NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7[4]  to return to the main men  x1.00  h=403/EN 397  NotoSans-Light,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7[5] tap here  x0.80  h=98/EN 95  NotoSans-Light,NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|8|Let's explore how this service can benefit you. 3|0|0|193.9|171.7|Позволяет сотрудникам за прилавком уверенно консультировать клиентов.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1[8] Let's explore how this ser  x1.00  h=194/EN 172  lines=0/0  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,TitilliumWeb-Regular,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|10|Let's explore how this service can benefit you.|0|0|286.3|171.7|Сервис подбора доступен на нашем сайте круглосуточно.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1[10] Let's explore how this ser  x1.00  h=286/EN 172  lines=0/0  NotoSans-SemiBold,NotoSans-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|9|Let's explore how this service can benefit you. 2|0|0|194.8|171.7|Сокращает возвраты из-за неправильно подобранного масла.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1[9] Let's explore how this ser  x1.00  h=195/EN 172  lines=0/0  NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2[4] Let's explore how this ser  x1.00  h=306/EN 293  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|7|Let's explore how this service can benefit you.|0|0|306.0|189.7|Рекомендации формируются на основе актуальной базы продуктов и включают:
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[7] Let's explore how this ser  x1.00  h=306/EN 190  lines=0/0  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[16] Let's explore how this ser  x0.92  h=84/EN 82  NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4[4] Benefits   x0.80  h=99/EN 97  NotoSans-SemiBold
+  Reco Tool_Benefits_EN[6] Cuts wrong-oil returns and  x1.00  h=177/EN 172  NotoSans-SemiBold,TitilliumWeb-SemiBold,NotoSans-SemiBold
+  Reco Tool_Benefits_EN[14] Builds counter confidence   x1.00  h=160/EN 172  NotoSans-SemiBold,NotoSans-Regular,TitilliumWeb-Regular,NotoSans-SemiBold,NotoSans-Regular
+OVERFLOW|Reco Tool_Benefits_EN|18|Frees your technical team from routine queries.|0|0|266.1|171.7|Адаптирован для смартфонов и удобен сотрудникам сервисов и выездным торговым представителям
+  OVER  Reco Tool_Benefits_EN[18] Frees your technical team   x1.00  h=266/EN 172  lines=0/0  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  Reco Tool_Benefits_EN[21] Mobile-ready for workshops  x1.00  h=176/EN 172  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5[4]  to return to the main men  x1.00  h=403/EN 397  NotoSans-Light,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5[5] tap here  x0.80  h=98/EN 95  NotoSans-Light,NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|5|The Foundation  of Product Cataloguing Data that powers everything else.|0|1|1040.6|765.0|ОСНОВА КАТАЛОГИЗАЦИИ ПРОДУКТОВ ДАННЫЕ, НА ОСНОВЕ КОТОРЫХ РАБОТАЮТ ВСЕ ОСТАЛЬНЫЕ СЕРВИСЫ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1[5] The Foundation  of Product  x1.00  h=1041/EN 765  lines=0/1  NotoSans-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1[6] Let's explore how this ser  x1.00  h=497/EN 496  NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2[5] The highest data quality r  x1.00  h=235/EN 343  NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,TitilliumWeb-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2[4] Your own sales  x1.00  h=99/EN 247  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|6|of building on the same data|0|0|297.3|246.9|ЕДИНОЙ БАЗЫ ДАННЫХ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3[6] of building on the same da  x1.00  h=297/EN 247  lines=0/0  NotoSans-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3[5] Benefits   x0.80  h=99/EN 97  NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|14|Let's explore how this service can benefit you. 2|0|0|306.0|279.9|Точная информация о продуктах помогает быстрее принимать решения в торговой точке.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3[14] Let's explore how this ser  x1.00  h=306/EN 280  lines=0/0  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|8|Let's explore how this service can benefit you. 3|0|0|307.0|279.7|Неверно подобранные детали приводят к лишним расходам на возврат, замену, простой и рассмотрение претензий.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3[8] Let's explore how this ser  x1.00  h=307/EN 280  lines=0/0  NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[4] Two consultation modes  x1.00  h=123/EN 247  NotoSans-SemiBold
+      [widen] for one data source  box 1804 -> 2087
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[5] for one data source  x0.80  h=98/EN 97  NotoSans-Light
+      [widen] Let's explore how this s  box 1418 -> 1655
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[12] Let's explore how this ser  x1.00  h=86/EN 82  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[16] Let's explore how this ser  x1.00  h=198/EN 190  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[8] Let's explore how this ser  x1.00  h=185/EN 190  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[9] Let's explore how this ser  x1.00  h=320/EN 316  NotoSans-SemiBold
+      [widen] One source, two delivery  box 1572 -> 1896
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[18] One source, two delivery m  x1.00  h=253/EN 397  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[19] the choice  is yours.  x1.00  h=103/EN 247  NotoSans-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[9] Let's explore how this ser  x1.00  h=295/EN 298  TitilliumWeb-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[8] Let's explore how this ser  x1.00  h=410/EN 406  NotoSans-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|11|One source, two delivery mode,|0|0|572.8|247.0|ПОЛНЫЕ, АКТУАЛЬНЫЕ И ГОТОВЫЕ К РАБОТЕ ДАННЫЕ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[11] One source, two delivery m  x1.00  h=573/EN 247  lines=0/0  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[12] the moment it lands in you  x1.00  h=403/EN 397  NotoSans-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6[4] Benefits   x0.80  h=99/EN 97  NotoSans-SemiBold
+  TecDoc_Benefits-2_EN[6] Reduce wrong-oil returns a  x1.00  h=177/EN 172  NotoSans-SemiBold,TitilliumWeb-SemiBold,NotoSans-SemiBold
+  TecDoc_Benefits-2_EN[10] Integration in weeks, not   x1.00  h=167/EN 172  NotoSans-SemiBold,NotoSans-Regular
+  TecDoc_Benefits-2_EN[14] Removes manual product-dat  x1.00  h=181/EN 172  NotoSans-SemiBold
+OVERFLOW|TecDoc_Benefits-2_EN|18|One data source under every Wolf service.|0|0|270.0|171.9|Единый источник данных для всех сервисов Wolf
+  OVER  TecDoc_Benefits-2_EN[18] One data source under ever  x1.00  h=270/EN 172  lines=0/0  NotoSans-SemiBold,NotoSans-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7[4]  to return to the main men  x1.00  h=403/EN 397  NotoSans-Light,NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7[5] tap here  x0.80  h=98/EN 95  NotoSans-Light,NotoSans-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|11|Car park 2|0|0|64.7|56.6|Общий автопарк:
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[11] Car park 2  x0.80  h=65/EN 57  lines=0/0  NotoSans-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[13] Percentage  x1.00  h=64/EN 71  TitilliumWeb-Regular
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\WL_360Tree_Connect_pillar_RU__fit.aep  exists=true
+SUMMARY applied=130 missed=0 shrunk=30 overflow=39 font-substituted=0

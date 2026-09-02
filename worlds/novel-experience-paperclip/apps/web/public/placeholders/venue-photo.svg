@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Foto volgt">
+  <!-- NOVA-315: owned neutral placeholder tile for venue-photo comm-flow nodes.
+       Solid Novel ink background (#241439) + a camera glyph + a short
+       "Foto volgt" label. Pure SVG, no external assets, zero licensing risk.
+       Swapped for the real venue photo once an admin uploads one. -->
+  <rect width="800" height="600" fill="#241439" />
+
+  <!-- Camera glyph -->
+  <g fill="none" stroke="#f6b94a" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M320 232 L349 197 H451 L480 232" />
+    <rect x="258" y="232" width="284" height="182" rx="20" />
+    <circle cx="400" cy="324" r="56" />
+    <circle cx="472" cy="258" r="7" fill="#f6b94a" stroke="none" />
+  </g>
+
+  <text x="400" y="462" text-anchor="middle" font-family="'Outfit', 'Inter', system-ui, sans-serif" font-weight="600" font-size="36" fill="#faf7fb">Foto volgt</text>
+</svg>

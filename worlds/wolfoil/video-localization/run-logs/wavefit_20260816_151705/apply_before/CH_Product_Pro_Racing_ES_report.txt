@@ -1,0 +1,209 @@
+PROJECT CH_Product_Pro_Racing  lang=ES  layers=60
+CHAPTER|EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE|3|125|what isthe pro racing range built for?
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 10W-60 FS_3|2|125|THE ESSENTIALS TO PUSH BOUNDARIES
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_3[2] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|2|125|product TECHNICALITIES
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES[2] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE|3|125|what isthe pro racing range built for?
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 0W-40 MS_3|3|125|THE ESSENTIALS TO PUSH BOUNDARIES
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_3[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|2|125|product TECHNICALITIES
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES[2] all runs -> 125 pt (R9.2 one size per section card)
+      [accent-leading] ZF TE-ML 05N (approved)   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list _ 10W-60|7|ZF TE-ML 05N (approved) 2|2|2|110.6|108.8|FORMULADO CON LAS TECNOLOGÍAS RRBO, PAO Y ÉSTER HUELLA DE
+  OVER  page 0 list _ 10W-60[7] ZF TE-ML 05N (approved) 2  x0.84  h=111/EN 109  lines=2/2  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]  Low carbon footprint wi  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list _ 10W-60|6| Low carbon footprint without compromising performance |0|0|177.5|162.1| / CARBONO REDUCIDA SIN PERDER UN ÁPICE DE RENDIMIENTO PROBADO EN /  /  / 
+  OVER  page 0 list _ 10W-60[6]  Low carbon footprint with  x0.96  h=177/EN 162  lines=0/0  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]  Extreme  wide coverage   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list _ 10W-60|5| Extreme  wide coverage 2|0|0|108.9|102.1| / CIRCUITO EN LAS CONDICIONES DE COMPETICIÓN MÁS EXIGENTES /  /  / 
+  OVER  page 0 list _ 10W-60[5]  Extreme  wide coverage 2  x0.96  h=109/EN 102  lines=0/0  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +24 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_0|2|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES |2|2|133.3|136.1|ACEITE DE COMPETICIÓN SOSTENIBLE, PROBADO EN CIRCUITO:: / 
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_0[2] ONE GEAR OIL FOR LIMITED-S  x0.76  h=133/EN 136  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] what isthe pro racing ra  2 row(s) opened, block +94 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE[3] what isthe pro racing rang  x0.92  h=491/EN 463  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +11 pt at x1.00
+SHAPEWIDE|EN_CH_PRO RACING ESTER 10W-60 FS_2|3|713|681|1.00|TEXT BLOCK 2
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_2|3|TEXT BLOCK 2|5|5|324.5|258.1|DESARROLLADA EN COLABORACIÓN CON UN EQUIPO DE COMPETICIÓN Y VALIDADA EN EL CIRCUITO DE NÜRBURGRING
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_2[3] TEXT BLOCK 2  x1.00  h=325/EN 258  lines=5/5  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_PRO RACING ESTER 10W-60 FS_2|4|5|4|258|258|TEXT BLOCK
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_2|4|TEXT BLOCK|5|4|258.2|258.1|UNA LUBRICACIÓN SOSTENIBLE DISEÑADA PARA RENDIR AL MÁXIMO EN LAS CONDICIONES MÁS DURAS, DENTRO Y, / FUERA DEL CIRCUITO
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_2[4] TEXT BLOCK  x0.76  h=258/EN 258  lines=5/4  Geogrotesque-Lt,Geogrotesque-SmBd
+      [accent-leading] THE ESSENTIALS TO PUSH B  1 row(s) opened, block +24 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_3[2] THE ESSENTIALS TO PUSH BOU  x1.00  h=236/EN 213  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +11 pt at x1.00
+      [widen] TEXT BLOCK  box 782 -> 956
+  EN_CH_PRO RACING ESTER 10W-60 FS_4[5] TEXT BLOCK  x1.00  h=54/EN 42  Geogrotesque-SmBd
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_5|5|Formulated with re-refined base oils (RRBO) for measurable CO₂ reduction |3|3|156.3|194.6|FORMULADO CON ACEITES BASE RE-REFINADOS (RRBO) PARA REDUCIR DE FORMA MEDIBLE LAS EMISIONES
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_5[5] Formulated with re-refined  x0.84  h=156/EN 195  lines=3/3  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] without compromising on   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_5|3|without compromising on peak performance.|0|0|95.3|114.1| /  /  / HUELLA DE CARBONO SIN RENUNCIAR AL MÁXIMO RENDIMIENTO.
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_5[3] without compromising on pe  x0.84  h=95/EN 114  lines=0/0  Geogrotesque-Rg
+ROWWARN|EN_CH_PRO RACING ESTER 10W-60 FS_5|4|1|3|42|114|and a lower product carbon footprint 
+  EN_CH_PRO RACING ESTER 10W-60 FS_5[4] and a lower product carbon  x1.00  h=42/EN 114  Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading] race-grade protection th  1 row(s) opened, block +17 pt at x1.00
+ROWWARN|EN_CH_PRO RACING ESTER 10W-60 FS_6|3|3|4|207|186|race-grade protection that translates ba
+  EN_CH_PRO RACING ESTER 10W-60 FS_6[3] race-grade protection that  x1.00  h=207/EN 186  Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading] Validated on track via W  1 row(s) opened, block +11 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_6[4] Validated on track via WOC  x1.00  h=113/EN 114  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1021 -> 1278
+  EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS[2] key benefits  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [accent-leading] PROVEN PERFORMANCEunder   1 row(s) opened, block +10 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_8[6] PROVEN PERFORMANCEunder ge  x1.00  h=187/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] key benefits  1 row(s) opened, block +43 pt at x1.00
+      [widen] key benefits  box 1524 -> 2611
+      [boxfit] shrunk to x0.44 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_8|4|key benefits|1|1|171.8|157.0|VENTAJAS CLAVE RENDIMIENTO DEMOSTRADO EN CONDICIONES REALES DE COMPETICIÓN
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_8[4] key benefits  x0.44  h=172/EN 157  lines=1/1  Geogrotesque-LtIt
+      [accent-leading] SUSTAINABILITY AND DURAB  1 row(s) opened, block +21 pt at x1.00
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_9|5|SUSTAINABILITY AND DURABILITYRRBO + PAO + ESTER chemistry combines lower carbon footprint with extreme thermal resistance|1|1|183.2|330.1|VENTAJAS CLAVE SOSTENIBILIDAD Y DURABILIDAD LA / COMBINACIÓN QUÍMICA DE RRBO + PAO + ÉSTER OFRECE UNA MENOR HUELLA DE CARBONO Y UNA EXTRAORDINARIA RESISTENCIA TÉRMICA
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_9[5] SUSTAINABILITY AND DURABIL  x0.64  h=183/EN 330  lines=1/1  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] product application  1 row(s) opened, block +32 pt at x1.00
+      [widen] product application  box 1021 -> 1120
+  EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION[2] product application  x1.00  h=322/EN 289  Geogrotesque-SmBdIt
+      [accent-leading]   race-bred  performance  1 row(s) opened, block +10 pt at x1.00
+      [widen]   race-bred  performance  box 751 -> 1183
+  EN_CH_PRO RACING ESTER 10W-60 FS_11[2]   race-bred  performance w  x1.00  h=182/EN 186  Geogrotesque-Rg
+      [accent-leading] ENGINEERED FOR TRACK CON  2 row(s) opened, block +39 pt at x1.00
+      [widen] ENGINEERED FOR TRACK CON  box 751 -> 1230
+  EN_CH_PRO RACING ESTER 10W-60 FS_11[3] ENGINEERED FOR TRACK CONDI  x0.96  h=315/EN 270  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_12|2|  and outstanding shear stability under sustained high-rpm load|0|0|264.0|258.1| /  /  /  / Y UNA EXTRAORDINARIA ESTABILIDAD AL CIZALLAMIENTO BAJO CARGAS CONTINUADAS A ALTAS REVOLUCIONES
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_12[2]   and outstanding shear st  x0.80  h=264/EN 258  lines=0/0  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] EXCELLENT FRICTION REDUC  1 row(s) opened, block +19 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_12|3|EXCELLENT FRICTION REDUCTION|4|4|410.0|270.1|EXCELENTE REDUCCIÓN DE LA FRICCIÓN /  / 
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_12[3] EXCELLENT FRICTION REDUCTI  x0.96  h=410/EN 270  lines=4/4  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] ROBUST ADDITIVE PACKAGE  1 row(s) opened, block +19 pt at x1.00
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_13|3|ROBUST ADDITIVE PACKAGE|2|2|166.6|170.1|UN SÓLIDO CONJUNTO DE ADITIVOS
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_13[3] ROBUST ADDITIVE PACKAGE  x0.80  h=167/EN 170  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading]   ➡ resistant to high th  2 row(s) opened, block +6 pt at x1.00
+      [widen]   ➡ resistant to high th  box 776 -> 1020
+  EN_CH_PRO RACING ESTER 10W-60 FS_13[2]   ➡ resistant to high ther  x1.00  h=145/EN 151  Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg
+      [accent-leading] product TECHNICALITIES  1 row(s) opened, block +24 pt at x1.00
+      [widen] product TECHNICALITIES  box 1203 -> 1371
+  EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES[2] product TECHNICALITIES  x1.00  h=236/EN 213  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_PRO RACING ESTER 10W-60 FS_15[2] Composed of   x0.84  h=88/EN 105  Geogrotesque-SmBdIt
+      [widen] ➡ PAO synthetic base oil  box 804 -> 865
+  EN_CH_PRO RACING ESTER 10W-60 FS_15[3] ➡ PAO synthetic base oil    x0.96  h=182/EN 178  EmojiOneColor+EmojiOneColor,Geogrotesque-SmBd,EmojiOneColor+EmojiOneColor+EmojiOneColor,Geogrotesque-SmBd,EmojiOneColor+EmojiOneColor+EmojiOneColor,Geogrotesque-SmBd
+  EN_CH_PRO RACING ESTER 10W-60 FS_16[2] Colour:  x1.00  h=105/EN 105  Geogrotesque-SmBdIt
+  EN_CH_PRO RACING ESTER 10W-60 FS_16[3] Dark Green   x0.80  h=30/EN 38  Geogrotesque-SmBd
+      [accent-leading] ZF TE-ML 05N (approved)   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list _ 0W-40|7|ZF TE-ML 05N (approved) 2|2|2|105.4|108.8|FORMULADO CON LAS TECNOLOGÍAS RRBO, PAO Y ÉSTER HUELLA DE
+  OVER  page 0 list _ 0W-40[7] ZF TE-ML 05N (approved) 2  x0.80  h=105/EN 109  lines=2/2  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]  Low carbon footprint wi  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list _ 0W-40|6| Low carbon footprint without compromising performance |0|0|177.5|162.1| / CARBONO REDUCIDA SIN PERDER UN ÁPICE DE RENDIMIENTO PROBADO EN /  /  / 
+  OVER  page 0 list _ 0W-40[6]  Low carbon footprint with  x0.96  h=177/EN 162  lines=0/0  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]  Extreme  wide coverage   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list _ 0W-40|5| Extreme  wide coverage 2|0|0|99.8|102.1| / CIRCUITO EN LAS CONDICIONES DE COMPETICIÓN MÁS EXIGENTES /  /  / 
+  OVER  page 0 list _ 0W-40[5]  Extreme  wide coverage 2  x0.88  h=100/EN 102  lines=0/0  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +24 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_0|2|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES |2|2|133.3|136.1|ACEITE DE COMPETICIÓN SOSTENIBLE, PROBADO EN CIRCUITO:: / 
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_0[2] ONE GEAR OIL FOR LIMITED-S  x0.76  h=133/EN 136  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] what isthe pro racing ra  2 row(s) opened, block +94 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE[3] what isthe pro racing rang  x0.92  h=491/EN 463  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +11 pt at x1.00
+SHAPEWIDE|EN_CH_PRO RACING ESTER 0W-40 MS_2|2|713|681|1.00|TEXT BLOCK 2
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_2|2|TEXT BLOCK 2|5|5|324.5|258.1|DESARROLLADA EN COLABORACIÓN CON UN EQUIPO DE COMPETICIÓN Y VALIDADA EN EL CIRCUITO DE NÜRBURGRING
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_2[2] TEXT BLOCK 2  x1.00  h=325/EN 258  lines=5/5  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_PRO RACING ESTER 0W-40 MS_2|3|5|4|258|258|TEXT BLOCK
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_2|3|TEXT BLOCK|5|4|258.2|258.1|UNA LUBRICACIÓN SOSTENIBLE DISEÑADA PARA RENDIR AL MÁXIMO EN LAS CONDICIONES MÁS DURAS, DENTRO Y, / FUERA DEL CIRCUITO
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_2[3] TEXT BLOCK  x0.76  h=258/EN 258  lines=5/4  Geogrotesque-Lt,Geogrotesque-SmBd
+      [accent-leading] THE ESSENTIALS TO PUSH B  1 row(s) opened, block +24 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_3[3] THE ESSENTIALS TO PUSH BOU  x1.00  h=236/EN 213  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +11 pt at x1.00
+      [widen] TEXT BLOCK  box 782 -> 956
+  EN_CH_PRO RACING ESTER 0W-40 MS_4[4] TEXT BLOCK  x1.00  h=54/EN 42  Geogrotesque-SmBd
+      [accent-leading] maximum protection and p  1 row(s) opened, block +24 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_PRO RACING ESTER 0W-40 MS_5|4|2|3|133|114|maximum protection and peak performance
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_5|4|maximum protection and peak performance|2|3|133.2|114.1|ACEITE BASE RE-REFINADO (RRBO) MÁXIMA PROTECCIÓN
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_5[4] maximum protection and pea  x0.96  h=133/EN 114  lines=2/3  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_5|5|Formulated with re-refined base oils (RRBO) for measurable CO₂ reduction |4|3|197.5|194.8|ACEITE DE COMPETICIÓN CON PAO + ÉSTER REFORZADO CON UN
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_5[5] Formulated with re-refined  x1.00  h=198/EN 195  lines=4/3  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] without compromising on   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_5|3|without compromising on peak performance.|0|0|108.9|114.1| /  /  / Y RESULTADOS SIN RENUNCIAR AL MÁXIMO RENDIMIENTO.
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_5[3] without compromising on pe  x0.96  h=109/EN 114  lines=0/0  Geogrotesque-Rg
+      [accent-leading] tested and proven to per  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_6|3|tested and proven to perform at the racing track|4|4|164.9|186.1|EN COMPETICIÓN RENDIMIENTO PROBADO Y DEMOSTRADO EN CIRCUITO
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_6[3] tested and proven to perfo  x0.84  h=165/EN 186  lines=4/4  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] Validated on track via W  1 row(s) opened, block +11 pt at x1.00
+ROWWARN|EN_CH_PRO RACING ESTER 0W-40 MS_6|4|2|3|125|114|Validated on track via WOC's racing spon
+  EN_CH_PRO RACING ESTER 0W-40 MS_6[4] Validated on track via WOC  x1.00  h=125/EN 114  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1021 -> 1278
+  EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS[2] key benefits  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [widen] key benefits  box 1524 -> 1595
+  EN_CH_PRO RACING ESTER 0W-40 MS_8[4] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [accent-leading] INCREASED ENGINE PERFORM  1 row(s) opened, block +10 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_8[6] INCREASED ENGINE PERFORMAN  x1.00  h=182/EN 186  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] SUSTAINABILITY AND PROTE  2 row(s) opened, block +23 pt at x1.00
+      [boxfit] shrunk to x0.60 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_9|5|SUSTAINABILITY AND PROTECTION re-refined base oil chemistry with motorsport-grade durability|1|1|117.8|258.1|PROTECCIÓN Y SOSTENIBILIDAD FORMULACIÓN CON ACEITE / BASE RE-REFINADO CON UNA DURABILIDAD PROPIA DE LOS LUBRICANTES DE COMPETICIÓN
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_9[5] SUSTAINABILITY AND PROTECT  x0.60  h=118/EN 258  lines=1/1  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1524 -> 1595
+  EN_CH_PRO RACING ESTER 0W-40 MS_9[2] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [accent-leading] product application  1 row(s) opened, block +32 pt at x1.00
+      [widen] product application  box 1021 -> 1120
+  EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION[2] product application  x1.00  h=322/EN 289  Geogrotesque-SmBdIt
+      [accent-leading] ENGINEERED FOR TRACK CON  2 row(s) opened, block +39 pt at x1.00
+      [widen] ENGINEERED FOR TRACK CON  box 751 -> 1286
+      [boxfit] shrunk to x0.88 -- whole text inside the EN design's space
+  EN_CH_PRO RACING ESTER 0W-40 MS_11[3] ENGINEERED FOR TRACK CONDI  x0.88  h=289/EN 270  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]   race-bred performance   1 row(s) opened, block +10 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_11[2]   race-bred performance wi  x1.00  h=182/EN 186  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] OPTIMAL FLUIDITY   1 row(s) opened, block +19 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_12|3|OPTIMAL FLUIDITY |2|2|174.9|170.1|FLUIDEZ ÓPTIMA LA VISCOSIDAD /  /  / 
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_12[3] OPTIMAL FLUIDITY   x0.84  h=175/EN 170  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] EXCELLENT WEAR PROTECTIO  1 row(s) opened, block +19 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_13|3|EXCELLENT WEAR PROTECTION |2|2|143.7|170.1|EXCELENTE PROTECCIÓN FRENTE AL
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_13[3] EXCELLENT WEAR PROTECTION   x0.76  h=144/EN 170  lines=2/2  Geogrotesque-SmBd
+      [accent-leading]   proven performance und  1 row(s) opened, block +9 pt at x1.00
+      [widen]   proven performance und  box 776 -> 1445
+  EN_CH_PRO RACING ESTER 0W-40 MS_13[2]   proven performance under  x1.00  h=85/EN 86  Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading] product TECHNICALITIES  1 row(s) opened, block +24 pt at x1.00
+      [widen] product TECHNICALITIES  box 1203 -> 1371
+  EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES[2] product TECHNICALITIES  x1.00  h=236/EN 213  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_PRO RACING ESTER 0W-40 MS_15[2] Composed of   x0.84  h=88/EN 105  Geogrotesque-SmBdIt
+      [widen] ➡ PAO synthetic base oil  box 804 -> 865
+  EN_CH_PRO RACING ESTER 0W-40 MS_15[3] ➡ PAO synthetic base oil    x0.96  h=182/EN 178  EmojiOneColor+EmojiOneColor,Geogrotesque-SmBd,EmojiOneColor+EmojiOneColor+EmojiOneColor,Geogrotesque-SmBd,EmojiOneColor+EmojiOneColor+EmojiOneColor,Geogrotesque-SmBd
+  EN_CH_PRO RACING ESTER 0W-40 MS_16[2] Colour:  x1.00  h=105/EN 105  Geogrotesque-SmBdIt
+  EN_CH_PRO RACING ESTER 0W-40 MS_16[3] Dark Green   x0.80  h=30/EN 38  Geogrotesque-SmBd
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE  one size x0.92 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_3  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE  one size x0.92 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_3  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES  one size x1.00 across 1 part(s)
+  harmonized 9 layer(s) down to their screen cohort's shrink factor
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Pro_Racing_ES__fit.aep  exists=true
+SUMMARY applied=60 missed=0 shrunk=10 overflow=26 font-substituted=0 row-mismatch=6 row-forced=2 box-clipped=0 shape-wide=2 frame-clipped=0 word-broken=0 paint-failed=2 paint-swapped=0 chapter-uniform=6 frame-deep-shrunk=0 accent-leading=50 row-gap=0
+SHAPEWARN 2 single-line box layer(s) still wider than the EN span after the rescue -- text can overrun backing artwork.  See SHAPEWIDE| lines above.  Do not ship this output.
+ROWWARN 6 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

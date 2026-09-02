@@ -1,0 +1,848 @@
+﻿id,brand,appears in,english,translation (IT),max characters,notes
+WL-0001,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,API FEED ⏎ INTEGRATION,,23,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0002,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,**No e-commerce conversion loss** to outdated content.,,57,keep **stars** around the bold words
+WL-0003,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,Keeps **customers** ⏎ on your **site.**,,34,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0004,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,**Product and/ or vehicle-fit data** flowing straight into **your ERP and/ or webshop.**,,82,keep **stars** around the bold words
+WL-0005,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,DATABASE ACCESS,,17,shown in CAPITALS
+WL-0006,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,GRANTED PER API KEY,,19,shown in CAPITALS
+WL-0007,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,Can be **integrated** for **back-end and front-end usage.**,,55,keep **stars** around the bold words
+WL-0008,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,1 ⏎ 2 ⏎ 3 ⏎ 4 ⏎ 5 ⏎ 6 ⏎ 7 ⏎ 8 ⏎ 9 ⏎ 10 ⏎ 11 ⏎ 12 ⏎ 13 ⏎ 14 ⏎ 15 ⏎ 16 ⏎ 17 ⏎ 18 ⏎ 19 ⏎ 20 ⏎ 21 ⏎ 22 ⏎ 23 ⏎ 24 ⏎ 25,1 ⏎ 2 ⏎ 3 ⏎ 4 ⏎ 5 ⏎ 6 ⏎ 7 ⏎ 8 ⏎ 9 ⏎ 10 ⏎ 11 ⏎ 12 ⏎ 13 ⏎ 14 ⏎ 15 ⏎ 16 ⏎ 17 ⏎ 18 ⏎ 19 ⏎ 20 ⏎ 21 ⏎ 22 ⏎ 23 ⏎ 24 ⏎ 25,74,"keep as is - no words (number, code or symbol) | ⏎ = line break on screen; move it where your language needs it"
+WL-0009,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,"const vehicleData = { ⏎ brand: ""TOYOTA"", ⏎ model: ""Hilux MK VII 2.5 75kW RWD (KUN15)"", ⏎ buildYear: ""2005-2016"", ⏎ ⏎ engine: { ⏎ code: ""2KD-FTV"", ⏎ capacity: 6.9 ⏎ }, ⏎ ⏎ recommendations: [ ⏎ { ⏎ id: 262382, ⏎ product: ""WOLF OFFICIALTECH C3 5W30"", ⏎ viscosity: ""5W30"" ⏎ }, ⏎ { ⏎ id: 393278, ⏎ product: ""WOLF OFFICIALTECH 5W-30 MS-GD"", ⏎ viscosity: ""5W30"" ⏎ } ⏎ ] ⏎ }; ⏎ ⏎ console.log(vehicleData);","const vehicleData = { ⏎ brand: ""TOYOTA"", ⏎ model: ""Hilux MK VII 2.5 75kW RWD (KUN15)"", ⏎ buildYear: ""2005-2016"", ⏎ ⏎ engine: { ⏎ code: ""2KD-FTV"", ⏎ capacity: 6.9 ⏎ }, ⏎ ⏎ recommendations: [ ⏎ { ⏎ id: 262382, ⏎ product: ""WOLF OFFICIALTECH C3 5W30"", ⏎ viscosity: ""5W30"" ⏎ }, ⏎ { ⏎ id: 393278, ⏎ product: ""WOLF OFFICIALTECH 5W-30 MS-GD"", ⏎ viscosity: ""5W30"" ⏎ } ⏎ ] ⏎ }; ⏎ ⏎ console.log(vehicleData);",489,keep as is - code sample shown on screen | ⏎ = line break on screen; move it where your language needs it
+WL-0010,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,Provided in **JSON-format.**,,28,keep **stars** around the bold words
+WL-0011,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,**Details on:** Product Data and Vehicle recommendations.,,57,keep **stars** around the bold words
+WL-0012,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,TWO API,,9,shown in CAPITALS
+WL-0013,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,FUNCTIONALITIES AVAILABLE,,28,shown in CAPITALS
+WL-0014,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Available sizes,,20,
+WL-0015,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Part numbers,,13,
+WL-0016,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Technical data sheet,,23,
+WL-0017,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Product specifications,,24,
+WL-0018,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Retrieve detailed information on products and related ⏎ part numbers.,,73,⏎ = line break on screen; move it where your language needs it
+WL-0019,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Product API,,14,
+WL-0020,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,2,2,1,"keep as is - no words (number, code or symbol)"
+WL-0021,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,RECOMMENDED,,14,
+WL-0022,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,ALTERNATIVE,,14,
+WL-0023,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Find match between vehicles and product codes.,,50,
+WL-0024,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Recommendations API,,21,
+WL-0025,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,1,1,1,"keep as is - no words (number, code or symbol)"
+WL-0026,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4,EMBEDDED,,10,shown in CAPITALS
+WL-0027,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4,WHERE YOUR **CUSTOMERS BUY**,,27,shown in CAPITALS | keep **stars** around the bold words
+WL-0028,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4,"Mobile, desktop or in-store, the **same accurate answer** wherever the customer asks.",,88,keep **stars** around the bold words
+WL-0029,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4,"Plug into your **webshop,** ⏎ your **retail POS tablet,** or both.",,63,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0030,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4_old,BE READY BEFORE COMPETITORS CATCH UP.,,42,shown in CAPITALS
+WL-0031,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4_old,"Continuously refreshed, fully documented, ready for your stack.",,63,
+WL-0032,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4_old,BUILT ON THE SAME DATA FOUNDATION,,36,shown in CAPITALS
+WL-0033,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4_old,The API **draws** on the **same Premier-grade product data** that sits underneath every **Wolf cataloguing service.**,,105,keep **stars** around the bold words
+WL-0034,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5  (+5 more videos),BENEFITS,,10,shown in CAPITALS
+WL-0035,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6  (+4 more videos),TO RETURN TO THE **MAIN MENU**,,29,shown in CAPITALS | keep **stars** around the bold words
+WL-0036,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6  (+4 more videos),TAP **HERE**,,10,shown in CAPITALS | keep **stars** around the bold words
+WL-0037,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,COUNTRIES,,12,shown in CAPITALS
+WL-0038,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,68,68,2,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+WL-0039,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,REPRESENTING,,16,shown in CAPITALS
+WL-0040,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,Source: Kline,,17,
+WL-0041,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,OF THE LUBRICANTS DEMAND IN THE WORLD,,42,shown in CAPITALS
+WL-0042,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,%,%,1,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+WL-0043,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,95,95,2,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+WL-0044,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,**A QUANTIFIED VIEW COVERING** **MORE THAN**,,41,shown in CAPITALS | keep **stars** around the bold words
+WL-0045,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,DEMAND SPLIT ⏎ BY APPLICATION,,32,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0046,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2  (+1 more videos),VISCOSITY GRADE,,19,shown in CAPITALS
+WL-0047,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,GREASE,,8,shown in CAPITALS
+WL-0048,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,GEAR OIL,,10,shown in CAPITALS
+WL-0049,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,TRANSMISSION FLUID,,19,shown in CAPITALS
+WL-0050,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2  (+2 more videos),ENGINE OIL,,13,shown in CAPITALS
+WL-0051,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,TOTAL ADDRESSABLE MARKET SIZING BY,,37,shown in CAPITALS
+WL-0052,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2  (+1 more videos),SEGMENT,,9,shown in CAPITALS
+WL-0053,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,REGION,,8,shown in CAPITALS
+WL-0054,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,COUNTRY,,9,shown in CAPITALS
+WL-0055,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3,"See where the **market is shifting,** where you're **over-** ⏎ **or under-exposed,** and where the **growth and decline trends are pulling** demand.",,142,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0056,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3,PRODUCT CATEGORY,,18,shown in CAPITALS
+WL-0057,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3,LUBRICANTS MARKET EVOLUTION BY,,32,shown in CAPITALS
+WL-0058,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4,"Delivered through an **interactive dashboard** and **joint commercial reviews,** with **tailored country reports** on priority markets.",,126,keep **stars** around the bold words
+WL-0059,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4,YOUR OWN SALES,,16,shown in CAPITALS
+WL-0060,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4,MAPPED AGAINST THE ADDRESSABLE MARKET,,38,shown in CAPITALS
+WL-0061,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4,**Exposing share gaps** and **growth headroom** by segment.,,52,keep **stars** around the bold words
+WL-0062,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,AND WHERE ⏎ IT DOESN’T,,24,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0063,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,SEE WHERE ⏎ YOUR RANGE FITS ⏎ THE CAR PARC,,46,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0064,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,Find the **new vehicles** you should **stock** for first,,49,keep **stars** around the bold words
+WL-0065,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,Find the **slow-movers tying up cash**,,39,keep **stars** around the bold words
+WL-0066,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,Find the **gaps costing you sales**,,32,keep **stars** around the bold words
+WL-0067,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,0,0,1,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+WL-0068,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2  (+2 more videos),Total Parc:,,14,
+WL-0069,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,**Identifies new vehicles** from the **manufacturers.**,,47,keep **stars** around the bold words
+WL-0070,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,It shows **where** the **lubricant fits** in the **circulating car parc.**,,64,keep **stars** around the bold words
+WL-0071,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3  (+1 more videos),"13,492,362","13,492,362",13,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+WL-0072,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3  (+1 more videos),Engine oil coverage per OEM,,36,
+WL-0073,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3  (+1 more videos),ANTIFREEZE,,11,shown in CAPITALS
+WL-0074,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3  (+1 more videos),MANUAL TRANSMISSION OIL,,24,shown in CAPITALS
+WL-0075,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3  (+1 more videos),BRAKE FLUID,,14,shown in CAPITALS
+WL-0076,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3  (+1 more videos),AUTOMATIC TRANSMISSION FLUID,,32,shown in CAPITALS
+WL-0077,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3  (+1 more videos),**Check exactly where** your range fits the **vehicles on the road** and **emerging car parc.**,,92,keep **stars** around the bold words
+WL-0078,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3  (+1 more videos),"**Range gap** and **coverage reporting** by OEM, segment, and market.",,70,keep **stars** around the bold words
+WL-0079,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,"FEWER SKUs,",,14,
+WL-0080,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,HIGHER COVERAGE,,16,shown in CAPITALS
+WL-0081,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,"**Fewer SKUs, higher coverage -** smarter inventory at point of sale.",,65,keep **stars** around the bold words
+WL-0082,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,**Identify products** tying up **cash** and **high-demand SKUs** that need better availability.,,83,keep **stars** around the bold words
+WL-0083,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,Top vehicle manufacturers,,33,
+WL-0084,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,BE READY BEFORE COMPETITORS CATCH UP,,41,shown in CAPITALS
+WL-0085,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,**Track new vehicles** entering the parc **and the lubricants needed** to service them.,,88,keep **stars** around the bold words
+WL-0086,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,Yearly Evolution of Fuel Type,,39,
+WL-0087,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,PETROL ⏎ ELECTRIC,,17,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0088,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,ELECTRIC,,10,shown in CAPITALS
+WL-0089,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,DIESEL ⏎ ELECTRIC,,18,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0090,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,EVERY TIME.,,11,shown in CAPITALS
+WL-0091,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,"RIGHT PRODUCT, RIGHT VEHICLE,",,31,shown in CAPITALS
+WL-0092,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,Allows **counter staff** to **advise** with **confidence**,,52,keep **stars** around the bold words
+WL-0093,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,**Reduces** wrong-oil returns,,28,keep **stars** around the bold words
+WL-0094,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,**24/7 available** on our website,,29,keep **stars** around the bold words
+WL-0095,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,"Across engines, transmission, brakes, coolant, and more.",,64,
+WL-0096,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,SEGMENTS,,10,shown in CAPITALS
+WL-0097,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,COVERS ALL,,13,shown in CAPITALS
+WL-0098,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,VEHICLE-TO-PRODUCT MATCHING BY,,32,shown in CAPITALS
+WL-0099,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,LICENSE PLATE,,17,shown in CAPITALS
+WL-0100,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2  (+1 more videos),VIN NUMBER,,13,shown in CAPITALS
+WL-0101,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,MANUAL SELECTION,,18,shown in CAPITALS
+WL-0102,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,DROPDOWN MENU,,16,shown in CAPITALS
+WL-0103,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,RIGHT PRODUCT,,14,shown in CAPITALS
+WL-0104,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,"**FOR ANY VEHICLE,** ⏎ IN SECONDS",,31,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0105,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,EVERYTHING THE WORKSHOP NEEDS TO,,36,shown in CAPITALS
+WL-0106,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,COMPLETE THE SERVICE,,22,shown in CAPITALS
+WL-0107,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Recommendations are drawn from the latest product database with:,,66,
+WL-0108,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Usage Conditions,,18,
+WL-0109,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Capacities,,13,
+WL-0110,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Drain Intervals,,17,
+WL-0111,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Product Ranking,,17,
+WL-0112,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1,THE FOUNDATION ⏎ OF PRODUCT CATALOGUING ⏎ **DATA THAT POWERS EVERYTHING ELSE**,,74,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0113,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1,"**TecDoc data, deliverable via data package if under TA contract,** can be used for your ERP, ⏎ your webshop or any other system downstream.",,137,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0114,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2,PREMIER DATA SUPPLIER,,24,shown in CAPITALS
+WL-0115,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2,THE **HIGHEST DATA QUALITY RECOGNITION** BY TECALLIANCE,,51,shown in CAPITALS | keep **stars** around the bold words
+WL-0116,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2,"**Premier Data Supplier with TecAlliance —** the highest tier of industry recognition, earned record-by-record for completeness, accuracy, and quality.",,147,keep **stars** around the bold words
+WL-0117,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3,OF BUILDING ON THE SAME DATA,,29,shown in CAPITALS
+WL-0118,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3,"**Incorrect parts** can trigger unnecessary costs of return, replacement, downtime and claims.",,91,keep **stars** around the bold words
+WL-0119,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3,Accurate product information facilitates **faster decision-making** at **Point Of Sale.**,,82,keep **stars** around the bold words
+WL-0120,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3,**Digitalization accelerates processes:** data is constantly changing and exchanged between many different systems and organizations. ⏎ **Consistent standards** ⏎ **are more than ever important.**,,200,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0121,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,TWO CONSULTATION MODES,,25,shown in CAPITALS
+WL-0122,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,FOR ONE DATA SOURCE,,20,shown in CAPITALS
+WL-0123,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,Integrating TecDoc data into your own systems?,,52,
+WL-0124,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,**Sign a contract with TecAlliance** to get access to DS-numbered data package and **import this data into your ERP and/or webshop.**,,129,keep **stars** around the bold words
+WL-0125,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,Need a live lookup?,,25,
+WL-0126,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,Use the TecDoc platform.,,27,
+WL-0127,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,"ONE SOURCE, ⏎ TWO CONSULTATION MODES",,36,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0128,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,THE CHOICE ⏎ IS YOURS.,,24,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0129,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,DATA REFRESHED CONTINUOUSLY,,31,shown in CAPITALS
+WL-0130,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,VIA INSTANT DATA PROCESSING,,31,shown in CAPITALS
+WL-0131,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,"Also **TDS, MSDS and OEM approval documents** are linked to products, where packshots are available ⏎ on **part numbers.**",,118,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0132,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,**IDP** (Instant Data Processing) allows **continuous updates** on product specifications and vehicle linkages.,,110,keep **stars** around the bold words
+WL-0133,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,"COMPLETE, CURRENT, AND READY TO USE",,35,shown in CAPITALS
+WL-0134,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,THE MOMENT IT LANDS IN YOUR SYSTEM,,39,shown in CAPITALS
+WL-0135,WL,WL_AMF26_360Tree_IDLE  (+1 more videos),Deutsch,,7,
+WL-0136,WL,WL_AMF26_360Tree_IDLE  (+1 more videos),Italiano,,8,
+WL-0137,WL,WL_AMF26_360Tree_IDLE  (+1 more videos),Español,,7,
+WL-0138,WL,WL_AMF26_360Tree_IDLE  (+1 more videos),Français,,8,
+WL-0139,WL,WL_AMF26_360Tree_IDLE  (+1 more videos),Nederlands,,10,
+WL-0140,WL,WL_AMF26_360Tree_IDLE  (+1 more videos),English,,7,
+WL-0141,WL,WL_AMF_Service totem_Cataloguing Services_3,6565,6565,4,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+WL-0142,WL,WL_AMF_Service totem_LubriScan_3,"PROVIDES INSIGHTS INTO HOW OILS PERFORM IN SPECIFIC CONDITIONS, ⏎ LEADING TO VALUABLE **MAINTENANCE RECOMMENDATIONS**.",,117,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0143,WL,WL_AMF_Service totem_LubriScan_3,HEAVY DUTY ⏎ VEHICLE ANALYSIS,,29,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0144,WL,WL_AMF_Service totem_Cataloguing Services_2  (+2 more videos),MAIN ⏎ FEATURES,,14,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0145,WL,WL_AMF_Service totem_LubriScan_5,"WHILE SELLING THE SERVICE MAY BE CHALLENGING IF **UNFAMILIAR**, THIS CONCERN IS MINIMAL WITH **ADEQUATE SUPPORT**.",,110,shown in CAPITALS | keep **stars** around the bold words
+WL-0146,WL,WL_AMF_Service totem_LubriScan_5,SALES ⏎ FAMILIARITY,,18,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0147,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA,CONNECT ⏎ **CATALOGUING** ⏎ **& DATA**,,27,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0148,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA,Select your service.,,21,
+WL-0149,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA,TecDoc,,6,
+WL-0150,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA,API Feed ⏎ Integration,,21,"⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0151,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA,Range ⏎ Analyzer,,14,"⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0152,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA,Recommendation ⏎ Tool,,19,"⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0153,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA,Market ⏎ Analyzer,,15,"⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0154,WL,WL_AMF26_360Tree_IDLE,DEUTSCH ⏎ CTA,,11,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0155,WL,WL_AMF26_360Tree_IDLE,ITALIANO ⏎ CTA,,12,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0156,WL,WL_AMF26_360Tree_IDLE,ESPANOL ⏎ CTA,,11,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0157,WL,WL_AMF26_360Tree_IDLE,FRANÇAIS ⏎ CTA,,12,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0158,WL,WL_AMF26_360Tree_IDLE,NEDERLANDS ⏎ CTA,,14,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0159,WL,WL_AMF26_360Tree_IDLE,TAP TO EXPLORE ⏎ OUR LOREM ⏎ IPSUM,,32,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0160,WL,WL_AMF_Service totem_Cataloguing Services_1,**INTRODUCING OUR CATALOGUING SERVICES** ⏎ - INTERCONNECTIVITY.,,58,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0161,WL,WL_AMF_Service totem_Cataloguing Services_1,Let's explore how ⏎ these services can benefit you.,,51,⏎ = line break on screen; move it where your language needs it
+WL-0162,WL,WL_AMF_Service totem_Cataloguing Services_2,INTRODUCTION ⏎ ⏎ OUR CATALOGUING SERVICES PROVIDE SEVERAL WAYS OF **FINDING THE RIGHT PRODUCT** AND **PRODUCT INFORMATION FOR YOUR VEHICLE OR FLEET.** ⏎ ⏎ ALL CAN BE **INTEGRATED** ⏎ SEAMLESSLY INTO **YOUR** ⏎ **INTERNAL SYSTEMS.**,,205,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0163,WL,WL_AMF_Service totem_Cataloguing Services_3,MORE DETAILED INFORMATION ON PRODUCT ⏎ CAN BE RETRIEVED WHEN **SELECTING APPROPRIATE BRAND**,,98,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0164,WL,WL_AMF_Service totem_Cataloguing Services_3,OVERVIEW OF PRODUCTS LINKED TO SELECTED VEHICLE ⏎ IS SHOWN AND **DETAILS OF PRODUCTS** CAN BE FOUND ⏎ **BY CLICKING ON THE PRODUCT**.,,124,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0165,WL,WL_AMF_Service totem_Cataloguing Services_3,FIRST PAGE OF VEHICLE INFORMATION,,34,shown in CAPITALS
+WL-0166,WL,WL_AMF_Service totem_Cataloguing Services_3,MORE DETAILED INFORMATION ON PRODUCT,,37,shown in CAPITALS
+WL-0167,WL,WL_AMF_Service totem_Cataloguing Services_3,LINKS TO **ARTICLES** (PACKED FLUIDS),,34,shown in CAPITALS | keep **stars** around the bold words
+WL-0168,WL,WL_AMF_Service totem_Cataloguing Services_3,LINKS TO **VEHICLES** FOR PRODUCT,,30,shown in CAPITALS | keep **stars** around the bold words
+WL-0169,WL,WL_AMF_Service totem_Cataloguing Services_3,LINKS TO **DOCUMENTS** (TDS / MSDS / OEM APPROVALS),,49,shown in CAPITALS | keep **stars** around the bold words
+WL-0170,WL,WL_AMF_Service totem_Cataloguing Services_3,PRODUCT INFORMATION,,19,shown in CAPITALS
+WL-0171,WL,WL_AMF_Service totem_Cataloguing Services_3,SMART SEARCH,,12,shown in CAPITALS
+WL-0172,WL,WL_AMF_Service totem_Cataloguing Services_3,"THIS OPTION ALLOWS TO SEARCH FOR ⏎ **DIFFERENT PARAMETERS** (E.G. PRODUCT CODE, ⏎ VEHICLE K-TYPE OR N-TYPE, ETC.)",,112,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0173,WL,WL_AMF_Service totem_Cataloguing Services_3,"PREMIER DATA SUPPLIER, THE HIGHEST STANDARD ⏎ FOR CATALOGUING DATA QUALITY GRANTED BY TECALLIANCE.",,101,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0174,WL,WL_AMF_Service totem_Cataloguing Services_3,THE **INTERNATIONAL PRODUCT CATALOGUE** FOR THE **INDEPENDENT AFTERMARKET** (IAM),,83,shown in CAPITALS | keep **stars** around the bold words
+WL-0175,WL,WL_AMF_Service totem_Cataloguing Services_4,"ON **WOLFLUBES.COM**, CLICK ON THE PRODUCTS FOR MORE DETAILS",,58,shown in CAPITALS | keep **stars** around the bold words
+WL-0176,WL,WL_AMF_Service totem_Cataloguing Services_4,"FOR EVERY **COMPARTMENT OF THE VEHICLE**, ⏎ A LIST OF PRODUCTS THAT ARE **RECOMMENDED** ⏎ IS SHOWN ON RIGHT HAND SIDE, ACCORDING TO ⏎ THE INFORMATION SELECTED IN THE LEFT MENU.",,170,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0177,WL,WL_AMF_Service totem_Cataloguing Services_4,RESULTS FOR VEHICLE ARE DISPLAYED,,34,shown in CAPITALS
+WL-0178,WL,WL_AMF_Service totem_Cataloguing Services_4,DIFFERENT SEARCH OPTIONS AVAILABLE,,35,shown in CAPITALS
+WL-0179,WL,WL_AMF_Service totem_Cataloguing Services_4,FREE TEXT SEARCH,,16,shown in CAPITALS
+WL-0180,WL,WL_AMF_Service totem_Cataloguing Services_4,DROPDOWN SELECTIONS,,19,shown in CAPITALS
+WL-0181,WL,WL_AMF_Service totem_Cataloguing Services_4,"AVAILABLE ON OUR **WOLFLUBES WEBSITE**, ⏎ FOR **VARIOUS COUNTRIES** IN A NUMBER ⏎ OF **DIFFERENT LANGUAGES**.",,99,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0182,WL,WL_AMF_Service totem_Cataloguing Services_4,"BUTTON “FIND YOUR LUBRICANT""",,29,shown in CAPITALS
+WL-0183,WL,WL_AMF_Service totem_Cataloguing Services_5,RESPONSES IN API FEED ARE PROVIDED IN **JSON** FORMAT,,52,shown in CAPITALS | keep **stars** around the bold words
+WL-0184,WL,WL_AMF_Service totem_Cataloguing Services_5,PRODUCT DATA INFORMATION,,25,shown in CAPITALS
+WL-0185,WL,WL_AMF_Service totem_Cataloguing Services_5,INFORMATION ON PRODUCT IS PROVIDED VIA **API FEED** TOWARDS **CUSTOMERS SYSTEMS**.,,79,shown in CAPITALS | keep **stars** around the bold words
+WL-0186,WL,WL_AMF_Service totem_Cataloguing Services_5,**INFORMATION ON PRODUCT/VEHICLE RECOMMENDATIONS** CAN BE THEN SHOWN **EXTERNALLY** AS WELL (CFR. WOLFLUBES WEBSITE),,114,shown in CAPITALS | keep **stars** around the bold words
+WL-0187,WL,WL_AMF_Service totem_Cataloguing Services_5,INTRODUCTION,,12,shown in CAPITALS
+WL-0188,WL,WL_AMF_Service totem_Cataloguing Services_5,API KEY,,7,shown in CAPITALS
+WL-0189,WL,WL_AMF_Service totem_Cataloguing Services_5,RESPONSE FORMAT,,15,shown in CAPITALS
+WL-0190,WL,WL_AMF_Service totem_Cataloguing Services_5,PRODUCT RECOMMENDATIONS,,24,shown in CAPITALS
+WL-0191,WL,WL_AMF_Service totem_Cataloguing Services_5,TECDOC **TABLES** WITH **EXTENSION OF DS** NUMBER PROVIDED ON REMOTE SITE FOR **DOWNLOAD**,,81,shown in CAPITALS | keep **stars** around the bold words
+WL-0192,WL,WL_AMF_Service totem_Cataloguing Services_5,**INFORMATION ON PRODUCTS** AND **LINKS WITH VEHICLES** AS DISPLAYED IN **TECDOC CATALOGUE** AVAILABLE VIA DATA PACKAGE FROM **TECALLIANCE**,,126,shown in CAPITALS | keep **stars** around the bold words
+WL-0193,WL,WL_AMF_Service totem_Cataloguing Services_6,Contact your Account Manager ⏎ or Cataloguing Team today ⏎ to get started. ⏎ ⏎ THANK YOU FOR WATCHING!,,112,⏎ = line break on screen; move it where your language needs it
+WL-0194,WL,WL_AMF_Service totem_Cataloguing Services_6,READY TO STREAMLINE ⏎ YOUR CATALOGUING PROCESS?,,50,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0195,WL,WL_AMF_Service totem_LubriScan_1,WE'RE PROUD ⏎ TO INTRODUCE OUR ⏎ USED OIL ANALYSIS SERVICE 'LUBRISCAN',,77,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0196,WL,WL_AMF_Service totem_LubriScan_1,Discover how ⏎ **proactive monitoring** ⏎ can enhance your ⏎ vehicle maintenance.,,85,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0197,WL,WL_AMF_Service totem_LubriScan_2,"**INTRODUCTION** ⏎ ⏎ OUR **USED OIL ANALYSIS SERVICE LUBRISCAN** IS TAILORED TO HEAVY DUTY VEHICLES, ENABLING PROACTIVE MONITORING OF LUBRICANT QUALITY TO **REDUCE MAINTENANCE NEEDS**.",,174,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0198,WL,WL_AMF_Service totem_LubriScan_4,BENEFITS AND ⏎ ADVANTAGES,,26,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0199,WL,WL_AMF_Service totem_LubriScan_4,FOR END USERS,,13,shown in CAPITALS
+WL-0200,WL,WL_AMF_Service totem_LubriScan_4,"**EXPERIENCE DIRECT IMPACT** BY QUICKLY ADDRESSING **LUBRICANT ISSUES, IMPROVING UPTIME, MAXIMISING FLEET PRODUCTIVITY, AND ACHIEVING HIGHER SAVINGS** THROUGH LOWER MAINTENANCE COSTS AND EXTENDED VEHICLE LIFETIMES.",,207,shown in CAPITALS | keep **stars** around the bold words
+WL-0201,WL,WL_AMF_Service totem_LubriScan_4,FOR DISTRIBUTORS,,16,shown in CAPITALS
+WL-0202,WL,WL_AMF_Service totem_LubriScan_4,**ENHANCE YOUR OFFERINGS** IN THE LUBRICANTS BUSINESS WITH A MORE **COMPLETE SERVICE**. ⏎ SHAPE,,90,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0203,WL,WL_AMF_Service totem_LubriScan_6,"WE OFFER A **SINGLE PREMIUM OIL ANALYSIS SERVICE** COVERING DIVERSE TESTING **FOR GAS, PETROL AND DIESEL POWERED ENGINES**.",,123,shown in CAPITALS | keep **stars** around the bold words
+WL-0204,WL,WL_AMF_Service totem_LubriScan_7,Get in touch with a ⏎ distributor or your ⏎ Account Manager today. ⏎ THANK YOU FOR WATCHING!,,101,⏎ = line break on screen; move it where your language needs it
+WL-0205,WL,WL_AMF_Service totem_LubriScan_7,READY TO ENHANCE ⏎ YOUR MAINTENANCE STRATEGY?,,47,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0206,WL,WL_AMF_Service totem_LubriScan_8,**CLICK HERE** ⏎ AND DISCOVER OUR ⏎ OTHER SERVICES,,45,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0207,WL,CH_AMF_Service totem_RAS_1,**WELCOME TO OUR** ⏎ **RANGE ANALYSIS SYSTEM** ⏎ (RAS) **SERVICE**,,57,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0208,WL,CH_AMF_Service totem_RAS_1,Gain valuable insights ⏎ into **carparc** and ⏎ **market evolution.**,,67,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0209,WL,CH_AMF_Service totem_RAS_2,"OUR **'RANGE ANALYSIS SYSTEM (RAS)'** PROVIDES INSIGHTS AND AN OVERVIEW OF **PC** (PASSENGER CARS) AND **LCV** (LIGHT COMMERCIAL VEHICLES) ⏎ **CARPARK EVOLUTION** IN VARIOUS REGIONS ⏎ AND COUNTRIES. ⏎ ⏎ WE COMBINE **FACT-BASED CARPARK DATA** WITH ⏎ OUR PRODUCT RECOMMENDATION FOR MULTIPLE APPLICATIONS, SUCH AS ENGINE OILS, COOLANTS AND TRANSMISSION FLUIDS, **TO GIVE YOUR COMPANY** ⏎ **A COMPETITIVE ADVANTAGE**.",,381,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0210,WL,CH_AMF_Service totem_RAS_2,WHAT IS IT?,,14,shown in CAPITALS
+WL-0211,WL,CH_AMF_Service totem_RAS_3,LIST OF COUNTRIES WHERE WE HAVE CAR PARK DATA AVAILABLE,,56,shown in CAPITALS
+WL-0212,WL,CH_AMF_Service totem_RAS_3,ASIA AND ⏎ PACIFIC,,16,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0213,WL,CH_AMF_Service totem_RAS_3,MIDDLE EAST ⏎ AND AFRICA,,24,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0214,WL,CH_AMF_Service totem_RAS_3,EUROPE,,6,shown in CAPITALS
+WL-0215,WL,CH_AMF_Service totem_RAS_3,AMERICAS,,8,shown in CAPITALS
+WL-0216,WL,CH_AMF_Service totem_RAS_3,AUSTRALIA ⏎ CHINA ⏎ INDONESIA ⏎ KAZAKHSTAN ⏎ KOREA (REPUBLIC) ⏎ MALAYSIA ⏎ PHILIPPINES ⏎ TAIWAN ⏎ VIETNAM,,93,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0217,WL,CH_AMF_Service totem_RAS_3,ALGERIA ⏎ EGYPT ⏎ ISRAEL ⏎ MOROCCO ⏎ SAUDI ARABIA ⏎ SOUTH AFRICA ⏎ TUNISIA ⏎ TURKEY ⏎ UNITED ARAB EMIRATES,,94,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0218,WL,CH_AMF_Service totem_RAS_3,PORTUGAL ⏎ RUMANIA ⏎ SERBIA ⏎ SLOVENIA ⏎ SLOWAKIAN REPUBLIC ⏎ SPAIN ⏎ SWEDEN ⏎ SWITZERLAND ⏎ UKRAINE,,88,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0219,WL,CH_AMF_Service totem_RAS_3,GERMANY ⏎ GREAT BRITAIN ⏎ GREECE ⏎ HUNGARY ⏎ IRELAND ⏎ ITALY ⏎ LATVIA ⏎ LITHUANIA ⏎ NETHERLANDS ⏎ NORWAY ⏎ POLAND,,97,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0220,WL,CH_AMF_Service totem_RAS_3,AUSTRIA ⏎ BELGIUM ⏎ BOSNIA-HERZEGOVINA ⏎ BULGARIA ⏎ CROATIA ⏎ CZECH REPUBLIC ⏎ DENMARK ⏎ ESTONIA ⏎ FINLAND ⏎ FRANCE,,101,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0221,WL,CH_AMF_Service totem_RAS_3,CANADA ⏎ USA ⏎ BRAZIL ⏎ COLOMBIA ⏎ MEXICO ⏎ PERU ⏎ VENEZUELA,,50,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0222,WL,CH_AMF_Service totem_RAS_4,ENGINE OIL ⏎ BY OEMS,,20,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0223,WL,CH_AMF_Service totem_RAS_4,MARKET SHARE TRACKING,,22,shown in CAPITALS
+WL-0224,WL,CH_AMF_Service totem_RAS_4,**TRACK OEMS' MARKET SHARES** IN ⏎ SPECIFIC AREAS AND COUNTRIES**.**,,60,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0225,WL,CH_AMF_Service totem_RAS_5,TOP VEHICLES ⏎ MANUFACTURER,,29,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0226,WL,CH_AMF_Service totem_RAS_5,INSIGHT CLARIFICATION,,22,shown in CAPITALS
+WL-0227,WL,CH_AMF_Service totem_RAS_5,CLARIFY **INSIGHTS NEEDED** AND DISCUSS WITH THE PRODUCT MARKETING TEAM ⏎ FOR **DETAILED ANALYSIS**.,,103,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0228,WL,CH_AMF_Service totem_RAS_6,TOP PRODUCT ⏎ COVERAGE,,23,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0229,WL,CH_AMF_Service totem_RAS_6,PRODUCT OFFER ANALYSIS,,23,shown in CAPITALS
+WL-0230,WL,CH_AMF_Service totem_RAS_6,UNDERSTAND THE IMPORTANCE OF PRODUCT OFFERINGS BY OEMS AND SPECIFICATIONS.,,75,shown in CAPITALS
+WL-0231,WL,CH_AMF_Service totem_RAS_6,**VISUAL COMPARISON** ⏎ OF **CARPARK EVOLUTION** BETWEEN DIFFERENT YEARS.,,70,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0232,WL,CH_AMF_Service totem_RAS_6,**CONSTANT INSIGHT** ON SELECTED CRITERIA'S WHICH YOU STARTED WITH.,,71,shown in CAPITALS | keep **stars** around the bold words
+WL-0233,WL,CH_AMF_Service totem_RAS_6,**EASY COMPARISON** BETWEEN THE DIFFERENT SELECTED **PRODUCTS** AND **DASHBOARDS.**,,78,shown in CAPITALS | keep **stars** around the bold words
+WL-0234,WL,CH_AMF_Service totem_RAS_6,"INSIGHT ON **AGE SPLIT** OF THE VEHICLES COVERED WITH THE **SELECTED PRODUCT** IN THE **SELECTED MARKET(S), INCLUDING COMPARISON OVER THE YEARS.**",,145,shown in CAPITALS | keep **stars** around the bold words
+WL-0235,WL,CH_AMF_Service totem_RAS_6,INSIGHT ON **TOP 10 VEHICLES** LINKED ⏎ TO THE SELECTED PRODUCT BASED ON **AMOUNT OF VIO** (VEHICLES IN OPERATION) IN **THE SELECTED MARKET(S).**,INSIGHT ON **TOP 10 VEHICLES** LINKED ⏎ TO THE SELECTED PRODUCT BASED ON **AMOUNT OF VIO** (VEHICLES IN OPERATION) IN **THE SELECTED MARKET(S).**,135,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0236,WL,CH_AMF_Service totem_RAS_6,"**PRODUCT INSIGHT EXPLAINING CARPARK COVERAGE** FOR THE SELECTED PRODUCT AND MARKET(S), SPLITTED BY TOTAL AREA, COUNTRY AND MAKES.",,141,shown in CAPITALS | keep **stars** around the bold words
+WL-0237,WL,CH_AMF_Service totem_RAS_7,YEARLY EVOLUTION ⏎ OF FUEL TYPE,,33,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0238,WL,CH_AMF_Service totem_RAS_7,INSIGHTS ON CARPARK EVOLUTION,,30,shown in CAPITALS
+WL-0239,WL,CH_AMF_Service totem_RAS_7,"**MONITOR THE EVOLUTION OF FUEL TYPES,** ⏎ OEM'S AND PRODUCT IMPORTANCE IN YOUR MARKET.",,90,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0240,WL,CH_AMF_Service totem_RAS_8,BENEFITS AND ADVANTAGES,,26,shown in CAPITALS
+WL-0241,WL,CH_AMF_Service totem_RAS_8,NEW VEHICLE TRACKING,,21,shown in CAPITALS
+WL-0242,WL,CH_AMF_Service totem_RAS_8,STOCK BUILDING AND CROSS SELLING,,33,shown in CAPITALS
+WL-0243,WL,CH_AMF_Service totem_RAS_8,MARKET UNDERSTANDING,,21,shown in CAPITALS
+WL-0244,WL,CH_AMF_Service totem_RAS_8,**TRACK NEW VEHICLES** APPEARING ON THE MARKET AND THE **RANGES** AND **PRODUCTS** THAT ARE NEEDED **TO SERVICE THEM.**,,104,shown in CAPITALS | keep **stars** around the bold words
+WL-0245,WL,CH_AMF_Service totem_RAS_8,"HELPS IN **STOCK BUILDING, CROSS SELLING,** AND HIGHLIGHTING THE IMPORTANCE ⏎ OF **NEW PRODUCT INTRODUCTIONS.**",,117,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0246,WL,CH_AMF_Service totem_RAS_8,GAIN A BETTER UNDERSTANDING OF **PC** ( PASSENGER CARS) AND **LCV** (LIGHT COMMERCIAL VEHICLES) **MARKET EVOLUTIONS LINKED TO LUBRICANT PRODUCT OFFERS.**,,146,shown in CAPITALS | keep **stars** around the bold words
+WL-0247,WL,CH_AMF_Service totem_RAS_9,Contact your account manager ⏎ today to get insights ⏎ on your region. ⏎ THANK YOU FOR WATCHING!,,103,⏎ = line break on screen; move it where your language needs it
+WL-0248,WL,CH_AMF_Service totem_RAS_9,READY TO ⏎ ENHANCE YOUR ⏎ MARKET ANALYSIS?,,46,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0249,WL,CH_AMF_Service totem_RAS_10,**CLICK HERE** ⏎ AND DISCOVER OUR ⏎ OTHER SERVICES.,,46,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0250,WL,WL_AMF_Service totem_LubriScan_1  (+8 more videos),**LUBRISCAN** ⏎ USED OIL ⏎ ANALYSIS,,31,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0251,WL,CH_AMF_Service totem_RAS_1  (+10 more videos),**RANGE** ⏎ **ANALYSIS** ⏎ **SYSTEM** (RAS),,31,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0252,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5,"**Live data,** no outdated **information**",,36,keep **stars** around the bold words
+WL-0253,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5,**Removes manual** product-data **maintenance**,,39,keep **stars** around the bold words
+WL-0254,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5,Keeps **customers** on **your site**,,31,keep **stars** around the bold words
+WL-0255,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5  (+1 more videos),**Boosts e-ordering** and **webshop conversions**,,47,keep **stars** around the bold words
+WL-0256,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5,**Reduces** wrong-oil returns and claims,,41,keep **stars** around the bold words
+WL-0257,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,**Replaces gut-feel planning** with **data**,,37,keep **stars** around the bold words
+WL-0258,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,"**Sharper annual business reviews,** shared fact base",,56,keep **stars** around the bold words
+WL-0259,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,Surfaces **under-served segments** and **growth headroom**,,57,keep **stars** around the bold words
+WL-0260,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,**De-risks investment** in **declining** or **saturated** categories,,64,keep **stars** around the bold words
+WL-0261,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,**Faster ramp** for **new sales managers** and **country leads**,,54,keep **stars** around the bold words
+WL-0262,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7,**Recovers the sales** you're **losing** to **range gaps**,,50,keep **stars** around the bold words
+WL-0263,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7,**Cash back** from rationalised stock,,37,keep **stars** around the bold words
+WL-0264,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7,"Range reviews **backed by parc data,** not gut feel",,51,keep **stars** around the bold words
+WL-0265,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7,More revenue per customer through **up-sell** and **cross-sell**,,57,keep **stars** around the bold words
+WL-0266,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7,**Ready for new vehicles** before competitors are,,51,keep **stars** around the bold words
+WL-0267,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5,**Cuts wrong-oil returns** and **warranty risk**,,41,keep **stars** around the bold words
+WL-0268,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5,Builds counter **confidence** and **autonomy**,,38,keep **stars** around the bold words
+WL-0269,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5,**Frees** your **technical team** from routine queries,,50,keep **stars** around the bold words
+WL-0270,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5,**Mobile-ready** for **workshops** and **sales reps** on the move,,59,keep **stars** around the bold words
+WL-0271,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6,**Reduce wrong-oil returns** and **warranty risk**,,45,keep **stars** around the bold words
+WL-0272,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6,"**Integration in weeks,** not quarters",,39,keep **stars** around the bold words
+WL-0273,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6,**Removes manual** product-data **work**,,36,keep **stars** around the bold words
+WL-0274,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6,**One data source** under every Wolf service,,46,keep **stars** around the bold words
+WL-0275,WL,TecDoc_Benefits_EN,"**Consistent service downstream** (Recommendation Tool, ⏎ API Feed, Range Analyzer)",,87,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0276,WL,TecDoc_Benefits_EN,Fewer **wrong-oil returns**,,26,keep **stars** around the bold words
+WL-0277,WL,TecDoc_Benefits_EN,**Lower warranty risk** across the board,,41,keep **stars** around the bold words
+WL-0278,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1  (+6 more videos),CONNECT ⏎ **API FEED** ⏎ **INTEGRATION**,,29,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0279,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1  (+5 more videos),CONNECT ⏎ **MARKET** ⏎ **ANALYZER**,,24,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0280,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1  (+7 more videos),CONNECT ⏎ **RANGE** ⏎ **ANALYZER**,,23,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0281,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1  (+4 more videos),CONNECT ⏎ **RECOMMENDATION** ⏎ **TOOL**,,29,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0282,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1  (+6 more videos),CONNECT ⏎ **TECDOC**,,14,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+WL-0283,WL,WL_AMF_Service totem_Cataloguing Services_1  (+5 more videos),**CATALOGUING** ⏎ **SERVICES** ⏎ INTERCONNECTIVITY,,38,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+WL-0284,WL,WL_AMF_Service totem_Cataloguing Services_3,SCENARIO 1,SCENARIO 1,13,keep as is - product / specification code | shown in CAPITALS
+WL-0285,WL,WL_AMF_Service totem_Cataloguing Services_3,TECDOC ⏎ CATALOGUE,,18,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0286,WL,WL_AMF_Service totem_Cataloguing Services_5,SCENARIO 3,SCENARIO 3,13,keep as is - product / specification code | shown in CAPITALS
+WL-0287,WL,WL_AMF_Service totem_Cataloguing Services_5,API DATA ⏎ PACKAGE,,18,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0288,WL,WL_AMF_Service totem_Cataloguing Services_4,SCENARIO 2,SCENARIO 2,13,keep as is - product / specification code | shown in CAPITALS
+WL-0289,WL,WL_AMF_Service totem_Cataloguing Services_4,RECOMMENDATION ⏎ TOOL,,21,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+WL-0290,WL,Home title_EN,360° SERVICES,,13,shown in CAPITALS
+WL-0291,WL,Home title_EN,SEGMENT OFFERING,,16,shown in CAPITALS
+WL-0292,WL,Button_Language_DE,Sprache ändern,,14,
+WL-0293,WL,Button_Language_EN,Change language,,15,
+WL-0294,WL,Button_Language_ES  (+1 more videos),Cambiar idioma,,14,
+WL-0295,WL,Button_Language_FR,Changer de langue,,17,
+WL-0296,WL,Button_Language_NL,Verander taal,,13,
+WL-0297,WL,Button_Main menu_DE,Hauptmenü,,9,
+WL-0298,WL,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA  (+33 more videos),Main menu,,9,
+WL-0299,WL,Button_Main menu_ES,Menú principal,,14,
+WL-0300,WL,Button_Main menu_FR,Menu principal,,14,
+WL-0301,WL,Button_Main menu_IT,Menù principale,,15,
+WL-0302,WL,Button_Main menu_NL,Hoofdmenu,,9,
+CH-0001,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,API FEED ⏎ INTEGRATION,,23,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0002,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,**No e-commerce conversion loss** to outdated content.,,57,keep **stars** around the bold words
+CH-0003,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,Keeps **customers** ⏎ on your **site.**,,34,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0004,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,**Product and/ or vehicle-fit data** flowing straight into your **ERP and/ or webshop.**,,90,keep **stars** around the bold words
+CH-0005,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,DATABASE ACCESS,,17,shown in CAPITALS
+CH-0006,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,GRANTED PER **API KEY**,,21,shown in CAPITALS | keep **stars** around the bold words
+CH-0007,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,Can be **integrated** for **back-end and front-end usage.**,,52,keep **stars** around the bold words
+CH-0008,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,1 ⏎ 2 ⏎ 3 ⏎ 4 ⏎ 5 ⏎ 6 ⏎ 7 ⏎ 8 ⏎ 9 ⏎ 10 ⏎ 11 ⏎ 12 ⏎ 13 ⏎ 14 ⏎ 15 ⏎ 16 ⏎ 17 ⏎ 18 ⏎ 19 ⏎ 20 ⏎ 21 ⏎ 22 ⏎ 23 ⏎ 24 ⏎ 25,1 ⏎ 2 ⏎ 3 ⏎ 4 ⏎ 5 ⏎ 6 ⏎ 7 ⏎ 8 ⏎ 9 ⏎ 10 ⏎ 11 ⏎ 12 ⏎ 13 ⏎ 14 ⏎ 15 ⏎ 16 ⏎ 17 ⏎ 18 ⏎ 19 ⏎ 20 ⏎ 21 ⏎ 22 ⏎ 23 ⏎ 24 ⏎ 25,74,"keep as is - no words (number, code or symbol) | ⏎ = line break on screen; move it where your language needs it"
+CH-0009,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,"const vehicleData = { ⏎ brand: ""TOYOTA"", ⏎ model: ""Hilux MK VII 2.5 75kW RWD (KUN15)"", ⏎ buildYear: ""2005-2016"", ⏎ ⏎ engine: { ⏎ code: ""2KD-FTV"", ⏎ capacity: 6.9 ⏎ }, ⏎ ⏎ recommendations: [ ⏎ { ⏎ id: 262382, ⏎ product: ""WOLF OFFICIALTECH C3 5W30"", ⏎ viscosity: ""5W30"" ⏎ }, ⏎ { ⏎ id: 393278, ⏎ product: ""WOLF OFFICIALTECH 5W-30 MS-GD"", ⏎ viscosity: ""5W30"" ⏎ } ⏎ ] ⏎ }; ⏎ ⏎ console.log(vehicleData);","const vehicleData = { ⏎ brand: ""TOYOTA"", ⏎ model: ""Hilux MK VII 2.5 75kW RWD (KUN15)"", ⏎ buildYear: ""2005-2016"", ⏎ ⏎ engine: { ⏎ code: ""2KD-FTV"", ⏎ capacity: 6.9 ⏎ }, ⏎ ⏎ recommendations: [ ⏎ { ⏎ id: 262382, ⏎ product: ""WOLF OFFICIALTECH C3 5W30"", ⏎ viscosity: ""5W30"" ⏎ }, ⏎ { ⏎ id: 393278, ⏎ product: ""WOLF OFFICIALTECH 5W-30 MS-GD"", ⏎ viscosity: ""5W30"" ⏎ } ⏎ ] ⏎ }; ⏎ ⏎ console.log(vehicleData);",489,keep as is - code sample shown on screen | ⏎ = line break on screen; move it where your language needs it
+CH-0010,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,Provided in **JSON-format.**,,28,keep **stars** around the bold words
+CH-0011,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2,**Details on:** Product Data and Vehicle recommendations.,,56,keep **stars** around the bold words
+CH-0012,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,TWO API,,9,shown in CAPITALS
+CH-0013,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,FUNCTIONALITIES AVAILABLE,,28,shown in CAPITALS
+CH-0014,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Available sizes,,20,
+CH-0015,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Part numbers,,12,
+CH-0016,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Technical data sheet,,22,
+CH-0017,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Product specifications,,23,
+CH-0018,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Retrieve detailed information on products and related ⏎ part numbers.,,72,⏎ = line break on screen; move it where your language needs it
+CH-0019,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Product API,,14,
+CH-0020,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,2,2,1,"keep as is - no words (number, code or symbol)"
+CH-0021,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,RECOMMENDED,,14,
+CH-0022,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+2 more videos),ALTERNATIVE,,14,
+CH-0023,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Find match between vehicles and product codes.,,48,
+CH-0024,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,Recommendations API,,21,
+CH-0025,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3,1,1,1,"keep as is - no words (number, code or symbol)"
+CH-0026,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4,EMBEDDED,,10,shown in CAPITALS
+CH-0027,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4,WHERE YOUR **CUSTOMERS BUY**,,27,shown in CAPITALS | keep **stars** around the bold words
+CH-0028,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4,"Mobile, desktop or in-store, the **same accurate answer** wherever the customer asks.",,83,keep **stars** around the bold words
+CH-0029,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4,"Plug into your **webshop,** ⏎ your **retail POS tablet,** or both.",,61,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0030,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+15 more videos),BENEFITS,,10,shown in CAPITALS
+CH-0031,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6  (+4 more videos),TO RETURN TO THE **MAIN MENU**,,27,shown in CAPITALS | keep **stars** around the bold words
+CH-0032,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6  (+4 more videos),TAP **HERE**,,10,shown in CAPITALS | keep **stars** around the bold words
+CH-0033,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,COUNTRIES,,12,shown in CAPITALS
+CH-0034,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,0,0,1,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0035,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,REPRESENTING,,16,shown in CAPITALS
+CH-0036,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,Source: Kline,,17,
+CH-0037,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,OF THE LUBRICANTS DEMAND IN THE WORLD,,42,shown in CAPITALS
+CH-0038,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,%,%,1,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0039,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,95,95,2,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0040,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1,A QUANTIFIED VIEW COVERING MORE THAN,,41,shown in CAPITALS
+CH-0041,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,DEMAND SPLIT ⏎ BY APPLICATION,,32,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0042,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2  (+1 more videos),VISCOSITY GRADE,,20,shown in CAPITALS
+CH-0043,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,GREASE,,8,shown in CAPITALS
+CH-0044,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,GEAR OIL,,10,shown in CAPITALS
+CH-0045,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,TRANSMISSION FLUID,,24,shown in CAPITALS
+CH-0046,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2  (+1 more videos),ENGINE OIL,,13,shown in CAPITALS
+CH-0047,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,TOTAL ADDRESSABLE MARKET SIZING BY,,39,shown in CAPITALS
+CH-0048,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2  (+1 more videos),SEGMENT,,9,shown in CAPITALS
+CH-0049,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,REGION,,8,shown in CAPITALS
+CH-0050,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2,COUNTRY,,9,shown in CAPITALS
+CH-0051,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3,"See where the **market is shifting,** where you're **over-** ⏎ **or under-exposed,** and where the **growth and decline trends are pulling** demand.",,142,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0052,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3,PRODUCT CATEGORY,,18,shown in CAPITALS
+CH-0053,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3,LUBRICANTS MARKET EVOLUTION BY,,32,shown in CAPITALS
+CH-0054,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4,"Delivered through an **interactive dashboard** and **joint commercial reviews,** with **tailored country reports** on priority markets.",,126,keep **stars** around the bold words
+CH-0055,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4,YOUR OWN SALES,,16,shown in CAPITALS
+CH-0056,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4,MAPPED AGAINST THE ADDRESSABLE MARKET,,38,shown in CAPITALS
+CH-0057,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4,**Exposing share gaps** and **growth headroom** by segment.,,52,keep **stars** around the bold words
+CH-0058,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,AND WHERE ⏎ IT DOESN’T,,24,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0059,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,SEE WHERE ⏎ YOUR RANGE FITS ⏎ THE CAR PARC,,46,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0060,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,Find the **new vehicles** you should **stock** for first,,49,keep **stars** around the bold words
+CH-0061,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,Find the **slow-movers tying up cash**,,39,keep **stars** around the bold words
+CH-0062,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1,Find the **gaps costing you sales**,,32,keep **stars** around the bold words
+CH-0063,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,Average Age:,,16,
+CH-0064,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,"4,58","4,58",5,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0065,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,Percentage Coverage Fitted:,,31,
+CH-0066,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,05.47%,05.47%,8,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0067,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,Unique Links:,,17,
+CH-0068,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,"45,327","45,327",8,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0069,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2  (+1 more videos),Total Parc:,,14,
+CH-0070,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,"13,492,362","13,492,362",13,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0071,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,"+ 58,42 %","+ 58,42 %",12,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0072,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,**Indicates old vehicles** or **gaps.**,,35,keep **stars** around the bold words
+CH-0073,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,**Identifies new vehicles** from the **manufacturers.**,,47,keep **stars** around the bold words
+CH-0074,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,It shows **where** the **lubricant fits** in the **circulating car parc.**,,64,keep **stars** around the bold words
+CH-0075,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,Shows vehicles with high car parc coverage in your country.,,64,
+CH-0076,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,Top product coverage 2019,,29,
+CH-0077,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2,Top product coverage,,23,
+CH-0078,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3,Parc Coverage Summary,,28,
+CH-0079,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3,"246,569,122","246,569,122",14,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0080,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3,**Check exactly where** your range fits the **vehicles on the road** and **emerging car parc.**,,92,keep **stars** around the bold words
+CH-0081,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3,ANTIFREEZE,,11,shown in CAPITALS
+CH-0082,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3,MANUAL TRANSMISSION OIL,,24,shown in CAPITALS
+CH-0083,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3,BRAKE FLUID,,14,shown in CAPITALS
+CH-0084,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3,AUTOMATIC TRANSMISSION FLUID,,32,shown in CAPITALS
+CH-0085,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3,"**Range gap** and **coverage reporting** by OEM, segment, and market.",,70,keep **stars** around the bold words
+CH-0086,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4,"FEWER SKUs,",,14,
+CH-0087,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4,HIGHER COVERAGE,,16,shown in CAPITALS
+CH-0088,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4,"**Fewer SKUs, higher coverage -** smarter inventory at point of sale.",,65,keep **stars** around the bold words
+CH-0089,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4,**Identify products** tying up **cash** and **high-demand SKUs** that need better availability.,,83,keep **stars** around the bold words
+CH-0090,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4,Top vehicle manufacturers,,33,
+CH-0091,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,BE READY BEFORE COMPETITORS CATCH UP,,41,shown in CAPITALS
+CH-0092,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,**Track new vehicles** entering the parc **and the lubricants needed** to service them.,,88,keep **stars** around the bold words
+CH-0093,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,Yearly Evolution of Fuel Type,,39,
+CH-0094,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,PETROL ⏎ ELECTRIC,,17,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0095,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,ELECTRIC,,10,shown in CAPITALS
+CH-0096,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5,DIESEL ⏎ ELECTRIC,,18,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0097,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,EVERY TIME.,,11,shown in CAPITALS
+CH-0098,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,"RIGHT PRODUCT, RIGHT VEHICLE,",,31,shown in CAPITALS
+CH-0099,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,Allows **counter staff** to **advise** with **confidence**,,52,keep **stars** around the bold words
+CH-0100,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,**Reduces** wrong-oil returns,,28,keep **stars** around the bold words
+CH-0101,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1,**24/7 available** on our website,,29,keep **stars** around the bold words
+CH-0102,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,"Across engines, transmission, brakes, coolant, and more.",,64,
+CH-0103,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,SEGMENTS,,10,shown in CAPITALS
+CH-0104,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,COVERS ALL,,13,shown in CAPITALS
+CH-0105,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,WVGZZZ5NZLW9011059,WVGZZZ5NZLW9011059,24,keep as is - product / specification code | shown in CAPITALS
+CH-0106,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,1 AVR 334,1 AVR 334,12,keep as is - product / specification code | shown in CAPITALS
+CH-0107,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,VEHICLE-TO-PRODUCT MATCHING BY,,32,shown in CAPITALS
+CH-0108,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,LICENSE PLATE,,17,shown in CAPITALS
+CH-0109,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,VIN NUMBER,,13,shown in CAPITALS
+CH-0110,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,MANUAL SELECTION,,18,shown in CAPITALS
+CH-0111,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,DROPDOWN MENU,,16,shown in CAPITALS
+CH-0112,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,RIGHT PRODUCT,,14,shown in CAPITALS
+CH-0113,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2,"**FOR ANY VEHICLE,** ⏎ IN SECONDS",,31,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0114,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,EVERYTHING THE WORKSHOP NEEDS TO,,36,shown in CAPITALS
+CH-0115,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,COMPLETE THE SERVICE,,27,shown in CAPITALS
+CH-0116,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Recommendations are drawn from the latest product database with:,,69,
+CH-0117,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Usage Conditions,,18,
+CH-0118,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Capacities,,13,
+CH-0119,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Drain Intervals,,17,
+CH-0120,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3,Product Ranking,,17,
+CH-0121,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1,THE FOUNDATION ⏎ OF PRODUCT CATALOGUING ⏎ **DATA THAT POWERS EVERYTHING ELSE**,,74,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0122,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1,"**TecDoc data, deliverable via data package if under TA contract,** can be used for your ERP, ⏎ your webshop or any other system downstream.",,137,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0123,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2,PREMIER DATA SUPPLIER,,24,shown in CAPITALS
+CH-0124,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2,THE **HIGHEST DATA QUALITY RECOGNITION** BY TECALLIANCE,,51,shown in CAPITALS | keep **stars** around the bold words
+CH-0125,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2,"**Premier Data Supplier with TecAlliance —** the highest tier of industry recognition, earned record-by-record for completeness, accuracy, and quality.",,147,keep **stars** around the bold words
+CH-0126,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3,OF BUILDING ON THE SAME DATA,,29,shown in CAPITALS
+CH-0127,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3,"**Incorrect parts** can trigger unnecessary costs of return, replacement, downtime and claims.",,91,keep **stars** around the bold words
+CH-0128,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3,Accurate product information facilitates **faster decision-making** at **Point Of Sale.**,,82,keep **stars** around the bold words
+CH-0129,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3,**Digitalization accelerates processes:** data is constantly changing and exchanged between many different systems and organizations. ⏎ **Consistent standards** ⏎ **are more than ever important.**,,200,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0130,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,TWO CONSULTATION MODES,,25,shown in CAPITALS
+CH-0131,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,FOR ONE DATA SOURCE,,20,shown in CAPITALS
+CH-0132,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,Integrating TecDoc data into your own systems?,,52,
+CH-0133,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,**Sign a contract with TecAlliance** to get access to DS-numbered data package and **import this data into your ERP and/or webshop.**,,129,keep **stars** around the bold words
+CH-0134,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,Need a live lookup?,,25,
+CH-0135,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,Use the TecDoc platform.,,27,
+CH-0136,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,"ONE SOURCE, ⏎ TWO CONSULTATION MODES",,36,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0137,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4,THE CHOICE ⏎ IS YOURS.,,24,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0138,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,DATA REFRESHED CONTINUOUSLY,,31,shown in CAPITALS
+CH-0139,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,VIA INSTANT DATA PROCESSING,,31,shown in CAPITALS
+CH-0140,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,"Also **TDS, MSDS and OEM approval documents** are linked to products, where packshots are available ⏎ on **part numbers.**",,118,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0141,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,**IDP** (Instant Data Processing) allows **continuous updates** on product specifications and vehicle linkages.,,110,keep **stars** around the bold words
+CH-0142,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,"COMPLETE, CURRENT, AND READY TO USE",,35,shown in CAPITALS
+CH-0143,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5,THE MOMENT IT LANDS IN YOUR SYSTEM,,39,shown in CAPITALS
+CH-0144,CH,CH_AMF26_360Tree_IDLE,**TAP TO DISCOVER** HOW WE DRIVE YOUR BUSINESS FORWARD,,52,shown in CAPITALS | keep **stars** around the bold words
+CH-0145,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),DEUTSCH,,7,shown in CAPITALS
+CH-0146,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),ITALIANO,,8,shown in CAPITALS
+CH-0147,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),ESPAÑOL,,7,shown in CAPITALS
+CH-0148,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),FRANÇAIS,,8,shown in CAPITALS
+CH-0149,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),NEDERLANDS,,10,shown in CAPITALS
+CH-0150,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),ENGLISH,,7,shown in CAPITALS
+CH-0151,CH,CH_AMF26_360Tree_IDLE,LANGUAGE,,8,shown in CAPITALS
+CH-0152,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),DEUTSCH ⏎ CTA,,11,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0153,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),ITALIANO ⏎ CTA,,12,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0154,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),ESPANOL ⏎ CTA,,11,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0155,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),FRANÇAIS ⏎ CTA,,12,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0156,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),NEDERLANDS ⏎ CTA,,14,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0157,CH,CH_AMF26_360Tree_IDLE  (+1 more videos),TAP TO EXPLORE ⏎ OUR LOREM ⏎ IPSUM,,32,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0158,CH,CH_AMF26_360Tree_HOME-CONNECT,CONNECT,CONNECT,7,keep as is - brand or product name | shown in CAPITALS
+CH-0159,CH,CH_AMF26_360Tree_HOME-CONNECT,ACCURACY THAT ⏎ **ELIMINATES RETURNS.**,,39,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0160,CH,CH_AMF26_360Tree_HOME-CONNECT,CATALOGUING ⏎ & DATA,,18,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0161,CH,CH_AMF26_360Tree_HOME-CONNECT,CONNECTIVITY,,12,shown in CAPITALS
+CH-0162,CH,CH_AMF26_360Tree_HOME-CONNECT  (+29 more videos),MAIN MENU,,9,shown in CAPITALS
+CH-0163,CH,WL_AMF26_360Tree_IDLE,Deutsch,,7,
+CH-0164,CH,WL_AMF26_360Tree_IDLE,Italiano,,8,
+CH-0165,CH,WL_AMF26_360Tree_IDLE,Español,,7,
+CH-0166,CH,WL_AMF26_360Tree_IDLE,Français,,8,
+CH-0167,CH,WL_AMF26_360Tree_IDLE,Nederlands,,10,
+CH-0168,CH,WL_AMF26_360Tree_IDLE,English,,7,
+CH-0169,CH,CH_AMF_Service totem_RAS_1,**WELCOME TO OUR** ⏎ **RANGE ANALYSIS SYSTEM** ⏎ (RAS) **SERVICE**,,57,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0170,CH,CH_AMF_Service totem_RAS_1,Gain valuable insights ⏎ into **carparc** and ⏎ **market evolution.**,,67,keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0171,CH,CH_AMF_Service totem_RAS_2,"OUR **'RANGE ANALYSIS SYSTEM (RAS)'** PROVIDES INSIGHTS AND AN OVERVIEW OF **PC** (PASSENGER CARS) AND **LCV** (LIGHT COMMERCIAL VEHICLES) ⏎ **CARPARK EVOLUTION** IN VARIOUS REGIONS ⏎ AND COUNTRIES. ⏎ ⏎ WE COMBINE **FACT-BASED CARPARK DATA** WITH ⏎ OUR PRODUCT RECOMMENDATION FOR MULTIPLE APPLICATIONS, SUCH AS ENGINE OILS, COOLANTS AND TRANSMISSION FLUIDS, **TO GIVE YOUR COMPANY** ⏎ **A COMPETITIVE ADVANTAGE**.",,381,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0172,CH,CH_AMF_Service totem_RAS_2,WHAT IS IT?,,14,shown in CAPITALS
+CH-0173,CH,CH_AMF_Service totem_RAS_3,LIST OF COUNTRIES WHERE WE HAVE CAR PARK DATA AVAILABLE,,56,shown in CAPITALS
+CH-0174,CH,CH_AMF_Service totem_RAS_3,ASIA AND ⏎ PACIFIC,,16,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0175,CH,CH_AMF_Service totem_RAS_3,MIDDLE EAST ⏎ AND AFRICA,,24,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0176,CH,CH_AMF_Service totem_RAS_3,EUROPE,,6,shown in CAPITALS
+CH-0177,CH,CH_AMF_Service totem_RAS_3,AMERICAS,,8,shown in CAPITALS
+CH-0178,CH,CH_AMF_Service totem_RAS_3,AUSTRALIA ⏎ CHINA ⏎ INDONESIA ⏎ KAZAKHSTAN ⏎ KOREA (REPUBLIC) ⏎ MALAYSIA ⏎ PHILIPPINES ⏎ TAIWAN ⏎ VIETNAM,,93,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0179,CH,CH_AMF_Service totem_RAS_3,ALGERIA ⏎ EGYPT ⏎ ISRAEL ⏎ MOROCCO ⏎ SAUDI ARABIA ⏎ SOUTH AFRICA ⏎ TUNISIA ⏎ TURKEY ⏎ UNITED ARAB EMIRATES,,94,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0180,CH,CH_AMF_Service totem_RAS_3,PORTUGAL ⏎ RUMANIA ⏎ SERBIA ⏎ SLOVENIA ⏎ SLOWAKIAN REPUBLIC ⏎ SPAIN ⏎ SWEDEN ⏎ SWITZERLAND ⏎ UKRAINE,,88,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0181,CH,CH_AMF_Service totem_RAS_3,GERMANY ⏎ GREAT BRITAIN ⏎ GREECE ⏎ HUNGARY ⏎ IRELAND ⏎ ITALY ⏎ LATVIA ⏎ LITHUANIA ⏎ NETHERLANDS ⏎ NORWAY ⏎ POLAND,,97,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0182,CH,CH_AMF_Service totem_RAS_3,AUSTRIA ⏎ BELGIUM ⏎ BOSNIA-HERZEGOVINA ⏎ BULGARIA ⏎ CROATIA ⏎ CZECH REPUBLIC ⏎ DENMARK ⏎ ESTONIA ⏎ FINLAND ⏎ FRANCE,,101,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0183,CH,CH_AMF_Service totem_RAS_3,CANADA ⏎ USA ⏎ BRAZIL ⏎ COLOMBIA ⏎ MEXICO ⏎ PERU ⏎ VENEZUELA,,50,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0184,CH,CH_AMF_Service totem_RAS_4,ENGINE OIL ⏎ BY OEMS,,20,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0185,CH,CH_AMF_Service totem_RAS_4,MARKET SHARE TRACKING,,22,shown in CAPITALS
+CH-0186,CH,CH_AMF_Service totem_RAS_4,**TRACK OEMS' MARKET SHARES** IN ⏎ SPECIFIC AREAS AND COUNTRIES**.**,,60,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0187,CH,CH_AMF_Service totem_RAS_5,TOP VEHICLES ⏎ MANUFACTURER,,29,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0188,CH,CH_AMF_Service totem_RAS_5,INSIGHT CLARIFICATION,,22,shown in CAPITALS
+CH-0189,CH,CH_AMF_Service totem_RAS_5,CLARIFY **INSIGHTS NEEDED** AND DISCUSS WITH THE PRODUCT MARKETING TEAM ⏎ FOR **DETAILED ANALYSIS**.,,103,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0190,CH,CH_AMF_Service totem_RAS_6,TOP PRODUCT ⏎ COVERAGE,,23,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0191,CH,CH_AMF_Service totem_RAS_6,PRODUCT OFFER ANALYSIS,,23,shown in CAPITALS
+CH-0192,CH,CH_AMF_Service totem_RAS_6,UNDERSTAND THE IMPORTANCE OF PRODUCT OFFERINGS BY OEMS AND SPECIFICATIONS.,,75,shown in CAPITALS
+CH-0193,CH,CH_AMF_Service totem_RAS_6,**VISUAL COMPARISON** ⏎ OF **CARPARK EVOLUTION** BETWEEN DIFFERENT YEARS.,,70,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0194,CH,CH_AMF_Service totem_RAS_6,**CONSTANT INSIGHT** ON SELECTED CRITERIA'S WHICH YOU STARTED WITH.,,71,shown in CAPITALS | keep **stars** around the bold words
+CH-0195,CH,CH_AMF_Service totem_RAS_6,**EASY COMPARISON** BETWEEN THE DIFFERENT SELECTED **PRODUCTS** AND **DASHBOARDS.**,,78,shown in CAPITALS | keep **stars** around the bold words
+CH-0196,CH,CH_AMF_Service totem_RAS_6,"INSIGHT ON **AGE SPLIT** OF THE VEHICLES COVERED WITH THE **SELECTED PRODUCT** IN THE **SELECTED MARKET(S), INCLUDING COMPARISON OVER THE YEARS.**",,145,shown in CAPITALS | keep **stars** around the bold words
+CH-0197,CH,CH_AMF_Service totem_RAS_6,INSIGHT ON **TOP 10 VEHICLES** LINKED ⏎ TO THE SELECTED PRODUCT BASED ON **AMOUNT OF VIO** (VEHICLES IN OPERATION) IN **THE SELECTED MARKET(S).**,INSIGHT ON **TOP 10 VEHICLES** LINKED ⏎ TO THE SELECTED PRODUCT BASED ON **AMOUNT OF VIO** (VEHICLES IN OPERATION) IN **THE SELECTED MARKET(S).**,135,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0198,CH,CH_AMF_Service totem_RAS_6,"**PRODUCT INSIGHT EXPLAINING CARPARK COVERAGE** FOR THE SELECTED PRODUCT AND MARKET(S), SPLITTED BY TOTAL AREA, COUNTRY AND MAKES.",,141,shown in CAPITALS | keep **stars** around the bold words
+CH-0199,CH,CH_AMF_Service totem_RAS_7,YEARLY EVOLUTION ⏎ OF FUEL TYPE,,33,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0200,CH,CH_AMF_Service totem_RAS_7,INSIGHTS ON CARPARK EVOLUTION,,30,shown in CAPITALS
+CH-0201,CH,CH_AMF_Service totem_RAS_7,"**MONITOR THE EVOLUTION OF FUEL TYPES,** ⏎ OEM'S AND PRODUCT IMPORTANCE IN YOUR MARKET.",,90,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0202,CH,CH_AMF_Service totem_RAS_8,BENEFITS AND ADVANTAGES,,26,shown in CAPITALS
+CH-0203,CH,CH_AMF_Service totem_RAS_8,NEW VEHICLE TRACKING,,21,shown in CAPITALS
+CH-0204,CH,CH_AMF_Service totem_RAS_8,STOCK BUILDING AND CROSS SELLING,,33,shown in CAPITALS
+CH-0205,CH,CH_AMF_Service totem_RAS_8,MARKET UNDERSTANDING,,21,shown in CAPITALS
+CH-0206,CH,CH_AMF_Service totem_RAS_8,**TRACK NEW VEHICLES** APPEARING ON THE MARKET AND THE **RANGES** AND **PRODUCTS** THAT ARE NEEDED **TO SERVICE THEM.**,,104,shown in CAPITALS | keep **stars** around the bold words
+CH-0207,CH,CH_AMF_Service totem_RAS_8,"HELPS IN **STOCK BUILDING, CROSS SELLING,** AND HIGHLIGHTING THE IMPORTANCE ⏎ OF **NEW PRODUCT INTRODUCTIONS.**",,117,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0208,CH,CH_AMF_Service totem_RAS_8,GAIN A BETTER UNDERSTANDING OF **PC** ( PASSENGER CARS) AND **LCV** (LIGHT COMMERCIAL VEHICLES) **MARKET EVOLUTIONS LINKED TO LUBRICANT PRODUCT OFFERS.**,,146,shown in CAPITALS | keep **stars** around the bold words
+CH-0209,CH,CH_AMF_Service totem_RAS_9,Contact your account manager ⏎ today to get insights ⏎ on your region. ⏎ THANK YOU FOR WATCHING!,,103,⏎ = line break on screen; move it where your language needs it
+CH-0210,CH,CH_AMF_Service totem_RAS_9,READY TO ⏎ ENHANCE YOUR ⏎ MARKET ANALYSIS?,,46,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0211,CH,CH_AMF_Service totem_RAS_10,**CLICK HERE** ⏎ AND DISCOVER OUR ⏎ OTHER SERVICES.,,46,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0212,CH,CH_AMF_Service totem_RAS_1  (+9 more videos),**RANGE** ⏎ **ANALYSIS** ⏎ **SYSTEM** (RAS),,31,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0213,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5,"**Live data,** no outdated **information**",,35,keep **stars** around the bold words
+CH-0214,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5,**Removes manual** product-data **maintenance**,,42,keep **stars** around the bold words
+CH-0215,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5,Keeps **customers** on **your site**,,29,keep **stars** around the bold words
+CH-0216,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5  (+1 more videos),**Boosts e-ordering** and **webshop conversions**,,47,keep **stars** around the bold words
+CH-0217,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5,**Reduces** wrong-oil returns and claims,,41,keep **stars** around the bold words
+CH-0218,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,**Replaces gut-feel planning** with **data**,,37,keep **stars** around the bold words
+CH-0219,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,"**Sharper annual business reviews,** shared fact base",,56,keep **stars** around the bold words
+CH-0220,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,Surfaces **under-served segments** and **growth headroom**,,57,keep **stars** around the bold words
+CH-0221,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,**De-risks investment** in **declining** or **saturated** categories,,64,keep **stars** around the bold words
+CH-0222,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5,**Faster ramp** for **new sales managers** and **country leads**,,54,keep **stars** around the bold words
+CH-0223,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,**Recovers the sales** you're **losing** to **range gaps**,,50,keep **stars** around the bold words
+CH-0224,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,**Cash back** from rationalised stock,,37,keep **stars** around the bold words
+CH-0225,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,Range reviews **backed by parc data**,,33,keep **stars** around the bold words
+CH-0226,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,More revenue per customer through **up-sell** and **cross-sell**,,57,keep **stars** around the bold words
+CH-0227,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6,**Ready for new vehicles** before competitors are,,51,keep **stars** around the bold words
+CH-0228,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4,**Cuts wrong-oil returns** and **warranty risk**,,41,keep **stars** around the bold words
+CH-0229,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4,Builds counter **confidence** and **autonomy**,,38,keep **stars** around the bold words
+CH-0230,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4,**Frees** your **technical team** from routine queries,,50,keep **stars** around the bold words
+CH-0231,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4,**Mobile-ready** for **workshops** and **sales reps** on the move,,58,keep **stars** around the bold words
+CH-0232,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6,**Reduce wrong-oil returns** and **warranty risk**,,45,keep **stars** around the bold words
+CH-0233,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6,"**Integration in weeks,** not quarters",,39,keep **stars** around the bold words
+CH-0234,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6,**Removes manual** product-data **work**,,36,keep **stars** around the bold words
+CH-0235,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6,**One data source** under every Wolf service,,46,keep **stars** around the bold words
+CH-0236,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1  (+5 more videos),CONNECT ⏎ **API FEED** ⏎ **INTEGRATION**,,29,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0237,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1  (+5 more videos),CONNECT ⏎ **MARKET** ⏎ **ANALYZER**,,24,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0238,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1  (+6 more videos),CONNECT ⏎ **RANGE** ⏎ **ANALYZER**,,23,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0239,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1  (+4 more videos),CONNECT ⏎ **RECOMMENDATION** ⏎ **TOOL**,,29,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0240,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1  (+6 more videos),CONNECT ⏎ **TECDOC**,,14,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0241,CH,WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1,API,API,3,keep as is - brand or product name | shown in CAPITALS
+CH-0242,CH,Button_Main menu_EN#1  (+1 more videos),Main menu,,9,
+CH-0243,CH,EN_CH_PRO RACING ESTER 0W-40 MS_0  (+1 more videos),TRACK-PROVEN SUSTAINABLE RACING OIL:,,41,shown in CAPITALS
+CH-0244,CH,EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE  (+1 more videos),WHAT IS ⏎ THE PRO RACING ⏎ RANGE BUILT ⏎ FOR?,,44,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0245,CH,EN_CH_PRO RACING ESTER 0W-40 MS_2  (+1 more videos),**BORN IN COLLABORATION WITH A COMPETITION TEAM** AND VALIDATED AT THE NÜRBURGRING,,89,shown in CAPITALS | keep **stars** around the bold words
+CH-0246,CH,EN_CH_PRO RACING ESTER 0W-40 MS_2  (+1 more videos),"SUSTAINABLE LUBRICATION THAT HOLDS UP UNDER THE HARSHEST CONDITIONS, ⏎ **ON TRACK OR ROAD**",,98,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0247,CH,EN_CH_PRO RACING ESTER 0W-40 MS_3  (+1 more videos),THE ESSENTIALS ⏎ TO PUSH BOUNDARIES,,33,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0248,CH,EN_CH_PRO RACING ESTER 0W-40 MS_4  (+2 more videos),SUSTAINABLE RACING OIL,,26,shown in CAPITALS
+CH-0249,CH,EN_CH_PRO RACING ESTER 0W-40 MS_5  (+1 more videos),WITHOUT COMPROMISING ON PEAK PERFORMANCE.,,46,shown in CAPITALS
+CH-0250,CH,EN_CH_PRO RACING ESTER 0W-40 MS_5,MAXIMUM **PROTECTION** AND PEAK **PERFORMANCE**,,44,shown in CAPITALS | keep **stars** around the bold words
+CH-0251,CH,EN_CH_PRO RACING ESTER 0W-40 MS_5,**PAO + ESTER RACING OIL** FORTIFIED WITH RE-REFINED BASE OIL **(RRBO)**,,71,shown in CAPITALS | keep **stars** around the bold words
+CH-0252,CH,EN_CH_PRO RACING ESTER 0W-40 MS_6,**TESTED AND PROVEN** TO PERFORM AT THE RACING TRACK,,53,shown in CAPITALS | keep **stars** around the bold words
+CH-0253,CH,EN_CH_PRO RACING ESTER 0W-40 MS_6,**VALIDATED** THROUGH WOC'S RACING SPONSORSHIPS,,49,shown in CAPITALS | keep **stars** around the bold words
+CH-0254,CH,CH_C&F_11-KEYBENEFITS  (+23 more videos),KEY BENEFITS,,16,shown in CAPITALS
+CH-0255,CH,EN_CH_PRO RACING ESTER 0W-40 MS_8,"**INCREASED ENGINE PERFORMANCE** ⏎ AND DECREASED ENGINE WEAR, EVEN UNDER SUSTAINED THERMAL STRESS",,95,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0256,CH,EN_CH_PRO RACING ESTER 0W-40 MS_9,**SUSTAINABILITY AND PROTECTION** ⏎ RE-REFINED BASE OIL CHEMISTRY WITH MOTORSPORT-GRADE DURABILITY,,98,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0257,CH,CH_C&F_COOLANT -36°C LL EVO_18-APPLICATION  (+14 more videos),PRODUCT ⏎ APPLICATION,,20,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0258,CH,EN_CH_PRO RACING ESTER 0W-40 MS_11,RACE-BRED **PERFORMANCE** WITH ROAD-GOING **RELIABILITY**,,53,shown in CAPITALS | keep **stars** around the bold words
+CH-0259,CH,EN_CH_PRO RACING ESTER 0W-40 MS_11  (+1 more videos),ENGINEERED ⏎ FOR TRACK CONDITIONS,,36,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0260,CH,EN_CH_PRO RACING ESTER 0W-40 MS_12,0W-40 **VISCOSITY** STAYS **EFFECTIVE** FROM COLD START TO RED-LINE,0W-40 **VISCOSITY** STAYS **EFFECTIVE** FROM COLD START TO RED-LINE,65,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words
+CH-0261,CH,EN_CH_PRO RACING ESTER 0W-40 MS_12,OPTIMAL FLUIDITY,,18,shown in CAPITALS
+CH-0262,CH,EN_CH_PRO RACING ESTER 0W-40 MS_13,PROVEN PERFORMANCE UNDER THE MOST **SEVERE OPERATING CONDITIONS**,,65,shown in CAPITALS | keep **stars** around the bold words
+CH-0263,CH,EN_CH_PRO RACING ESTER 0W-40 MS_13,EXCELLENT WEAR PROTECTION,,26,shown in CAPITALS
+CH-0264,CH,CH_C&F_COOLANT -36°C LL EVO_23-TECHNICALITIES  (+13 more videos),PRODUCT ⏎ TECHNICALITIES,,29,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0265,CH,EN_CH_PRO RACING ESTER 0W-40 MS_15  (+1 more videos),COMPOSED OF,,14,shown in CAPITALS
+CH-0266,CH,EN_CH_PRO RACING ESTER 0W-40 MS_15  (+1 more videos),➡ **PAO SYNTHETIC BASE OIL** ⏎ ➡ **FORTIFIED WITH ESTER** ⏎ ➡ **RE-REFINED BASE OIL (RRBO)**,,84,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0267,CH,EN_CH_PRO RACING ESTER 0W-40 MS_16  (+1 more videos),COLOUR:,,9,shown in CAPITALS
+CH-0268,CH,EN_CH_PRO RACING ESTER 0W-40 MS_16  (+1 more videos),DARK GREEN,,13,shown in CAPITALS
+CH-0269,CH,EN_CH_PRO RACING ESTER 10W-60 FS_5,AND A **LOWER PRODUCT CARBON FOOTPRINT**,,41,shown in CAPITALS | keep **stars** around the bold words
+CH-0270,CH,EN_CH_PRO RACING ESTER 10W-60 FS_5,FORMULATED WITH **RE-REFINED BASE OILS (RRBO)** FOR MEASURABLE CO₂ REDUCTION,,73,shown in CAPITALS | keep **stars** around the bold words
+CH-0271,CH,EN_CH_PRO RACING ESTER 10W-60 FS_6,**RACE-GRADE PROTECTION** THAT TRANSLATES BACK TO THE OPEN ROAD,,60,shown in CAPITALS | keep **stars** around the bold words
+CH-0272,CH,EN_CH_PRO RACING ESTER 10W-60 FS_6,**VALIDATED ON TRACK** VIA WOC'S RACING SPONSORSHIPS,,48,shown in CAPITALS | keep **stars** around the bold words
+CH-0273,CH,EN_CH_PRO RACING ESTER 10W-60 FS_8,"**PROVEN PERFORMANCE** ⏎ UNDER GENUINE MOTORSPORT RACING CONDITIONS — THE TOUGHEST RACES, RALLY & ROAD ENVIRONMENTS",,110,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0274,CH,EN_CH_PRO RACING ESTER 10W-60 FS_9,**SUSTAINABILITY AND DURABILITY** ⏎ RRBO + PAO + ESTER CHEMISTRY COMBINES LOWER CARBON FOOTPRINT WITH EXTREME THERMAL RESISTANCE,,124,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0275,CH,EN_CH_PRO RACING ESTER 10W-60 FS_11,RACE-BRED ⏎ PERFORMANCE WITH ROAD-GOING RELIABILITY,,57,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0276,CH,EN_CH_PRO RACING ESTER 10W-60 FS_12,AND **OUTSTANDING SHEAR STABILITY** UNDER SUSTAINED HIGH-RPM LOAD,,70,shown in CAPITALS | keep **stars** around the bold words
+CH-0277,CH,EN_CH_PRO RACING ESTER 10W-60 FS_12,EXCELLENT FRICTION REDUCTION,,32,shown in CAPITALS
+CH-0278,CH,EN_CH_PRO RACING ESTER 10W-60 FS_13,➡ RESISTANT TO HIGH THERMAL STRESS ⏎ ➡ PREVENTS OIL BREAKDOWN ⏎ ➡ DECREASES ENGINE WEAR,,96,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0279,CH,EN_CH_PRO RACING ESTER 10W-60 FS_13,ROBUST ADDITIVE PACKAGE,,23,shown in CAPITALS
+CH-0280,CH,Hexagon twist,ACROSS THE FULL OPERATING TEMPERATURE WINDOW,,50,shown in CAPITALS
+CH-0281,CH,CH_C&F_3-COMPOSITION  (+4 more videos),DILUTE BEFORE USE,,19,shown in CAPITALS
+CH-0282,CH,CH_C&F_3-COMPOSITION  (+4 more videos),**ANTIFREEZE** ⏎ (CONCENTRATE),,27,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0283,CH,CH_C&F_3-COMPOSITION  (+4 more videos),POUR STRAIGHT IN,,18,shown in CAPITALS
+CH-0284,CH,CH_C&F_3-COMPOSITION  (+4 more videos),**READY TO USE COOLANT** (DILUTED),,33,shown in CAPITALS | keep **stars** around the bold words
+CH-0285,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),**ANTIFREEZE** ⏎ COMPOSITION,,25,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0286,CH,CH_COOLANTS & ANTI-FREEZE_COOLANT -36°C LL EVO-REVIEWCOMP  (+1 more videos),**COOLANTS** ⏎ COMPOSITION,,23,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0287,CH,CH_C&F_1-PURPOSE  (+6 more videos),COOLANTS ⏎ & ANTIFREEZE,,24,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0288,CH,ANTIFREEZE G12+ LL  (+2 more videos),**ANTIFREEZE** ⏎ G12+ LL,**ANTIFREEZE** ⏎ G12+ LL,21,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0289,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+2 more videos),**E-PULSE** ⏎ LC COOLANT,,20,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0290,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+2 more videos),E-PULSE,E-PULSE,9,keep as is - brand or product name | shown in CAPITALS
+CH-0291,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP  (+1 more videos),**E-PULSE** ⏎ MULTI E-ATF FLUID,,26,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0292,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+2 more videos),GREASES,,9,shown in CAPITALS
+CH-0293,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+2 more videos),**GREASES** ⏎ COMPOSITION,,21,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0294,CH,ANH CA GREASE EP 2  (+1 more videos),**ANH CA** ⏎ GREASE EP 2,**ANH CA** ⏎ GREASE EP 2,18,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0295,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM  (+1 more videos),**LITHIUM COMPLEX** ⏎ GREASE EP 2,**LITHIUM COMPLEX** ⏎ GREASE EP 2,29,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0296,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP  (+2 more videos),PC HERO’S,,12,shown in CAPITALS
+CH-0297,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP  (+1 more videos),**ECO FLOW** ⏎ CVT-ATF FLUID,,23,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0298,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP  (+1 more videos),**OEM SPECIFIC** ⏎ 5W-30 MS-SFE,**OEM SPECIFIC** ⏎ 5W-30 MS-SFE,26,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0299,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+2 more videos),PRO RACING,,13,shown in CAPITALS
+CH-0300,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+18 more videos),**PRO RACING** ⏎ ESTER 0W-40 MS,**PRO RACING** ⏎ ESTER 0W-40 MS,27,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0301,CH,CH_PRO RACING ESTER 10W-60 FS_2-4  (+18 more videos),**PRO RACING** ⏎ ESTER 10W-60 FS,**PRO RACING** ⏎ ESTER 10W-60 FS,28,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0302,CH,EN_CH_PRO RACING ESTER 0W-40 MS_0  (+1 more videos),TRACK PROVEN IN **HARSH RACING CONDITIONS**,,44,shown in CAPITALS | keep **stars** around the bold words
+CH-0303,CH,EN_CH_PRO RACING ESTER 0W-40 MS_0  (+1 more videos),**LOW CARBON FOOTPRINT** WITHOUT COMPROMISING PERFORMANCE,,60,shown in CAPITALS | keep **stars** around the bold words
+CH-0304,CH,EN_CH_PRO RACING ESTER 0W-40 MS_0  (+1 more videos),"FORMULATED WITH **RRBO, PAO, AND ESTER** TECHNOLOGY",,48,shown in CAPITALS | keep **stars** around the bold words
+CH-0305,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+6 more videos),COMPOSED ⏎ TO BEAT ⏎ THE ODDS,,26,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0306,CH,CH_C&F_6-ESSENTIALS  (+8 more videos),THE ESSENTIALS ⏎ TO PUSH ⏎ BOUNDARIES,,37,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0307,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+10 more videos),KEY ⏎ BENEFITS,,12,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0308,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+10 more videos),WHAT IS THE ⏎ PURPOSE OF ⏎ THIS RANGE?,,36,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0309,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM  (+1 more videos),PRODUCT ⏎ SPECIFICATIONS,,23,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0310,CH,CH_MAIN_IDLE,TAP TO EXPLORE ⏎ THIS PRODUCT,,31,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0311,CH,CH_MAIN_LANGUAGE,РУССКИЙ,,7,shown in CAPITALS
+CH-0312,CH,EN_CH_COOLANT_0,ONE COOLANT FOR MAXIMUM VEHICLE COVERAGE,,43,shown in CAPITALS
+CH-0313,CH,CH_C&F_1-PURPOSE  (+1 more videos),WHAT MAKES OUR COOLANT ⏎ RANGE ⏎ STAND OUT?,,42,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0314,CH,CH_C&F_2  (+1 more videos),"OUR RANGE IS **ENGINEERED** ⏎ **TO DO BOTH, LONGER**",,44,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0315,CH,EN_CH_COOLANT_2,"EVERY **VEHICLE AND MACHINE**, MOVING OR STATIONARY, DEPENDS ON **COOLANTS** TO **MANAGE HEAT** AND PROTECT **CRITICAL COMPONENTS FROM CORROSION**",,140,shown in CAPITALS | keep **stars** around the bold words
+CH-0316,CH,CH_C&F_3-COMPOSITION  (+1 more videos),TWO FORMATS ⏎ ONE PURPOSE,,26,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0317,CH,CH_C&F_3-COMPOSITION  (+5 more videos),ADDITIVES,,12,shown in CAPITALS
+CH-0318,CH,CH_C&F_3-COMPOSITION  (+3 more videos),WATER,,6,shown in CAPITALS
+CH-0319,CH,CH_C&F_3-COMPOSITION  (+3 more videos),GLYCOL,,8,shown in CAPITALS
+CH-0320,CH,CH_C&F_3-COMPOSITION  (+1 more videos),ENGINEERED TO ⏎ OUTPERFORM,,24,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0321,CH,CH_C&F_4  (+1 more videos),**ADDITIVES** ⏎ FOR **CORROSION DEFENCE**,,32,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0322,CH,CH_C&F_4  (+1 more videos),**GLYCOL** ⏎ FOR **FREEZING AND BOILING PROTECTION**,,44,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0323,CH,CH_C&F_4  (+1 more videos),**WATER** ⏎ FOR **HEAT TRANSFER**,,24,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0324,CH,CH_C&F_4  (+1 more videos),INSIDE **EVERY BOTTLE** ⏎ A **PRECISE BLEND** OF,,43,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0325,CH,EN_CH_COOLANT_5-COOLANT,* ORGANIC ACID TECHNOLOGY ⏎ ** OAT + PHOSPHORUS AND SILICIUM,,66,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0326,CH,EN_CH_COOLANT_5-COOLANT,**TRADITIONAL COOLANT TECHNOLOGIES** VS **OAT*** AND THE NEXT STEP: **PSI-OAT****,,76,shown in CAPITALS | keep **stars** around the bold words
+CH-0327,CH,CH_C&F_7  (+1 more videos),**GXX** CODES,,12,shown in CAPITALS | keep **stars** around the bold words
+CH-0328,CH,EN_CH_COOLANT_7,G11,G11,3,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0329,CH,EN_CH_COOLANT_7,REFLECT **VW GROUP** ⏎ **OEM SPECIFICATIONS** ⏎ — THE DE-FACTO MARKET REFERENCE FOR COOLANT PERFORMANCE,,102,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0330,CH,CH_C&F_9  (+1 more videos),EU 2024 ⏎ LEGISLATION,EU 2024 ⏎ LEGISLATION,21,keep as is - product / specification code | shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0331,CH,CH_C&F_9  (+1 more videos),**BORATES ABOVE 0.3%** ⏎ AND **2-EHA** (2-ETHYLHEXANOIC ACID) ⏎ COMPOUNDS **ARE NO LONGER PERMITTED IN EUROPE**,,99,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0332,CH,CH_C&F_9  (+1 more videos),OUR ENTIRE RANGE ⏎ IS **FULLY COMPLIANT**,,37,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0333,CH,CH_C&F_10  (+3 more videos),MISCIBILITY,,14,shown in CAPITALS
+CH-0334,CH,CH_C&F_10  (+1 more videos),NOT ⏎ MISCIBLE,,12,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0335,CH,CH_C&F_10  (+1 more videos),"MISCIBLE, BUT DECREASED ⏎ CORROSION PROTECTION",,46,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0336,CH,CH_C&F_10  (+1 more videos),MISCIBLE ⏎ IN ANY RATIO,,22,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0337,CH,CH_C&F_10  (+1 more videos),HOW TO REPLENISH,,16,shown in CAPITALS
+CH-0338,CH,EN_CH_COOLANT_9,FIRST FILL,,10,shown in CAPITALS
+CH-0339,CH,CH_C&F_14  (+1 more videos),**EFFICIENT HEAT TRANSFER AND CORROSION PROTECTION** ACROSS THE FULL OPERATING TEMPERATURE WINDOW,,94,shown in CAPITALS | keep **stars** around the bold words
+CH-0340,CH,CH_C&F_15  (+1 more videos),**DEPENDABLE COLD-WEATHER PERFORMANCE** THROUGH RELIABLE STARTS AND STRONG PROTECTION DOWN TO EXTREMELY LOW TEMPERATURES,,124,shown in CAPITALS | keep **stars** around the bold words
+CH-0341,CH,EN_CH_COOLANT_13,"SAFEGUARDS ALUMINIUM, ALLOYS, AND MODERN ENGINE COMPONENTS",,64,shown in CAPITALS
+CH-0342,CH,CH_C&F_16  (+1 more videos),OUTSTANDING MATERIAL PROTECTION,,35,shown in CAPITALS
+CH-0343,CH,CH_C&F_17  (+1 more videos),**FULLY COMPLIANT WITH EU 2024 LEGISLATION —** BORATE AND ⏎ 2-EHA FREE,,74,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0344,CH,CH_C&F_COOLANT -36°C LL EVO_19  (+1 more videos),**PLUG** ⏎ AND **PLAY**,,17,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0345,CH,EN_CH_COOLANT_16,"POUR STRAIGHT INTO ⏎ THE COOLING SYSTEM FOR INSTANT, OPTIMAL ENGINE PROTECTION",,86,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0346,CH,EN_CH_COOLANT_16,NO DILUTION REQUIRED:,,22,shown in CAPITALS
+CH-0347,CH,EN_CH_COOLANT_17,"A PREMIUM, CROSS-SEGMENT PSI-OAT SOLUTION WHICH IS BROADLY COMPATIBLE ACROSS PASSENGER CAR AND HEAVY-DUTY APPLICATIONS",,133,shown in CAPITALS
+CH-0348,CH,EN_CH_COOLANT_18,"**VW GROUP G12 EVO** — ⏎ THE LATEST SPECIFICATION, **REPLACING G13 AND G12++**",,77,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0349,CH,EN_CH_COOLANT_18,COVERS MORE THAN ⏎ **188 MILLION** VEHICLES WORLDWIDE,COVERS MORE THAN ⏎ **188 MILLION** VEHICLES WORLDWIDE,55,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0350,CH,CH_C&F_COOLANT -36°C LL EVO_22  (+1 more videos),BROAD COMPATIBILITY,,25,shown in CAPITALS
+CH-0351,CH,EN_CH_COOLANT_19,"USABLE IN APPLICATIONS REQUIRING **G12+, G12, AND G11,** IN ADDITION TO **G13 AND G12++**","USABLE IN APPLICATIONS REQUIRING **G12+, G12, AND G11,** IN ADDITION TO **G13 AND G12++**",84,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words
+CH-0352,CH,EN_CH_COOLANT_19,**STREAMLINES** COOLANT ⏎ SELECTION AND INVENTORY,,50,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0353,CH,CH_C&F_COOLANT -36°C LL EVO_24  (+1 more videos),PSI-OAT CORROSION PROTECTION,,32,shown in CAPITALS
+CH-0354,CH,EN_CH_COOLANT_21,**ORGANIC ACID TECHNOLOGY** ⏎ **+ PHOSPHORUS & SILICIUM** ⏎ **MINERAL INHIBITORS** ⏎ ⏎ ➡ DELIVER MAXIMUM DEFENCE ⏎ AGAINST CORROSION,,130,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0355,CH,EN_CH_COOLANT_21,"**BORATE** AND **2-EHA FREE,** FULLY IN LINE WITH **EU LEGISLATION**","**BORATE** AND **2-EHA FREE,** FULLY IN LINE WITH **EU LEGISLATION**",59,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words
+CH-0356,CH,EN_CH_COOLANT_22,**DISCOVER** ⏎ **MORE** ⏎ ON OUR WEBSITE,,32,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0357,CH,CH_OEM SPECIFIC_3354_1-PURPOSE  (+20 more videos),**OEM SPECIFIC** ⏎ 80W-90 LS GL 5 ZF-N,**OEM SPECIFIC** ⏎ 80W-90 LS GL 5 ZF-N,33,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0358,CH,EN_CH_OEM SPECIFIC 80W90_0,ONE GEAR OIL FOR LIMITED-SLIP HD AXLES,,43,shown in CAPITALS
+CH-0359,CH,CH_OEM SPECIFIC_3354_1-PURPOSE  (+1 more videos),ONE GEAR OIL.,,13,shown in CAPITALS
+CH-0360,CH,EN_CH_OEM SPECIFIC 80W90_1-PURPOSE,WIDE AXLE AND HYPOID GEAR COVERAGE.,,47,shown in CAPITALS
+CH-0361,CH,CH_OEM SPECIFIC_3354_2  (+1 more videos),**SAE 80W-90** LIMITED-SLIP GL-5 **TRANSMISSION FLUID** COVERING THE LATEST ZF-N CLASSIFICATIONS,**SAE 80W-90** LIMITED-SLIP GL-5 **TRANSMISSION FLUID** COVERING THE LATEST ZF-N CLASSIFICATIONS,89,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words
+CH-0362,CH,EN_CH_OEM SPECIFIC 80W90_2,A **SINGLE ALL-ROUNDER** FOR A WIDE ⏎ RANGE OF **AXLES AND HYPOID GEARS**,,67,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0363,CH,CH_OEM SPECIFIC_3354_3-ESSENTIALS  (+1 more videos),EXTREME- ⏎ PRESSURE ⏎ RESISTANCE,,32,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0364,CH,CH_OEM SPECIFIC_3354_5  (+1 more videos),"FEWER SKUS, LOWER INVENTORY COST:",,36,shown in CAPITALS
+CH-0365,CH,EN_CH_OEM SPECIFIC 80W90_5,GEARS AND DIFFERENTIALS ⏎ ➡↘↗ M STAY IN SERVICE LONGER ⏎ ➡↘↗ M FEWER REPLACEMENTS ⏎ ➡↘↗ M LESS UNPLANNED DOWNTIME,,149,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0366,CH,CH_OEM SPECIFIC_3354_6  (+1 more videos),LONGER COMPONENT LIFE:,,29,shown in CAPITALS
+CH-0367,CH,CH_OEM SPECIFIC_3354_6  (+1 more videos),2000 PPM PHOSPHORUS DELIVERS EXTREME-PRESSURE RESISTANCE UNDER HEAVY SHOCK LOAD.,2000 PPM PHOSPHORUS DELIVERS EXTREME-PRESSURE RESISTANCE UNDER HEAVY SHOCK LOAD.,86,keep as is - product / specification code | shown in CAPITALS
+CH-0368,CH,EN_CH_OEM SPECIFIC 80W90_6,"GEARS AND DIFFERENTIALS STAY IN SERVICE LONGER, FEWER REPLACEMENTS, AND LESS UNPLANNED DOWNTIME.",,99,shown in CAPITALS
+CH-0369,CH,CH_OEM SPECIFIC_3354_7  (+1 more videos),"ONE OIL, EVERY AXLE",,19,shown in CAPITALS
+CH-0370,CH,CH_OEM SPECIFIC_3354_7  (+1 more videos),➡↘↗ M FEWER ↘↗WARRANTY DISPUTES ⏎ ➡↘↗ M FEWER ROADSIDE FAILURES ⏎ ➡↘↗ M MORE REVENUE-EARNING HOURS,,133,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0371,CH,CH_OEM SPECIFIC_3354_7  (+1 more videos),COMPONENT-CLEANING CHEMISTRY PROTECTS CLUTCH PLATES AND GEARS BY MINIMISING DEPOSITS AND REDUCING WEAR.,,117,shown in CAPITALS
+CH-0372,CH,CH_OEM SPECIFIC_3354_7  (+1 more videos),LESS UNPLANNED DOWNTIME:,,32,shown in CAPITALS
+CH-0373,CH,CH_OEM SPECIFIC_3354_8-SPECS  (+1 more videos),SPECS & APPROVALS,,19,shown in CAPITALS
+CH-0374,CH,CH_OEM SPECIFIC_3354_9  (+1 more videos),BROAD ZF COVERAGE MEANS **ONE APPROVED FLUID** SATISFIES MULTIPLE OEM REQUIREMENTS.,,87,shown in CAPITALS | keep **stars** around the bold words
+CH-0375,CH,CH_C&F_5-COOLANT  (+3 more videos),*PHOSPHOROS SILICIUM,,21,shown in CAPITALS
+CH-0376,CH,CH_C&F_5-COOLANT  (+3 more videos),*ORGANIC ACID TECHNOLOGY,,25,shown in CAPITALS
+CH-0377,CH,CH_C&F_5-COOLANT  (+3 more videos),THE BEST OF BOTH WORLDS COMBINED,,36,shown in CAPITALS
+CH-0378,CH,CH_C&F_5-COOLANT  (+3 more videos),PROTECTION OF ⏎ CRITICAL AREAS ONLY,,39,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0379,CH,CH_C&F_5-COOLANT  (+3 more videos),PROTECTION LAYER ⏎ ACROSS TOTAL SURFACE,,43,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0380,CH,CH_OEM SPECIFIC_3354_9  (+1 more videos),ZF TE-ML 21N (APPROVED),ZF TE-ML 21N (APPROVED),29,keep as is - product / specification code | shown in CAPITALS
+CH-0381,CH,CH_OEM SPECIFIC_3354_9  (+1 more videos),ZF TE-ML 05N (APPROVED),ZF TE-ML 05N (APPROVED),29,keep as is - product / specification code | shown in CAPITALS
+CH-0382,CH,EN_CH_COOLANT_5-COOLANT,TRADITIONAL COOLANT,,19,shown in CAPITALS
+CH-0383,CH,EN_CH_COOLANT_5-COOLANT,OAT*,,4,shown in CAPITALS
+CH-0384,CH,EN_CH_COOLANT_5-COOLANT,PSI-OAT**,,9,shown in CAPITALS | keep **stars** around the bold words
+CH-0385,CH,CH_C&F_1-PURPOSE  (+48 more videos),**COOLANT** ⏎ EVO LL -36°C,,24,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0386,CH,EN_CH_OEM SPECIFIC 80W90_0,OFFICIALLY APPROVED **ZF TE-ML 05N / 21N**,OFFICIALLY APPROVED **ZF TE-ML 05N / 21N**,42,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words
+CH-0387,CH,EN_CH_OEM SPECIFIC 80W90_0,**LIMITED SLIP (LS)** PROPERTIES,,32,shown in CAPITALS | keep **stars** around the bold words
+CH-0388,CH,EN_CH_OEM SPECIFIC 80W90_0,"WIDE COVERAGE OF **AXLES AND HYPOID GEARS, REDUCING INVENTORY COSTS**",,68,shown in CAPITALS | keep **stars** around the bold words
+CH-0389,CH,EN_CH_COOLANT_0,EXTREME **WIDE COVERAGE**,,26,shown in CAPITALS | keep **stars** around the bold words
+CH-0390,CH,EN_CH_COOLANT_0,MULTI-SEGMENT,,17,shown in CAPITALS
+CH-0391,CH,EN_CH_COOLANT_0,**G12 EVO PSI-OAT** TECHNOLOGY,**G12 EVO PSI-OAT** TECHNOLOGY,28,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words
+CH-0392,CH,CH_C&F_2,EVERY **VEHICLE AND MACHINE** — MOVING OR STATIONARY — DEPENDS ON **COOLANTS** TO **MANAGE HEAT** AND PROTECT **CRITICAL COMPONENTS FROM CORROSION**,,138,shown in CAPITALS | keep **stars** around the bold words
+CH-0393,CH,CH_C&F_5-COOLANT,**TRADITIONAL COOLANT TECHNOLOGIES** VS **OAT*** AND THE NEXT STEP: **PSI-OAT***,,75,shown in CAPITALS | keep **stars** around the bold words
+CH-0394,CH,CH_C&F_7,G12,G12,3,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0395,CH,CH_C&F_7,REFLECT **VAG GROUP** ⏎ **OEM SPECIFICATIONS** ⏎ — THE DE-FACTO MARKET REFERENCE FOR COOLANT PERFORMANCE,,103,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0396,CH,CH_C&F_8 (do NOT use)  (+4 more videos),COLOUR,,8,shown in CAPITALS
+CH-0397,CH,CH_C&F_8 (do NOT use),REFLECT **VAG GROUP** ⏎ **OEM SPECIFICATIONS** ⏎ — THE DE-FACTO MARKET REFERENCE FOR COOLANT PERFORMANCE.,,104,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0398,CH,CH_C&F_10,INITIAL FILL,,12,shown in CAPITALS
+CH-0399,CH,CH_C&F_16,"SAFEGUARDS ALUMINIUM, ALLOYS, AND MODERN ENGINE COMPONENTS.",,65,shown in CAPITALS
+CH-0400,CH,CH_C&F_COOLANT -36°C LL EVO_19,"**NO DILUTION REQUIRED:** POUR STRAIGHT INTO THE COOLING SYSTEM FOR INSTANT, OPTIMAL ENGINE PROTECTION",,100,shown in CAPITALS | keep **stars** around the bold words
+CH-0401,CH,CH_C&F_COOLANT -36°C LL EVO_20,"A PREMIUM, CROSS-SEGMENT PSI-OAT SOLUTION — BROADLY COMPATIBLE ACROSS PASSENGER CAR AND HEAVY-DUTY APPLICATIONS.",,119,shown in CAPITALS
+CH-0402,CH,CH_C&F_COOLANT -36°C LL EVO_21,"**VAG GROUP G12 EVO** — ⏎ THE LATEST SPECIFICATION, **REPLACING G13 AND G12++**",,78,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0403,CH,CH_C&F_COOLANT -36°C LL EVO_21,COVERS MORE THAN ⏎ **188 MILLION** VEHICLES WORLDWIDE.,COVERS MORE THAN ⏎ **188 MILLION** VEHICLES WORLDWIDE.,56,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0404,CH,CH_C&F_COOLANT -36°C LL EVO_22,"USABLE IN APPLICATIONS REQUIRING **G13, G12++, G12+, G12** AND **G11.**","USABLE IN APPLICATIONS REQUIRING **G13, G12++, G12+, G12** AND **G11.**",70,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words
+CH-0405,CH,CH_C&F_COOLANT -36°C LL EVO_22,**STREAMLINES** COOLANT ⏎ SELECTION AND INVENTORY.,,51,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0406,CH,CH_C&F_COOLANT -36°C LL EVO_24,"**ORGANIC ACIDS COMBINED WITH PHOSPHATE** AND **SILICATE MINERAL INHIBITORS** DELIVER MAXIMUM DEFENCE AGAINST CORROSION, OVERHEATING AND FREEZING.",,142,shown in CAPITALS | keep **stars** around the bold words
+CH-0407,CH,CH_C&F_COOLANT -36°C LL EVO_24,"**BORATE** AND **2-EHA FREE,** FULLY IN LINE WITH **EU LEGISLATION.**","**BORATE** AND **2-EHA FREE,** FULLY IN LINE WITH **EU LEGISLATION.**",60,keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words
+CH-0408,CH,CH_C&F_COOLANT -36°C LL EVO_25-QR,WANT ⏎ MORE?,,11,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0409,CH,CH_C&F_COOLANT -36°C LL EVO_25-QR,**SCAN THE QR CODE** ⏎ TO ACCESS THE **FULL CONTENT PACKAGE** ⏎ OF OUR LATEST PRODUCT NOVELTIES.,,98,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0410,CH,CH_OEM SPECIFIC_3354_1-PURPOSE,TOTAL AXLE AND HYPOID GEAR COVERAGE.,,48,shown in CAPITALS
+CH-0411,CH,CH_OEM SPECIFIC_3354_2,A **SINGLE ALL-ROUNDER** FOR A WIDE ⏎ RANGE OF **AXLES AND HYPOID GEARS**.,,68,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0412,CH,CH_OEM SPECIFIC_3354_5,GEARS AND DIFFERENTIALS ⏎ ➡↘↗ M STAY IN SERVICE LONGER ⏎ ➡↘↗ M FEWER REPLACEMENTS ⏎ ➡↘↗ M FEWER UNPLANNED DOWNTIME.,,151,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0413,CH,CH_OEM SPECIFIC_3354_6,"GEARS AND DIFFERENTIALS STAY IN SERVICE LONGER, FEWER REPLACEMENTS, AND UNPLANNED DOWNTIME.",,93,shown in CAPITALS
+CH-0414,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),"EVERY **VEHICLE OR MACHINE**, ⏎ WHETHER MOVING OR ⏎ STATIONARY, RELIES ON ⏎ **COOLANT** TO **EFFECTIVELY** ⏎ **TRANSFER HEAT** AND ⏎ PROVIDE **ESSENTIAL** ⏎ **CORROSION PROTECTION**",,152,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0415,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),GXX,,3,shown in CAPITALS
+CH-0416,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),INDICATES VAG GROUP OEM SPECIFICATIONS AND IS ⏎ THE MARKET STANDARD ⏎ FOR COOLANTS,,92,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0417,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),COOLANT,,7,shown in CAPITALS
+CH-0418,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),PRIMARILY FOR IDENTIFICATION AND SAFETY; DOES NOT AFFECT QUALITY,,73,shown in CAPITALS
+CH-0419,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),2024,2024,4,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0420,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),EU REGULATIONS,,14,shown in CAPITALS
+CH-0421,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),BORATES (>0.3%) ⏎ AND 2-EHA ⏎ COMPOUNDS ARE NO ⏎ LONGER PERMITTED,,69,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0422,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+9 more videos),KEY,,3,shown in CAPITALS
+CH-0423,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),EXCEPTIONAL HEAT TRANSFER AND DISPERSION,,40,shown in CAPITALS
+CH-0424,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),SUPERIOR COLD TEMPERATURE PERFORMANCE,,42,shown in CAPITALS
+CH-0425,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),OUTSTANDING ⏎ MATERIAL ⏎ PROTECTION,,37,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0426,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+1 more videos),COMPLIANT WITH ⏎ NEW EU 2024 LEGISLATION,COMPLIANT WITH ⏎ NEW EU 2024 LEGISLATION,44,keep as is - product / specification code | shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0427,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM,DILUTION REQUIRED,,17,shown in CAPITALS
+CH-0428,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM,"DEPENDING ON THE ⏎ LOCAL CLIMATE, ⏎ **ONE BOTTLE OF 5L** CAN ⏎ PROVIDE **UP TO 15L** **OF** ⏎ **USABLE COOLANT** WHICH ⏎ MAKES IT **COST-EFFICIENT**.","DEPENDING ON THE ⏎ LOCAL CLIMATE, ⏎ **ONE BOTTLE OF 5L** CAN ⏎ PROVIDE **UP TO 15L** **OF** ⏎ **USABLE COOLANT** WHICH ⏎ MAKES IT **COST-EFFICIENT**.",124,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0429,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM,VAG GROUP G12+ ⏎ SPECIFICATION,VAG GROUP G12+ ⏎ SPECIFICATION,29,"keep as is - product / specification code | shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0430,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM,"COVERS **OVER 125 MILLION** ⏎ **VEHICLES** IN EUROPE AND ⏎ IS **MISCIBLE WITH** **OTHER** ⏎ **VAG GROUP COOLANT** ⏎ **SPECIFICATIONS** **(G13, G12++,** ⏎ **G12+, G12, G11)**.","COVERS **OVER 125 MILLION** ⏎ **VEHICLES** IN EUROPE AND ⏎ IS **MISCIBLE WITH** **OTHER** ⏎ **VAG GROUP COOLANT** ⏎ **SPECIFICATIONS** **(G13, G12++,** ⏎ **G12+, G12, G11)**.",138,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0431,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM,"**OAT TECHNOLOGY** FEATURES ⏎ **ORGANIC ACIDS** AND IS **FREE OF** ⏎ **NITRITES, AMINES, PHOSPHATES,** ⏎ **BORATES,** AND **SILICATES.**",,111,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0432,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+9 more videos),WANT MORE?,,10,shown in CAPITALS
+CH-0433,CH,CH_COOLANTS & ANTI-FREEZE_CH_C&F_ANTIFREEZE G12+ LL-REVIEWCOM  (+9 more videos),**SCAN THE QR CODE TO ACCESS** ⏎ THE FULL CONTENT PACKAGE OF OUR ⏎ **LATEST PRODUCT NOVELTIES**,,95,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0434,CH,CH_COOLANTS & ANTI-FREEZE_COOLANT -36°C LL EVO-REVIEWCOMP  (+1 more videos),**READY** TO **USE**,,12,shown in CAPITALS | keep **stars** around the bold words
+CH-0435,CH,CH_COOLANTS & ANTI-FREEZE_COOLANT -36°C LL EVO-REVIEWCOMP  (+1 more videos),=,=,1,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0436,CH,CH_COOLANTS & ANTI-FREEZE_COOLANT -36°C LL EVO-REVIEWCOMP  (+1 more videos),**PLUG** AND **PLAY**,,13,shown in CAPITALS | keep **stars** around the bold words
+CH-0437,CH,CH_COOLANTS & ANTI-FREEZE_COOLANT -36°C LL EVO-REVIEWCOMP,PROVIDES **OPTIMAL** ⏎ **ENGINE PROTECTION**; ⏎ SIMPLY **ADD** TO ⏎ YOUR **ENGINE**.,,65,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0438,CH,CH_COOLANTS & ANTI-FREEZE_COOLANT -36°C LL EVO-REVIEWCOMP,**VAG GROUP G12 EVO** ⏎ REPLACES **G13** AND **G12++**. ⏎ THIS **COOLANT** COVERS ⏎ OVER **46 MILLION** ⏎ **VEHICLES** IN OPERATION.,**VAG GROUP G12 EVO** ⏎ REPLACES **G13** AND **G12++**. ⏎ THIS **COOLANT** COVERS ⏎ OVER **46 MILLION** ⏎ **VEHICLES** IN OPERATION.,105,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0439,CH,CH_COOLANTS & ANTI-FREEZE_COOLANT -36°C LL EVO-REVIEWCOMP,"**MISCIBLE** WITH ⏎ **PREVIOUS** VAG GROUP ⏎ COOLANT SPECIFICATIONS ⏎ **(G13, G12++, G12+, G12, G11)**","**MISCIBLE** WITH ⏎ **PREVIOUS** VAG GROUP ⏎ COOLANT SPECIFICATIONS ⏎ **(G13, G12++, G12+, G12, G11)**",88,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0440,CH,CH_COOLANTS & ANTI-FREEZE_COOLANT -36°C LL EVO-REVIEWCOMP,**PSI-OAT CORROSION** ⏎ **PROTECTION** DUE TO THE COMBINATION ⏎ OF **ORGANIC ACIDS (OAT)** AND ⏎ **PHOSPHATE** AND **SILICATE** ⏎ **MINERAL INHIBITORS**,,127,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0441,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),"IN THE ERA OF RAPID TRANSITION ⏎ FROM CONVENTIONAL **ICE (INTERNAL COMBUSTION ENGINE) TO HYBRID** AND **ELECTRIC (EV) ENGINES**, OUR **EV RANGE** EXEMPLIFIES OUR **COMMITMENT** TO SUPPORTING **ELECTRIC MOBILITY** AND **MEETING THE DEMANDS** ⏎ OF THE EV TECHNOLOGIES",,258,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0442,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),EVS REQUIRE SPECIALISED ⏎ FLUIDS COMPARED TO ⏎ ICE (INTERNAL COMBUSTION ⏎ ENGINE) VEHICLES. ⏎ ⏎ NEW FLUID TECHNOLOGIES ⏎ MUST DELIVER:,,141,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0443,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),PROPER ELECTRICAL ⏎ CHARACTERISTICS,,34,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0444,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),SUPERIOR ⏎ CORROSION ⏎ PROTECTION,,30,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0445,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),EFFECTIVE ⏎ THERMAL ⏎ MANAGEMENT,,29,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0446,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),COMPATIBILITY ⏎ WITH NEW MATERIALS,,33,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0447,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),COMPATIBILITY ⏎ WITH NEW **MATERIALS**,,33,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0448,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),"SMOOTH FRICTION ⏎ PERFORMANCE FOR REDUCED ⏎ NOISE, VIBRATION, ⏎ AND HARSHNESS",,74,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0449,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),"SMOOTH FRICTION ⏎ PERFORMANCE FOR **REDUCED** ⏎ **NOISE**, VIBRATION, ⏎ AND HARSHNESS",,74,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0450,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),WIDE COVERAGE: ⏎ SUITABLE FOR MOST ELECTRIC VEHICLES,,57,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0451,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),"BROAD APPLICABILITY: ⏎ THE RANGE INCLUDES PRODUCTS FOR TRANSMISSIONS, COOLING, BRAKING AND HUBS",,106,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0452,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP  (+1 more videos),FUTURE-PROOF: DESIGNED FOR ⏎ AN EVOLVING ⏎ EV LANDSCAPE,,58,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0453,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP,DESIGNED,,8,shown in CAPITALS
+CH-0454,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP,FOR **INDIRECT** ⏎ **COOLING** OF ⏎ BATTERY CELLS,,38,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0455,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP,**LOW CONDUCTIVITY** ⏎ (<100 ΜS/CM),,30,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0456,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP,FOR ENHANCED ⏎ ELECTRICAL **SAFETY**,,31,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0457,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP,EXCELLENT,,9,shown in CAPITALS
+CH-0458,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP,LONG-TERM ⏎ STABILITY,,19,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0459,CH,CH_E-PULSE LC COOLANT-REVIEWCOMP,"**OAT CORROSION** FEATURES ⏎ **ORGANIC ACIDS** AND IS **FREE OF** ⏎ **NITRITES, AMINES, PHOSPHATES,** ⏎ **BORATES,** AND **SILICATES.**",,108,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0460,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP,HIGHLY EFFICIENT,,16,shown in CAPITALS
+CH-0461,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP,E-TRANSMISSION FLUID,,21,shown in CAPITALS
+CH-0462,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP,FOR WET E-MOTOR ⏎ APPLICATIONS,,29,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0463,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP,OUTSTANDING,,11,shown in CAPITALS
+CH-0464,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP,**MATERIAL** AND ⏎ **WEAR PROTECTION**,,29,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0465,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP,IDEAL,,5,shown in CAPITALS
+CH-0466,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP,**ELECTRICAL** ⏎ **PROPERTIES** FOR ⏎ **E-MOTORS**,,35,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0467,CH,CH_E-PULSE MULTI E-ATF FLUID-REVIEWCOMP,**GR III BASED ATF FLUID** WITH AN **ADDITIVE PACKAGE** SPECIFICALLY **DESIGNED** FOR **WET MOTOR BEVS** ⏎ (BATTERY ELECTRIC VEHICLE),,128,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0468,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),"EVERY **VEHICLE OR MACHINE**, ⏎ WHETHER MOVING OR STATIONARY, ⏎ REQUIRES **GREASE TO LUBRICATE,** ⏎ **PROTECT,** AND WITHSTAND **HEAVY LOADS**, ⏎ ENSURING **OPTIMAL PERFORMANCE** ⏎ AND **DURABILITY**",,174,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0469,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),THICKENER,,9,shown in CAPITALS
+CH-0470,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),BASE OIL,,8,shown in CAPITALS
+CH-0471,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),"**LITHIUM:** ⏎ GENERAL-PURPOSE, ⏎ VERSATILE PERFORMANCE",,49,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0472,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),**CALCIUM:** ⏎ IDEAL FOR WET CONDITIONS; ⏎ VERSATILE USE,,50,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0473,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),**CLAY:** ⏎ EXCEPTIONAL RESISTANCE ⏎ TO HIGH TEMPERATURES,,51,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0474,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),REALITY,,7,shown in CAPITALS
+CH-0475,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),**LITHIUM** IS **DECLINING** AS A **THICKENER** DUE TO SUPPLY CONSTRAINTS AND RISING PRICES **DRIVEN BY INCREASED DEMAND FOR BATTERIES**.,,123,shown in CAPITALS | keep **stars** around the bold words
+CH-0476,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),"ANHYDROUS CALCIUM (ANH CA) IS A STRONG ALTERNATIVE TO LITHIUM, EVEN OFFERING PERFORMANCE IMPROVEMENTS",,109,shown in CAPITALS
+CH-0477,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),VERSATILE FOR ⏎ MULTIPLE APPLICATIONS ⏎ AND SEGMENTS,,53,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0478,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),DESIGNED TO HANDLE HEAVY LOADS EFFECTIVELY,,48,shown in CAPITALS
+CH-0479,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),PROVIDES EXCELLENT PROTECTION AGAINST DIRT AND WATER,,59,shown in CAPITALS
+CH-0480,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),A WIDE RANGE OF THICKENERS AVAILABLE TO SERVE ALL NEEDS,,57,shown in CAPITALS
+CH-0481,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,**ANHYDROUS CALCIUM** ⏎ **THICKENED GREASE**:,,36,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0482,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,IMPROVED **ALTERNATIVE** ⏎ TO LITHIUM THICKENER,,43,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0483,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,UNIVERSAL USE:,,14,shown in CAPITALS
+CH-0484,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,SUITABLE ACROSS ⏎ **MULTIPLE SEGMENTS**,,34,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0485,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,PERFORMANCE:,,12,shown in CAPITALS
+CH-0486,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,**SUITABLE** FOR ⏎ **MEDIUM LOADED** ⏎ **BEARINGS**,,36,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0487,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,DURABILITY:,,11,shown in CAPITALS
+CH-0488,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,**EXCELLENT** IN ⏎ **WET** AND **CORROSIVE** ⏎ **CONDITIONS**,,43,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0489,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,"THE ADDITIVE PACKAGE INCLUDES ANTIOXIDANTS, ANTI-WEAR, CORROSION INHIBITORS AND ENHANCERS FOR EXTREME PRESSURE CONDITIONS",,128,shown in CAPITALS
+CH-0490,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP  (+1 more videos),DIN ⏎ CODE,,8,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0491,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,KP2K-30,KP2K-30,8,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0492,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,ISO ⏎ CODE,,8,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0493,CH,CH_GREASES_ANH CA GREASE EP 2-REVIEWCOMP,L-XC(F)CIB2,L-XC(F)CIB2,12,keep as is - product / specification code | shown in CAPITALS
+CH-0494,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,LITHIUM COMPLEX,,15,shown in CAPITALS
+CH-0495,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,THICKENED GREASE,,16,shown in CAPITALS
+CH-0496,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,CROSS-SEGMENT ⏎ APPLICABILITY:,,29,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0497,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,DESIGNED FOR ⏎ **HIGH DEMANDING** ⏎ **CONDITIONS**,,39,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0498,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,SUPERIOR **PERFORMANCE:**,,22,shown in CAPITALS | keep **stars** around the bold words
+CH-0499,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,EXTREME ⏎ **PRESSURE** ⏎ **RESISTANCE**,,28,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0500,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,IDEAL FOR:,,10,shown in CAPITALS
+CH-0501,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,HEAVY LOADS AND ⏎ **SEVERE SHOCKS**,,30,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0502,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,OUTSTANDING DURABILITY:,,24,shown in CAPITALS
+CH-0503,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,**SUPERIOR** **ANTI-WEAR** ⏎ AND **OXIDATION** STABILITY,,44,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0504,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,HIGH TEMPERATURE,,16,shown in CAPITALS
+CH-0505,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,RESISTANCE,,10,shown in CAPITALS
+CH-0506,CH,CH_GREASES_LITHIUM COMPLEX GREASE EP 2 RED-REVIEWCOM,KP2.5N-30,KP2.5N-30,10,"keep as is - no words (number, code or symbol) | shown in CAPITALS"
+CH-0507,CH,CH_IDLE,**TAP** TO EXPLORE ⏎ THIS PRODUCT,,28,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0508,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP  (+1 more videos),"THESE NOVEL PRODUCTS HIGHLIGHT **CHAMPION’S VERSATILITY** AND **MARKET AWARENESS**, ADDRESSING **NEW OEM SPECIFICATIONS** WITHIN THE PC SEGMENT THROUGH **ONGOING INNOVATION** AND **VIGILANCE**",,173,shown in CAPITALS | keep **stars** around the bold words
+CH-0509,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP  (+1 more videos),OFFER TOTAL COMPONENT PROTECTION,,36,shown in CAPITALS
+CH-0510,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP  (+1 more videos),ANTICIPATES EMERGING MARKET NEEDS,,37,shown in CAPITALS
+CH-0511,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP  (+1 more videos),PROACTIVELY STRENGTHENS OUR CORE PRODUCT OFFERING,,51,shown in CAPITALS
+CH-0512,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP,MULTIFUNCTIONAL,,15,shown in CAPITALS
+CH-0513,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP,FULL SYNTHETIC LUBRICANT,,25,shown in CAPITALS
+CH-0514,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP,FOR **CVT** AND ⏎ **STEP AUTOMATIC** ⏎ **TRANSMISSIONS**,,42,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0515,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP,SUPPLIES THE ⏎ SUPPLY CHAIN:,,27,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0516,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP,**ONE OIL** FOR ⏎ **MULTIPLE** ⏎ **APPLICATIONS**,,34,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0517,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP,SMOOTH SHIFTING AND,,19,shown in CAPITALS
+CH-0518,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP,EXCELLENT FUEL ECONOMY,,23,shown in CAPITALS
+CH-0519,CH,CH_PC HERO'S_ECOFLOW MULTI CVT-ATF FLUID-REVIEWCOMP,"PROVIDES **EXCELLENT SHEAR STABILITY, ANTI-WEAR PROTECTION,** AND **ELIMINATES RISKS** OF **OXIDATION** AND **FOAM**",,109,shown in CAPITALS | keep **stars** around the bold words
+CH-0520,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP,CHAMPION’S,,10,shown in CAPITALS
+CH-0521,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP,SOLUTION,,8,shown in CAPITALS
+CH-0522,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP,TO THE **NEW** ⏎ **STELLANTIS** ⏎ **SPECIFICATION** ⏎ **FPW9.55535/03**,TO THE **NEW** ⏎ **STELLANTIS** ⏎ **SPECIFICATION** ⏎ **FPW9.55535/03**,51,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0523,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP,SYNTHETIC ENGINE OIL:,,22,shown in CAPITALS
+CH-0524,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP,"DESIGNED FOR ⏎ A WIDE RANGE OF ⏎ **STELLANTIS, MB,** ⏎ AND **GM VEHICLES** ⏎ WITH GASOLINE AND ⏎ **DIESEL ENGINES**",,97,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0525,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP,MEETS THE LATEST SERVICE ⏎ RECOMMENDATIONS:,,43,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0526,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP,"FOR DV5R, **EB2**, ⏎ AND DW12RU ⏎ STELLANTIS ENGINES","FOR DV5R, **EB2**, ⏎ AND DW12RU ⏎ STELLANTIS ENGINES",46,"keep as is - product / specification code | shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0527,CH,CH_PC HERO'S_OEM SPECIFIC 5W-30 MS-SFE-REVIEWCOMP,"**HIGH-TECH ADVANCED** ⏎ **SYNTHETIC ENGINE OIL** ⏎ OFFERING **EXCEPTIONAL** ⏎ **CLEANING POWER, WEAR PROTECTION** AND ⏎ **OVERALL PERFORMANCE**. ⏎ **MAINTAINING THE EFFICIENCY** ⏎ OF **EMISSION SYSTEMS** AND ⏎ **PROLONGING ITS LIFETIME**",,221,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0528,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),SUSTAINABLE ⏎ RACING ⏎ PRODUCT,,27,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0529,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),FORMULATED WITH RE-REFINED BASE OILS FOR SIGNIFICANT CO2 REDUCTION AND A LOWER ⏎ PRODUCT CARBON FOOTPRINT ⏎ (PCF),FORMULATED WITH RE-REFINED BASE OILS FOR SIGNIFICANT CO2 REDUCTION AND A LOWER ⏎ PRODUCT CARBON FOOTPRINT ⏎ (PCF),125,keep as is - product / specification code | shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0530,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),"FOUR MOTORS RIGOROUSLY TESTS OUR PRODUCTS ON THE TRACK, ⏎ PROVING THEY DELIVER TOP PERFORMANCE FOR BOTH ⏎ THE RACING CIRCUIT AND ⏎ THE OPEN ROAD",,142,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0531,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),PROVEN PERFORMANCE IN MOTORSPORT ⏎ RACING CONDITIONS,,53,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0532,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),SUSTAINABILITY AND DURABILITY IN THE ⏎ MOST EXTREME ⏎ ENVIRONMENTS,,71,shown in CAPITALS | ⏎ = line break on screen; move it where your language needs it
+CH-0533,CH,CH_PRO RACING ESTER 10W-60 FS_2-4  (+2 more videos),**DEVELOPED IN COLLABORATION** ⏎ WITH **A RACING TEAM** AND RIGOROUSLY ⏎ **TESTED AT THE NÜRBURGRING**. ⏎ PROVIDING **SUSTAINABLE** ⏎ **LUBRICATION** **UNDER** THE MOST ⏎ **DEMANDING CONDITIONS**,,179,shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; move it where your language needs it
+CH-0534,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),DESIGNED FOR,,12,shown in CAPITALS
+CH-0535,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),RACING CONDITIONS,,17,shown in CAPITALS
+CH-0536,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP,OPTIMAL FLUIDITY:,,17,shown in CAPITALS
+CH-0537,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP,EFFECTIVE ACROSS A ⏎ WIDE TEMPERATURE ⏎ RANGE,,43,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0538,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP,EXCELLENT WEAR PROTECTION:,,27,shown in CAPITALS
+CH-0539,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP,PROVEN PERFORMANCE ⏎ UNDER SEVERE ⏎ CONDITIONS,,44,"shown in CAPITALS | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0540,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),"COMPOSED OF **ADVANCED ESTER**, **PAO SYNTHETIC BASE OIL**, AND **RE-REFINED BASE OIL**",,81,shown in CAPITALS | keep **stars** around the bold words
+CH-0541,CH,CH_PRO RACING_ESTER 0W-40 MS-REVIEWCOMP  (+1 more videos),GREEN,,6,shown in CAPITALS
+CH-0542,CH,CH_PRO RACING_ESTER 10W-60 FS-REVIEWCOMP,EXCELLENT **FRICTION** ⏎ **REDUCTION** AND,,33,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0543,CH,CH_PRO RACING_ESTER 10W-60 FS-REVIEWCOMP,OUTSTANDING ⏎ **SHEAR STABILITY**,,28,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"
+CH-0544,CH,CH_PRO RACING_ESTER 10W-60 FS-REVIEWCOMP,ROBUST ADDITIVE PACKAGE:,,25,shown in CAPITALS
+CH-0545,CH,CH_PRO RACING_ESTER 10W-60 FS-REVIEWCOMP,**PREVENTS OIL** ⏎ **BREAKDOWN** AND ⏎ **EXTENDS ENGINE** ⏎ **LIFE** IN EXTREME ⏎ RACING ENVIRONMENTS,,80,"shown in CAPITALS | keep **stars** around the bold words | ⏎ = line break on screen; keep all of them, this text does not re-flow"

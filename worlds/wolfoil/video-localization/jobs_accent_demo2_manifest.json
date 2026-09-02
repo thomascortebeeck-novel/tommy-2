@@ -1,0 +1,13 @@
+{
+ "CH_Product_Coolant_Gear|EN_CH_COOLANT_2|FR": {
+  "comp": "EN_CH_COOLANT_2",
+  "lang": "FR",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_COOLANT_2_FR.mp4",
+  "qc": "reference",
+  "seconds": 149.2,
+  "awake_seconds": 149.2
+ }
+}

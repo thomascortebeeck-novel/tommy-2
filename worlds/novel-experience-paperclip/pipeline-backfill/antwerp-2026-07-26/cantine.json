@@ -1,0 +1,82 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Cantine",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://cantine-antwerp.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "tablebooker",
+      "bookingUrl": "https://en.resto.be/restaurant/antwerp/2000-antwerp/185978-cantine/"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Cantine",
+      "phone": "+32493190434",
+      "website": "https://cantine-antwerp.be/",
+      "description": "Casual, laid-back Mediterranean tapas & wine bar in the south of Antwerp built around a sharing concept. Tagline: 'Brave wines, fearless food.'",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "tablebooker",
+        "bookingUrl": "https://en.resto.be/restaurant/antwerp/2000-antwerp/185978-cantine/"
+      }
+    },
+    "restaurant": {
+      "name": "Cantine",
+      "lat": 51.2119898,
+      "lng": 4.3941089,
+      "priceTier": 2,
+      "address": "Scheldestraat 77, 2000 Antwerp",
+      "descriptionEn": "Casual Mediterranean bistro and wine bar in Antwerp South serving sharing-style tapas dishes and wines from around the Mediterranean.",
+      "foodTypes": ["tapas", "mediterranean"],
+      "themeTags": ["cozy", "casual", "wine_bar"]
+    },
+    "imageSourceUrls": [
+      "https://cdn.tablebooker.com/restaurants/51446050/65d5dcc3a28fb.770.jpg",
+      "https://cdn.tablebooker.com/restaurants/51446050/65d5da419b096.770.jpg",
+      "https://cdn.tablebooker.com/restaurants/51446050/65d5da482ab68.770.jpg"
+    ],
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "15:00-00:00",
+      "tue": "15:00-00:00",
+      "wed": "15:00-00:00",
+      "thu": "15:00-00:00",
+      "fri": "15:00-00:00",
+      "sat": "12:00-01:00",
+      "sun": "12:00-01:00"
+    },
+    "notes": "Two Antwerp-name matches exist; the correct venue is cantine-antwerp.be at Scheldestraat 77, 2000 Antwerp (NOT eatatcantine.be, which is in Vilvoorde). Bookable online via resto.be / TableBooker widget (also listed on Resy); standard restaurant reservation with no prepayment observed, so upfrontPayment=false — but not 100% confirmed from the widget flow. Opening hours from Wanderlog/aggregator (Mon-Fri 15:00-00:00, Sat-Sun 12:00-01:00); confirm against official site. foodTypes: 'tapas' is canonical; 'mediterranean' added as new cuisine token (not yet in vocab list) — human should confirm/normalize. accessibilityFlags omitted (unconfirmed). gameMenu dishes and funFact not captured — menu/dish names not extracted from official site. googleRating not confirmed. A gift card is sold on the booking page (separate from reservation, not upfront payment for booking)."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.1,
+      "confidence": 0.5,
+      "rationale": "Buzzy tapas/wine bar that gets busy on peak nights, but self-described as casual and laid-back — near the middle, slightly active."
+    },
+    "handson_spectator": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Food and wine are prepared and served; diners share plates but do not participate in cooking."
+    },
+    "novelty_comfort": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "Mediterranean tapas is broadly familiar comfort territory; the sharing/wine-pairing concept adds mild novelty."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, indulgent sharing plates and wine — sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Social sharing wine bar that can get busy leans lively, tempered by a laid-back bistro feel."
+    }
+  }
+}

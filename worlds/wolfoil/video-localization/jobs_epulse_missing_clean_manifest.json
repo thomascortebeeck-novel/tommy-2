@@ -1,0 +1,960 @@
+{
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_11|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_11",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_11|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_11",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_11|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_11",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_11|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_11",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_11|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_11",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_11|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_11",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_14-APPLICATION|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_14-APPLICATION_NL.mp4",
+  "qc": "reference",
+  "seconds": 128.4,
+  "awake_seconds": 128.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_14-APPLICATION|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_14-APPLICATION_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 174.7,
+  "awake_seconds": 174.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_14-APPLICATION|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_14-APPLICATION_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 172.4,
+  "awake_seconds": 172.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_14-APPLICATION|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_14-APPLICATION_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 226.4,
+  "awake_seconds": 226.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_14-APPLICATION|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_14-APPLICATION_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 198.9,
+  "awake_seconds": 198.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_15|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_15",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 425"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_15|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_15",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 425"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_15|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_15",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 425"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_15|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_15",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 425"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_15|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_15",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 425"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_15|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_15",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 425"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_16|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_16",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 408"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_16|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_16",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 408"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_16|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_16",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 408"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_16|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_16",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 408"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_16|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_16",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 408"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_17|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_17",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_17|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_17",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_17|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_17",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_17|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_17",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_17|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_17",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_17|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_17",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_18|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_18",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 264"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_18|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_18",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 264"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_18|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_18",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 264"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES_NL.mp4",
+  "qc": "reference",
+  "seconds": 139.7,
+  "awake_seconds": 139.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 165.5,
+  "awake_seconds": 165.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 165.0,
+  "awake_seconds": 165.0
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 146.7,
+  "awake_seconds": 146.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 144.8,
+  "awake_seconds": 144.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 171.7,
+  "awake_seconds": 171.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_2|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_2",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_2|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_2",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_2|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_2",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_2|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_2",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_2|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_2",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_20|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_20",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 400"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_20|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_20",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 400"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_20|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_20",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 400"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_3|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_3",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_3_NL.mp4",
+  "qc": "reference",
+  "seconds": 142.9,
+  "awake_seconds": 142.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_3|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_3",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_3_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 177.6,
+  "awake_seconds": 177.6
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_3|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_3",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_3_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 138.8,
+  "awake_seconds": 138.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_3|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_3",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_3_IT.mp4",
+  "qc": "PASS",
+  "seconds": 133.7,
+  "awake_seconds": 133.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_3|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_3",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_3_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 131.8,
+  "awake_seconds": 131.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_3|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_3",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_3_RU.mp4",
+  "qc": "PASS",
+  "seconds": 121.5,
+  "awake_seconds": 121.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_4|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_4",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_4|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_4",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_4|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_4",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_4|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_4",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_4|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_4",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_4|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_4",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_5|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_5",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_5|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_5",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_5|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_5",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_5|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_5",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_5|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_5",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_5|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_5",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_7|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_7",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_7|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_7",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_7|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_7",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_7|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_7",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 335"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE_NL.mp4",
+  "qc": "reference",
+  "seconds": 107.7,
+  "awake_seconds": 107.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 158.6,
+  "awake_seconds": 158.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 125.1,
+  "awake_seconds": 125.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 141.3,
+  "awake_seconds": 141.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 139.4,
+  "awake_seconds": 139.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 133.1,
+  "awake_seconds": 133.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS_NL.mp4",
+  "qc": "reference",
+  "seconds": 128.7,
+  "awake_seconds": 128.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 253.0,
+  "awake_seconds": 252.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 156.1,
+  "awake_seconds": 156.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 149.3,
+  "awake_seconds": 149.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 248.7,
+  "awake_seconds": 248.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 271.8,
+  "awake_seconds": 271.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_11|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_11|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_11|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_11|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_11|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_11|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_13|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_13|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_13|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_13|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_13|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_13|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 458"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION_NL.mp4",
+  "qc": "reference",
+  "seconds": 152.7,
+  "awake_seconds": 152.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 258.7,
+  "awake_seconds": 258.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 135.5,
+  "awake_seconds": 135.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 136.6,
+  "awake_seconds": 136.6
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 538.8,
+  "awake_seconds": 538.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_2|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_2|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_2|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_2|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_2|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_4|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_4|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_4|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_4|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_4|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_4|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 300"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_6|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_6",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 335,
+  "error": "incomplete render: 335 of 500"
+ }
+}

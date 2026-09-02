@@ -1,0 +1,24 @@
+{
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE",
+  "lang": "RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE_RU.mp4",
+  "qc": "reference",
+  "seconds": 109.4,
+  "awake_seconds": 109.4
+ },
+ "CH_Product_Coolant_Gear|EN_CH_COOLANT_8|DE": {
+  "comp": "EN_CH_COOLANT_8",
+  "lang": "DE",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 264,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_COOLANT_8_DE.mp4",
+  "qc": "reference",
+  "seconds": 84.0,
+  "awake_seconds": 84.0
+ }
+}

@@ -1,0 +1,627 @@
+PROJECT|CH_Product_Coolant_Gear|C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_Coolant_Gear_RU.aep
+LANG|RU
+LAYER|EN_CH_COOLANT_0|2|ONE COOLANT FOR MAXIMUM VEHICLE COVERAGE
+TEXT|\u041e\u0414\u041d\u0410 \u041e\u0425\u041b\u0410\u0416\u0414\u0410\u042e\u0429\u0410\u042f \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u042c\u00a0\u2014 \u041c\u0410\u041a\u0421\u0418\u041c\u0410\u041b\u042c\u041d\u042b\u0419 \u041e\u0425\u0412\u0410\u0422 \u0410\u0412\u0422\u041e\u041f\u0410\u0420\u041a\u0410
+SRC|ONE COOLANT FOR MAXIMUM VEHICLE COVERAGE
+RUN|0|56|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+BOX|1067.004
+FIT|136.074|0|1.00|1.00|0.62|2.20|989.201
+ENDLAYER
+LAYER|page 0_coolant|5|Extreme wide coverage
+TEXT|\u0418\u0421\u041a\u041b\u042e\u0427\u0418\u0422\u0415\u041b\u042c\u041d\u041e \u0428\u0418\u0420\u041e\u041a\u0410\u042f \u041f\u0420\u0418\u041c\u0415\u041d\u042f\u0415\u041c\u041e\u0421\u0422\u042c\u0003\u0003\u0003
+SRC|Extreme wide coverage\u0003\u0003\u0003
+RUN|0|14|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+RUN|14|35|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|35|38|60.00|0|Geogrotesque-Rg|#ffffff|0.00|60.00|ALL
+BOX|829.508
+FIT|42.056|1|0.80|2.20|0.62|2.20|652.961
+ENDLAYER
+LAYER|page 0_coolant|7|ZF TE-ML 05N (approved) 
+TEXT|\u0422\u0415\u0425\u041d\u041e\u041b\u041e\u0413\u0418\u042f G12 EVO PSI-OAT\u0003\u0003\u0003
+SRC|G12 EVO PSi-OAT technology\u0003\u0003\u0003
+RUN|0|18|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+RUN|18|19|60.00|0|Geogrotesque-Rg|#ffffff|0.00|80.00|ALL
+RUN|19|26|60.00|0|Geogrotesque-SmBd|#ffffff|0.00|80.00|ALL
+RUN|26|29|60.00|0|Geogrotesque-Rg|#ffffff|0.00|80.00|ALL
+BOX|829.508
+FIT|42.116|1|0.80|2.20|0.62|2.20|765.969
+ENDLAYER
+LAYER|page 0_coolant|6|Multi-segment
+TEXT|\u0414\u041b\u042f \u0420\u0410\u0417\u041d\u042b\u0425 \u0421\u0415\u0413\u041c\u0415\u041d\u0422\u041e\u0412\u0003\u0003\u0003
+SRC|Multi-segment\u0003\u0003\u0003
+RUN|0|20|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+RUN|20|23|60.00|0|Geogrotesque-Rg|#ffffff|0.00|80.00|ALL
+BOX|829.508
+FIT|42.056|1|0.80|2.20|0.62|2.20|414.895
+ENDLAYER
+LAYER|EN_CH_COOLANT_1-PURPOSE|6|WHAT MAKES OUR COOLANT RANGE  STAND OUT?
+TEXT|\u0427\u0415\u041c \u0412\u042b\u0414\u0415\u041b\u042f\u0415\u0422\u0421\u042f \u041d\u0410\u0428\u0410\u000d\u041b\u0418\u041d\u0415\u0419\u041a\u0410\u000d\u041e\u0425\u041b\u0410\u0416\u0414\u0410\u042e\u0429\u0418\u0425 \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u0415\u0419?
+SRC|WHAT MAKES OUR COOLANT\u000dRANGE \u000dSTAND OUT?
+RUN|0|50|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1021.405
+FIT|594.616|1|0.80|2.20|0.62|2.20|954.985
+ENDLAYER
+LAYER|EN_CH_COOLANT_2|9|TEXT BLOCK
+TEXT|\u041b\u042e\u0411\u041e\u041c\u0423 \u0422\u0420\u0410\u041d\u0421\u041f\u041e\u0420\u0422\u041d\u041e\u041c\u0423 \u0421\u0420\u0415\u0414\u0421\u0422\u0412\u0423 \u0418 \u041b\u042e\u0411\u041e\u041c\u0423 \u041e\u0411\u041e\u0420\u0423\u0414\u041e\u0412\u0410\u041d\u0418\u042e\u00a0\u2014 \u041c\u041e\u0411\u0418\u041b\u042c\u041d\u041e\u041c\u0423 \u0418\u041b\u0418 \u0421\u0422\u0410\u0426\u0418\u041e\u041d\u0410\u0420\u041d\u041e\u041c\u0423\u00a0\u2014 \u041d\u0423\u0416\u041d\u0410 \u041e\u0425\u041b\u0410\u0416\u0414\u0410\u042e\u0429\u0410\u042f \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u042c, \u0427\u0422\u041e\u0411\u042b \u041e\u0422\u0412\u041e\u0414\u0418\u0422\u042c \u0422\u0415\u041f\u041b\u041e \u0418 \u0417\u0410\u0429\u0418\u0429\u0410\u0422\u042c \u0412\u0410\u0416\u041d\u0415\u0419\u0428\u0418\u0415 \u041a\u041e\u041c\u041f\u041e\u041d\u0415\u041d\u0422\u042b \u041e\u0422 \u041a\u041e\u0420\u0420\u041e\u0417\u0418\u0418
+SRC|Every vehicle and machine, moving or stationary, depends on coolants to manage heat and protect critical components from corrosion
+RUN|0|7|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|7|31|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|31|83|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|83|90|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|90|103|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|103|112|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|112|134|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|134|177|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|685.665
+FIT|474.056|0|1.00|1.00|0.75|2.20|634.993
+ENDLAYER
+LAYER|EN_CH_COOLANT_2|4|Our range is engineered to do both, longer
+TEXT|\u041d\u0410\u0428\u0410 \u041b\u0418\u041d\u0415\u0419\u041a\u0410 \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e \u0420\u0415\u0428\u0410\u0415\u0422 \u041e\u0411\u0415 \u0417\u0410\u0414\u0410\u0427\u0418\u000d\u0418 \u041e\u0411\u0415\u0421\u041f\u0415\u0427\u0418\u0412\u0410\u0415\u0422 \u0414\u041b\u0418\u0422\u0415\u041b\u042c\u041d\u0423\u042e \u0417\u0410\u0429\u0418\u0422\u0423
+SRC|Our range is engineered\u000dto do both, longer
+RUN|0|24|70.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|70.00|ALL
+RUN|24|74|70.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|70.00|ALL
+FIT|126.960|1|1.00|1.00|0.64|1.00|795.189
+ENDLAYER
+LAYER|EN_CH_COOLANT_3-COMPOSITION|17|ENGINEERED to OUTPERFORM
+TEXT|\u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u042c, \u0417\u0410\u041b\u041e\u0416\u0415\u041d\u041d\u0410\u042f\u000d\u0412 \u0424\u041e\u0420\u041c\u0423\u041b\u0415
+SRC|ENGINEERED to\u000dOUTPERFORM
+RUN|0|26|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+RUN|26|35|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+BOX|1619.924
+FIT|257.979|1|0.80|2.20|0.62|2.20|1931.109
+ENDLAYER
+LAYER|EN_CH_COOLANT_3-COMPOSITION|4|two formats one purpose
+TEXT|\u0414\u0412\u0410 \u0424\u041e\u0420\u041c\u0410\u0422\u0410\u000d\u041e\u0414\u041d\u0410
+SRC|two formats\u000done purpose
+RUN|0|16|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1313.000
+FIT|212.616|1|0.80|2.20|0.62|2.20|770.069
+ENDLAYER
+LAYER|EN_CH_COOLANT_3-COMPOSITION|7|Additives
+TEXT|\u041f\u0420\u0418\u0421\u0410\u0414\u041a\u0418
+SRC|Additives
+RUN|0|8|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+BOX|411.610
+FIT|42.056|0|0.80|2.20|0.89|2.20|264.336
+ENDLAYER
+LAYER|EN_CH_COOLANT_3-COMPOSITION|11|Glycol
+TEXT|\u0413\u041b\u0418\u041a\u041e\u041b\u042c
+SRC|Glycol
+RUN|0|7|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+BOX|411.610
+FIT|42.056|0|0.80|2.20|0.89|2.20|184.427
+ENDLAYER
+LAYER|EN_CH_COOLANT_3-COMPOSITION|9|Water
+TEXT|\u0412\u041e\u0414\u0410
+SRC|Water
+RUN|0|4|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+BOX|411.610
+FIT|41.089|0|0.80|2.20|0.89|2.20|172.307
+ENDLAYER
+LAYER|EN_CH_COOLANT_4|12|Inside every bottle a precise blend of 
+TEXT|\u0412 \u041a\u0410\u0416\u0414\u041e\u0419 \u041a\u0410\u041d\u0418\u0421\u0422\u0420\u0415\u000d\u2014 \u0422\u041e\u0427\u041d\u041e \u0412\u042b\u0412\u0415\u0420\u0415\u041d\u041d\u0410\u042f
+SRC|Inside every bottle\u000da precise blend of
+RUN|0|9|125.00|1|NotoSans-Italic;Noto Sans Italic|#ffffff|0.00|125.00|ALL
+RUN|9|17|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+RUN|17|20|125.00|0|Geogrotesque-RgIt|#ffffff|0.00|125.00|ALL
+RUN|20|36|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1390.924
+FIT|212.616|1|0.80|2.20|0.62|2.20|1136.835
+ENDLAYER
+LAYER|EN_CH_COOLANT_4|9|WATER
+TEXT|\u0421\u041c\u0415\u0421\u042c\u000d\u0412\u041e\u0414\u0410 \u0414\u041b\u042f \u0422\u0415\u041f\u041b\u041e\u041e\u0411\u041c\u0415\u041d\u0410
+SRC| water\u000dfor heat transfer
+RUN|0|5|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|5|11|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|11|26|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+FIT|127.269|1|1.00|1.00|0.75|1.00|512.833
+ENDLAYER
+LAYER|EN_CH_COOLANT_4|7|GLYCOL
+TEXT|\u0413\u041b\u0418\u041a\u041e\u041b\u042c\u000d\u0414\u041b\u042f \u0417\u0410\u0429\u0418\u0422\u042b \u041e\u0422 \u0417\u0410\u041c\u0415\u0420\u0417\u0410\u041d\u0418\u042f \u0418 \u0417\u0410\u041a\u0418\u041f\u0410\u041d\u0418\u042f\u000d
+SRC| glycol\u000dfor freezing and boiling protection\u000d
+RUN|0|7|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|7|12|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|12|44|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|44|45|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+FIT|127.913|1|1.00|1.00|0.75|1.00|1020.315
+ENDLAYER
+LAYER|EN_CH_COOLANT_4|5|ADDITIVES
+TEXT|\u041f\u0420\u0418\u0421\u0410\u0414\u041a\u0418 \u0414\u041b\u042f\u000d\u0417\u0410\u0429\u0418\u0422\u042b \u041e\u0422 \u041a\u041e\u0420\u0420\u041e\u0417\u0418\u0418\u000d
+SRC| ADDITIVES\u000dfor corrosion defence\u000d
+RUN|0|8|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|8|12|80.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|12|32|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+FIT|127.913|1|1.00|1.00|0.75|1.00|653.141
+ENDLAYER
+LAYER|CH_Coolant Technology_Infographic_|6|OAT 2
+TEXT|\u041b\u0423\u0427\u0428\u0415\u0415 \u0418\u0417 \u0414\u0412\u0423\u0425 \u0422\u0415\u0425\u041d\u041e\u041b\u041e\u0413\u0418\u0419
+SRC|the best of both worlds combined
+RUN|0|25|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|520.767
+FIT|85.542|0|1.00|1.00|1.00|2.20|375.653
+ENDLAYER
+LAYER|CH_Coolant Technology_Infographic_|3|*ORGANIC ACID TECHNOLOGY
+TEXT|*\u0422\u0415\u0425\u041d\u041e\u041b\u041e\u0413\u0418\u042f \u041d\u0410 \u041e\u0421\u041d\u041e\u0412\u0415 \u041e\u0420\u0413\u0410\u041d\u0418\u0427\u0415\u0421\u041a\u0418\u0425 \u041a\u0418\u0421\u041b\u041e\u0422
+SRC|*ORGANIC ACID TECHNOLOGY
+RUN|0|41|70.00|0|NotoSans-Regular;Noto Sans|#000000|0.00|70.00|ALL
+FIT|50.616|0|1.00|1.00|0.78|1.00|834.691
+ENDLAYER
+LAYER|CH_Coolant Technology_Infographic_01|1|*ORGANIC ACID TECHNOLOGY
+TEXT|\u0422\u0420\u0410\u0414\u0418\u0426\u0418\u041e\u041d\u041d\u0410\u042f \u041e\u0425\u041b\u0410\u0416\u0414\u0410\u042e\u0429\u0410\u042f \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u042c
+SRC|TRADITIONAL COOLANT
+RUN|0|33|70.00|0|NotoSans-Regular;Noto Sans|#000000|0.00|70.00|ALL
+FIT|49.065|0|1.00|1.00|0.78|1.00|659.481
+ENDLAYER
+LAYER|CH_Coolant Technology_Infographic_03|1|PSi-OAT**
+TEXT|PSI-OAT**
+SRC|PSi-OAT**
+RUN|0|9|70.00|0|Geogrotesque-Rg|#000000|0.00|70.00|ALL
+FIT|50.616|0|1.00|1.00|0.78|1.00|285.890
+ENDLAYER
+LAYER|CH_Coolant Technology_Infographic_02|1|OAT*
+TEXT|OAT*
+SRC|OAT*
+RUN|0|4|70.00|0|Geogrotesque-Rg|#000000|0.00|70.00|ALL
+FIT|50.616|0|1.00|1.00|0.78|1.00|130.216
+ENDLAYER
+LAYER|CH_Coolant Technology_Infographic_|8|Traditional coolant technology
+TEXT|\u0417\u0410\u0429\u0418\u0422\u041d\u042b\u0419 \u0421\u041b\u041e\u0419\u000d\u041f\u041e \u0412\u0421\u0415\u0419 \u041f\u041e\u0412\u0415\u0420\u0425\u041d\u041e\u0421\u0422\u0418
+SRC|protection layer \u000dacross total surface
+RUN|0|33|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|624.592
+FIT|85.542|1|0.80|2.20|1.00|2.20|458.202
+ENDLAYER
+LAYER|EN_CH_COOLANT_6-ESSENTIALS|4|the essentials to push BOUNDARIES 
+TEXT|\u0413\u041b\u0410\u0412\u041d\u041e\u0415\u0414\u041b\u042f \u0420\u0410\u0421\u0428\u0418\u0420\u0415\u041d\u0418\u042f\u000d\u0413\u0420\u0410\u041d\u0418\u0426\u000d\u0412\u041e\u0417\u041c\u041e\u0416\u041d\u041e\u0413\u041e
+SRC|the essentials\u000dto push\u000dBOUNDARIES
+RUN|0|22|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+RUN|22|28|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|161.00|ALL
+RUN|28|39|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1021.405
+FIT|373.616|1|0.80|2.20|0.62|2.20|862.450
+ENDLAYER
+LAYER|EN_CH_COOLANT_7|4|Gxx codes
+TEXT|\u041a\u041e\u0414\u042b
+SRC|Gxx codes
+RUN|0|4|160.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1021.405
+FIT|112.148|0|0.80|2.20|0.62|2.20|741.176
+ENDLAYER
+LAYER|EN_CH_COOLANT_7|7|reflect VAG Group  OEM specifications  \u2014 the de-facto market reference for coolant performancE
+TEXT|\u0418 G12 EVO\u000d\u0421\u041e\u041e\u0422\u0412\u0415\u0422\u0421\u0422\u0412\u0423\u042e\u0422 \u0421\u041f\u0415\u0426\u0418\u0424\u0418\u041a\u0410\u0426\u0418\u042f\u041c \u041a\u041e\u041d\u0426\u0415\u0420\u041d\u0410\u000d\u2014 VOLKSWAGEN \u0418 \u0424\u0410\u041a\u0422\u0418\u0427\u0415\u0421\u041a\u0418 \u0421\u041b\u0423\u0416\u0410\u0422 \u041e\u0422\u0420\u0410\u0421\u041b\u0415\u0412\u042b\u041c \u041e\u0420\u0418\u0415\u041d\u0422\u0418\u0420\u041e\u041c \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u0418 \u041e\u0425\u041b\u0410\u0416\u0414\u0410\u042e\u0429\u0418\u0425 \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u0415\u0419
+SRC|reflect VW Group \u000dOEM specifications \u000d\u2014 the de-facto market reference for coolant performancE
+RUN|0|6|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|6|46|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|46|137|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|718.586
+FIT|330.056|1|1.00|1.00|0.62|2.20|651.894
+ENDLAYER
+LAYER|EN_CH_COOLANT_8|6|borates above 0.3%  and 2-EHA (2-ethylhexanoic acid) compounds are no longer permitted in europe
+TEXT|\u0413\u041e\u0414\u0410 \u0412 \u0415\u0412\u0420\u041e\u041f\u0415 \u0411\u041e\u041b\u042c\u0428\u0415 \u041d\u0415 \u0414\u041e\u041f\u0423\u0421\u041a\u0410\u042e\u0422\u0421\u042f \u0411\u041e\u0420\u0410\u0422\u042b \u0412 \u041a\u041e\u041d\u0426\u0415\u041d\u0422\u0420\u0410\u0426\u0418\u0418 \u0421\u0412\u042b\u0428\u0415 0,3%\u000d\u0418\u000d\u0421\u041e\u0415\u0414\u0418\u041d\u0415\u041d\u0418\u042f 2-\u042d\u0413\u041a (2-\u042d\u0422\u0418\u041b\u0413\u0415\u041a\u0421\u0410\u041d\u041e\u0412\u041e\u0419 \u041a\u0418\u0421\u041b\u041e\u0422\u042b). \u0412\u0421\u042f
+SRC|borates above 0.3% \u000dand 2-EHA (2-ethylhexanoic acid)\u000dcompounds are no longer permitted in europe
+RUN|0|7|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|7|23|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|23|24|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+RUN|24|57|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|57|70|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|70|88|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|88|114|40.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|72.00|ALL
+RUN|114|115|60.00|0|Geogrotesque-SmBd|#ffffff|0.00|-|ALL
+RUN|115|119|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|729.959
+FIT|330.056|1|1.00|1.00|1.00|2.20|706.377
+ENDLAYER
+LAYER|EN_CH_COOLANT_8|7|Our entire range  is fully compliant
+TEXT|\u041d\u0410\u0428\u0410 \u041b\u0418\u041d\u0415\u0419\u041a\u0410 \u041f\u041e\u041b\u041d\u041e\u0421\u0422\u042c\u042e\u000d\u0421\u041e\u041e\u0422\u0412\u0415\u0422\u0421\u0422\u0412\u0423\u0415\u0422 \u042d\u0422\u0418\u041c \u0422\u0420\u0415\u0411\u041e\u0412\u0410\u041d\u0418\u042f\u041c
+SRC|Our entire range \u000dis fully compliant
+RUN|0|13|75.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|75.00|ALL
+RUN|13|53|75.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|75.00|ALL
+FIT|127.570|1|1.00|1.00|0.62|1.00|642.361
+ENDLAYER
+LAYER|EN_CH_COOLANT_8|4|EU 2024 LEGISLATION
+TEXT|\u0417\u0410\u041a\u041e\u041d\u041e\u0414\u0410\u0422\u0415\u041b\u042c\u0421\u0422\u0412\u041e\u000d\u0415\u0421 2024
+SRC|EU 2024\u000dLEGISLATION
+RUN|0|24|135.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|135.00|ALL
+BOX|1598.924
+FIT|229.625|1|0.80|2.20|0.62|2.20|723.194
+ENDLAYER
+LAYER|EN_CH_COOLANT_9|6|HOW TO REPLENISH
+TEXT|\u041a\u0410\u041a \u0414\u041e\u041b\u0418\u0412\u0410\u0422\u042c
+SRC|HOW TO REPLENISH
+RUN|0|12|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+FIT|56.074|0|1.00|1.00|0.62|1.00|651.387
+ENDLAYER
+LAYER|EN_CH_COOLANT_9|2|miscibility 2
+TEXT|\u0421\u041c\u0415\u0428\u0418\u0412\u0410\u0415\u041c\u041e\u0421\u0422\u042c
+SRC|miscibility
+RUN|0|13|160.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|155.00|ALL
+BOX|1598.924
+FIT|112.148|0|0.80|2.20|0.62|2.20|813.583
+ENDLAYER
+LAYER|EN_CH_COOLANT_9|8|first fill
+TEXT|\u041f\u0415\u0420\u0412\u0418\u0427\u041d\u0410\u042f \u0417\u0410\u041b\u0418\u0412\u041a\u0410
+SRC|first fill
+RUN|0|17|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+FIT|56.074|0|1.00|1.00|0.62|1.00|341.410
+ENDLAYER
+LAYER|EN_CH_COOLANT_9|4|miscible, but decreased corrosion protection
+TEXT|\u0421\u041c\u0415\u0428\u0418\u0412\u0410\u042e\u0422\u0421\u042f, \u041d\u041e \u0417\u0410\u0429\u0418\u0422\u0410\u000d\u041e\u0422 \u041a\u041e\u0420\u0420\u041e\u0417\u0418\u0418 \u0421\u041d\u0418\u0416\u0410\u0415\u0422\u0421\u042f
+SRC|miscible, but decreased\u000dcorrosion protection
+RUN|0|44|25.05|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#000000|0.00|25.05|ALL
+FIT|42.611|1|1.00|1.00|1.00|1.00|283.705
+ENDLAYER
+LAYER|EN_CH_COOLANT_9|5|miscible in any ratio
+TEXT|\u0421\u041c\u0415\u0428\u0418\u0412\u0410\u042e\u0422\u0421\u042f \u0412\u000d\u041b\u042e\u0411\u042b\u0425 \u041f\u0420\u041e\u041f\u041e\u0420\u0426\u0418\u042f\u0425
+SRC|miscible\u000din any ratio
+RUN|0|30|25.05|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|25.05|ALL
+FIT|42.611|1|1.00|1.00|1.00|1.00|135.600
+ENDLAYER
+LAYER|EN_CH_COOLANT_9|3|not miscible
+TEXT|\u041d\u0415\u000d\u0421\u041c\u0415\u0428\u0418\u0412\u0410\u042e\u0422\u0421\u042f
+SRC|not\u000dmiscible
+RUN|0|14|25.05|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|25.05|ALL
+FIT|42.611|1|1.00|1.00|1.00|1.00|97.223
+ENDLAYER
+LAYER|EN_CH_COOLANT_10-KEYBENEFITS|5|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|175.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|162.00|ALL
+BOX|1021.405
+FIT|316.808|0|0.80|2.20|0.62|2.20|707.106
+ENDLAYER
+LAYER|EN_CH_COOLANT_11|6|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415
+SRC|key benefits
+RUN|0|8|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#df1783|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_COOLANT_11|9|Efficient HEAT TRANSFER AND corrosion protection across the full operating temperature window
+TEXT|\u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410 \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u042b\u0419 \u0422\u0415\u041f\u041b\u041e\u041e\u0411\u041c\u0415\u041d \u0418 \u0417\u0410\u0429\u0418\u0422\u0410 \u041e\u0422 \u041a\u041e\u0420\u0420\u041e\u0417\u0418\u0418 \u0412\u041e \u0412\u0421\u0401\u041c \u0414\u0418\u0410\u041f\u0410\u0417\u041e\u041d\u0415 \u0420\u0410\u0411\u041e\u0427\u0418\u0425 \u0422\u0415\u041c\u041f\u0415\u0420\u0410\u0422\u0423\u0420
+SRC|Efficient HEAT TRANSFER AND corrosion protection across the full operating temperature window
+RUN|0|13|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|13|47|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|47|93|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|758.014
+FIT|258.056|0|1.00|1.00|0.62|2.20|749.151
+ENDLAYER
+LAYER|EN_CH_COOLANT_12|2|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#df1783|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_COOLANT_12|5|Dependable cold-weather performance through reliable starts and strong protection down  to extremely low temperatures 
+TEXT|\u041d\u0410\u0414\u0401\u0416\u041d\u0410\u042f \u0420\u0410\u0411\u041e\u0422\u0410 \u0412 \u0425\u041e\u041b\u041e\u0414\u041d\u041e\u041c \u041a\u041b\u0418\u041c\u0410\u0422\u0415: \u0423\u0412\u0415\u0420\u0415\u041d\u041d\u042b\u0419 \u0417\u0410\u041f\u0423\u0421\u041a \u0418 \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u0410\u042f \u0417\u0410\u0429\u0418\u0422\u0410 \u0414\u0410\u0416\u0415 \u041f\u0420\u0418 \u042d\u041a\u0421\u0422\u0420\u0415\u041c\u0410\u041b\u042c\u041d\u041e \u041d\u0418\u0417\u041a\u0418\u0425 \u0422\u0415\u041c\u041f\u0415\u0420\u0410\u0422\u0423\u0420\u0410\u0425\u000d
+SRC|Dependable cold-weather performance through reliable starts and strong protection down  to extremely low temperatures\u000d
+RUN|0|45|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|45|116|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|867.201
+FIT|330.056|1|1.00|1.00|0.62|2.20|815.638
+ENDLAYER
+LAYER|EN_CH_COOLANT_13|6|OUTSTANDING MATERIAL PROTECTION 
+TEXT|\u041f\u0420\u0415\u0412\u041e\u0421\u0425\u041e\u0414\u041d\u0410\u042f \u0417\u0410\u0429\u0418\u0422\u0410 \u041c\u0410\u0422\u0415\u0420\u0418\u0410\u041b\u041e\u0412
+SRC|OUTSTANDING MATERIAL PROTECTION 
+RUN|0|30|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|715.553
+FIT|114.056|0|1.00|1.00|0.62|2.20|615.887
+ENDLAYER
+LAYER|EN_CH_COOLANT_13|3|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#df1783|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_COOLANT_13|2|safeguards aluminium, alloys, and modern engine components.
+TEXT|\u0410\u041b\u042e\u041c\u0418\u041d\u0418\u042f, \u0421\u041f\u041b\u0410\u0412\u041e\u0412 \u0418 \u041a\u041e\u041c\u041f\u041e\u041d\u0415\u041d\u0422\u041e\u0412 \u0421\u041e\u0412\u0420\u0415\u041c\u0415\u041d\u041d\u042b\u0425 \u0414\u0412\u0418\u0413\u0410\u0422\u0415\u041b\u0415\u0419
+SRC|safeguards aluminium, alloys, and modern engine components
+RUN|0|54|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|829.182
+FIT|186.056|0|1.00|1.00|0.62|2.20|742.631
+ENDLAYER
+LAYER|EN_CH_COOLANT_14|4|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#df1783|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_COOLANT_14|7|FULLY COMPLIANT WITH EU 2024 LEGISLATION \u2014 borate and  2-EHA free
+TEXT|\u041f\u041e\u041b\u041d\u041e\u0415 \u0421\u041e\u041e\u0422\u0412\u0415\u0422\u0421\u0422\u0412\u0418\u0415 \u0417\u0410\u041a\u041e\u041d\u041e\u0414\u0410\u0422\u0415\u041b\u042c\u0421\u0422\u0412\u0423 \u0415\u0421 2024 \u0413\u041e\u0414\u0410 \u0411\u0415\u0417 \u0411\u041e\u0420\u0410\u0422\u041e\u0412\u000d\u0418 2-\u042d\u0413\u041a
+SRC|FULLY COMPLIANT WITH EU 2024 LEGISLATION \u2014 borate and \u000d2-EHA free
+RUN|0|44|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|44|69|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|566.938
+FIT|329.572|1|1.00|1.00|0.62|2.20|456.558
+ENDLAYER
+LAYER|EN_CH_COOLANT_15-APPLICATION|5|product application
+TEXT|\u041f\u0420\u0418\u041c\u0415\u041d\u0415\u041d\u0418\u0415\u000d\u041f\u0420\u041e\u0414\u0423\u041a\u0422\u0410
+SRC|product\u000dapplication
+RUN|0|19|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+BOX|1021.405
+FIT|289.158|1|0.80|2.20|0.62|2.20|947.990
+ENDLAYER
+LAYER|EN_CH_COOLANT_16|3|ready to use 2
+TEXT|\u0417\u0410\u041b\u0415\u0419\u0422\u0415\u000d\u0418 \u0418\u0421\u041f\u041e\u041b\u042c\u0417\u0423\u0419\u0422\u0415
+SRC|plug\u000dand play
+RUN|0|7|210.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+RUN|7|10|210.00|1|NotoSans-LightItalic;NotoSans-Italic|#ffffff|0.00|170.00|ALL
+RUN|10|21|210.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+BOX|1021.405
+FIT|285.503|1|0.80|2.20|0.62|2.20|602.793
+ENDLAYER
+LAYER|EN_CH_COOLANT_16|6|No dilution required: 
+TEXT|\u041d\u0415 \u0422\u0420\u0415\u0411\u0423\u0415\u0422 \u0420\u0410\u0417\u0411\u0410\u0412\u041b\u0415\u041d\u0418\u042f::
+SRC|No dilution required:
+RUN|0|23|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|23|24|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+BOX|646.553
+FIT|52.811|0|0.80|2.20|0.62|2.20|601.492
+ENDLAYER
+LAYER|EN_CH_COOLANT_16|5|pour straight into the cooling system for instant, optimal engine protection
+TEXT|\u041f\u0420\u041e\u0421\u0422\u041e \u0417\u0410\u041b\u0415\u0419\u0422\u0415 \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u042c\u0003\u0412 \u0421\u0418\u0421\u0422\u0415\u041c\u0423 \u041e\u0425\u041b\u0410\u0416\u0414\u0415\u041d\u0418\u042f, \u0427\u0422\u041e\u0411\u042b \u0421\u0420\u0410\u0417\u0423 \u041e\u0411\u0415\u0421\u041f\u0415\u0427\u0418\u0422\u042c \u041e\u041f\u0422\u0418\u041c\u0410\u041b\u042c\u041d\u0423\u042e \u0417\u0410\u0429\u0418\u0422\u0423 \u0414\u0412\u0418\u0413\u0410\u0422\u0415\u041b\u042f
+SRC|pour straight into \u0003the cooling system for instant, optimal engine protection
+RUN|0|97|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|736.970
+FIT|258.056|1|1.00|1.00|0.62|2.20|653.255
+ENDLAYER
+LAYER|EN_CH_COOLANT_17|8|A premium, cross-segment PSi-OAT solution which is broadly compatible across passenger car and heavy-duty applications
+TEXT|\u041f\u0420\u0415\u041c\u0418\u0410\u041b\u042c\u041d\u041e\u0415 \u0423\u041d\u0418\u0412\u0415\u0420\u0421\u0410\u041b\u042c\u041d\u041e\u0415 \u0420\u0415\u0428\u0415\u041d\u0418\u0415 \u041d\u0410 \u041e\u0421\u041d\u041e\u0412\u0415 PSI-OAT \u0414\u041b\u042f \u0428\u0418\u0420\u041e\u041a\u041e\u0413\u041e \u0421\u041f\u0415\u041a\u0422\u0420\u0410 \u041b\u0415\u0413\u041a\u041e\u0412\u042b\u0425 \u0418 \u0413\u0420\u0423\u0417\u041e\u0412\u042b\u0425 \u0410\u0412\u0422\u041e\u041c\u041e\u0411\u0418\u041b\u0415\u0419
+SRC|A premium, cross-segment PSi-OAT solution which is broadly compatible across passenger car and heavy-duty applications
+RUN|0|104|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|90.00|ALL
+BOX|908.469
+FIT|704.378|0|1.00|1.00|0.62|2.20|803.326
+ENDLAYER
+LAYER|EN_CH_COOLANT_18|4|VW GROUP G12 EVO \u2014 the latest specification, replacing G13 and G12++
+TEXT|VW GROUP G12 EVO\u2014\u000d\u041d\u041e\u0412\u0415\u0419\u0428\u0410\u042f \u0421\u041f\u0415\u0426\u0418\u0424\u0418\u041a\u0410\u0426\u0418\u042f, \u041f\u0420\u0418\u0428\u0415\u0414\u0428\u0410\u042f \u041d\u0410 \u0421\u041c\u0415\u041d\u0423 G13 \u0418 G12++
+SRC|VW GROUP G12 EVO \u2014\u000dthe latest specification, replacing G13 and G12++
+RUN|0|27|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|100.00|ALL
+RUN|27|71|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|100.00|ALL
+BOX|1186.388
+FIT|263.174|1|0.80|2.20|0.62|2.20|1036.613
+ENDLAYER
+LAYER|EN_CH_COOLANT_18|6|Covers more than  188 million vehicles worldwide
+TEXT|\u041f\u041e\u0414\u0425\u041e\u0414\u0418\u0422 \u0411\u041e\u041b\u0415\u0415 \u0427\u0415\u041c \u0414\u041b\u042f\u000d188 \u041c\u0418\u041b\u041b\u0418\u041e\u041d\u041e\u0412 \u0410\u0412\u0422\u041e\u041c\u041e\u0411\u0418\u041b\u0415\u0419 \u041f\u041e \u0412\u0421\u0415\u041c\u0423 \u041c\u0418\u0420\u0423
+SRC|Covers more than \u000d188 million vehicles worldwide
+RUN|0|15|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|15|48|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|48|62|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|699.752
+FIT|186.056|1|1.00|1.00|0.62|2.20|563.895
+ENDLAYER
+LAYER|EN_CH_COOLANT_19|4|BROAD COMPATIBILITY
+TEXT|\u0428\u0418\u0420\u041e\u041a\u0410\u042f \u0421\u041e\u0412\u041c\u0415\u0421\u0422\u0418\u041c\u041e\u0421\u0422\u042c
+SRC|BROAD COMPATIBILITY
+RUN|0|21|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1102.937
+FIT|243.795|0|0.80|2.20|0.62|2.20|808.731
+ENDLAYER
+LAYER|EN_CH_COOLANT_19|6|usable in applications requiring G12+, G12, and G11, in addition to G13 and G12++
+TEXT|\u041c\u041e\u0416\u0415\u0422 \u041f\u0420\u0418\u041c\u0415\u041d\u042f\u0422\u042c\u0421\u042f \u0422\u0410\u041c, \u0413\u0414\u0415 \u0422\u0420\u0415\u0411\u0423\u042e\u0422\u0421\u042f G12+, G12 \u0418 G11, \u0410 \u0422\u0410\u041a\u0416\u0415 G13 \u0418 G12++
+SRC|usable in applications requiring G12+, G12, and G11, in addition to G13 and G12++
+RUN|0|27|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|27|46|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|46|56|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|56|73|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|699.752
+FIT|258.056|0|1.00|1.00|0.62|2.20|674.091
+ENDLAYER
+LAYER|EN_CH_COOLANT_19|7|Streamlines coolant  selection and inventory
+TEXT|\u0423\u041f\u0420\u041e\u0429\u0410\u0415\u0422 \u041f\u041e\u0414\u0411\u041e\u0420 \u041e\u0425\u041b\u0410\u0416\u0414\u0410\u042e\u0429\u0415\u0419\u000d\u0416\u0418\u0414\u041a\u041e\u0421\u0422\u0418 \u0418 \u0423\u041f\u0420\u0410\u0412\u041b\u0415\u041d\u0418\u0415 \u0417\u0410\u041f\u0410\u0421\u0410\u041c\u0418
+SRC|Streamlines coolant \u000dselection and inventory
+RUN|0|15|70.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|70.00|ALL
+RUN|15|58|70.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|70.00|ALL
+BOX|621.515
+FIT|259.065|1|1.00|1.00|0.64|2.20|448.448
+ENDLAYER
+LAYER|EN_CH_COOLANT_20-TECHNICALITIES|3|product TECHNICALITIES
+TEXT|\u0422\u0415\u0425\u041d\u0418\u0427\u0415\u0421\u041a\u0418\u0415\u000d\u0425\u0410\u0420\u0410\u041a\u0422\u0415\u0420\u0418\u0421\u0422\u0418\u041a\u0418
+SRC|product\u000dTECHNICALITIES
+RUN|0|11|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+RUN|11|26|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1203.404
+FIT|243.795|1|0.80|2.20|0.62|2.20|842.285
+ENDLAYER
+LAYER|EN_CH_COOLANT_21|5|PSi-OAT corrosion protection
+TEXT|\u0410\u041d\u0422\u0418\u041a\u041e\u0420\u0420\u041e\u0417\u0418\u041e\u041d\u041d\u0410\u042f \u0417\u0410\u0429\u0418\u0422\u0410 PSI-OAT
+SRC|PSi-OAT corrosion protection
+RUN|0|31|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|888.000
+FIT|339.001|0|1.00|1.00|0.62|2.20|662.000
+ENDLAYER
+LAYER|EN_CH_COOLANT_21|8|Borate and 2-EHA free, fully in line with EU legislation
+TEXT|\u041d\u0415 \u0421\u041e\u0414\u0415\u0420\u0416\u0418\u0422 \u0411\u041e\u0420\u0410\u0422\u041e\u0412 \u0418 2-\u042d\u0413\u041a \u0418 \u041f\u041e\u041b\u041d\u041e\u0421\u0422\u042c\u042e \u0421\u041e\u041e\u0422\u0412\u0415\u0422\u0421\u0422\u0412\u0423\u0415\u0422 \u0417\u0410\u041a\u041e\u041d\u041e\u0414\u0410\u0422\u0415\u041b\u042c\u0421\u0422\u0412\u0423 \u0415\u0421
+SRC|Borate and 2-EHA free, fully in line with EU legislation
+RUN|0|19|70.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|70.00|ALL
+RUN|19|22|70.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|70.00|ALL
+RUN|22|29|70.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|70.00|ALL
+RUN|29|54|70.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|70.00|ALL
+RUN|54|73|70.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|70.00|ALL
+BOX|996.489
+FIT|119.065|0|1.00|1.00|0.64|2.20|933.386
+ENDLAYER
+LAYER|page 0_80W-90|7|ZF TE-ML 05N (approved) 
+TEXT|\u041f\u041e\u0412\u042b\u0428\u0415\u041d\u041d\u041e\u0413\u041e \u0422\u0420\u0415\u041d\u0418\u042f\u00a0\u2014 \u0428\u0418\u0420\u041e\u041a\u0410\u042f \u041f\u0420\u0418\u041c\u0415\u041d\u042f\u0415\u041c\u041e\u0421\u0422\u042c \u0414\u041b\u042f \u041c\u041e\u0421\u0422\u041e\u0412 \u0418 \u0413\u0418\u041f\u041e\u0418\u0414\u041d\u042b\u0425 \u041f\u0415\u0420\u0415\u0414\u0410\u0427, \u041f\u041e\u0417\u0412\u041e\u041b\u042f\u042e\u0429\u0410\u042f \u0421\u041d\u0418\u0417\u0418\u0422\u042c \u0417\u0410\u0422\u0420\u0410\u0422\u042b \u041d\u0410 \u0425\u0420\u0410\u041d\u0415\u041d\u0418\u0415
+SRC|Wide coverage of axles and hypoid gears, reducing inventory costs
+RUN|0|29|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+RUN|29|114|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+BOX|779.238
+FIT|162.056|0|1.00|1.00|0.62|2.20|737.736
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_0|3|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES 
+TEXT|\u041e\u0414\u041d\u041e \u0422\u0420\u0410\u041d\u0421\u041c\u0418\u0421\u0421\u0418\u041e\u041d\u041d\u041e\u0415 \u041c\u0410\u0421\u041b\u041e \u0414\u041b\u042f \u0422\u042f\u0416\u0415\u041b\u041e\u041d\u0410\u0413\u0420\u0423\u0416\u0415\u041d\u041d\u042b\u0425 \u041c\u041e\u0421\u0422\u041e\u0412 \u0421 \u0414\u0418\u0424\u0424\u0415\u0420\u0415\u041d\u0426\u0418\u0410\u041b\u041e\u041c\u000d
+SRC|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES\u000d
+RUN|0|72|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+RUN|72|73|80.00|0|Geogrotesque-Rg|#ffffff|0.00|80.00|ALL
+BOX|1067.004
+FIT|136.074|1|1.00|1.00|0.62|2.20|788.341
+ENDLAYER
+LAYER|page 0_80W-90|5|Officially approved ZF TE-ML 05N / 21N
+TEXT|\u0422\u0420\u0415\u041d\u0418\u042f\u00a0\u2014 \u041e\u0424\u0418\u0426\u0418\u0410\u041b\u042c\u041d\u042b\u0415 \u0414\u041e\u041f\u0423\u0421\u041a\u0418 ZF TE-ML 05N / 21N\u0003\u0003\u0003
+SRC|Officially approved ZF TE-ML 05N / 21N\u0003\u0003\u0003
+RUN|0|9|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+RUN|9|47|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|47|50|60.00|0|Geogrotesque-Rg|#ffffff|0.00|60.00|ALL
+BOX|614.465
+FIT|110.515|1|1.00|1.00|0.62|2.20|552.690
+ENDLAYER
+LAYER|page 0_80W-90|6|Limited slip (LS) properties
+TEXT|\u0421\u0412\u041e\u0419\u0421\u0422\u0412\u0410 LS \u0414\u041b\u042f \u0414\u0418\u0424\u0424\u0415\u0420\u0415\u041d\u0426\u0418\u0410\u041b\u041e\u0412 \u041f\u041e\u0412\u042b\u0428\u0415\u041d\u041d\u041e\u0413\u041e\u0003\u0003\u0003
+SRC|Limited slip (LS) properties\u0003\u0003\u0003
+RUN|0|30|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|30|45|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+BOX|686.909
+FIT|107.164|1|1.00|1.00|0.62|2.20|432.627
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_1-PURPOSE|1|ONE GEAR OIL.  
+TEXT|\u041e\u0414\u041d\u041e \u0422\u0420\u0410\u041d\u0421\u041c\u0418\u0421\u0421\u0418\u041e\u041d\u041d\u041e\u0415 \u041c\u0410\u0421\u041b\u041e.\u000d
+SRC|ONE GEAR OIL. \u000d
+RUN|0|27|224.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|191.00|ALL
+RUN|27|28|224.00|0|Geogrotesque-RgIt|#ffffff|0.00|191.00|ALL
+BOX|912.436
+FIT|348.008|1|1.00|1.00|0.62|2.20|874.469
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_1-PURPOSE|3|    wide AXLE AND HYPOID GEAR COVERAGE.
+TEXT|\u000d\u000d\u0428\u0418\u0420\u041e\u041a\u0410\u042f \u041f\u0420\u0418\u041c\u0415\u041d\u042f\u0415\u041c\u041e\u0421\u0422\u042c \u0414\u041b\u042f \u041c\u041e\u0421\u0422\u041e\u0412 \u0418 \u0413\u0418\u041f\u041e\u0418\u0414\u041d\u042b\u0425 \u041f\u0415\u0420\u0415\u0414\u0410\u0427.
+SRC|\u000d  \u000dwide AXLE AND HYPOID GEAR COVERAGE.
+RUN|0|1|125.00|0|Geogrotesque-RgIt|#ffffff|0.00|125.00|ALL
+RUN|1|55|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1200.000
+FIT|336.609|1|1.00|1.00|0.62|2.20|806.613
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_2|4|TEXT BLOCK 2
+TEXT|SAE 80W-90 \u0422\u0420\u0410\u041d\u0421\u041c\u0418\u0421\u0421\u0418\u041e\u041d\u041d\u0410\u042f \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u042c \u041a\u041b\u0410\u0421\u0421\u0410 GL-5 \u0421\u041e \u0421\u0412\u041e\u0419\u0421\u0422\u0412\u0410\u041c\u0418 LS, \u0421\u041e\u041e\u0422\u0412\u0415\u0422\u0421\u0422\u0412\u0423\u042e\u0429\u0410\u042f \u041d\u041e\u0412\u0415\u0419\u0428\u0418\u041c \u041a\u041b\u0410\u0421\u0421\u0418\u0424\u0418\u041a\u0410\u0426\u0418\u042f\u041c ZF-N. \u041e\u0414\u041d\u041e
+SRC|SAE 80W-90 limited-slip GL-5 transmission fluid covering the latest ZF-N classifications
+RUN|0|27|80.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|27|61|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|61|116|80.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+BOX|759.335
+FIT|440.074|0|1.00|1.00|0.62|2.20|747.065
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_2|5|a single all-rounder for a wide range of axles and hypoid gears
+TEXT|\u0423\u041d\u0418\u0412\u0415\u0420\u0421\u0410\u041b\u042c\u041d\u041e\u0415 \u0420\u0415\u0428\u0415\u041d\u0418\u0415 \u0414\u041b\u042f \u0428\u0418\u0420\u041e\u041a\u041e\u0413\u041e \u0421\u041f\u0415\u041a\u0422\u0420\u0410\u0003\u041c\u041e\u0421\u0422\u041e\u0412 \u0418 \u0413\u0418\u041f\u041e\u0418\u0414\u041d\u042b\u0425 \u041f\u0415\u0420\u0415\u0414\u0410\u0427
+SRC|a single all-rounder for a wide \u0003range of axles and hypoid gears
+RUN|0|25|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|25|52|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|52|69|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+FIT|114.056|1|1.00|1.00|0.75|1.00|923.609
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_3-ESSENTIALS|4|EXTREME-PRESSURE RESISTANCE
+TEXT|\u0421\u0422\u041e\u0419\u041a\u041e\u0421\u0422\u042c-\u0003\u041a\u000d\u042d\u041a\u0421\u0422\u0420\u0415\u041c\u0410\u041b\u042c\u041d\u042b\u041c \u0414\u0410\u0412\u041b\u0415\u041d\u0418\u042f\u041c
+SRC|EXTREME-\u0003PRESSURE\u000dRESISTANCE
+RUN|0|13|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|161.00|ALL
+RUN|13|36|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|161.00|ALL
+BOX|1021.405
+FIT|403.426|1|0.80|2.20|0.62|2.20|767.791
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_4-KEYBENEFITS|4|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|175.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|162.00|ALL
+BOX|1021.405
+FIT|316.808|0|0.80|2.20|0.62|2.20|707.106
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_5|4|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#ff0000|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_5|6|FEWER SKUs, LOWER INVENTORY COST: 
+TEXT|\u041c\u0415\u041d\u042c\u0428\u0415 \u0410\u0420\u0422\u0418\u041a\u0423\u041b\u041e\u0412\u00a0\u2014 \u041d\u0418\u0416\u0415 \u0421\u041a\u041b\u0410\u0414\u0421\u041a\u0418\u0415 \u0420\u0410\u0421\u0425\u041e\u0414\u042b::\u0003
+SRC|FEWER SKUs, LOWER INVENTORY COST: \u0003
+RUN|0|42|46.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|42|44|46.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+BOX|837.746
+FIT|37.431|1|0.80|2.20|0.74|2.20|752.508
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_6|8|    Gears and differentials stay in service longer, fewer replacements, and unplanned downtime.
+TEXT|\u0003\u000d\u000d\u000d\u0417\u0410\u041c\u0415\u041d \u0418 \u041d\u0415\u0417\u0410\u041f\u041b\u0410\u041d\u0418\u0420\u041e\u0412\u0410\u041d\u041d\u042b\u0425 \u041f\u0420\u041e\u0421\u0422\u041e\u0415\u0412.
+SRC| \u0003\u000d\u000d\u000dGears and differentials stay in service longer, fewer replacements, AND LESS UNPLANNED DOWNTIME.
+RUN|0|39|46.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|829.182
+FIT|142.643|1|1.00|1.00|0.74|2.20|802.968
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_6|7| 2000 ppm phosphorus delivers extreme-pressure resistance under heavy shock load. 
+TEXT|\u0003\u041c\u0415\u041d\u042c\u0428\u0415.
+SRC| \u00032000 ppm phosphorus delivers extreme-pressure resistance under heavy shock load. 
+RUN|0|8|46.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|853.127
+FIT|142.643|1|1.00|1.00|0.74|2.20|789.787
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_6|6|LONGER COMPONENT LIFE: 
+TEXT|\u0428\u0415\u0421\u0422\u0415\u0420\u041d\u0418 \u0418 \u0414\u0418\u0424\u0424\u0415\u0420\u0415\u041d\u0426\u0418\u0410\u041b\u042b \u0414\u041e\u041b\u042c\u0428\u0415 \u041e\u0421\u0422\u0410\u042e\u0422\u0421\u042f \u0412 \u042d\u041a\u0421\u041f\u041b\u0423\u0410\u0422\u0410\u0426\u0418\u0418:\u0003
+SRC|LONGER COMPONENT LIFE: \u0003
+RUN|0|56|46.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|56|57|46.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+BOX|721.432
+FIT|32.243|1|0.80|2.20|0.74|2.20|506.086
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_6|5|key benefits 2
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u041e\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u041e \u0423\u0412\u0415\u041b\u0418\u0427\u0415\u041d\u041d\u042b\u0419 \u0421\u0420\u041e\u041a \u0421\u041b\u0423\u0416\u0411\u042b \u041a\u041e\u041c\u041f\u041e\u041d\u0415\u041d\u0422\u041e\u0412: 2000 PPM \u0424\u041e\u0421\u0424\u041e\u0420\u0410 \u041e\u0411\u0415\u0421\u041f\u0415\u0427\u0418\u0412\u0410\u042e\u0422 \u0421\u0422\u041e\u0419\u041a\u041e\u0421\u0422\u042c \u041a \u042d\u041a\u0421\u0422\u0420\u0415\u041c\u0410\u041b\u042c\u041d\u042b\u041c \u0414\u0410\u0412\u041b\u0415\u041d\u0418\u042f\u041c \u041f\u0420\u0418 \u0422\u042f\u0416\u0401\u041b\u042b\u0425 \u0423\u0414\u0410\u0420\u041d\u042b\u0425 \u041d\u0410\u0413\u0420\u0423\u0417\u041a\u0410\u0425
+SRC|key benefits
+RUN|0|154|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#ff0000|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_7|8|LESS UNPLANNED DOWNTIME:
+TEXT|\u041c\u0415\u041d\u042c\u0428\u0415 \u0413\u0410\u0420\u0410\u041d\u0422\u0418\u0419\u041d\u042b\u0425 \u0421\u041f\u041e\u0420\u041e\u0412\u00a0\u2014 \u041c\u0415\u041d\u042c\u0428\u0415 \u041f\u041e\u041b\u041e\u041c\u041e\u041a \u0412 \u041f\u0423\u0422\u0418\u00a0\u2014 \u0411\u041e\u041b\u042c\u0428\u0415 \u0412\u0420\u0415\u041c\u0415\u041d\u0418 \u0412 \u0420\u0410\u0411\u041e\u0422\u0415 \u0418 \u0411\u041e\u041b\u042c\u0428\u0415 \u0412\u042b\u0420\u0423\u0427\u041a\u0418:
+SRC|LESS UNPLANNED DOWNTIME:
+RUN|0|93|46.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|1005.893
+FIT|32.243|0|0.80|2.20|0.74|2.20|577.432
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_7|4|ONE OIL, EVERY AXLE
+TEXT|\u041c\u041e\u0421\u0422\u0410
+SRC|ONE OIL, EVERY AXLE
+RUN|0|5|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|90.00|ALL
+BOX|789.522
+FIT|73.235|0|0.80|2.20|0.62|2.20|771.923
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_7|7|component-cleaning chemistry protects clutch plates and gears by minimising deposits and reducing wear. 
+TEXT|\u0003\u041e\u0414\u041d\u041e.
+SRC|\u0003component-cleaning chemistry protects clutch plates and gears by minimising deposits and reducing wear. 
+RUN|0|6|46.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|1005.893
+FIT|142.643|1|1.00|1.00|0.74|2.20|882.689
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_7|3|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u041e\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u041e \u041c\u0415\u041d\u042c\u0428\u0415 \u041d\u0415\u0417\u0410\u041f\u041b\u0410\u041d\u0418\u0420\u041e\u0412\u0410\u041d\u041d\u042b\u0425 \u041f\u0420\u041e\u0421\u0422\u041e\u0415\u0412: \u041c\u041e\u042e\u0429\u0415-\u0414\u0418\u0421\u041f\u0415\u0420\u0413\u0418\u0420\u0423\u042e\u0429\u0410\u042f \u0424\u041e\u0420\u041c\u0423\u041b\u0410 \u0417\u0410\u0429\u0418\u0429\u0410\u0415\u0422 \u0424\u0420\u0418\u041a\u0426\u0418\u041e\u041d\u041d\u042b\u0415 \u0414\u0418\u0421\u041a\u0418 \u0418 \u0428\u0415\u0421\u0422\u0415\u0420\u041d\u0418, \u0421\u0412\u041e\u0414\u042f \u041a \u041c\u0418\u041d\u0418\u041c\u0423\u041c\u0423 \u041e\u0422\u041b\u041e\u0416\u0415\u041d\u0418\u042f \u0418 \u0421\u041d\u0418\u0416\u0410\u042f \u0418\u0417\u041d\u041e\u0421
+SRC|key benefits
+RUN|0|166|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#ff0000|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_8-SPECS|4|Specs & Approvals
+TEXT|\u0421\u041f\u0415\u0426\u0418\u0424\u0418\u041a\u0410\u0426\u0418\u0418 \u0418 \u0414\u041e\u041f\u0423\u0421\u041a\u0418
+SRC|Specs & Approvals
+RUN|0|22|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+BOX|1021.405
+FIT|289.158|0|1.00|1.00|0.62|2.20|859.522
+ENDLAYER
+LAYER|EN_CH_PRO MTF 80W90_9|7| broad ZF coverage means one approved fluid satisfies multiple OEM requirements.
+TEXT|\u000d\u0003\u0003\u0414\u041e\u041f\u0423\u0421\u041a) \u0428\u0418\u0420\u041e\u041a\u0418\u0419 \u041e\u0425\u0412\u0410\u0422 \u0421\u041f\u0415\u0426\u0418\u0424\u0418\u041a\u0410\u0426\u0418\u0419 ZF \u041e\u0417\u041d\u0410\u0427\u0410\u0415\u0422, \u0427\u0422\u041e \u041e\u0414\u041d\u0410 \u041e\u0414\u041e\u0411\u0420\u0415\u041d\u041d\u0410\u042f \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u042c \u041e\u0422\u0412\u0415\u0427\u0410\u0415\u0422 \u0422\u0420\u0415\u0411\u041e\u0412\u0410\u041d\u0418\u042f\u041c \u0421\u0420\u0410\u0417\u0423 \u041d\u0415\u0421\u041a\u041e\u041b\u042c\u041a\u0418\u0425 \u0410\u0412\u0422\u041e\u041f\u0420\u041e\u0418\u0417\u0412\u041e\u0414\u0418\u0422\u0415\u041b\u0415\u0419.
+SRC|\u000d\u0003\u0003broad ZF coverage means one approved fluid satisfies multiple OEM requirements.
+RUN|0|41|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|41|88|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|88|137|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|782.472
+FIT|268.267|1|1.00|1.00|0.62|2.20|706.022
+ENDLAYER
+LAYER|check approved|5|ZF TE-ML 05N (approved) 
+TEXT|ZF TE-ML 05N (\u041e\u0424\u0418\u0426\u0418\u0410\u041b\u042c\u041d\u042b\u0419\u0003\u0003\u0003
+SRC|ZF TE-ML 05N (approved) \u0003\u0003\u0003
+RUN|0|28|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|829.508
+FIT|55.953|1|0.80|2.20|0.62|2.20|656.845
+ENDLAYER
+LAYER|check approved|4| ZF TE-ML 21N (approved) 
+TEXT|\u000d\u0414\u041e\u041f\u0423\u0421\u041a) ZF TE-ML 21N (\u041e\u0424\u0418\u0426\u0418\u0410\u041b\u042c\u041d\u042b\u0419\u0003\u0003\u0003
+SRC|\u000dZF TE-ML 21N (approved) \u0003\u0003\u0003
+RUN|0|37|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|829.508
+FIT|55.953|1|0.80|2.20|0.62|2.20|653.965
+ENDLAYER

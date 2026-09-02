@@ -1,0 +1,91 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Caos",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://caos-antwerp.com/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "zenchef",
+      "bookingUrl": "https://bookings.zenchef.com/results?rid=365494&pid=1001"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "CAOS Antwerp",
+      "email": "hello@caos-antwerp.com",
+      "website": "https://caos-antwerp.com/",
+      "description": "Modern Mexican restaurant and mezcaleria on the Scheldt quay in Antwerp, serving contemporary sharing dishes rooted in Mexican culinary heritage with local, seasonal ingredients, paired with signature mezcal and tequila cocktails.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "zenchef",
+        "bookingUrl": "https://bookings.zenchef.com/results?rid=365494&pid=1001"
+      }
+    },
+    "restaurant": {
+      "name": "Caos",
+      "lat": 51.2192,
+      "lng": 4.3958,
+      "priceTier": 3,
+      "address": "Sint-Michielskaai 41, 2000 Antwerp",
+      "descriptionEn": "CAOS is a restaurant and mezcaleria in the heart of Antwerp introducing innovative dishes rooted in Mexican culinary heritage, made with high-quality, local and seasonal ingredients. The menu is designed for sharing and paired with signature mezcal and tequila cocktails. Minimalist interior with a long concrete bar and floor-to-ceiling windows that open to a small terrace.",
+      "foodTypes": ["mexican"],
+      "themeTags": ["minimalist", "mezcaleria", "sharing", "cocktails"]
+    },
+    "funFact": null,
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "18:00-22:00",
+      "tue": "18:00-22:00",
+      "wed": "closed",
+      "thu": "18:00-22:00",
+      "fri": "18:00-22:00",
+      "sat": "18:00-22:00",
+      "sun": "18:00-21:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Pepper carpaccio (pepper, stracciatella, escabeche)" },
+        { "name": "Tostada (tuna, pea ragout, avocado)" }
+      ],
+      "main": [
+        { "name": "Tacos (Holstein short rib, asparagus, jalapeno salsa)" },
+        { "name": "Hamachi (asparagus, radish, yuzu kosho)" }
+      ],
+      "dessert": [
+        { "name": "Sorbet (avocado, hazelnut oil)" }
+      ]
+    },
+    "notes": "Kitchen hours from official site: Mon-Sat 18:00-22:00, Sun 18:00-21:00, closed Wednesday (dinner-only per site; one third-party TikTok source claims weekend lunch service - unconfirmed, trusting official site). No phone number published on the site; contact via email hello@caos-antwerp.com or Zenchef widget. Online booking via Zenchef widget (rid=365494); Zenchef standard reservations do not require prepayment, so upfrontPayment=false (not explicitly stated - assumed from standard Zenchef behaviour). food_types: 'mexican' is a NEW cuisine token (not in existing vocab list) - flag for human. Menu is small and changes seasonally, so gameMenu dishes are representative examples from public sources, not a fixed menu. Dietary flags (vegan/vegetarian) OMITTED - some plant-forward dishes exist (avocado sorbet, pepper carpaccio) but no confirmed dedicated vegan/vegetarian capability. Accessibility flags OMITTED - no confirmed wheelchair/step info (ground-floor quayside venue but unverified). lat/lng are approximate geocode of Sint-Michielskaai 41 - verify. No fun fact confirmed. googleRating/capacityMax omitted - not confirmed. priceTier=3 / €€€ inferred from published prices (snacks €7-14, sharing plates €17-32, dessert €12, cocktails ~€14)."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "Self-described 'serene atmosphere' and minimalist interior lean calm, but mezcaleria/cocktail bar setting adds energy - roughly neutral."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.8,
+      "rationale": "Full-service restaurant; dishes are cooked and served, no guest participation."
+    },
+    "novelty_comfort": {
+      "value": -0.5,
+      "confidence": 0.6,
+      "rationale": "Innovative modern Mexican with a European twist plus mezcal focus is novel/experimental for Antwerp; menu changes seasonally."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Flavour-forward sharing dishes and signature mezcal/tequila cocktails; indulgent, sensory-driven experience."
+    },
+    "lively_intimate": {
+      "value": -0.2,
+      "confidence": 0.4,
+      "rationale": "Central concrete bar, cocktails and shareable menu skew lively/social, tempered by minimalist serene styling."
+    }
+  }
+}

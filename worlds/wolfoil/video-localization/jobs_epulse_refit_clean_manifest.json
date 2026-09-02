@@ -1,0 +1,123 @@
+{
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_0_NL.mp4",
+  "qc": "reference",
+  "seconds": 134.4,
+  "awake_seconds": 134.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_0_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 226.6,
+  "awake_seconds": 226.6
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_ES.mp4",
+  "qc": "reference",
+  "seconds": 126.5,
+  "awake_seconds": 126.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_IT.mp4",
+  "qc": "PASS",
+  "seconds": 146.0,
+  "awake_seconds": 146.0
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_3|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_3_IT.mp4",
+  "qc": "reference",
+  "seconds": 112.2,
+  "awake_seconds": 112.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_3|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_3_RU.mp4",
+  "qc": "PASS",
+  "seconds": 134.3,
+  "awake_seconds": 134.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_8|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_8",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_8_ES.mp4",
+  "qc": "reference",
+  "seconds": 83.8,
+  "awake_seconds": 83.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_9_FR.mp4",
+  "qc": "reference",
+  "seconds": 73.7,
+  "awake_seconds": 73.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_9_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 88.2,
+  "awake_seconds": 88.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_9_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 84.5,
+  "awake_seconds": 84.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES_NL.mp4",
+  "qc": "reference",
+  "seconds": 102.5,
+  "awake_seconds": 102.5
+ }
+}

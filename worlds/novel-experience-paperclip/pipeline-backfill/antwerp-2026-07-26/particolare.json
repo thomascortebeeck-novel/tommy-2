@@ -1,0 +1,76 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Particolare",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.particolare.be",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "phone": "+32 472 59 11 29",
+      "website": "https://www.particolare.be"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Particolare",
+      "phone": "+32 472 59 11 29",
+      "website": "https://www.particolare.be",
+      "description": "Tiny, traditional family-run Italian restaurant in Moonsstraat, Antwerp. Cosy, personal, pasta-forward; once a month hosts a live music/opera dinner.",
+      "bookingChannel": "phone",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "phone": "+32 472 59 11 29"
+      }
+    },
+    "restaurant": {
+      "name": "Particolare",
+      "lat": 51.2008298,
+      "lng": 4.3979602,
+      "priceTier": 2,
+      "address": "Moonsstraat 60, 2018 Antwerp, Belgium",
+      "descriptionEn": "A tiny, very traditional Italian restaurant tucked in Moonsstraat. Cosy and personal, known for great pasta and friendly owners, with monthly live-music/opera dinner evenings.",
+      "foodTypes": ["italian"],
+      "themeTags": ["cozy", "traditional", "romantic"]
+    },
+    "priceBand": "€€",
+    "openingHours": {
+      "wed": "09:30-21:30",
+      "thu": "09:30-21:30",
+      "fri": "09:30-21:30",
+      "sat": "09:30-21:30"
+    },
+    "funFact": "Chef is a Neapolitan with a passion for piano; roughly once a month a small ensemble and a soprano perform a live opera during a multi-course dinner — a romantic dinner-and-free-opera pairing unusual for Antwerp.",
+    "notes": "Cuisine confirmed Italian (pasta-focused). Address Moonsstraat 60 and phone +32 472 59 11 29 confirmed. Coordinates from RestaurantGuru map (approx). Open Wed–Sat 09:30–21:30; lunch Wed–Sat 12:00–14:30, dinner Wed/Thu/Fri/Sat — exact per-service dinner slots and Mon/Tue/Sun closures inferred, needs human confirm. NO online table-reservation widget found (no Zenchef/TheFork/Resengo); reservations appear to be by phone only — bookableOnline=false, flag for human. Site also runs a take-out/online shop (ordering, not table booking). RestaurantGuru lists 'Not wheelchair accessible' — so wheelchair flag intentionally omitted; also lists outdoor seating, takeaway, delivery, parking, credit cards. Google/RestaurantGuru star value not captured (RestaurantGuru shows ~123 reviews, strongly positive: food/service/atmosphere mostly 5); googleRating omitted rather than guessed. Capacity unknown (venue described as very small). Email not found."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Small, cosy sit-down Italian; relaxed dining pace, not high-energy."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Fully served table-service meal; monthly live opera adds a spectator element, no guest participation."
+    },
+    "novelty_comfort": {
+      "value": 0.3,
+      "confidence": 0.55,
+      "rationale": "Familiar traditional Italian comfort food; nudged toward novelty only by the unusual live-opera dinner nights."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward pasta plus live music makes it an indulgent, sensory experience rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Tiny, cosy, personal, romantic room — intimate and quiet rather than buzzy."
+    }
+  }
+}

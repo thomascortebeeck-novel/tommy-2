@@ -1,0 +1,29 @@
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.local
+
+# Runtime state (created live during the demo) — not source
+.env
+data/subscriptions.json
+data/events.jsonl
+data/notifications.jsonl
+data/notifications-read.json
+output/*/status.json
+output/*/approved.json
+output/*/request.json
+output/*/learn-summary.md
+output/*/*.log
+# Higgsfield base image — large, regenerable via scripts/generate-base-image.mjs
+output/*/*-account-image-base.png
+output/market/*/*-market-image-base.png
+# TechWolf style reference image (large; the image-to-image seed for generated bases)
+brand/reference/*.png
+
+# Market runtime state (ADR-0010)
+data/markets.json
+output/market/*/status.json
+output/market/*/approved.json
+output/market/*/learn-summary.md
+output/market/*/*.log

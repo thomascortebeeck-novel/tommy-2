@@ -1,0 +1,2084 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`StyleguidePage — snapshot > matches snapshot (catalog structure is stable) 1`] = `
+<div
+  class="min-h-screen bg-cream-deep py-12 px-4"
+  data-testid="sg-page"
+>
+  <div
+    class="max-w-4xl mx-auto space-y-16"
+  >
+    <div>
+      <span
+        class="inline-flex items-center gap-1.5 rounded-novel-pill bg-novel-01 px-3 py-0.5 text-xs font-semibold text-white mb-4"
+      >
+        Internal · not linked in nav
+      </span>
+      <h1
+        class="font-display text-4xl font-bold text-ink tracking-display mb-2"
+      >
+        Mystery design-system catalog
+      </h1>
+      <p
+        class="font-sans text-base text-ink-soft max-w-prose"
+      >
+        Every token, primitive and state in one place. Values come from
+         
+        <code
+          class="font-mono text-sm bg-cream rounded px-1 py-0.5"
+        >
+          packages/config/src/brand-tokens.css
+        </code>
+        . Drift is immediately visible.
+      </p>
+    </div>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-tokens"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Color tokens
+      </h2>
+      <div
+        class="grid grid-cols-2 sm:grid-cols-5 gap-4"
+      >
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Periwinkle"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-periwinkle"
+            style="background: var(--novel-periwinkle);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-periwinkle
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Periwinkle
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Magenta"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-magenta"
+            style="background: var(--novel-magenta);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-magenta
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Magenta
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Magenta Deep"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-magenta-deep"
+            style="background: var(--novel-magenta-deep);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-magenta-deep
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Magenta Deep
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Gold"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-gold"
+            style="background: var(--novel-gold);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-gold
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Gold
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Ink"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-ink"
+            style="background: var(--novel-ink);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-ink
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Ink
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Ink Soft"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-ink-soft"
+            style="background: var(--novel-ink-soft);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-ink-soft
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Ink Soft
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Cream"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-cream"
+            style="background: var(--novel-cream);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-cream
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Cream
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Cream Deep"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-cream-deep"
+            style="background: var(--novel-cream-deep);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-cream-deep
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Cream Deep
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Tan"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-tan"
+            style="background: var(--novel-tan);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-tan
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Tan
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="White"
+            class="h-14 rounded-novel border border-cream-deep shadow-novel"
+            data-testid="sg-token-novel-white"
+            style="background: var(--novel-white);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft leading-tight"
+          >
+            --novel-white
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            White
+          </p>
+        </div>
+      </div>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2"
+      >
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Gradient 01 (violet→magenta)"
+            class="h-14 rounded-novel shadow-novel"
+            style="background: var(--novel-gradient-01);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft"
+          >
+            --novel-gradient-01
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Gradient 01 (violet→magenta)
+          </p>
+        </div>
+        <div
+          class="space-y-1.5"
+        >
+          <div
+            aria-label="Gradient 02 (magenta→violet)"
+            class="h-14 rounded-novel shadow-novel"
+            style="background: var(--novel-gradient-02);"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft"
+          >
+            --novel-gradient-02
+          </p>
+          <p
+            class="text-xs text-ink"
+          >
+            Gradient 02 (magenta→violet)
+          </p>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-typography"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Typography
+      </h2>
+      <div
+        class="space-y-4"
+      >
+        <div>
+          <p
+            class="text-xs font-mono text-ink-soft mb-1"
+          >
+            font-display (Outfit, 750)
+          </p>
+          <p
+            class="font-display text-3xl font-bold text-ink tracking-display"
+          >
+            novel? — the best nights out are a surprise
+          </p>
+        </div>
+        <div>
+          <p
+            class="text-xs font-mono text-ink-soft mb-1"
+          >
+            font-sans (Inter)
+          </p>
+          <p
+            class="font-sans text-base text-ink"
+          >
+            We plan the whole evening. You show up and enjoy.
+          </p>
+        </div>
+        <div>
+          <p
+            class="text-xs font-mono text-ink-soft mb-1"
+          >
+            font-hand (Caveat)
+          </p>
+          <p
+            class="font-hand text-xl text-ink"
+          >
+            Locked in ✦ Surprise at midnight
+          </p>
+        </div>
+        <div>
+          <p
+            class="text-xs font-mono text-ink-soft mb-1"
+          >
+            font-marker (Permanent Marker)
+          </p>
+          <p
+            class="font-marker text-2xl text-ink"
+          >
+            novel?
+          </p>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-shadows"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Shadow tokens
+      </h2>
+      <div
+        class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5"
+      >
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="h-16 rounded-novel bg-white shadow-novel"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft"
+          >
+            shadow-novel
+          </p>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="h-16 rounded-novel bg-white shadow-novel-lift"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft"
+          >
+            shadow-novel-lift
+          </p>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="h-16 rounded-novel bg-white shadow-novel-long"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft"
+          >
+            shadow-novel-long
+          </p>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="h-16 rounded-novel bg-white shadow-novel-glow"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft"
+          >
+            shadow-novel-glow
+          </p>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="h-16 rounded-novel bg-white shadow-novel-glow-hover"
+          />
+          <p
+            class="text-[10px] font-mono text-ink-soft"
+          >
+            shadow-novel-glow-hover
+          </p>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-button"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Button
+      </h2>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=primary (default)
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-4 py-2 text-sm min-h-[44px] rounded-novel cursor-pointer "
+          >
+            Small
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-6 py-3 text-base rounded-novel cursor-pointer "
+          >
+            Medium
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-8 py-4 text-lg rounded-novel-lg cursor-pointer "
+          >
+            Large
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=secondary
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-cream-deep text-ink font-semibold border-2 border-periwinkle hover:bg-cream-deep px-4 py-2 text-sm min-h-[44px] rounded-novel cursor-pointer "
+          >
+            Small
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-cream-deep text-ink font-semibold border-2 border-periwinkle hover:bg-cream-deep px-6 py-3 text-base rounded-novel cursor-pointer "
+          >
+            Medium
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-cream-deep text-ink font-semibold border-2 border-periwinkle hover:bg-cream-deep px-8 py-4 text-lg rounded-novel-lg cursor-pointer "
+          >
+            Large
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=ghost
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-medium hover:text-ink hover:bg-cream-deep px-4 py-2 text-sm min-h-[44px] rounded-novel cursor-pointer "
+          >
+            Small
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-medium hover:text-ink hover:bg-cream-deep px-6 py-3 text-base rounded-novel cursor-pointer "
+          >
+            Medium
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-medium hover:text-ink hover:bg-cream-deep px-8 py-4 text-lg rounded-novel-lg cursor-pointer "
+          >
+            Large
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=gradient
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-ink font-semibold shadow-novel hover:shadow-novel-lift px-4 py-2 text-sm min-h-[44px] rounded-novel cursor-pointer "
+          >
+            Small
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-ink font-semibold shadow-novel hover:shadow-novel-lift px-6 py-3 text-base rounded-novel cursor-pointer "
+          >
+            Medium
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-ink font-semibold shadow-novel hover:shadow-novel-lift px-8 py-4 text-lg rounded-novel-lg cursor-pointer "
+          >
+            Large
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=outline
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-semibold border border-cream-deep hover:text-ink hover:bg-cream-deep px-4 py-2 text-sm min-h-[44px] rounded-novel cursor-pointer "
+          >
+            Small
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-semibold border border-cream-deep hover:text-ink hover:bg-cream-deep px-6 py-3 text-base rounded-novel cursor-pointer "
+          >
+            Medium
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-semibold border border-cream-deep hover:text-ink hover:bg-cream-deep px-8 py-4 text-lg rounded-novel-lg cursor-pointer "
+          >
+            Large
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          shape=pill
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-4 py-2 text-sm min-h-[44px] rounded-novel-pill cursor-pointer "
+          >
+            Small pill
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-6 py-3 text-base rounded-novel-pill cursor-pointer "
+          >
+            Medium pill
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-8 py-4 text-lg rounded-novel-pill cursor-pointer "
+          >
+            Large pill
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          disabled
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-6 py-3 text-base rounded-novel opacity-60 cursor-not-allowed "
+            disabled=""
+          >
+            Primary disabled
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-cream-deep text-ink font-semibold border-2 border-periwinkle hover:bg-cream-deep px-6 py-3 text-base rounded-novel opacity-60 cursor-not-allowed "
+            disabled=""
+          >
+            Secondary disabled
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-medium hover:text-ink hover:bg-cream-deep px-6 py-3 text-base rounded-novel opacity-60 cursor-not-allowed "
+            disabled=""
+          >
+            Ghost disabled
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          loading
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-6 py-3 text-base rounded-novel opacity-60 cursor-not-allowed "
+            disabled=""
+          >
+            <span
+              class="w-4 h-4 border-2 border-current border-t-transparent rounded-full motion-safe:animate-spin"
+            />
+            Loading…
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-cream-deep text-ink font-semibold border-2 border-periwinkle hover:bg-cream-deep px-6 py-3 text-base rounded-novel opacity-60 cursor-not-allowed "
+            disabled=""
+          >
+            <span
+              class="w-4 h-4 border-2 border-current border-t-transparent rounded-full motion-safe:animate-spin"
+            />
+            Loading…
+          </button>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-pill"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Pill
+      </h2>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=gradient (default)
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-ink font-semibold shadow-novel hover:shadow-novel-lift px-4 py-2 text-sm min-h-[44px] rounded-novel-pill cursor-pointer "
+          >
+            Small
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-ink font-semibold shadow-novel hover:shadow-novel-lift px-6 py-3 text-base rounded-novel-pill cursor-pointer "
+          >
+            Medium
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-ink font-semibold shadow-novel hover:shadow-novel-lift px-8 py-4 text-lg rounded-novel-pill cursor-pointer "
+          >
+            Large
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=outline
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-semibold border border-cream-deep hover:text-ink hover:bg-cream-deep px-4 py-2 text-sm min-h-[44px] rounded-novel-pill cursor-pointer "
+          >
+            Small
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-semibold border border-cream-deep hover:text-ink hover:bg-cream-deep px-6 py-3 text-base rounded-novel-pill cursor-pointer "
+          >
+            Medium
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-semibold border border-cream-deep hover:text-ink hover:bg-cream-deep px-8 py-4 text-lg rounded-novel-pill cursor-pointer "
+          >
+            Large
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=primary
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-white font-semibold shadow-novel-glow transition-shadow hover:shadow-novel-glow-hover motion-safe:hover:-translate-y-0.5 px-6 py-3 text-base rounded-novel-pill cursor-pointer "
+          >
+            Primary
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          variant=ghost
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-transparent text-ink-soft font-medium hover:text-ink hover:bg-cream-deep px-6 py-3 text-base rounded-novel-pill cursor-pointer "
+          >
+            Ghost
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          disabled + loading
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-ink font-semibold shadow-novel hover:shadow-novel-lift px-6 py-3 text-base rounded-novel-pill opacity-60 cursor-not-allowed "
+            disabled=""
+          >
+            Disabled
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 text-ink font-semibold shadow-novel hover:shadow-novel-lift px-6 py-3 text-base rounded-novel-pill opacity-60 cursor-not-allowed "
+            disabled=""
+          >
+            <span
+              class="w-4 h-4 border-2 border-current border-t-transparent rounded-full motion-safe:animate-spin"
+            />
+            Loading…
+          </button>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-chip"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Chip
+      </h2>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          static (no onClick — renders &lt;span&gt;, not &lt;button&gt;)
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <span
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm bg-cream-deep font-medium text-ink-soft "
+          >
+            Adventurous
+          </span>
+          <span
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm bg-cream-deep font-medium text-ink-soft "
+          >
+            Foodie
+          </span>
+          <span
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm bg-cream-deep font-medium text-ink-soft "
+          >
+            Romantic
+          </span>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          interactive unselected (aria-pressed=false)
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            aria-pressed="false"
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm min-h-11 border font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 border-cream-deep bg-cream text-ink-soft hover:border-magenta hover:text-ink "
+            type="button"
+          >
+            Adventurous
+          </button>
+          <button
+            aria-pressed="false"
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm min-h-11 border font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 border-cream-deep bg-cream text-ink-soft hover:border-magenta hover:text-ink "
+            type="button"
+          >
+            Foodie
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          interactive selected (aria-pressed=true)
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            aria-pressed="true"
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm min-h-11 border font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 border-transparent text-ink shadow-novel "
+            type="button"
+          >
+            Adventurous
+          </button>
+          <button
+            aria-pressed="true"
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm min-h-11 border font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 border-transparent text-ink shadow-novel "
+            type="button"
+          >
+            Foodie
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          toggle demo (click to toggle)
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <button
+            aria-pressed="false"
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm min-h-11 border font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 border-cream-deep bg-cream text-ink-soft hover:border-magenta hover:text-ink "
+            type="button"
+          >
+            Unselected
+          </button>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          with icon
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <span
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm bg-cream-deep font-medium text-ink-soft "
+          >
+            <span
+              aria-hidden="true"
+              class="inline-block select-none "
+              style="font-size: 12px; color: var(--novel-magenta); line-height: 1;"
+            >
+              ✦
+            </span>
+            With sparkle
+          </span>
+          <button
+            aria-pressed="true"
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm min-h-11 border font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-periwinkle focus-visible:ring-offset-2 focus-visible:ring-offset-cream motion-safe:transition-all motion-safe:active:scale-95 bg-novel-01 border-transparent text-ink shadow-novel "
+            type="button"
+          >
+            <span
+              aria-hidden="true"
+              class="inline-block select-none "
+              style="font-size: 12px; color: var(--novel-magenta); line-height: 1;"
+            >
+              ✦
+            </span>
+            Selected
+          </button>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-badge"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Badge
+      </h2>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          all tones
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <span
+            class="inline-flex items-center gap-1 rounded-novel-pill px-2.5 py-0.5 text-xs font-semibold bg-novel-01 text-ink "
+          >
+            Live
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-novel-pill px-2.5 py-0.5 text-xs font-semibold border border-cream-deep bg-cream text-ink-soft "
+          >
+            Coming soon
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-novel-pill px-2.5 py-0.5 text-xs font-semibold bg-novel-02 text-ink "
+          >
+            Mystery
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-novel-pill px-2.5 py-0.5 text-xs font-semibold bg-cream-deep text-ink-soft "
+          >
+            Neutral
+          </span>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          with icon
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <span
+            class="inline-flex items-center gap-1 rounded-novel-pill px-2.5 py-0.5 text-xs font-semibold bg-novel-01 text-ink "
+          >
+            <span
+              aria-hidden="true"
+              class="inline-block select-none "
+              style="font-size: 10px; color: currentcolor; line-height: 1;"
+            >
+              ✦
+            </span>
+            Live
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-novel-pill px-2.5 py-0.5 text-xs font-semibold bg-novel-02 text-ink "
+          >
+            ✶
+            Mystery
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-novel-pill px-2.5 py-0.5 text-xs font-semibold border border-cream-deep bg-cream text-ink-soft "
+          >
+            ◷
+            Coming soon
+          </span>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-tag"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Tag (static alias of Chip)
+      </h2>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          static display
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <span
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm bg-cream-deep font-medium text-ink-soft "
+          >
+            Activity
+          </span>
+          <span
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm bg-cream-deep font-medium text-ink-soft "
+          >
+            Restaurant
+          </span>
+          <span
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm bg-cream-deep font-medium text-ink-soft "
+          >
+            Antwerp
+          </span>
+          <span
+            class="inline-flex items-center gap-1.5 rounded-novel-pill px-4 py-1.5 text-sm bg-cream-deep font-medium text-ink-soft "
+          >
+            Surprise night
+          </span>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-card"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        Card
+      </h2>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 gap-4"
+      >
+        <div
+          class="rounded-novel-lg bg-white shadow-novel-long p-6  "
+        >
+          <p
+            class="font-sans text-sm font-semibold text-ink mb-1"
+          >
+            variant=“
+            plain
+            ”
+          </p>
+          <p
+            class="font-sans text-sm text-ink-soft"
+          >
+            Mystery card surface with
+             
+            <code
+              class="font-mono text-xs bg-cream-deep rounded px-1"
+            >
+              shadow-novel-long
+            </code>
+            .
+          </p>
+        </div>
+        <div
+          class="rounded-novel-lg bg-cream shadow-novel-long p-6  "
+        >
+          <p
+            class="font-sans text-sm font-semibold text-ink mb-1"
+          >
+            variant=“
+            cream
+            ”
+          </p>
+          <p
+            class="font-sans text-sm text-ink-soft"
+          >
+            Mystery card surface with
+             
+            <code
+              class="font-mono text-xs bg-cream-deep rounded px-1"
+            >
+              shadow-novel-long
+            </code>
+            .
+          </p>
+        </div>
+        <div
+          class="rounded-novel-lg bg-novel-02 text-ink shadow-novel-long p-6  "
+        >
+          <p
+            class="font-sans text-sm font-semibold text-ink mb-1"
+          >
+            variant=“
+            gradient
+            ”
+          </p>
+          <p
+            class="font-sans text-sm text-ink-soft"
+          >
+            Mystery card surface with
+             
+            <code
+              class="font-mono text-xs bg-cream-deep rounded px-1"
+            >
+              shadow-novel-long
+            </code>
+            .
+          </p>
+        </div>
+        <div
+          class="rounded-novel-lg bg-white shadow-novel-long p-6  "
+          style="background: linear-gradient(white, white) padding-box, var(--novel-gradient-01) border-box; border: 2px solid transparent;"
+        >
+          <p
+            class="font-sans text-sm font-semibold text-ink mb-1"
+          >
+            variant=“
+            gradient-border
+            ”
+          </p>
+          <p
+            class="font-sans text-sm text-ink-soft"
+          >
+            Mystery card surface with
+             
+            <code
+              class="font-mono text-xs bg-cream-deep rounded px-1"
+            >
+              shadow-novel-long
+            </code>
+            .
+          </p>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          padding sizes (variant=plain)
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <div
+            class="rounded-novel-lg bg-white shadow-novel-long   flex-1 min-w-[80px]"
+          >
+            <p
+              class="text-xs font-mono text-ink-soft"
+            >
+              padding=
+              none
+            </p>
+          </div>
+          <div
+            class="rounded-novel-lg bg-white shadow-novel-long p-4  flex-1 min-w-[80px]"
+          >
+            <p
+              class="text-xs font-mono text-ink-soft"
+            >
+              padding=
+              sm
+            </p>
+          </div>
+          <div
+            class="rounded-novel-lg bg-white shadow-novel-long p-6  flex-1 min-w-[80px]"
+          >
+            <p
+              class="text-xs font-mono text-ink-soft"
+            >
+              padding=
+              md
+            </p>
+          </div>
+          <div
+            class="rounded-novel-lg bg-white shadow-novel-long p-8  flex-1 min-w-[80px]"
+          >
+            <p
+              class="text-xs font-mono text-ink-soft"
+            >
+              padding=
+              lg
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="space-y-2"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          lift=true — hover for effect
+        </p>
+        <div
+          class="flex flex-wrap items-center gap-3"
+        >
+          <div
+            class="rounded-novel-lg bg-white shadow-novel-long p-6 transition-shadow hover:shadow-novel-lift motion-safe:hover:-translate-y-0.5 flex-1"
+          >
+            <p
+              class="text-sm text-ink"
+            >
+              Hover — shadow lifts
+            </p>
+          </div>
+          <div
+            class="rounded-novel-lg bg-cream shadow-novel-long p-6 transition-shadow hover:shadow-novel-lift motion-safe:hover:-translate-y-0.5 flex-1"
+          >
+            <p
+              class="text-sm text-ink"
+            >
+              Hover — cream lift
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="space-y-5"
+      data-testid="sg-section-timeline"
+    >
+      <h2
+        class="font-display text-xl font-bold text-ink border-b border-cream-deep pb-2 tracking-display"
+      >
+        MysteryTimeline — all booking states
+      </h2>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10"
+      >
+        <div
+          class="space-y-2"
+        >
+          <p
+            class="text-xs font-mono text-ink-soft"
+          >
+            preview — all locked
+          </p>
+          <div
+            aria-label="Surprise itinerary. Details revealed on your date night"
+            class="flex flex-col items-center "
+            data-testid="mystery-timeline"
+            role="group"
+          >
+            <div
+              class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+              style="background: var(--novel-gradient-02);"
+            >
+              <div
+                class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+              >
+                <span
+                  class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+                />
+                <p
+                  class="relative font-marker text-lg text-ink text-center mb-5"
+                >
+                  Your evening
+                </p>
+                <div
+                  class="relative"
+                >
+                  <span
+                    class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+                  />
+                  <ol
+                    class="space-y-5"
+                  >
+                    <li
+                      aria-label="Hidden stop. Revealed on the day"
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors text-ink motion-safe:animate-[novel-mystery-pulse_2.6s_ease-in-out_infinite]"
+                        style="background: var(--novel-magenta); animation-delay: 0s;"
+                      >
+                        ?
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                          style="filter: blur(4px);"
+                        >
+                          Activity
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Still a surprise
+                        </span>
+                      </span>
+                    </li>
+                    <li
+                      aria-label="Hidden stop. Revealed on the day"
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors text-ink motion-safe:animate-[novel-mystery-pulse_2.6s_ease-in-out_infinite]"
+                        style="background: var(--novel-magenta); animation-delay: 0.35s;"
+                      >
+                        ?
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                          style="filter: blur(4px);"
+                        >
+                          Restaurant
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Still a surprise
+                        </span>
+                      </span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <p
+              class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-block select-none "
+                style="font-size: 14px; color: var(--novel-magenta); line-height: 1;"
+              >
+                ✦
+              </span>
+              Stops unlock as your date approaches.
+            </p>
+          </div>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <p
+            class="text-xs font-mono text-ink-soft"
+          >
+            matching — 1 revealed
+          </p>
+          <div
+            aria-label="Surprise itinerary. Details revealed on your date night"
+            class="flex flex-col items-center "
+            data-testid="mystery-timeline"
+            role="group"
+          >
+            <div
+              class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+              style="background: var(--novel-gradient-02);"
+            >
+              <div
+                class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+              >
+                <span
+                  class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+                />
+                <p
+                  class="relative font-marker text-lg text-ink text-center mb-5"
+                >
+                  Your evening
+                </p>
+                <div
+                  class="relative"
+                >
+                  <span
+                    class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+                  />
+                  <ol
+                    class="space-y-5"
+                  >
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                      >
+                        ✶
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                        >
+                          Activity
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Locked in
+                        </span>
+                      </span>
+                    </li>
+                    <li
+                      aria-label="Hidden stop. Revealed on the day"
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors text-ink motion-safe:animate-[novel-mystery-pulse_2.6s_ease-in-out_infinite]"
+                        style="background: var(--novel-magenta); animation-delay: 0.35s;"
+                      >
+                        ?
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                          style="filter: blur(4px);"
+                        >
+                          Restaurant
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Still a surprise
+                        </span>
+                      </span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <p
+              class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-block select-none "
+                style="font-size: 14px; color: var(--novel-magenta); line-height: 1;"
+              >
+                ✦
+              </span>
+              Stops unlock as your date approaches.
+            </p>
+          </div>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <p
+            class="text-xs font-mono text-ink-soft"
+          >
+            confirmed — live dot
+          </p>
+          <div
+            aria-label="Surprise itinerary. Details revealed on your date night"
+            class="flex flex-col items-center "
+            data-testid="mystery-timeline"
+            role="group"
+          >
+            <div
+              class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+              style="background: var(--novel-gradient-02);"
+            >
+              <div
+                class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+              >
+                <span
+                  class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+                />
+                <p
+                  class="relative font-marker text-lg text-ink text-center mb-5"
+                >
+                  Your evening
+                  <span
+                    aria-hidden="true"
+                    class="inline-block select-none absolute -top-1 -right-1 motion-safe:animate-[novel-twinkle_2.8s_ease-in-out_infinite]"
+                    style="font-size: 12px; color: var(--novel-gold); line-height: 1;"
+                  >
+                    ✦
+                  </span>
+                </p>
+                <div
+                  class="relative"
+                >
+                  <span
+                    class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+                  />
+                  <ol
+                    class="space-y-5"
+                  >
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                      >
+                        ✶
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                        >
+                          Activity
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Locked in
+                        </span>
+                      </span>
+                    </li>
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                      >
+                        ✦
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                        >
+                          Restaurant
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Locked in
+                        </span>
+                      </span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <p
+              class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+            >
+              <span
+                aria-hidden="true"
+                class="h-2 w-2 shrink-0 rounded-full bg-periwinkle motion-safe:animate-[novel-live-pulse_1.8s_ease-in-out_infinite]"
+                data-testid="timeline-live-dot"
+              />
+              Locked in. Your evening is ready
+            </p>
+          </div>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <p
+            class="text-xs font-mono text-ink-soft"
+          >
+            day_of — fully revealed
+          </p>
+          <div
+            aria-label="Surprise itinerary. Details revealed on your date night"
+            class="flex flex-col items-center "
+            data-testid="mystery-timeline"
+            role="group"
+          >
+            <div
+              class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+              style="background: var(--novel-gradient-02);"
+            >
+              <div
+                class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+              >
+                <span
+                  class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+                />
+                <p
+                  class="relative font-marker text-lg text-ink text-center mb-5"
+                >
+                  Your evening
+                  <span
+                    aria-hidden="true"
+                    class="inline-block select-none absolute -top-1 -right-1 motion-safe:animate-[novel-twinkle_2.8s_ease-in-out_infinite]"
+                    style="font-size: 12px; color: var(--novel-gold); line-height: 1;"
+                  >
+                    ✦
+                  </span>
+                </p>
+                <div
+                  class="relative"
+                >
+                  <span
+                    class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+                  />
+                  <ol
+                    class="space-y-5"
+                  >
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                      >
+                        ✶
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                        >
+                          Activity
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Revealed today
+                        </span>
+                      </span>
+                    </li>
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                      >
+                        ✦
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                        >
+                          Restaurant
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Revealed today
+                        </span>
+                      </span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <p
+              class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-block select-none "
+                style="font-size: 14px; color: var(--novel-magenta); line-height: 1;"
+              >
+                ✦
+              </span>
+              All set. Enjoy your evening!
+            </p>
+          </div>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <p
+            class="text-xs font-mono text-ink-soft"
+          >
+            completed
+          </p>
+          <div
+            aria-label="Surprise itinerary. Details revealed on your date night"
+            class="flex flex-col items-center "
+            data-testid="mystery-timeline"
+            role="group"
+          >
+            <div
+              class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+              style="background: var(--novel-gradient-02);"
+            >
+              <div
+                class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+              >
+                <span
+                  class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+                />
+                <p
+                  class="relative font-marker text-lg text-ink text-center mb-5"
+                >
+                  Your evening
+                  <span
+                    aria-hidden="true"
+                    class="inline-block select-none absolute -top-1 -right-1 motion-safe:animate-[novel-twinkle_2.8s_ease-in-out_infinite]"
+                    style="font-size: 12px; color: var(--novel-gold); line-height: 1;"
+                  >
+                    ✦
+                  </span>
+                </p>
+                <div
+                  class="relative"
+                >
+                  <span
+                    class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+                  />
+                  <ol
+                    class="space-y-5"
+                  >
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                      >
+                        ✶
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                        >
+                          Activity
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Revealed today
+                        </span>
+                      </span>
+                    </li>
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                      >
+                        ✦
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                        >
+                          Restaurant
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Revealed today
+                        </span>
+                      </span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <p
+              class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-block select-none "
+                style="font-size: 14px; color: var(--novel-magenta); line-height: 1;"
+              >
+                ✦
+              </span>
+              All set. Enjoy your evening!
+            </p>
+          </div>
+        </div>
+        <div
+          class="space-y-2"
+        >
+          <p
+            class="text-xs font-mono text-ink-soft"
+          >
+            cancelled — failed
+          </p>
+          <div
+            aria-label="Surprise itinerary. Details revealed on your date night"
+            class="flex flex-col items-center "
+            data-testid="mystery-timeline"
+            role="group"
+          >
+            <div
+              class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+              style="background: var(--novel-gradient-02);"
+            >
+              <div
+                class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+              >
+                <span
+                  class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+                />
+                <p
+                  class="relative font-marker text-lg text-ink text-center mb-5"
+                >
+                  Your evening
+                </p>
+                <div
+                  class="relative"
+                >
+                  <span
+                    class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+                  />
+                  <ol
+                    class="space-y-5"
+                  >
+                    <li
+                      aria-label="Hidden stop. Revealed on the day"
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors text-ink motion-safe:animate-[novel-mystery-pulse_2.6s_ease-in-out_infinite]"
+                        style="background: var(--novel-magenta); animation-delay: 0s;"
+                      >
+                        ?
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                          style="filter: blur(4px);"
+                        >
+                          Activity
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Still a surprise
+                        </span>
+                      </span>
+                    </li>
+                    <li
+                      aria-label="Hidden stop. Revealed on the day"
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors text-ink motion-safe:animate-[novel-mystery-pulse_2.6s_ease-in-out_infinite]"
+                        style="background: var(--novel-magenta); animation-delay: 0.35s;"
+                      >
+                        ?
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                          style="filter: blur(4px);"
+                        >
+                          Restaurant
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Still a surprise
+                        </span>
+                      </span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <p
+              class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-block select-none "
+                style="font-size: 14px; color: var(--novel-magenta); line-height: 1;"
+              >
+                ✦
+              </span>
+              This evening won't take place.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="mt-10 space-y-2"
+        data-testid="sg-reveal-on-view"
+      >
+        <p
+          class="text-xs font-mono text-ink-soft"
+        >
+          revealOnView=true — scroll-triggered hero reveal
+        </p>
+        <p
+          class="text-xs text-ink-soft"
+        >
+          jsdom + reduced-motion both jump straight to the fully-revealed state (no staging). In-browser: scroll-away and back to re-trigger.
+        </p>
+        <div
+          class="flex justify-center pt-4"
+        >
+          <div
+            aria-label="Surprise itinerary. Details revealed on your date night"
+            class="flex flex-col items-center "
+            data-testid="mystery-timeline"
+            role="group"
+          >
+            <div
+              class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+              style="background: var(--novel-gradient-02);"
+            >
+              <div
+                class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+              >
+                <span
+                  class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+                />
+                <p
+                  class="relative font-marker text-lg text-ink text-center mb-5"
+                >
+                  Your evening
+                  <span
+                    aria-hidden="true"
+                    class="inline-block select-none absolute -top-1 -right-1 motion-safe:animate-[novel-twinkle_2.8s_ease-in-out_infinite]"
+                    style="font-size: 12px; color: var(--novel-gold); line-height: 1;"
+                  >
+                    ✦
+                  </span>
+                </p>
+                <div
+                  class="relative"
+                >
+                  <span
+                    class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+                  />
+                  <ol
+                    class="space-y-5"
+                  >
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                        style=""
+                      >
+                        ✶
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                          style=""
+                        >
+                          Activity
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Locked in
+                        </span>
+                      </span>
+                    </li>
+                    <li
+                      class="relative flex items-center gap-3"
+                    >
+                      <span
+                        class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+                        style=""
+                      >
+                        ✦
+                      </span>
+                      <span
+                        class="flex flex-col leading-tight"
+                      >
+                        <span
+                          class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                          style=""
+                        >
+                          Restaurant
+                        </span>
+                        <span
+                          class="font-hand text-xs text-ink-soft"
+                        >
+                          Locked in
+                        </span>
+                      </span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <p
+              class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-block select-none "
+                style="font-size: 14px; color: var(--novel-magenta); line-height: 1;"
+              >
+                ✦
+              </span>
+              Stops unlock as your date approaches.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="rounded-novel-lg bg-cream shadow-novel-long p-6  mt-6"
+      >
+        <p
+          class="font-sans text-sm font-semibold text-ink mb-1"
+        >
+          Reduced-motion behaviour
+        </p>
+        <p
+          class="font-sans text-sm text-ink-soft"
+        >
+          Under
+           
+          <code
+            class="font-mono text-xs bg-cream-deep rounded px-1"
+          >
+            prefers-reduced-motion: reduce
+          </code>
+          , locked stops skip the breathing animation and
+           
+          <code
+            class="font-mono text-xs bg-cream-deep rounded px-1"
+          >
+            revealOnView
+          </code>
+           
+          jumps instantly to fully revealed. Test via DevTools → Rendering → Emulate CSS media feature, or use the Playwright
+           
+          <code
+            class="font-mono text-xs bg-cream-deep rounded px-1"
+          >
+            reducedMotion: “reduce”
+          </code>
+           
+          option.
+        </p>
+      </div>
+    </section>
+  </div>
+</div>
+`;

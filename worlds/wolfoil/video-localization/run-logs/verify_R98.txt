@@ -1,0 +1,31 @@
+project                      lang applied  missed overflow  subst
+CH_Product_Engine_oil_HD     RU        44       0       21      0   145s
+
+1 project-languages ready
+totals: accent-leading=49, applied=44, box-clipped=0, chapter-uniform=4, font-substituted=0, frame-clipped=0, frame-deep-shrunk=0, missed=0, overflow=21, overflow_lines=21, paint-failed=0, paint-swapped=0, row-forced=0, row-gap=0, row-mismatch=6, shape-wide=0, shrunk=16, word-broken=0
+
+1 PROBLEM(S) -- do not render until these are answered:
+  CH_Product_Engine_oil_HD RU: 6 layers do not occupy the EN design's rows
+--- COOLANT_GEAR DE ---
+project                      lang applied  missed overflow  subst
+CH_Product_Coolant_Gear      DE        80       0       29      0   172s
+
+1 project-languages ready
+totals: accent-leading=41, applied=80, box-clipped=0, chapter-uniform=3, font-substituted=0, frame-clipped=0, frame-deep-shrunk=0, missed=0, overflow=29, overflow_lines=29, paint-failed=0, paint-swapped=0, row-forced=3, row-gap=0, row-mismatch=8, shape-wide=0, shrunk=11, word-broken=0
+
+1 PROBLEM(S) -- do not render until these are answered:
+  CH_Product_Coolant_Gear DE: 8 layers do not occupy the EN design's rows
+--- RENDER ---
+2 job(s) to run, 116 GB free, wake lock held
+
+[1/2] EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE  RU  @17:59:36
+  purged 4.6 GB of AE cache
+  done in 109s, QC reference, 119 GB free
+[2/2] EN_CH_COOLANT_8  DE  @18:01:25
+  purged 2.7 GB of AE cache
+  done in 84s, QC reference, 121 GB free
+
+2 done, 0 failed
+  average 97s per video
+  QC: {'reference': 2}
+manifest: C:\Users\ThomasCortebeeck\wolfoil\video-localization\jobs_r98_verify_manifest.json

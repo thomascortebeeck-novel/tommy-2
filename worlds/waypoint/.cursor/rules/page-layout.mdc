@@ -1,0 +1,29 @@
+---
+description: Page layout and design consistency; centered content, back nav, loading states.
+alwaysApply: true
+---
+# Page layout and design consistency
+
+Use these patterns so secondary pages (forms, settings, contact, etc.) look consistent.
+
+## Centered content on desktop
+- Prefer **centered, constrained width** over full-width content on desktop so layout matches the home page and stays readable.
+- **Forms / secondary pages:** Wrap main content in `Center` → `ConstrainedBox(maxWidth: 560)` (or 520–640). Use 720–800 for content-heavy pages.
+- **Overview / detail pages:** Use a **max content width** (e.g. 900px from `WaypointSpacing.contentMaxWidth` in core/theme/spacing) for the main column and center it. Example: `Center` → `ConstrainedBox(maxWidth: 900)` → main column. Keep the outer layout (e.g. 1240px) for the full content area; the main text/media column should be centered and capped at ~900px so it doesn’t spread edge-to-edge.
+- Use horizontal padding from **WaypointBreakpoints** / **WaypointSpacing** (e.g. 16 mobile, 24 desktop).
+
+## Back navigation
+- For AppBar leading back button: support both stack and direct navigation (e.g. from URL or `go()`). Use: `onPressed: () { if (context.canPop()) context.pop(); else context.go('/'); }` (or a sensible default route like `/profile` or `/mytrips`) so the button always works on web and mobile.
+
+## Loading before showing form
+- If the form depends on async data (e.g. dropdown options from Firestore), **show a full-page loading state** until that data is ready, then show the form. Avoid showing the form with a loading spinner only in one field so the rest of the form doesn’t “jump” and the user isn’t left waiting on a single loading field.
+
+## Reference patterns in the app
+
+- **Home / Marketplace** (`lib/presentation/marketplace/marketplace_screen.dart`): Sections use `_CenteredSection`: `Center` → `Container(constraints: BoxConstraints(maxWidth: WaypointBreakpoints.contentMaxWidth))` with `padding: EdgeInsets.symmetric(horizontal: isDesktop ? 48 : 24)`. Desktop = width >= 1024. Use this pattern for full-width landing or home content.
+- **Plan / Trip detail and tabs** (`lib/presentation/adventure/adventure_detail_screen.dart`): Main column uses `ConstrainedBox(maxWidth: 1240)` then inner `ConstrainedBox(maxWidth: 900)` with horizontal padding from `WaypointSpacing.pagePaddingMobile` or `WaypointSpacing.contentHPadding`. Use for overview/detail and tab content (Overview, Activities, Budget, Climate/Footprint).
+
+When in doubt, match the home page for landing/marketplace screens and the adventure detail screen for plan/trip detail and tabs.
+
+## Imports
+- Use `waypoint/theme.dart` for layout constants; it re-exports `WaypointBreakpoints` and `WaypointSpacing` from the design system. Note: there are two breakpoint sources — `lib/core/constants/breakpoints.dart` (WaypointBreakpoints.mobile 600, tablet 1024, contentMaxWidth 1200) and `lib/layout/waypoint_breakpoints.dart` (contentMaxWidth 1200, contentWidth 800); marketplace uses the layout one, adventure detail uses core/spacing.

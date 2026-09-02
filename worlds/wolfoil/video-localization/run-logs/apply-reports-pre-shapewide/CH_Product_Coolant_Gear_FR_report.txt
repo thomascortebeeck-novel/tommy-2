@@ -1,0 +1,108 @@
+PROJECT CH_Product_Coolant_Gear  lang=FR  layers=74
+  EN_CH_COOLANT_0[2] ONE COOLANT FOR MAXIMUM VE  x1.00  h=136/EN 136  Geogrotesque-SmBd
+      [widen] Extreme wide coverage  box 830 -> 911
+  page 0_coolant[5] Extreme wide coverage  x0.80  h=43/EN 42  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] ZF TE-ML 05N (approved)   box 830 -> 853
+  page 0_coolant[7] ZF TE-ML 05N (approved)   x1.00  h=42/EN 42  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0_coolant[6] Multi-segment  x1.00  h=42/EN 42  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] WHAT MAKES OUR COOLANT R  box 1021 -> 1902
+  EN_CH_COOLANT_1-PURPOSE[6] WHAT MAKES OUR COOLANT RAN  [R4 word 1070 > box 1021 -> 1902, cap x1.00]  x1.00  h=610/EN 595  Geogrotesque-SmBdIt
+  EN_CH_COOLANT_2[9] TEXT BLOCK  x0.88  h=427/EN 474  Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd
+OVERFLOW|EN_CH_COOLANT_2|4|Our range is engineered to do both, longer|1|1|87.0|127.0|NOTRE GAMME EST CONÇUE POUR RÉPONDRE / AUX DEUX EXIGENCES, PLUS LONGTEMPS
+  OVER  EN_CH_COOLANT_2[4] Our range is engineered to  x0.62  h=87/EN 127  lines=1/1  Geogrotesque-Lt,Geogrotesque-SmBd
+      [widen] ENGINEERED to OUTPERFORM  box 1620 -> 2085
+  EN_CH_COOLANT_3-COMPOSITION[17] ENGINEERED to OUTPERFORM  x0.92  h=237/EN 258  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_COOLANT_3-COMPOSITION[4] two formats one purpose  x1.00  h=213/EN 213  Geogrotesque-SmBdIt
+  EN_CH_COOLANT_3-COMPOSITION[7] Additives  x1.00  h=42/EN 42  Geogrotesque-SmBd
+  EN_CH_COOLANT_3-COMPOSITION[9] Water  x1.00  h=42/EN 41  Geogrotesque-SmBd
+  EN_CH_COOLANT_3-COMPOSITION[11] Glycol  x1.00  h=42/EN 42  Geogrotesque-SmBd
+      [widen] Inside every bottle a pr  box 1391 -> 1446
+  EN_CH_COOLANT_4[12] Inside every bottle a prec  x1.00  h=213/EN 213  Geogrotesque-RgIt,Geogrotesque-SmBdIt,Geogrotesque-RgIt,Geogrotesque-SmBdIt
+OVERFLOW|EN_CH_COOLANT_4|9|WATER|1|1|82.5|127.3|D’EAU / POUR LE TRANSFERT DE CHALEUR
+  OVER  EN_CH_COOLANT_4[9] WATER  x0.62  h=83/EN 127  lines=1/1  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd
+  EN_CH_COOLANT_4[7] GLYCOL  x1.00  h=127/EN 128  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_COOLANT_4[5] ADDITIVES  x1.00  h=128/EN 128  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_[6] OAT 2  x1.00  h=86/EN 86  Geogrotesque-SmBd
+  CH_Coolant Technology_Infographic_[3] *ORGANIC ACID TECHNOLOGY  x1.00  h=51/EN 51  Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_01[1] *ORGANIC ACID TECHNOLOGY  x0.72  h=44/EN 49  Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_03[1] PSi-OAT**  x1.00  h=49/EN 51  Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_02[1] OAT*  x1.00  h=51/EN 51  Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_[8] Traditional coolant techno  x1.00  h=86/EN 86  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] the essentials to push B  box 1021 -> 1194
+  EN_CH_COOLANT_6-ESSENTIALS[4] the essentials to push BOU  x1.00  h=374/EN 374  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_COOLANT_8[7] Our entire range  is fully  x0.88  h=112/EN 128  Geogrotesque-Lt,Geogrotesque-SmBd
+  EN_CH_COOLANT_8[4] EU 2024 LEGISLATION  x0.92  h=235/EN 230  Geogrotesque-SmBdIt
+  EN_CH_COOLANT_8[6] borates above 0.3%  and 2-  x1.00  h=330/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-SmBd
+  EN_CH_COOLANT_9[6] HOW TO REPLENISH  x0.72  h=40/EN 56  Geogrotesque-SmBd
+  EN_CH_COOLANT_9[2] miscibility 2  x0.80  h=114/EN 112  Geogrotesque-SmBdIt
+OVERFLOW|EN_CH_COOLANT_9|8|first fill|0|0|34.8|56.1|PREMIER REMPLISSAGE
+  OVER  EN_CH_COOLANT_9[8] first fill  x0.62  h=35/EN 56  lines=0/0  Geogrotesque-SmBd
+  EN_CH_COOLANT_9[4] miscible, but decreased co  x0.96  h=41/EN 43  Geogrotesque-SmBd
+OVERFLOW|EN_CH_COOLANT_9|5|miscible in any ratio|1|1|29.2|42.6|MISCIBLE QUEL / QUE SOIT LE RAPPORT
+  OVER  EN_CH_COOLANT_9[5] miscible in any ratio  x0.62  h=29/EN 43  lines=1/1  Geogrotesque-SmBd
+  EN_CH_COOLANT_9[3] not miscible  x1.00  h=43/EN 43  Geogrotesque-SmBd
+      [widen] key benefits  box 1524 -> 2280
+  EN_CH_COOLANT_12[2] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [widen] key benefits  box 1524 -> 2280
+  EN_CH_COOLANT_11[6] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_COOLANT_11[9] Efficient HEAT TRANSFER AN  x0.80  h=206/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg
+ROWWARN|EN_CH_COOLANT_12|5|5|8|330|330|Dependable cold-weather performance thro
+  EN_CH_COOLANT_12[5] Dependable cold-weather pe  x1.00  h=330/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1524 -> 2280
+  EN_CH_COOLANT_13[3] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_COOLANT_13[6] OUTSTANDING MATERIAL PROTE  x1.00  h=114/EN 114  Geogrotesque-SmBd
+  EN_CH_COOLANT_13[2] safeguards aluminium, allo  x1.00  h=186/EN 186  Geogrotesque-Rg
+      [widen] key benefits  box 1524 -> 2280
+  EN_CH_COOLANT_14[4] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+ROWWARN|EN_CH_COOLANT_14|7|3|6|258|330|FULLY COMPLIANT WITH EU 2024 LEGISLATION
+  EN_CH_COOLANT_14[7] FULLY COMPLIANT WITH EU 20  x1.00  h=258/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_COOLANT_15-APPLICATION[5] product application  x1.00  h=289/EN 289  Geogrotesque-SmBdIt
+  EN_CH_COOLANT_16[6] No dilution required:   x1.00  h=42/EN 53  Geogrotesque-SmBd
+  EN_CH_COOLANT_16[5] pour straight into the coo  x0.84  h=226/EN 258  Geogrotesque-Rg
+  EN_CH_COOLANT_17[8] A premium, cross-segment P  x1.00  h=699/EN 698  Geogrotesque-Rg
+      [widen] VW GROUP G12 EVO — the l  box 1186 -> 1803
+  EN_CH_COOLANT_18[4] VW GROUP G12 EVO — the lat  x1.00  h=263/EN 263  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+  EN_CH_COOLANT_18[6] Covers more than  188 mill  x1.00  h=186/EN 186  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] BROAD COMPATIBILITY  box 1103 -> 1186
+ROWWARN|EN_CH_COOLANT_19|4|0|0|112|244|BROAD COMPATIBILITY
+  EN_CH_COOLANT_19[4] BROAD COMPATIBILITY  x1.00  h=112/EN 244  Geogrotesque-SmBdIt
+  EN_CH_COOLANT_19[6] usable in applications req  x1.00  h=268/EN 258  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+  EN_CH_COOLANT_19[7] Streamlines coolant  selec  x1.00  h=259/EN 259  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] product TECHNICALITIES  box 1203 -> 1439
+  EN_CH_COOLANT_20-TECHNICALITIES[3] product TECHNICALITIES  [R4 word 1409 > box 1203 -> 1439, cap x1.00]  x0.84  h=251/EN 244  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_COOLANT_21[8] Borate and 2-EHA free, ful  x1.00  h=119/EN 119  Geogrotesque-SmBd
+  page 0_80W-90[7] ZF TE-ML 05N (approved)   x1.00  h=162/EN 162  Geogrotesque-Rg,Geogrotesque-SmBd
+  EN_CH_OEM SPECIFIC 80W90_0[3] ONE GEAR OIL FOR LIMITED-S  x1.00  h=136/EN 136  Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0_80W-90[5] Officially approved ZF TE-  x0.88  h=97/EN 111  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0_80W-90[6] Limited slip (LS) properti  x0.88  h=111/EN 107  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] ONE GEAR OIL.    box 912 -> 1699
+  EN_CH_OEM SPECIFIC 80W90_1-PURPOSE[3] ONE GEAR OIL.    [R4 word 1170 > box 912 -> 1699, cap x1.00]  x0.92  h=320/EN 348  Geogrotesque-SmBdIt,Geogrotesque-RgIt
+  EN_CH_OEM SPECIFIC 80W90_1-PURPOSE[5]     wide AXLE AND HYPOID G  x0.84  h=284/EN 337  Geogrotesque-RgIt,Geogrotesque-SmBdIt
+  EN_CH_OEM SPECIFIC 80W90_2[4] TEXT BLOCK 2  x0.84  h=370/EN 440  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_OEM SPECIFIC 80W90_2[5] a single all-rounder for a  x0.80  h=91/EN 114  Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd
+      [widen] EXTREME-PRESSURE RESISTA  box 1021 -> 1222
+  EN_CH_OEM SPECIFIC 80W90_3-ESSENTIALS[4] EXTREME-PRESSURE RESISTANC  x0.88  h=417/EN 403  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [widen] key benefits  box 1021 -> 1701
+  EN_CH_OEM SPECIFIC 80W90_4-KEYBENEFITS[4] key benefits  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [widen] key benefits  box 1524 -> 2280
+  EN_CH_OEM SPECIFIC 80W90_5[4] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [widen] FEWER SKUs, LOWER INVENT  box 838 -> 851
+  EN_CH_OEM SPECIFIC 80W90_5[6] FEWER SKUs, LOWER INVENTOR  x0.84  h=39/EN 37  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 80W90_6[8]     Gears and differential  x0.72  h=149/EN 143  Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 80W90_6[7]  2000 ppm phosphorus deliv  x1.00  h=143/EN 143  Geogrotesque-Rg
+      [widen] LONGER COMPONENT LIFE:   box 721 -> 894
+  EN_CH_OEM SPECIFIC 80W90_6[6] LONGER COMPONENT LIFE:   x0.80  h=33/EN 32  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 80W90_7[8] LESS UNPLANNED DOWNTIME:  x0.80  h=33/EN 32  Geogrotesque-SmBd
+      [widen] ONE OIL, EVERY AXLE  box 790 -> 1373
+  EN_CH_OEM SPECIFIC 80W90_7[4] ONE OIL, EVERY AXLE  x1.00  h=63/EN 73  Geogrotesque-SmBd
+  EN_CH_OEM SPECIFIC 80W90_7[7] component-cleaning chemist  x1.00  h=143/EN 143  Geogrotesque-Rg
+      [widen] Specs & Approvals  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 80W90_8-SPECS[4] Specs & Approvals  [R4 word 1240 > box 1021 -> 2247, cap x1.00]  x0.92  h=296/EN 289  Geogrotesque-SmBdIt
+  EN_CH_OEM SPECIFIC 80W90_9[7]  broad ZF coverage means o  x1.00  h=258/EN 268  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  check approved[5] ZF TE-ML 05N (approved)   x1.00  h=42/EN 56  Geogrotesque-Rg
+  check approved[4]  ZF TE-ML 21N (approved)   x1.00  h=42/EN 56  Geogrotesque-Rg
+  harmonized 12 layer(s) down to their screen cohort's shrink factor
+  cleared 3 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Coolant_Gear_FR__fit.aep  exists=true
+SUMMARY applied=74 missed=0 shrunk=24 overflow=4 font-substituted=0 row-mismatch=3
+ROWWARN 3 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

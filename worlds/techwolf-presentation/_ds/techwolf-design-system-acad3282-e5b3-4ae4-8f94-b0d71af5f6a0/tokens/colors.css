@@ -1,0 +1,99 @@
+/* ==========================================================================
+   TechWolf — Color tokens
+   Deep navy "ink" base, cool aurora gradient washes, signature teal-mint accent.
+   Base values first, then semantic aliases (light + dark surfaces).
+   ========================================================================== */
+:root {
+  /* ---- Ink / navy ramp (backgrounds, dark surfaces, primary text) ------- */
+  --tw-ink-900: #0A0E17;   /* near-black navy — dark canvas, text on light   */
+  --tw-ink-850: #0C111C;
+  --tw-ink-800: #10151F;   /* dark surface                                   */
+  --tw-ink-750: #131A27;   /* dark card                                      */
+  --tw-ink-700: #1A2130;   /* chips / pills on dark                          */
+  --tw-ink-600: #262E3F;   /* hover on dark chips                            */
+  --tw-ink-500: #3A4357;   /* dark borders / dividers                        */
+
+  /* ---- Slate ramp (muted text, borders on light) ------------------------ */
+  --tw-slate-400: #6B7588; /* muted / secondary text on light               */
+  --tw-slate-300: #9AA3B2; /* tertiary text, captions                       */
+  --tw-slate-200: #C7CDD8; /* disabled text, faint icons                    */
+  --tw-slate-100: #E6E9EF; /* hairline borders on light                     */
+  --tw-slate-50:  #F1F3F7; /* subtle fills / track                          */
+
+  /* ---- Paper / light surfaces ------------------------------------------- */
+  --tw-paper-50:  #F6F8FB; /* page tint                                      */
+  --tw-white:     #FFFFFF;
+
+  /* ---- Signature mint/teal accent --------------------------------------- */
+  --tw-mint-600:  #0FB99A;
+  --tw-mint-500:  #16D8B0; /* THE accent — wordmark dot, focus, highlights   */
+  --tw-mint-400:  #4DE3C8;
+  --tw-mint-300:  #8FEFDC;
+  --tw-mint-200:  #C2F6EC;
+  --tw-mint-100:  #E2FBF5; /* tint background                                */
+
+  /* ---- Gradient partners (cool aurora washes) --------------------------- */
+  --tw-indigo-500: #5667F2; /* periwinkle / blue glow                       */
+  --tw-indigo-400: #7C8AF6;
+  --tw-violet-400: #9A8CF0; /* soft lavender                                */
+  --tw-sky-400:    #6FA8F5; /* sky blue                                     */
+  --tw-blue-600:   #4F7BF0; /* "Ask TechWolf" gradient start                */
+
+  /* ---- Status ----------------------------------------------------------- */
+  --tw-success: #16C088;
+  --tw-warning: #F2B441;
+  --tw-danger:  #F2624E;
+  --tw-info:    #4F7BF0;
+
+  /* =====================================================================
+     SEMANTIC ALIASES — light context (default)
+     ===================================================================== */
+  --tw-bg:            var(--tw-white);
+  --tw-bg-subtle:     var(--tw-paper-50);
+  --tw-surface:       var(--tw-white);
+  --tw-surface-2:     var(--tw-slate-50);
+  --tw-text:          var(--tw-ink-900);
+  --tw-text-muted:    var(--tw-slate-400);
+  --tw-text-subtle:   var(--tw-slate-300);
+  --tw-text-invert:   var(--tw-white);
+  --tw-border:        var(--tw-slate-100);
+  --tw-border-strong: var(--tw-slate-200);
+  --tw-accent:        var(--tw-mint-500);
+  --tw-accent-strong: var(--tw-mint-600);
+  --tw-accent-tint:   var(--tw-mint-100);
+  --tw-focus:         var(--tw-mint-500);
+  --tw-link:          var(--tw-ink-900);
+
+  /* =====================================================================
+     SIGNATURE GRADIENTS
+     ===================================================================== */
+  /* Dark hero canvas — navy with a cool indigo/teal glow */
+  --tw-grad-hero: radial-gradient(120% 90% at 70% -10%, #1B2A52 0%, #0E1424 38%, var(--tw-ink-900) 72%);
+  /* Aurora wash used behind product visuals (light) */
+  --tw-grad-aurora: linear-gradient(135deg, #DDF6F0 0%, #CFE9F4 34%, #D9DBF6 72%, #EAE6FA 100%); /* @kind color */
+  /* Aurora glow on dark cards */
+  --tw-grad-aurora-dark: radial-gradient(90% 120% at 20% 0%, rgba(22,216,176,0.22) 0%, rgba(86,103,242,0.16) 45%, rgba(10,14,23,0) 75%); /* @kind color */
+  /* Brand text gradient (blue -> mint), e.g. "Ask TechWolf" */
+  --tw-grad-text: linear-gradient(92deg, var(--tw-blue-600) 0%, var(--tw-mint-500) 100%);
+  /* Mint -> indigo accent sweep */
+  --tw-grad-accent: linear-gradient(92deg, var(--tw-mint-500) 0%, var(--tw-indigo-500) 100%);
+}
+
+/* =======================================================================
+   DARK CONTEXT — apply .tw-dark on any container (hero, footer, dark card)
+   ======================================================================= */
+.tw-dark {
+  --tw-bg:            var(--tw-ink-900);
+  --tw-bg-subtle:     var(--tw-ink-850);
+  --tw-surface:       var(--tw-ink-800);
+  --tw-surface-2:     var(--tw-ink-750);
+  --tw-text:          var(--tw-white);
+  --tw-text-muted:    var(--tw-slate-300);
+  --tw-text-subtle:   var(--tw-slate-400);
+  --tw-text-invert:   var(--tw-ink-900);
+  --tw-border:        rgba(255,255,255,0.10);
+  --tw-border-strong: rgba(255,255,255,0.18);
+  --tw-link:          var(--tw-white);
+  color: var(--tw-text);
+  background-color: var(--tw-bg);
+}

@@ -1,0 +1,230 @@
+PROJECT|CH_e_pulse|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_LINKED.aep|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_NLwide.aep
+LANG|NL
+LAYER|EN_CH_E-PULSE LC COOLANT_0|2|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES 
+TEXT|KOELVLOEISTOF MET LAGE ELEKTRISCHE GELEIDBAARHEID VOOR EV\u2019s
+SRC|LOW CONDUCTIVITY COOLANT FOR EV\u000d
+RUN|0|59|80.00|0|Geogrotesque-SmBd|#ffffff|0.00|80.00|ALL
+BOX|857.643
+FIT|136.074|1|0.40|1.00
+ENDLAYER
+LAYER|page 0 list_E-PULSE COOLANT|7|ZF TE-ML 05N (approved) 
+TEXT|Ontwikkeld voor indirecte koeling van batterij-elektrische voertuigen (BEV\u2019s)
+SRC|Designed for indirect cooling of battery electric vehicles (BEV)
+RUN|0|16|60.00|0|Geogrotesque-Rg|#ffffff|0.00|60.00|ALL
+RUN|16|35|60.00|0|Geogrotesque-SmBd|#ffffff|0.00|60.00|ALL
+RUN|35|70|60.00|0|Geogrotesque-Rg|#ffffff|0.00|60.00|ALL
+RUN|70|77|60.00|0|Geogrotesque-SmBd|#ffffff|0.00|60.00|ALL
+BOX|778.250
+FIT|170.845|0|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|3|Why does the e-pulse  range exist? 2
+TEXT|WAAROM HET ASSORTIMENT E-PULSE?
+SRC|Why does \u0003the e-pulse \u000drange exist?
+RUN|0|9|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|9|19|224.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|19|31|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1203.273
+FIT|594.616|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_2|3|TEXT BLOCK
+TEXT|Elektrische voertuigen hebben nieuwe aandrijfsystemen die specifieke eisen stellen aan vloeistoffen. De E-PULSE-serie is speciaal ontwikkeld voor batterij-elektrische voertuigen (BEV's).
+SRC|Electric vehicles introduce new powering units leading to specific fluid requirements. \u000d\u000dThe E-PULSE range is engineered specifically for Battery Electric Vehicles (BEVs).
+RUN|0|20|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+RUN|20|101|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+RUN|101|115|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+RUN|115|149|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+RUN|149|177|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+RUN|177|186|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|626.845|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_3|3|BUILT FOR  ELECTRIC  
+TEXT|GEMAAKT VOOR ELEKTRISCH
+SRC|BUILT FOR  \u0003ELECTRIC 
+RUN|0|13|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|13|22|224.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|22|23|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1203.273
+FIT|279.414|1|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_4|3|TEXT BLOCK
+TEXT|Vloeistoffen voor elektrische voertuigen moeten voldoen aan de nieuwste eisen voor deze wagens, zoals:
+SRC|EV FLUIDS NEED TO COMPLY WITH THE LATEST CHALLENGES IN EV'S SUCH AS:
+RUN|0|15|60.00|0|Geogrotesque-SmBd|#ffffff|0.00|-|ALL
+RUN|15|102|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|186.056|0|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_6|5|For cooling loops with copper, aluminium, and specialized alloys
+TEXT|voor koelcircuits met koper, aluminium en speciale legeringen
+SRC|For cooling loops with copper, aluminium, and specialized alloys
+RUN|0|16|60.00|0|Geogrotesque-SmBd|#ffffff|0.00|-|ALL
+RUN|16|61|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+BOX|678.138
+FIT|186.056|0|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|2|key benefits
+TEXT|BELANGRIJKSTE VOORDELEN
+SRC|key benefits
+RUN|0|8|224.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|162.00|ALL
+RUN|8|23|175.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|162.00|ALL
+BOX|1021.405
+FIT|316.808|0|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_11|4|key benefits
+TEXT|BELANGRIJKSTE VOORDELEN
+SRC|key benefits
+RUN|0|23|224.00|0|Geogrotesque-LtIt|#75519d|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_12|2|key benefits
+TEXT|BELANGRIJKSTE VOORDELEN
+SRC|key benefits
+RUN|0|23|224.00|0|Geogrotesque-LtIt|#75519d|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_13|3|key benefits
+TEXT|BELANGRIJKSTE VOORDELEN
+SRC|key benefits
+RUN|0|23|224.00|0|Geogrotesque-LtIt|#75519d|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_14-APPLICATION|4|product application
+TEXT|TOEPASSING VAN HET PRODUCT
+SRC|product\u000dapplication
+RUN|0|26|170.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|170.00|ALL
+BOX|1021.405
+FIT|289.158|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_16|3|DESIGNED FOR INDIRECT COOLING of battery cells.
+TEXT|ONTWIKKELD VOOR INDIRECTE KOELING van accucellen.
+SRC|DESIGNED FOR INDIRECT COOLING \u0003of battery cells.
+RUN|0|30|165.00|0|Geogrotesque-Rg|#ffffff|0.00|165.00|ALL
+RUN|30|32|145.00|0|Geogrotesque-Rg|#ffffff|0.00|165.00|ALL
+RUN|32|49|90.00|0|Geogrotesque-Rg|#ffffff|0.00|165.00|ALL
+BOX|1006.695
+FIT|547.069|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_18|6|Meeting the requirements of HYUNDAI and KIA BEV cooling applications.
+TEXT|Voldoet aan de eisen van HYUNDAI en KIA voor koeltoepassingen van BEV\u2019s*.
+SRC|Meeting the requirements of HYUNDAI and KIA BEV* cooling applications.
+RUN|0|29|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+RUN|29|50|60.00|0|Geogrotesque-SmBd|#ffffff|0.00|-|ALL
+RUN|50|73|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+BOX|699.752
+FIT|258.056|0|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_18|4|EXCELLENTLONG-TERMSTABILITY
+TEXT|UITSTEKENDE STABILITEIT OP LANGE TERMIJN
+SRC|EXCELLENT\u0003LONG-TERM\u0003STABILITY
+RUN|0|14|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|14|28|170.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|28|40|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1102.937
+FIT|382.616|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_18|5|*BATTERY ELECTRIC VEHICLE 
+TEXT|*Batterij-elektrisch voertuig
+SRC|*BATTERY ELECTRIC VEHICLE\u000d
+RUN|0|29|40.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+BOX|1153.058
+FIT|28.923|1|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|1|product TECHNICALITIES
+TEXT|TECHNISCHE PRODUCTGEGEVENS
+SRC|product\u000dTECHNICALITIES
+RUN|0|9|170.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|9|26|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1203.404
+FIT|243.795|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE LC COOLANT_20|2|*ORGANIC ACID TECHNOLOGY  
+TEXT|*Organic Acid Technology (organische zuurtechnologie)
+SRC|*ORGANIC ACID TECHNOLOGY\u000d\u000d
+RUN|0|53|40.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+BOX|1153.058
+FIT|28.923|1|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|4|Why does the e-pulse  range exist?
+TEXT|WAAROM HET ASSORTIMENT E-PULSE?
+SRC|Why does \u0003the e-pulse \u000drange exist?
+RUN|0|9|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|9|19|224.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|19|31|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1203.273
+FIT|594.616|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_2|3|TEXT BLOCK
+TEXT|Elektrische voertuigen hebben nieuwe aandrijfsystemen die specifieke eisen stellen aan vloeistoffen. De E-PULSE-serie is speciaal ontwikkeld voor batterij-elektrische voertuigen (BEV's).
+SRC|Electric vehicles introduce new powering units leading to specific fluid requirements. \u000d\u000dThe E-PULSE range is engineered specifically for Battery Electric Vehicles (BEVs).
+RUN|0|20|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+RUN|20|149|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+RUN|149|177|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+RUN|177|186|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|626.845|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_3|2|BUILT FOR  ELECTRIC  
+TEXT|GEMAAKT VOOR ELEKTRISCH
+SRC|BUILT FOR  \u0003ELECTRIC 
+RUN|0|13|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|13|22|224.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|22|23|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1203.273
+FIT|279.414|1|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_4|1|TEXT BLOCK 3
+TEXT|Vloeistoffen voor elektrische voertuigen moeten voldoen aan de nieuwste eisen voor deze wagens, zoals:
+SRC|EV FLUIDS NEED TO COMPLY WITH THE LATEST CHALLENGES IN EV'S SUCH AS:
+RUN|0|15|60.00|0|Geogrotesque-SmBd|#ffffff|0.00|-|ALL
+RUN|15|102|60.00|0|Geogrotesque-Lt|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|186.056|0|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS|6|key benefits
+TEXT|BELANGRIJKSTE VOORDELEN
+SRC|key benefits
+RUN|0|8|224.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|162.00|ALL
+RUN|8|23|175.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|162.00|ALL
+BOX|1021.405
+FIT|316.808|0|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_11|5|key benefits 2
+TEXT|BELANGRIJKSTE VOORDELEN
+SRC|key benefits
+RUN|0|23|224.00|0|Geogrotesque-LtIt|#75519d|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_12|3|key benefits
+TEXT|BELANGRIJKSTE VOORDELEN
+SRC|key benefits
+RUN|0|23|224.00|0|Geogrotesque-LtIt|#75519d|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_13|4|key benefits 2
+TEXT|BELANGRIJKSTE VOORDELEN
+SRC|key benefits
+RUN|0|23|224.00|0|Geogrotesque-LtIt|#75519d|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.40|2.20
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION|5|product application
+TEXT|TOEPASSING VAN HET PRODUCT
+SRC|product\u000dapplication
+RUN|0|26|170.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|170.00|ALL
+BOX|1021.405
+FIT|289.158|1|0.40|1.00
+ENDLAYER
+LAYER|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|2|product TECHNICALITIES
+TEXT|TECHNISCHE PRODUCTGEGEVENS
+SRC|product\u000dTECHNICALITIES
+RUN|0|9|170.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+RUN|9|26|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1203.404
+FIT|243.795|1|0.40|1.00
+ENDLAYER

@@ -1,0 +1,91 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Den Arme Duvel",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.armeduivel.be/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "phone": "+3232322698",
+      "note": "Phone reservation confirmed (+32 3 232 26 98). Official site has a /reserveren/ page (https://www.armeduivel.be/reserveren/) whose reservation form/widget is JS-loaded and did NOT appear in static extraction — an embedded online widget (Formitable/Resengo/etc.) may exist but provider is UNCONFIRMED. Human should verify whether true no-prepayment online booking is available before flipping bookableOnline to true."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "De Arme Duivel",
+      "phone": "+3232322698",
+      "website": "https://www.armeduivel.be/",
+      "description": "Classic Antwerp brasserie for Flemish classics in an authentic, nostalgic setting on the corner of Armeduivelstraat and Schuttershofstraat (theatre district).",
+      "bookingChannel": "phone",
+      "bookingChannelDetails": { "provider": "direct", "phone": "+3232322698" }
+    },
+    "restaurant": {
+      "name": "De Arme Duivel",
+      "lat": 51.217,
+      "lng": 4.408,
+      "priceTier": 2,
+      "address": "Armeduivelstraat 1, 2000 Antwerpen, Belgium",
+      "descriptionNl": "De Arme Duivel, ook wel Den Armen Duvel, is een restaurant in de Antwerpse binnenstad voor Vlaamse klassiekers in een authentieke sfeer. Begonnen als bruin cafe, sinds 2015 restaurant onder nieuwe eigenaars met behoud van het originele interieur.",
+      "descriptionEn": "De Arme Duivel (a.k.a. Den Armen Duvel) is an intimate Antwerp city-centre restaurant serving Flemish classics in an authentic, nostalgic setting. Started as a brown cafe; became a restaurant in 2015 under new owners who kept the original interior.",
+      "foodTypes": ["belgian", "french"],
+      "themeTags": ["classic", "nostalgic", "cozy"]
+    },
+    "imageSourceUrls": [],
+    "funFact": "The venue started last century as a 'bruin cafe' (brown cafe) where Antwerp locals — the 'sinjoren' — came for a pint, and takes its name from the Armeduivelstraat ('Poor Devil Street'). New owners turned it into a restaurant in 2015 but left the original interior untouched.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "12:00-22:00",
+      "tue": "12:00-22:00",
+      "wed": "12:00-22:00",
+      "thu": "12:00-22:00",
+      "fri": "12:00-22:00",
+      "sat": "12:00-22:00",
+      "sun": "closed"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Kaaskroketten" },
+        { "name": "Garnaalkroketten" },
+        { "name": "Steak tartaar" }
+      ],
+      "main": [
+        { "name": "Stoofvlees" },
+        { "name": "Vol-au-vent" },
+        { "name": "Paardensteak" }
+      ],
+      "dessert": []
+    },
+    "notes": "Name given by operator is 'Den Arme Duvel'; official/legal name is 'De Arme Duivel' (aka Den Armen Duvel), site armeduivel.be. bookableOnline set false: only phone reservation confirmed; a /reserveren/ page exists but its booking widget is JS-loaded and could not be confirmed from static extraction (provider unknown) — verify before enabling online booking. Hours (Mon-Sat 12:00-22:00, closed Sun) from aggregator listings, not the official site's static HTML — verify. lat/lng are approximate for Armeduivelstraat 1 (not geocoded via API) — verify. No hero/image URLs captured. Dessert candidates not confirmed. googleRating omitted (no confirmed value/count). accessibilityFlags omitted (unconfirmed). Same owners (Nick, Natasja & Dave) also run sister restaurant De Mezzanine around the corner; some search snippets referenced a temporary renovation closure — verify current operating status."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Seated classic-brasserie dining in a nostalgic, unhurried setting; relaxed rather than high-energy."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Full table service; diners are served with no participation."
+    },
+    "novelty_comfort": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Traditional Flemish comfort classics (stoofvlees, vol-au-vent, croquettes); familiar, not experimental."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Hearty, indulgent, flavour-forward comfort food; sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Small, intimate eatery with an authentic old-cafe atmosphere; cozy over buzzy."
+    }
+  }
+}

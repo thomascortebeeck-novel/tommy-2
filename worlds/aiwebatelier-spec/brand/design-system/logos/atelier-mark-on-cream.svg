@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192.8 192.8" width="193" height="193" role="img" aria-label="AI Web Atelier mark">
+  <title>AI Web Atelier — mark</title>
+  <rect width="192.8" height="192.8" fill="#FAF7EF"/>
+  <g transform="translate(46.0 46.0) scale(2.1)">
+    <path d="M11 40 L23 13" fill="none" stroke="#2F3B30" stroke-width="4" stroke-linecap="round"/>
+    <path d="M37 40 L25 13" fill="none" stroke="#2F3B30" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="24" cy="28" r="4.8" fill="#C97B4A"/>
+  </g>
+</svg>

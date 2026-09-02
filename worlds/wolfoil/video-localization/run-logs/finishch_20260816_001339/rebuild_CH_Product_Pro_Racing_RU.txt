@@ -1,0 +1,28 @@
+REBUILD C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Pro_Racing_RU.aep
+  outline-art comps: 6
+  EN_CH_PRO RACING ESTER 0W-40 MS_4_title  solids=1  words='SUSTAINABLE RACING OIL'  EN box 133.8,473.9 926.5x272.1
+      embedded in: (nothing)   [comp id 12235]
+      SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+  EN_CH_PRO RACING ESTER 0W-40 MS_5_TITLE  solids=3  words='PROPER ELECTRICAL CHARACTERISTICS'  EN box 135.4,473.9 1240.6x432.1
+      embedded in: (nothing)   [comp id 12271]
+      SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+  EN_CH_PRO RACING ESTER 0W-40 MS_6_TITLE  solids=3  words='SUPERIOR CORROSION PROTECTION'  EN box 133.8,473.9 848.3x432.1
+      embedded in: (nothing)   [comp id 12305]
+      SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+  EN_CH_PRO RACING ESTER 10W-60 FS_4_title  solids=1  words='SUSTAINABLE RACING OIL'  EN box 133.8,473.9 926.5x272.1
+      embedded in: EN_CH_PRO RACING ESTER 0W-40 MS_4, EN_CH_PRO RACING ESTER 10W-60 FS_4   [comp id 9814]
+      SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+  EN_CH_PRO RACING ESTER 10W-60 FS_5_TITLE  solids=3  words='PROPER ELECTRICAL CHARACTERISTICS'  EN box 135.4,473.9 1240.6x432.1
+      embedded in: (nothing)   [comp id 9551]
+      SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+  EN_CH_PRO RACING ESTER 10W-60 FS_6_TITLE  solids=3  words='SUPERIOR CORROSION PROTECTION'  EN box 133.8,473.9 848.3x432.1
+      embedded in: (nothing)   [comp id 9584]
+      SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Pro_Racing_RU__rebuild.aep  exists=true
+REBUILD-SKIP|EN_CH_PRO RACING ESTER 0W-40 MS_4_title|no bound copy|SUSTAINABLE RACING OIL
+REBUILD-SKIP|EN_CH_PRO RACING ESTER 0W-40 MS_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+REBUILD-SKIP|EN_CH_PRO RACING ESTER 0W-40 MS_6_TITLE|no bound copy|SUPERIOR CORROSION PROTECTION
+REBUILD-SKIP|EN_CH_PRO RACING ESTER 10W-60 FS_4_title|no bound copy|SUSTAINABLE RACING OIL
+REBUILD-SKIP|EN_CH_PRO RACING ESTER 10W-60 FS_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+REBUILD-SKIP|EN_CH_PRO RACING ESTER 10W-60 FS_6_TITLE|no bound copy|SUPERIOR CORROSION PROTECTION
+SUMMARY rebuilt=0 failed=0 skipped=6

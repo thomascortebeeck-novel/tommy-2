@@ -1,0 +1,61 @@
+=== margin 60px ===
+margin=60 px, 8 video(s)
+
+  EN_CH_COOLANT_0                                DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_E-PULSE LC COOLANT_11                    DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11             DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_OEM SPECIFIC 0W-30_0                     DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0            DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_0                DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W30  C2_C3_0               DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 80W90_0                     DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+
+4 of 8 flipped to PASS with a 60 px allowance
+upper bound on the zone fix: about 50% of NEEDS-REVIEW
+
+=== margin 120px ===
+margin=120 px, 8 video(s)
+
+  EN_CH_COOLANT_0                                DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_E-PULSE LC COOLANT_11                    DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11             DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_OEM SPECIFIC 0W-30_0                     DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0            DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_0                DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W30  C2_C3_0               DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 80W90_0                     DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+
+4 of 8 flipped to PASS with a 120 px allowance
+upper bound on the zone fix: about 50% of NEEDS-REVIEW
+
+=== margin 240px ===
+margin=240 px, 8 video(s)
+
+  EN_CH_COOLANT_0                                DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_E-PULSE LC COOLANT_11                    DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11             DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_OEM SPECIFIC 0W-30_0                     DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0            DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_0                DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W30  C2_C3_0               DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 80W90_0                     DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+
+4 of 8 flipped to PASS with a 240 px allowance
+upper bound on the zone fix: about 50% of NEEDS-REVIEW
+
+=== margin 400px ===
+margin=400 px, 8 video(s)
+
+  EN_CH_COOLANT_0                                DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_E-PULSE LC COOLANT_11                    DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11             DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+  EN_CH_OEM SPECIFIC 0W-30_0                     DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0            DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_0                DE   PASS          -> NEEDS-REVIEW
+  EN_CH_OEM SPECIFIC 5W30  C2_C3_0               DE   PASS          -> PASS
+  EN_CH_OEM SPECIFIC 80W90_0                     DE   NEEDS-REVIEW  -> NEEDS-REVIEW
+
+3 of 8 flipped to PASS with a 400 px allowance
+upper bound on the zone fix: about 38% of NEEDS-REVIEW
+
+SWEEP COMPLETE

@@ -1,0 +1,61 @@
+node_modules/
+dist/
+build/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# playwright e2e artifacts
+playwright-report/
+test-results/
+.playwright/
+
+# lighthouse ci reports
+.lighthouseci/
+
+# prod data-sync dumps (pull-prod-to-local / push-local-to-prod) — full DB
+# snapshots, never commit. Cleaned up on success; may linger if a step throws.
+.sync-*.sql
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# editor / os
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# firebase
+.firebase/
+firebase-debug.log
+
+# paperclip local instance (embedded DB + secrets master key) + generated standups
+.paperclip/
+.paperclip-onboard.log
+.pc-openapi.json
+paperclip/standups/
+paperclip/builder-logs/
+paperclip/design-shots/
+.paperclip-run.log
+# paperclip builder runtime machinery (local-only, never part of a product PR)
+paperclip/.build.lock
+paperclip/autonomy.mjs
+paperclip/bootstrap-build.mjs
+paperclip/builder.mjs
+paperclip/start-server.mjs
+paperclip/ceo-plan.mjs
+paperclip/ceo-inspect.mjs
+paperclip/orchestrator.mjs
+paperclip/builder-logs/
+
+# Visual baselines are Linux-generated for CI (see e2e/VISUAL-SNAPSHOTS.md);
+# local Windows runs must never commit their own.
+apps/web/e2e/__screenshots__/**/*-win32.png

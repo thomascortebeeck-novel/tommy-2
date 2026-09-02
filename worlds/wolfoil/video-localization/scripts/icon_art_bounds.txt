@@ -1,0 +1,13 @@
+# True art bounds (L,T,W,H) of each layer inside the 1080x1080 canvas of
+# the client's 11-Aug CH_icon-ev.ai, measured from AE rasters (12 Aug).
+# ae_render_comp.jsx uses these to re-anchor+re-scale layer-scoped proxies
+# whose replacement canvas differs from the aep's cropped placeholder.
+FP-wires/CH_icon-ev.ai=119,193,471,630
+FP-cog/CH_icon-ev.ai=132,86,843,848
+EV-electric/CH_icon-ev.ai=412,102,338,385
+EV-car/CH_icon-ev.ai=109,542,891,295
+BR-tire/CH_icon-ev.ai=182,195,697,696
+BR-movement/CH_icon-ev.ai=151,567,471,363
+BR-brake/CH_icon-ev.ai=530,155,389,389
+BR-brake ALPHA/CH_icon-ev.ai=520,145,409,409
+bg/CH_icon-ev.ai=0,0,1080,1080

@@ -1,0 +1,1557 @@
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : The process cannot access the file 
+'C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavefit_20260816_151705\SUMMARY.txt' because it is 
+being used by another process.
+At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_fit.ps1:38 char:10
++   $line; Add-Content -Path "$dir\SUMMARY.txt" -Value $line -Encoding  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\Thomas...705\SUMMARY.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 

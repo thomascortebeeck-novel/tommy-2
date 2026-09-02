@@ -1,0 +1,87 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Jimmy's Burger",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.jimmyzburgerz.com/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "notes": "Tiny counter-service smash-burger spot; no online table reservation system found on official site or listings. Order at counter / walk-in; takeaway and Uber Eats delivery available. No prepayment for dine-in."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Jimmyz Burgerz",
+      "website": "https://www.jimmyzburgerz.com/",
+      "description": "Small American-diner-inspired smash burger joint in central Antwerp; grew from a catering operation into a permanent counter-service spot.",
+      "bookingChannel": "walk_in",
+      "bookingChannelDetails": {
+        "provider": "direct"
+      }
+    },
+    "restaurant": {
+      "name": "Jimmyz Burgerz",
+      "lat": 51.2175792,
+      "lng": 4.4045182,
+      "priceTier": 1,
+      "address": "Groendalstraat 5, 2000 Antwerp, Belgium",
+      "descriptionNl": "Kleine smashburgerzaak in centrum Antwerpen, geinspireerd op een American diner. Ontstaan als cateraar, nu een vaste locatie. Samenwerking tussen Jules Koninckx (Maven, Ninja) en Louis Dellafaille (bekende Antwerpse bakkersfamilie, Luigi's pizzeria). Vlees van Luc De Laet, 80% rund / 20% vet, enkel peper en zout, op licht zoet boterig briochebrood.",
+      "descriptionEn": "Compact smash-burger spot in central Antwerp with pared-back American diner vibes. A collaboration between Jules Koninckx (Maven, Ninja) and Louis Dellafaille (renowned Antwerp bakery family, Luigi's pizzeria), combining a passion for meat and bread. Coarsely ground patties smashed crispy on a lightly sweet, buttery brioche bun.",
+      "foodTypes": ["burger", "american"],
+      "themeTags": ["american_diner", "casual", "smash_burger"]
+    },
+    "funFact": "Jimmyz began life as a catering outfit before settling into this tiny Groendalstraat spot; it is a mash-up of two Antwerp food dynasties - the Dellafaille bakery family (also behind Luigi's pizzeria) and Jules Koninckx of meat-forward restaurant Maven. The beef (from Luc De Laet) is an 80/20 blend seasoned with nothing but salt and pepper.",
+    "priceBand": "€",
+    "openingHours": {
+      "mon": "11:30-19:30",
+      "tue": "11:30-19:30",
+      "wed": "11:30-19:30",
+      "thu": "11:30-20:00",
+      "fri": "11:30-21:00",
+      "sat": "11:30-21:00",
+      "sun": "11:30-19:30"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Loaded fries (cheddar, jalapenos, fried onions, hot sauce)" }
+      ],
+      "main": [
+        { "name": "Special Double (double smashed patty, cheddar, jalapenos, lettuce, house secret sauce)" },
+        { "name": "Single-patty smash burger" }
+      ],
+      "dessert": []
+    },
+    "notes": "Name on official site and all listings is 'Jimmyz' / 'Jimmyz Burgerz' (suggestion name kept as requested 'Jimmy's Burger'). BOOKING: no evidence of online table reservation; this is a very small counter-service/takeaway venue, so bookingChannel set to walk_in and bookableOnline=false - VERIFY with venue whether they accept any reservations before publishing (le Fooding shows a generic 'book a table' widget but the spot's format suggests walk-in only). Prices from le Fooding (2026): single burgers EUR 8.50-9.50, doubles EUR 12.50-13.50, fries EUR 3.75-4.50, cans EUR 3.50 -> priceTier 1 / band EUR. capacityMax UNKNOWN (described as tiny/teeny space) - omitted. No confirmed vegetarian/vegan option found (meat-forward concept) - foodTypes dietary tokens omitted. No accessibility info confirmed -> accessibilityFlags omitted. Phone/email/whatsapp not published on site (Instagram @jimmyzburgerz is the main contact) -> omitted. Google rating not verified -> omitted. Dessert menu unknown -> empty. Delivery available via Uber Eats."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Fast, casual counter-service burger spot with a buzzy greasy energy; leans active but eating is a seated activity, so only mildly active."
+    },
+    "handson_spectator": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Food is prepared for you and served; diner eats, no participation or hands-on element."
+    },
+    "novelty_comfort": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Burgers and loaded fries are familiar comfort food; craft smash-burger execution adds a little interest but the format is very recognizable."
+    },
+    "heady_sensory": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Indulgent, flavour-forward, greasy 'finger-licking' smash burgers - strongly sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.4,
+      "confidence": 0.5,
+      "rationale": "Tiny, hip American-diner space with a casual, social, order-at-the-counter vibe - lively rather than intimate/quiet."
+    }
+  }
+}

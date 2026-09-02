@@ -1,0 +1,22 @@
+{
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_NL.mp4",
+  "qc": "reference",
+  "seconds": 83.6
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 108.2
+ }
+}

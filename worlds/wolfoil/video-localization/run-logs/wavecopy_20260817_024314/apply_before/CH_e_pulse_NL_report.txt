@@ -1,0 +1,192 @@
+PROJECT CH_e_pulse  lang=NL  layers=70
+CHAPTER|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|3|125|Why does the e-pulse  range exist? 2
+  [chapter] EN_CH_E-PULSE LC COOLANT_1-PURPOSE[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|1|125|product TECHNICALITIES
+  [chapter] EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES[1] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|4|125|Why does the e-pulse  range exist?
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE[4] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|2|125|product TECHNICALITIES
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES[2] all runs -> 125 pt (R9.2 one size per section card)
+      [accent-leading] ZF TE-ML 05N (approved)   1 row(s) opened, block +1 pt at x1.00
+  page 0 list_E-PULSE COOLANT[7] ZF TE-ML 05N (approved)   x0.80  h=142/EN 171  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0 list_E-PULSE COOLANT[5]  Extreme  wide coverage  x1.00  h=102/EN 102  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0 list_E-PULSE COOLANT[6]  ZF TE-ML 21N (approved)   x0.88  h=115/EN 110  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-Rg,Geogrotesque-Rg
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +5 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_0[2] ONE GEAR OIL FOR LIMITED-S  x0.48  h=68/EN 136  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_1-PURPOSE[3] Why does the e-pulse  rang  x1.00  h=338/EN 338  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +3 pt at x1.00
+      [boxfit] shrunk to x0.71 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_E-PULSE LC COOLANT_2|3|6|5|377|627|TEXT BLOCK
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_2|3|TEXT BLOCK|6|5|376.8|626.8|ELEKTRISCHE VOERTUIGEN HEBBEN NIEUWE AANDRIJFSYSTEMEN DIE SPECIFIEKE EISEN STELLEN AAN DE GEBRUIKTE VLOEISTOFFEN. /  / HET E-PULSE-ASSORTIMENT IS SPECIAAL ONTWIKKELD VOOR BATTERIJ-ELEKTRISCHE VOERTUIGEN (BEV’S)..
+  OVER  EN_CH_E-PULSE LC COOLANT_2[3] TEXT BLOCK  x0.71  h=377/EN 627  lines=6/5  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+      [widen] BUILT FOR  ELECTRIC    box 1203 -> 1479
+  EN_CH_E-PULSE LC COOLANT_3[3] BUILT FOR  ELECTRIC    x1.00  h=213/EN 279  Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +7 pt at x1.00
+      [boxfit] shrunk to x0.67 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_4|3|TEXT BLOCK|4|4|120.7|186.1|VLOEISTOFFEN VOOR ELEKTRISCHE VOERTUIGEN MOETEN VOLDOEN AAN DE NIEUWSTE EISEN VOOR DEZE WAGENS, ZOALS:
+  OVER  EN_CH_E-PULSE LC COOLANT_4[3] TEXT BLOCK  x0.67  h=121/EN 186  lines=4/4  Geogrotesque-SmBd,Geogrotesque-Lt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +3 pt at x1.00
+      [widen] TEXT BLOCK 2  box 782 -> 1275
+  EN_CH_E-PULSE LC COOLANT_4[2] TEXT BLOCK 2  x1.00  h=200/EN 197  Geogrotesque-Lt+EmojiOneColor+Geogrotesque-Lt+EmojiOneColor+Geogrotesque-Lt+EmojiOneColor+Geogrotesque-Lt
+      [accent-leading] dielectric properties fo  1 row(s) opened, block +11 pt at x1.00
+ROWWARN|EN_CH_E-PULSE LC COOLANT_5|4|4|6|112|258|dielectric properties for safe operation
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_5|4|dielectric properties for safe operation around electrical components|4|6|111.7|258.1|DIËLEKTRISCHE EIGENSCHAPPEN VOOR EEN VEILIGE WERKING NABIJ ELEKTRISCHE COMPONENTEN
+  OVER  EN_CH_E-PULSE LC COOLANT_5[4] dielectric properties for   x0.57  h=112/EN 258  lines=4/6  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+  EN_CH_E-PULSE LC COOLANT_6[5] For cooling loops with cop  x1.00  h=186/EN 186  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] SUPERIOR CORROSION PROTE  box 1389 -> 2409
+ROWWARN|EN_CH_E-PULSE LC COOLANT_6|4|2|4|272|432|SUPERIOR CORROSION PROTECTION
+  EN_CH_E-PULSE LC COOLANT_6[4] SUPERIOR CORROSION PROTECT  [R4 word 1672 > box 1389 -> 2409, cap x1.00]  x1.00  h=272/EN 432  Geogrotesque-SmBdIt
+      [accent-leading] stable heat transfer kee  1 row(s) opened, block +4 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_7[5] stable heat transfer keeps  x0.80  h=187/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_7[4] EFFECTIVE THERMAL MANAGEME  x1.00  h=272/EN 432  Geogrotesque-SmBdIt
+      [widen] MATERIAL COMPATIBILITY  box 1389 -> 1651
+ROWWARN|EN_CH_E-PULSE LC COOLANT_8|4|1|2|96|271|MATERIAL COMPATIBILITY
+  EN_CH_E-PULSE LC COOLANT_8[4] MATERIAL COMPATIBILITY  [R4 word 1912 > box 1389 -> 1651, cap x0.86]  x0.86  h=96/EN 271  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_8[5] safe for new plastics, ela  x0.96  h=248/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_9[5] reduces noise, vibration a  x1.00  h=258/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] SMOOTH FRICTION PERFORMA  box 1389 -> 1621
+  EN_CH_E-PULSE LC COOLANT_9[4] SMOOTH FRICTION PERFORMANC  [R4 word 1584 > box 1389 -> 1621, cap x1.00]  x1.00  h=272/EN 432  Geogrotesque-SmBdIt
+      [widen] key benefits  box 1021 -> 1984
+  EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS[2] key benefits  [R4 word 1195 > box 1021 -> 1984, cap x1.00]  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [widen] key benefits  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE LC COOLANT_11[4] key benefits  x0.84  h=132/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_11[6] wide coverageSUITABLE FOR   x0.76  h=206/EN 195  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE LC COOLANT_12[2] key benefits  x0.84  h=132/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_12[5] BROAD APPLICABILITYthe ran  x1.00  h=258/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE LC COOLANT_13[3] key benefits  x0.84  h=132/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_13[5] FUTURE-PROOF designed to e  x0.84  h=338/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] product application  box 1021 -> 1626
+ROWWARN|EN_CH_E-PULSE LC COOLANT_14-APPLICATION|4|1|1|119|289|product application
+  EN_CH_E-PULSE LC COOLANT_14-APPLICATION[4] product application  [R4 word 1594 > box 1021 -> 1626, cap x1.00]  x1.00  h=119/EN 289  Geogrotesque-SmBdIt,Geogrotesque-RgIt
+  EN_CH_E-PULSE LC COOLANT_15[4] plug and play.Pour straigh  x1.00  h=258/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+  EN_CH_E-PULSE LC COOLANT_15[2] ready to use 2  x0.68  h=286/EN 286  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_16[3] DESIGNED FOR INDIRECT COOL  x0.88  h=543/EN 544  Geogrotesque-Rg,Geogrotesque-Rg
+      [widen] LOW ELECTRICAL CONDUCTIV  box 1103 -> 2222
+      [boxfit] shrunk to x0.96 -- whole text inside the EN design's space
+  EN_CH_E-PULSE LC COOLANT_17[3] LOW ELECTRICAL CONDUCTIVIT  [R4 word 1226 > box 1103 -> 2045, cap x1.00]  x0.96  h=629/EN 608  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_17[4] for enhanced electrical sa  x0.80  h=91/EN 114  Geogrotesque-Rg
+SHAPEWIDE|EN_CH_E-PULSE LC COOLANT_18|6|634|591|0.57|Meeting the requirements of HYUNDAI and 
+ROWWARN|EN_CH_E-PULSE LC COOLANT_18|6|3|5|65|258|Meeting the requirements of HYUNDAI and 
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_18|6|Meeting the requirements of HYUNDAI and KIA BEV cooling applications.|3|5|65.0|258.1|VOLDOET AAN DE EISEN VAN HYUNDAI EN KIA VOOR KOELTOEPASSINGEN VAN BEV’S*.
+  OVER  EN_CH_E-PULSE LC COOLANT_18[6] Meeting the requirements o  x0.57  h=65/EN 258  lines=3/5  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] EXCELLENTLONG-TERMSTABIL  box 1103 -> 1401
+  EN_CH_E-PULSE LC COOLANT_18[4] EXCELLENTLONG-TERMSTABILIT  x1.00  h=383/EN 383  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_18|5|*BATTERY ELECTRIC VEHICLE |1|1|24.6|28.9|*BATTERIJ-ELEKTRISCH VOERTUIG / 
+  OVER  EN_CH_E-PULSE LC COOLANT_18[5] *BATTERY ELECTRIC VEHICLE   x0.85  h=25/EN 29  lines=1/1  Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES[1] product TECHNICALITIES  x1.00  h=213/EN 213  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [accent-leading] *ORGANIC ACID TECHNOLOGY  1 row(s) opened, block +8 pt at x1.00
+      [boxfit] shrunk to x0.45 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_20|2|*ORGANIC ACID TECHNOLOGY  |1|1|16.8|28.9|*ORGANIC ACID TECHNOLOGY (ORGANISCHE ZUURTECHNOLOGIE) /  / 
+  OVER  EN_CH_E-PULSE LC COOLANT_20[2] *ORGANIC ACID TECHNOLOGY    x0.45  h=17/EN 29  lines=1/1  Geogrotesque-Rg
+      [widen] OAT CORROSION TECHNOLOGY  box 972 -> 2138
+  EN_CH_E-PULSE LC COOLANT_20[3] OAT CORROSION TECHNOLOGY  [R4 word 1268 > box 972 -> 2138, cap x1.00]  x1.00  h=215/EN 215  Geogrotesque-SmBdIt
+ROWWARN|EN_CH_E-PULSE LC COOLANT_20|4|4|5|148|215|organic acids, free of nitrites, amines,
+  EN_CH_E-PULSE LC COOLANT_20[4] organic acids, free of nit  x0.96  h=148/EN 215  Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0 list_E-PULSE MULTI[7] new generation E-motor and  x0.80  h=82/EN 102  Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading]  for wet motor battery e  1 row(s) opened, block +1 pt at x1.00
+  page 0 list_E-PULSE MULTI[6]  for wet motor battery ele  x0.80  h=93/EN 111  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0 list_E-PULSE MULTI[5]  excellent protection  x0.84  h=35/EN 42  Geogrotesque-Rg,Geogrotesque-SmBd
+      [widen] ADVANCED FLUID FOR WET E  box 801 -> 925
+  EN_CH_E-PULSE MULTI E-ATF FLUID_0[1] ADVANCED FLUID FOR WET E-M  x1.00  h=136/EN 136  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE[4] Why does the e-pulse  rang  x1.00  h=338/EN 338  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +3 pt at x1.00
+      [boxfit] shrunk to x0.71 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_2|3|6|5|377|627|TEXT BLOCK
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_2|3|TEXT BLOCK|6|5|376.8|626.8|ELEKTRISCHE VOERTUIGEN HEBBEN NIEUWE AANDRIJFSYSTEMEN DIE SPECIFIEKE EISEN STELLEN AAN DE GEBRUIKTE VLOEISTOFFEN. /  / HET E-PULSE-ASSORTIMENT IS SPECIAAL ONTWIKKELD VOOR BATTERIJ-ELEKTRISCHE VOERTUIGEN (BEV’S)..
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_2[3] TEXT BLOCK  x0.71  h=377/EN 627  lines=6/5  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+      [widen] BUILT FOR  ELECTRIC    box 1203 -> 1479
+  EN_CH_E-PULSE MULTI E-ATF FLUID_3[2] BUILT FOR  ELECTRIC    x1.00  h=213/EN 279  Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK 3  1 row(s) opened, block +7 pt at x1.00
+      [boxfit] shrunk to x0.67 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_4|1|TEXT BLOCK 3|4|4|120.7|186.1|VLOEISTOFFEN VOOR ELEKTRISCHE VOERTUIGEN MOETEN VOLDOEN AAN DE NIEUWSTE EISEN VOOR DEZE WAGENS, ZOALS:
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_4[1] TEXT BLOCK 3  x0.67  h=121/EN 186  lines=4/4  Geogrotesque-SmBd,Geogrotesque-Lt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +3 pt at x1.00
+      [widen] TEXT BLOCK 2  box 782 -> 1275
+  EN_CH_E-PULSE MULTI E-ATF FLUID_4[2] TEXT BLOCK 2  x1.00  h=200/EN 197  Geogrotesque-Lt+EmojiOneColor+Geogrotesque-Lt+EmojiOneColor+Geogrotesque-Lt+EmojiOneColor+Geogrotesque-Lt
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_5|4|3|8|277|330|high electrical resistivity for safe ope
+  EN_CH_E-PULSE MULTI E-ATF FLUID_5[4] high electrical resistivit  x0.84  h=277/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_6|4|4|5|186|258|across copper, aluminium and mixed-metal
+  EN_CH_E-PULSE MULTI E-ATF FLUID_6[4] across copper, aluminium a  x1.00  h=186/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_7[5] helps remove heat from the  x0.88  h=227/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_7[4] EFFECTIVE THERMAL MANAGEME  x1.00  h=272/EN 432  Geogrotesque-SmBdIt
+      [widen] MATERIAL COMPATIBILITY  box 1389 -> 1651
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_8|4|1|2|96|271|MATERIAL COMPATIBILITY
+  EN_CH_E-PULSE MULTI E-ATF FLUID_8[4] MATERIAL COMPATIBILITY  [R4 word 1912 > box 1389 -> 1651, cap x0.86]  x0.86  h=96/EN 271  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_8[5] safe for new plastics, ela  x0.84  h=156/EN 186  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_9|5|4|5|198|258|reduces noise, vibration and harshness (
+  EN_CH_E-PULSE MULTI E-ATF FLUID_9[5] reduces noise, vibration a  x1.00  h=198/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1021 -> 1984
+  EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS[6] key benefits  [R4 word 1195 > box 1021 -> 1984, cap x1.00]  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [accent-leading] wide coveragenext-genera  1 row(s) opened, block +1 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[8] wide coveragenext-generati  x0.84  h=303/EN 339  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits 2  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[5] key benefits 2  x0.84  h=132/EN 157  Geogrotesque-LtIt
+      [widen] key benefits  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE MULTI E-ATF FLUID_12[3] key benefits  x0.84  h=132/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_12[6] WIDE SPECTRUM OF APPLICATI  x1.00  h=258/EN 263  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits 2  box 1524 -> 2487
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE MULTI E-ATF FLUID_13[4] key benefits 2  x0.84  h=132/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_13[7] FUTURE-PROOF Engineered to  x1.00  h=330/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] product application  box 1021 -> 1626
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION|5|1|1|119|289|product application
+  EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION[5] product application  [R4 word 1594 > box 1021 -> 1626, cap x1.00]  x1.00  h=119/EN 289  Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+  EN_CH_E-PULSE MULTI E-ATF FLUID_15[2] purpose  x0.80  h=118/EN 147  Geogrotesque-SmBdIt
+      [accent-leading] BUILT FOR WET E-MOTOR AP  1 row(s) opened, block +1 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_15[4] BUILT FOR WET E-MOTOR APPL  x0.88  h=210/EN 267  Geogrotesque-Rg
+      [widen] OUTSTANDING MATERIAL AND  box 1002 -> 1717
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_16|2|1|3|294|834|OUTSTANDING MATERIAL AND WEAR PROTECTION
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_16|2|OUTSTANDING MATERIAL AND WEAR PROTECTION across e-axle gears, bearings, and electrical components|1|3|293.7|834.1|UITSTEKENDE BESCHERMING TEGEN MATERIAALSCHADE EN SLIJTAGE AAN TANDWIELEN / LAGERS EN ELEKTRISCHE ONDERDELEN VAN DE E-AS
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_16[2] OUTSTANDING MATERIAL AND W  [R4 word 1228 > box 1002 -> 1717, cap x1.00]  x0.56  h=294/EN 834  lines=1/3  Geogrotesque-Rg,Geogrotesque-Rg
+      [widen] ENGINEERED FOR DIRECT HE  box 1090 -> 1580
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_17|2|4|5|450|629|ENGINEERED FOR DIRECT HEAT TRANSFER
+  EN_CH_E-PULSE MULTI E-ATF FLUID_17[2] ENGINEERED FOR DIRECT HEAT  [R4 word 1605 > box 1090 -> 1580, cap x0.98]  x0.98  h=450/EN 629  Geogrotesque-SmBdIt
+      [accent-leading] cools e-motors efficient  1 row(s) opened, block +11 pt at x1.00
+SHAPEWIDE|EN_CH_E-PULSE MULTI E-ATF FLUID_17|3|587|480|0.57|cools e-motors efficiently while lubrica
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_17|3|2|6|71|258|cools e-motors efficiently while lubrica
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_17|3|cools e-motors efficiently while lubricating the transmission|2|6|70.7|258.1|KOELT E-MOTOREN EFFICIËNT EN SMEERT TEGELIJKERTIJD DE TRANSMISSIE
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_17[3] cools e-motors efficiently  x0.57  h=71/EN 258  lines=2/6  Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES[2] product TECHNICALITIES  x1.00  h=213/EN 213  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_19[2] API GR III base oil  x0.88  h=187/EN 213  Geogrotesque-SmBdIt
+      [accent-leading] with an additive package  1 row(s) opened, block +2 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_19[3] with an additive package d  x0.92  h=176/EN 215  Geogrotesque-Rg,Geogrotesque-SmBd
+  [chapter] EN_CH_E-PULSE LC COOLANT_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE LC COOLANT_3  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE LC COOLANT_14-APPLICATION  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_3  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES  one size x1.00 across 1 part(s)
+  harmonized 5 layer(s) down to their screen cohort's shrink factor
+  cleared 2 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_NL__fit.aep  exists=true
+SUMMARY applied=70 missed=0 shrunk=32 overflow=10 font-substituted=0 row-mismatch=16 row-forced=0 box-clipped=0 shape-wide=2 frame-clipped=0 word-broken=0 paint-failed=6 paint-swapped=0 chapter-uniform=4 frame-deep-shrunk=0 accent-leading=16 row-gap=0
+SHAPEWARN 2 single-line box layer(s) still wider than the EN span after the rescue -- text can overrun backing artwork.  See SHAPEWIDE| lines above.  Do not ship this output.
+ROWWARN 16 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

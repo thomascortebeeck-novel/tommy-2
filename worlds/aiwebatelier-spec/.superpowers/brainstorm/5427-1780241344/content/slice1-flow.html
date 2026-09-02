@@ -1,0 +1,100 @@
+<h2>Slice 1 — de reis van de gebruiker</h2>
+<p class="subtitle">End-to-end skelet van de "Bouw je eigen AIOS" wizard. Productteksten in het Nederlands, fasenamen in het Engels. Klopt deze volgorde?</p>
+
+<style>
+  .flow { display:flex; flex-direction:column; gap:0; margin-top:8px; }
+  .stage { display:flex; gap:18px; align-items:flex-start; padding:18px 0; border-top:1px solid var(--hairline, rgba(0,0,0,.1)); }
+  .stage:first-child { border-top:none; }
+  .stage .idx {
+    flex-shrink:0; width:40px; height:40px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-weight:700; font-size:16px; border:2px solid currentColor; opacity:.85;
+  }
+  .stage .body { flex:1; }
+  .stage h3 { margin:2px 0 4px; }
+  .stage .nl { font-style:italic; opacity:.9; margin:6px 0; }
+  .stage .detail { font-size:14px; opacity:.8; margin:4px 0 0; }
+  .stage .tag { font-size:11px; text-transform:uppercase; letter-spacing:.12em; opacity:.6; }
+  .stage.stretch { opacity:.6; }
+</style>
+
+<div class="flow">
+
+  <div class="stage">
+    <div class="idx">1</div>
+    <div class="body">
+      <span class="tag">Education · static</span>
+      <h3>Landing &amp; leren — "Wat is een AIOS?"</h3>
+      <p class="nl">"Bouw je eigen AI-besturingssysteem. Tools veranderen elke 6 maanden. De laag eronder niet."</p>
+      <p class="detail">Hero + de 4 C's (Context → Connections → Capabilities → Cadence) en de 3 M's, hergebruikt uit Nate's one-pagers. CTA: <strong>"Start — bouw die van jou"</strong>.</p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="idx">2</div>
+    <div class="body">
+      <span class="tag">Setup · guided links</span>
+      <h3>Stap 0 — GitHub klaarzetten</h3>
+      <p class="nl">"Voor we beginnen: maak je GitHub aan en zet jouw startkit klaar."</p>
+      <p class="detail">Checklist met links: GitHub-account aanmaken → <strong>aiwebatelier/aios-starter</strong> forken/clonen → openen in Claude Code of VS Code. Handmatig in Slice 1.</p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="idx">3</div>
+    <div class="body">
+      <span class="tag">Wizard · 1 vraag per scherm</span>
+      <h3>De vragen — jouw context</h3>
+      <p class="nl">"Wie ben je, wat verkoop je, aan wie?" · "Plak 1-2 dingen die je schreef." · "Je 3 prioriteiten voor 90 dagen."</p>
+      <p class="detail">Daarna de <strong>6 domeinen</strong> (kalender + meetings samengevoegd): omzet, klanten, agenda+meetings, communicatie, taken, kennis — telkens "welke tools gebruik je hiervoor?". Plus je grootste tijdvreter. Voortgangsbalk, antwoorden lokaal opgeslagen.</p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="idx">4</div>
+    <div class="body">
+      <span class="tag">Generate · client-side</span>
+      <h3>Genereer — jouw intake</h3>
+      <p class="nl">"Klaar. Dit is jouw ingevulde aios-intake.md."</p>
+      <p class="detail">De wizard bouwt het ingevulde <strong>aios-intake.md</strong> uit je antwoorden, met preview.</p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="idx">5</div>
+    <div class="body">
+      <span class="tag">Output · download/copy</span>
+      <h3>Volgende stappen</h3>
+      <p class="nl">"Zet dit bestand in je repo en typ <code>/onboard</code>. Je eigen AI bouwt de rest."</p>
+      <p class="detail">Download of kopieer het intake-bestand + heldere instructies. (Slice 2 voegt hier de "commit naar GitHub"-knop toe.)</p>
+    </div>
+  </div>
+
+  <div class="stage stretch">
+    <div class="idx">+</div>
+    <div class="body">
+      <span class="tag">Later · slice 2-4</span>
+      <h3>Direct committen · connector · eerste skill</h3>
+      <p class="detail">Komt na Slice 1: push naar je repo, eerste connector wiren, eerste skill bouwen.</p>
+    </div>
+  </div>
+
+</div>
+
+<h3 style="margin-top:28px">Klopt dit skelet?</h3>
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Skelet klopt — ga door</h3>
+      <p>De 5 fasen en de volgorde zijn goed. Door naar de schermindeling van de wizard.</p>
+    </div>
+  </div>
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Ik wil iets aanpassen</h3>
+      <p>Een fase toevoegen, weghalen, of de volgorde wijzigen (zeg het in de terminal).</p>
+    </div>
+  </div>
+</div>

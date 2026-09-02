@@ -1,0 +1,107 @@
+﻿[08-16 00:13:39] === finish_champion starting ===
+[08-16 00:13:39] TOTAL                                    852    30
+[08-16 00:13:39] paint-fails now: CH_e_pulse = 36
+[08-16 00:13:39] paint-fails now: CH_Product_Pro_Racing = 12
+[08-16 00:13:39] phase 0: waiting for the running Pro Racing render (pid 18896)
+[08-16 04:56:53] phase 0: Pro Racing queue driver exited
+[08-16 04:56:53] phase 0 done
+[08-16 04:56:54] TOTAL                                    864    18
+[08-16 04:56:54] === phase 1: outline rebuild, 2 projects x 6 languages ===
+[08-16 04:56:54] CH_e_pulse NL : rebuild starting (AE with UI), 6 paint-fail(s) to clear
+[08-16 04:57:33] CH_e_pulse NL : swapped in (16.8 MB), paint-fails 6 -> 6
+[08-16 04:57:33]     outline-art comps: 10
+[08-16 04:57:33]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 04:57:33]     REBUILD-SKIP|CH_E-PULSE_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+[08-16 04:57:33]     SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 04:57:33] CH_e_pulse FR : rebuild starting (AE with UI), 6 paint-fail(s) to clear
+[08-16 04:58:09] CH_e_pulse FR : swapped in (16.9 MB), paint-fails 6 -> 6
+[08-16 04:58:09]     outline-art comps: 10
+[08-16 04:58:09]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 04:58:09]     REBUILD-SKIP|CH_E-PULSE_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+[08-16 04:58:09]     SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 04:58:09] CH_e_pulse ES : rebuild starting (AE with UI), 6 paint-fail(s) to clear
+[08-16 04:58:46] CH_e_pulse ES : swapped in (16.9 MB), paint-fails 6 -> 6
+[08-16 04:58:46]     outline-art comps: 10
+[08-16 04:58:46]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 04:58:46]     REBUILD-SKIP|CH_E-PULSE_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+[08-16 04:58:46]     SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 04:58:46] CH_e_pulse IT : rebuild starting (AE with UI), 6 paint-fail(s) to clear
+[08-16 04:59:28] CH_e_pulse IT : swapped in (16.8 MB), paint-fails 6 -> 6
+[08-16 04:59:28]     outline-art comps: 10
+[08-16 04:59:28]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 04:59:28]     REBUILD-SKIP|CH_E-PULSE_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+[08-16 04:59:28]     SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 04:59:28] CH_e_pulse DE : rebuild starting (AE with UI), 6 paint-fail(s) to clear
+[08-16 05:00:08] CH_e_pulse DE : swapped in (16.8 MB), paint-fails 6 -> 6
+[08-16 05:00:08]     outline-art comps: 10
+[08-16 05:00:08]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:00:08]     REBUILD-SKIP|CH_E-PULSE_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+[08-16 05:00:08]     SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 05:00:08] CH_e_pulse RU : rebuild starting (AE with UI), 6 paint-fail(s) to clear
+[08-16 05:00:48] CH_e_pulse RU : swapped in (16.9 MB), paint-fails 6 -> 6
+[08-16 05:00:48]     outline-art comps: 10
+[08-16 05:00:48]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:00:48]     REBUILD-SKIP|CH_E-PULSE_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+[08-16 05:00:48]     SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 05:00:48] CH_Product_Pro_Racing NL : rebuild starting (AE with UI), 2 paint-fail(s) to clear
+[08-16 05:01:12] CH_Product_Pro_Racing NL : swapped in (15 MB), paint-fails 2 -> 2
+[08-16 05:01:12]     outline-art comps: 6
+[08-16 05:01:12]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:01:12]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:01:12]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:01:12]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:01:12]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:01:12] CH_Product_Pro_Racing FR : rebuild starting (AE with UI), 2 paint-fail(s) to clear
+[08-16 05:02:34] CH_Product_Pro_Racing FR : swapped in (15.1 MB), paint-fails 2 -> 2
+[08-16 05:02:34]     outline-art comps: 6
+[08-16 05:02:34]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:34]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:34]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:34]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:34]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:34] CH_Product_Pro_Racing ES : rebuild starting (AE with UI), 2 paint-fail(s) to clear
+[08-16 05:02:58] CH_Product_Pro_Racing ES : swapped in (15.1 MB), paint-fails 2 -> 2
+[08-16 05:02:58]     outline-art comps: 6
+[08-16 05:02:58]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:58]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:58]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:58]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:58]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:02:58] CH_Product_Pro_Racing IT : rebuild starting (AE with UI), 2 paint-fail(s) to clear
+[08-16 05:03:19] CH_Product_Pro_Racing IT : swapped in (15 MB), paint-fails 2 -> 2
+[08-16 05:03:19]     outline-art comps: 6
+[08-16 05:03:19]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:20]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:20]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:20]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:20]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:20] CH_Product_Pro_Racing DE : rebuild starting (AE with UI), 2 paint-fail(s) to clear
+[08-16 05:03:42] CH_Product_Pro_Racing DE : swapped in (15 MB), paint-fails 2 -> 2
+[08-16 05:03:42]     outline-art comps: 6
+[08-16 05:03:42]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:42]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:43]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:43]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:43]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:03:43] CH_Product_Pro_Racing RU : rebuild starting (AE with UI), 2 paint-fail(s) to clear
+[08-16 05:04:06] CH_Product_Pro_Racing RU : swapped in (15 MB), paint-fails 2 -> 2
+[08-16 05:04:06]     outline-art comps: 6
+[08-16 05:04:06]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:04:06]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:04:06]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:04:06]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:04:06]     SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+[08-16 05:04:06] paint-fails after rebuild: CH_e_pulse = 36
+[08-16 05:04:06] paint-fails after rebuild: CH_Product_Pro_Racing = 12
+[08-16 05:04:06] === phase 2: render CH_e_pulse ===
+[08-16 05:04:09] CH_e_pulse : 0 job(s) queued after the paint-fail gate
+[08-16 05:04:09]     blocked          0 comps for missing artwork
+[08-16 05:04:09]     paintfail filter: 36 job(s) dropped, 0 kept
+[08-16 05:04:09] CH_e_pulse : NOTHING QUEUED -- the rebuild did not clear the gate
+[08-16 05:04:09] === phase 2: render CH_Product_Pro_Racing ===
+[08-16 05:04:09] CH_Product_Pro_Racing : 0 job(s) queued after the paint-fail gate
+[08-16 05:04:09]     blocked          0 comps for missing artwork
+[08-16 05:04:09]     paintfail filter: 12 job(s) dropped, 0 kept
+[08-16 05:04:09] CH_Product_Pro_Racing : NOTHING QUEUED -- the rebuild did not clear the gate
+[08-16 05:04:09] === finish_champion done ===
+[08-16 05:04:10] TOTAL                                    864    18

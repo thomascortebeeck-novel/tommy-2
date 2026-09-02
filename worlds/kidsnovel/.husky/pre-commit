@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# ─── gitleaks: block any commit that introduces a leaked secret ────────────
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+GITLEAKS="$(bash "$REPO_ROOT/scripts/security/install-gitleaks.sh" 2>/dev/null | tail -1)"
+
+if [[ -z "$GITLEAKS" || ! -x "$GITLEAKS" ]] && ! command -v gitleaks >/dev/null 2>&1; then
+  echo "✗ gitleaks not installed and auto-install failed."
+  echo "  → bash scripts/security/install-gitleaks.sh"
+  exit 1
+fi
+
+[[ -n "$GITLEAKS" && -x "$GITLEAKS" ]] || GITLEAKS="$(command -v gitleaks)"
+
+echo "▶ gitleaks: scanning staged changes…"
+"$GITLEAKS" protect \
+  --staged \
+  --no-banner \
+  --redact \
+  --config="$REPO_ROOT/.gitleaks.toml" \
+  --log-level=error
+
+echo "✓ no leaks detected"

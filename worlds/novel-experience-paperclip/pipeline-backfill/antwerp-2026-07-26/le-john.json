@@ -1,0 +1,79 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Le John",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://lejohn.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "tablefever",
+      "bookingUrl": "https://lejohn.be/"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Le John",
+      "phone": "+32 488 09 09 12",
+      "email": "info@lejohn.be",
+      "website": "https://lejohn.be/",
+      "description": "Sleek, cosy restaurant in Antwerp's Theaterbuurt (theatre district) serving refined French-Belgian brasserie dishes in a quiet setting. Running since 2008.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "tablefever",
+        "bookingUrl": "https://lejohn.be/"
+      }
+    },
+    "restaurant": {
+      "name": "Le John",
+      "lat": 51.2109909,
+      "lng": 4.4015757,
+      "address": "Kasteelpleinstraat 25, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Strak en gezellig restaurant in de Antwerpse Theaterbuurt waar je verfijnde gerechten eet in een rustige, warme setting. Bestaat sinds 2008. Geen groepen groter dan 8 personen; terras op aanvraag bij mooi weer.",
+      "descriptionEn": "Sleek, cosy restaurant in Antwerp's Theaterbuurt serving refined French-Belgian brasserie fare in a quiet, warm setting. Established 2008. No groups larger than 8; terrace on request in good weather.",
+      "foodTypes": ["french", "belgian", "italian", "mediterranean"],
+      "themeTags": ["cozy", "refined", "quiet", "terrace"]
+    },
+    "imageSourceUrls": [
+      "https://lejohn.be/wp-content/uploads/2021/01/john2-1.jpg"
+    ],
+    "funFact": "Le John has run since 2008 on Kasteelpleinstraat, in Antwerp's Theaterbuurt near Kasteelplein.",
+    "openingHours": {
+      "tue": "18:00-23:00",
+      "wed": "18:00-23:00",
+      "thu": "18:00-23:00",
+      "fri": "18:00-23:00",
+      "sat": "18:00-23:00"
+    },
+    "notes": "Booking: official site lejohn.be embeds a TableFever reservation widget (widget.tablefever.com, restoHashId 9knKy) => bookable online, no upfront payment observed (standard TableFever holds no prepayment) - human should confirm exact deep-link and whether card/prepay is required. Phone +32 488 09 09 12 / email info@lejohn.be also accept reservations. Hours: site states 'open vanaf 18u', closed Sunday & Monday; Tue-Sat 18:00-23:00 close time is from a secondary listing, not the official site - verify. foodTypes: 'french' and 'belgian' confirmed; 'italian' and 'mediterranean' from directory listings (resto.be tags French/Belgian/Italian/Brasserie/Grill; arrivalguides adds Mediterranean/Oriental) - 'brasserie' and 'grill' omitted as they are not in the food_types vocabulary. priceTier/priceBand omitted (resto.be shows 'No budget available'; refined theatre-district dining suggests roughly EUR EUR - EUR EUR EUR but unconfirmed). No reliable aggregate rating captured (resto.be has 0 reviews; a Tripadvisor page exists with ~14 reviews but value not verified) - googleRating omitted. accessibilityFlags omitted (no data). gameMenu omitted: sub-pages menu/wijn/bier exist but specific starter/main/dessert dishes were not extracted. Capacity: group cap of 8 stated; total capacityMax unknown. Neighbourhood: Theaterbuurt."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Described as a quiet, cosy, refined dining room - relaxed rather than high-energy."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Full-service seated restaurant; guests are served, no participation."
+    },
+    "novelty_comfort": {
+      "value": 0.2,
+      "confidence": 0.4,
+      "rationale": "Familiar French-Belgian brasserie fare, though presented as 'refined' - leans comfort/familiar."
+    },
+    "heady_sensory": {
+      "value": 0.4,
+      "confidence": 0.5,
+      "rationale": "Food-forward, indulgent refined dishes; sensory over cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Quiet, cosy, small venue (groups capped at 8) - an intimate rather than buzzy setting."
+    }
+  }
+}

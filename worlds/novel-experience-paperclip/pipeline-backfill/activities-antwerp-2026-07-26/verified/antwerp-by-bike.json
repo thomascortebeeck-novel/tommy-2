@@ -1,0 +1,20 @@
+{
+  "name": "Antwerp by Bike (Guided City Bike Tours)",
+  "groupSize": {
+    "min": 1,
+    "couplesOk": true,
+    "note": "Public 'Highlights of Antwerp' tour is priced per person (adult €33) and sold as 'Join a scheduled tour', so individuals and couples can book onto a public departure. Only the PRIVATE version requires groups of 8+."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": 0,
+    "shortNoticeOk": true,
+    "note": "Bookable online via FareHarbor widget ('Check the availability and book'), subject to seats on a scheduled departure. Free cancellation / reschedule up to 24h in advance. No stated minimum advance-booking requirement."
+  },
+  "availability": {
+    "type": "scheduled_sessions",
+    "sessionCalendarUrl": "https://fareharbor.com/embeds/book/antwerpbybike/items/204064/?full-items=yes&flow=328507&language=en",
+    "note": "Public tours run on SET DAYS in English or Dutch ('on set days in English or Dutch'). The venue page says 'Check the calendar to see when you can join a tour' — concrete dates/timeslots live in the FareHarbor calendar (JS-rendered) and were not enumerable from static HTML. Departs from Vleminckstraat 15a, arrive 10 min early. If no listed date fits, a private tour (8+) is offered instead."
+  },
+  "verdict": "keep",
+  "reason": "Public per-person scheduled tour takes couples; online-bookable short notice; runs on set-day calendar."
+}

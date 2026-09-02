@@ -1,0 +1,70 @@
+{
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_0_NL.mp4",
+  "qc": "reference",
+  "seconds": 243.9,
+  "awake_seconds": 243.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 500"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 500"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "frames": 0,
+  "error": "incomplete render: 0 of 500"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_0_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 299.1,
+  "awake_seconds": 299.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_0_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 276.4,
+  "awake_seconds": 276.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_NL.mp4",
+  "qc": "reference",
+  "seconds": 3686.8,
+  "awake_seconds": 270.0
+ }
+}

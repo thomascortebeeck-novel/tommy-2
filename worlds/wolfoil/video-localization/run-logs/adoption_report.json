@@ -1,0 +1,304 @@
+{
+ "found": {
+  "EN_CH_COOLANT_1-PURPOSE": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_15-APPLICATION": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_18": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_20-TECHNICALITIES": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_4": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_6-ESSENTIALS": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 0W-30_8-SPECS": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_3": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_3": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_COOLANT_10-KEYBENEFITS": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_0": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_1-PURPOSE": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_10": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_2": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_3-ESSENTIALS": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_4-KEYBENEFITS": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_5": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_6": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_7": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_8": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W30  C2_C3_9-SPECS": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_PRO MTF 80W90_0": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_1-PURPOSE": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_2": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_3-ESSENTIALS": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_4-KEYBENEFITS": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_5": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_6": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_7": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_8-SPECS": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_PRO MTF 80W90_9": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_11": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_12": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_13": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_14": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_16": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_17": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_19": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_2": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_21": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_3-COMPOSITION": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_COOLANT_7": "CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+  "EN_CH_OEM SPECIFIC 0W-30_2": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 0W-30_5": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 0W-30_6": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 0W-30_7": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 0W-30_9": "CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 UHPD_10": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 UHPD_2": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 UHPD_5": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 UHPD_6": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 UHPD_7": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_OEM SPECIFIC 5W-30 UHPD_8": "CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_11": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_12": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_15": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_16": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_2": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_4": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_5": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_6": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_8": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 0W-40 MS_9": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_11": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_15": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_16": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_2": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_4": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_5": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_6": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_8": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+  "EN_CH_PRO RACING ESTER 10W-60 FS_9": "CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep"
+ },
+ "footage_incomplete": {},
+ "still_absent": [],
+ "notes": {
+  "generated": "13 Aug 2026, probe over the five top-level aeps in packages/Motion/Assets/_refetch-proracing-12aug (ae_inventory.jsx + ae_missing_by_comp.jsx; Auto-Save and Archive subfolders ignored)",
+  "name_variants": {
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_0": "EN_CH_OEM SPECIFIC 5W30  C2/C3_0",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_1-PURPOSE": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_10": "EN_CH_OEM SPECIFIC 5W30  C2/C3_10",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_2": "EN_CH_OEM SPECIFIC 5W30  C2/C3_2",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_3-ESSENTIALS": "EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_4-KEYBENEFITS": "EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_5": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_6": "EN_CH_OEM SPECIFIC 5W30  C2/C3_6",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_7": "EN_CH_OEM SPECIFIC 5W30  C2/C3_7",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_8": "EN_CH_OEM SPECIFIC 5W30  C2/C3_8",
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_9-SPECS": "EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS"
+  },
+  "footage_missing_in_package_but_covered_by_proxies_txt": {
+   "EN_CH_COOLANT_1-PURPOSE": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_15-APPLICATION": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_18": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_20-TECHNICALITIES": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_4": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_6-ESSENTIALS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_OEM SPECIFIC 0W-30_8-SPECS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO RACING ESTER 0W-40 MS_3": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO RACING ESTER 10W-60 FS_3": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_10-KEYBENEFITS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_1-PURPOSE": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_10": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png",
+    "CH_icon-EU 2024 LEgislation.ai"
+   ],
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_4-KEYBENEFITS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_6": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_OEM SPECIFIC 5W30  C2_C3_9-SPECS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO MTF 80W90_2": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO MTF 80W90_3-ESSENTIALS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO MTF 80W90_4-KEYBENEFITS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO MTF 80W90_5": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO MTF 80W90_6": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO MTF 80W90_8-SPECS": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO MTF 80W90_9": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png",
+    "CH_icon-EU 2024 LEgislation.ai"
+   ],
+   "EN_CH_COOLANT_11": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_12": [
+    "CH_icon-cold.ai"
+   ],
+   "EN_CH_COOLANT_13": [
+    "CH_icon-anti-wear protection.ai"
+   ],
+   "EN_CH_COOLANT_14": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png",
+    "CH_icon-EU 2024 LEgislation.ai"
+   ],
+   "EN_CH_COOLANT_17": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_19": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_2": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_21": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_3-COMPOSITION": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_COOLANT_7": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_OEM SPECIFIC 0W-30_6": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO RACING ESTER 0W-40 MS_8": [
+    "EV-electric/CH_icon-ev.ai",
+    "EV-car/CH_icon-ev.ai"
+   ],
+   "EN_CH_PRO RACING ESTER 10W-60 FS_2": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO RACING ESTER 10W-60 FS_4": [
+    "Champion toled right.png",
+    "Champion toled left.png",
+    "champion toled controllers.png"
+   ],
+   "EN_CH_PRO RACING ESTER 10W-60 FS_8": [
+    "EV-electric/CH_icon-ev.ai",
+    "EV-car/CH_icon-ev.ai"
+   ]
+  },
+  "proxy_semantics": "footage_incomplete lists items missing after the scripts/proxies.txt filter, exactly as make_jobs.py --renderable computes blocked comps; every filtered item resolves to a client-sent file already on this machine or to the permanent toled transparent stand-ins (never re-ask)."
+ }
+}

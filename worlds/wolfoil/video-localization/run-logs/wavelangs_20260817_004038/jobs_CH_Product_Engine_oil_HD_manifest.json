@@ -1,0 +1,178 @@
+{
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|NL": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0",
+  "lang": "NL",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0_NL.mp4",
+  "qc": "reference",
+  "seconds": 183.2,
+  "awake_seconds": 183.2
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|FR": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0",
+  "lang": "FR",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0_FR.mp4",
+  "qc": "PASS",
+  "seconds": 191.5,
+  "awake_seconds": 191.5
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|ES": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0",
+  "lang": "ES",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0_ES.mp4",
+  "qc": "PASS",
+  "seconds": 232.7,
+  "awake_seconds": 232.7
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|IT": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0",
+  "lang": "IT",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0_IT.mp4",
+  "qc": "PASS",
+  "seconds": 201.6,
+  "awake_seconds": 201.6
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|DE": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0",
+  "lang": "DE",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0_DE.mp4",
+  "qc": "PASS",
+  "seconds": 187.3,
+  "awake_seconds": 187.3
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|NL": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+  "lang": "NL",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE_NL.mp4",
+  "qc": "reference",
+  "seconds": 149.6,
+  "awake_seconds": 149.6
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|FR": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+  "lang": "FR",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE_FR.mp4",
+  "qc": "PASS",
+  "seconds": 143.7,
+  "awake_seconds": 143.7
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|ES": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+  "lang": "ES",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE_ES.mp4",
+  "qc": "PASS",
+  "seconds": 120.0,
+  "awake_seconds": 120.0
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|IT": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+  "lang": "IT",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE_IT.mp4",
+  "qc": "PASS",
+  "seconds": 113.0,
+  "awake_seconds": 113.0
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|DE": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+  "lang": "DE",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE_DE.mp4",
+  "qc": "PASS",
+  "seconds": 115.2,
+  "awake_seconds": 115.2
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|NL": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2",
+  "lang": "NL",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2_NL.mp4",
+  "qc": "reference",
+  "seconds": 106.6,
+  "awake_seconds": 106.6
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|FR": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2",
+  "lang": "FR",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2_FR.mp4",
+  "qc": "PASS",
+  "seconds": 121.1,
+  "awake_seconds": 121.1
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|ES": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2",
+  "lang": "ES",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2_ES.mp4",
+  "qc": "PASS",
+  "seconds": 151.4,
+  "awake_seconds": 151.4
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|IT": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2",
+  "lang": "IT",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2_IT.mp4",
+  "qc": "PASS",
+  "seconds": 155.4,
+  "awake_seconds": 155.4
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|DE": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2",
+  "lang": "DE",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2_DE.mp4",
+  "qc": "PASS",
+  "seconds": 128.8,
+  "awake_seconds": 128.8
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS|NL": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS",
+  "lang": "NL",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS_NL.mp4",
+  "qc": "reference",
+  "seconds": 209.3,
+  "awake_seconds": 209.3
+ }
+}

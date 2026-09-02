@@ -1,0 +1,42 @@
+{
+  "name": "Klimzaal Wallstreet (Klimclub KAJOE)",
+  "groupSize": {
+    "couplesOk": true,
+    "minParty": 1,
+    "capacityMin": 1,
+    "capacityMax": null,
+    "note": "Drop-in per person. Bouldering open to any level without reservation or monitor; rope climbing free (unbeperkte klimbeurt) for those with belay skills, otherwise book a monitor/beginner course. A party of 2 can simply walk in."
+  },
+  "bookingLeadTime": {
+    "shortNoticeOk": true,
+    "minNoticeHours": 0,
+    "note": "No reservation needed for experienced climbers or bouldering: 'Kom gewoon langs tijdens de openingsuren voor een onbeperkte klimbeurt.' Only booking a monitor or beginner course requires advance arrangement."
+  },
+  "availability": {
+    "type": "opening_hours",
+    "bookingChannel": "walk_in",
+    "openHours": {
+      "sep_jun": {
+        "mon": "18:00-23:00",
+        "tue": "14:00-23:00",
+        "wed": "09:30-23:00",
+        "thu": "14:00-23:00",
+        "fri": "09:30-23:00 (school holidays & public holidays 14:00-23:00)",
+        "sat": "12:00-18:00",
+        "sun": "11:00-18:00"
+      },
+      "jul_aug": {
+        "mon": "18:00-23:00",
+        "tue": "14:00-23:00",
+        "wed": "09:30-23:00",
+        "thu": "14:00-23:00",
+        "fri": "14:00-23:00",
+        "sat": "12:00-18:00",
+        "sun": "closed"
+      }
+    },
+    "sourceUrl": "https://www.klimzaalwallstreet.be/nl/openingsuren/index.htm"
+  },
+  "verdict": "keep",
+  "reason": "Drop-in climbing hall; pairs welcome without reservation any time within opening hours."
+}

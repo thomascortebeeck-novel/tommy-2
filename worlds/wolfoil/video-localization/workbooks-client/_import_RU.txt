@@ -1,0 +1,822 @@
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1 | EN 2 lines, TR 1 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1 | api feed integration | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1 | Let's explore how this service can benef | 
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1 | Let's explore how this service can benef | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1 | Let's explore how this service can benef | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1 | Main menu | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2 | EN 3 lines, TR 2 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2 | One API key, | 
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2 | higher coverage  | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2 | Let's explore how this service can benef | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | EN 3 lines, TR 2 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Two APIs | 
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | product lookup and vehicle matching | joined
+break_refit_solid WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | EN 2 lines / TR 2 -> 2 non-blank line(s) paired
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Recommended | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Alternative 1 | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Alternative 1 | 
+break_refit_solid WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | EN 2 lines / TR 2 -> 2 non-blank line(s) paired
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Let's explore how this service can benef | 
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Let's explore how this service can benef | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Let's explore how this service can benef | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Alternative 3 | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Alternative 4 | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Alternative 5 | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3 | Alternative 6 | 
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4 | Two APIs | split:2
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4 | product lookup and vehicle matching | split:2
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4 | Let's explore how this service can benef | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4 | Let's explore how this service can benef | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5 | Benefits  | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5 | Keeps customers on your site. | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5 | Removes manual product-data maintenance | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5 | Range reviews backed by parc data, not g | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5 | More revenue per customer through up-sel | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5 | Reduces wrong-oil returns and claims | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6 |  to return to the main menu | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6 | tap here | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1 | A QUANTIFIED VIEW COVERING / MORE THAN 95%
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1 | of the lubricants demand in the world | 
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1 | 4 word(s) | 95 БОЛЕЕ КОЛИЧЕСТВЕННАЯ ОЦЕНКА
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1 | representing | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1 | countries | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1 | Counter 2 | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | TOTAL ADDRESSABLE / MARKET SIZING BY COUNTRY
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | 6 word(s) | ДОСТУПНОГО ОБЩЕГО ОЦЕНКА ПО РЫНКА СТРАНАМ
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | EN 3 lines, TR 2 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | region 2 | 
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | Total addressable market sizing by | joined
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | EN 3 lines, TR 2 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | segment | 
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | Total addressable market sizing by | joined
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | Demand split  by application  | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | Demand split  by application  | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | engine oil | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | transmission fluid | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | segment 2 | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | grease | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2 | viscosity grade | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3 | Lubricants market evolution by | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3 | segment | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3 | Lubricants market evolution by | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3 | product category | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3 | LUBRICANTS MARKET / EVOLUTION BY VISCOSITY GRADE
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3 | 7 word(s) | ВЯЗКОСТИ ДИНАМИКА КЛАССАМ МАТЕРИАЛОВ ПО РЫНКА СМАЗОЧНЫХ
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3 | Country | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3 | Country | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4 | mapped against the addressable market | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4 | Your own sales | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4 | Country | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5 | Benefits  | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5 | Replaces gut-feel planning with data. | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5 | Sharper annual business reviews, shared  | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5 | Surfaces under-served segments and growt | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5 | De-risks investment in declining or satu | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5 | Faster ramp for new sales managers and c | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6 |  to return to the main menu | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6 | tap here | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1 | SEE WHERE / YOUR RANGE FITS THE CAR PARC AND WHERE I
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1 | 10 word(s) | А АВТОПАРКА АССОРТИМЕНТ ВАШ КАКУЮ КАКУЮ НЕТ ПОКРЫВАЕТ УЗНАИТ
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Legend bars | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Legend circle | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Shows vehicles with high car parc covera | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Let's explore how this service can benef | 
+unmatched_part   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 13,492,362
+matched_part     WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Car park 2 | part:0:0
+matched_part     WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Car park | part:0:0
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 3 word(s) | 13 362 492
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Let's explore how this service can benef | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | TIER 1 / 1 - 4 YEARS
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 5 word(s) | 1 1 4 ГОДА УРОВЕНЬ
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | TIER 2 / 5 - 8 YEARS
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 5 word(s) | 2 5 8 ЛЕТ УРОВЕНЬ
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | TIER 3 / 9 - 15 YEARS
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 5 word(s) | 15 3 9 ЛЕТ УРОВЕНЬ
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | TIER 4 / + 16 YEARS
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 6 word(s) | 16 4 И ЛЕТ СТАРШЕ УРОВЕНЬ
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 13,492,362
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Car park 2 | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Percentage | 
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 3 word(s) | 13 362 492
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Percentage coverage fitted coutner | 
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Percentage coverage fitted | joined
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 45,327
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Unique links | 
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 2 word(s) | 327 45
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 4,58
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | Average age | 
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2 | 2 word(s) | 4 58
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Let's explore how this service can benef | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Engine oil coverage per OEM
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | 5 word(s) | АВТОПРОИЗВОДИТЕЛЮ МАСЛАМИ МОТОРНЫМИ ПО ПОКРЫТИЕ
+unmatched_part   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | 13,492,362
+matched_part     WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Car park | part:0:0
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | 3 word(s) | 13 362 492
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Full Coverage Database (X-selling)
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | 6 word(s) | БАЗА ДЛЯ ПЕРЕКРЕСТНЫХ ПОКРЫТИЯ ПОЛНАЯ ПРОДАЖ
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | EN 2 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | ATF | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Engine oil | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Brake fluid | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | EN 3 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | MTF | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Antifreeze | 
+matched_part     WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Car park | part:0:0
+matched_part     WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | CARPARK Counter | part:1:1
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | Title graphic | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | GERMANY / FRANCE / ITALY
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | 15 word(s) | АВСТРИЯ БЕЛЬГИЯ ВЕЛИКОБРИТАНИЯ ГЕРМАНИЯ ДАНИЯ ИРЛАНДИЯ ИСПАН
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | TOTAL
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | 1 word(s) | ИТОГО
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | TOTAL 2019
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3 | 4 word(s) | 2019 ГОД ЗА ИТОГО
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4 | FEWER SKUs, | split:2
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4 | higher coverage  | split:2
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4 | Title graphic | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4 | OTHERS
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4 | 1 word(s) | ПРОЧИЕ
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4 | EN 2 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4 | Let's explore how this service can benef | joined
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | EN 2 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | Be ready before competitors catch up | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | Title graphic | 
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | ATF | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | ATF | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | Engine oil | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | EN 2 lines, TR 1 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5 | Brake fluid | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6 | Benefits  | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6 | Recovers the sales you're losing to rang | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6 | Cash back from rationalised stock. | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6 | EN 2 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6 | Range reviews backed by parc data, not g | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6 | More revenue per customer through up-sel | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6 | Ready for new vehicles before competitor | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7 |  to return to the main menu | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7 | tap here | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1 | EN 1 lines, TR 2 -> re-split for review
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1 | Right product, right vehicle, | split:2
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1 | and where it doesn't. | split:2
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1 | Let's explore how this service can benef | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | EN 1 lines, TR 2 -> re-split for review
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | Right product | split:2
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | for any vehicle,  in seconds  | TR 1 -> EN 2 rows
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | for any vehicle,  in seconds  | split:2
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | VEHICLE-TO-PRODUCT / MATCHING BY LICENSE PLATE
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | EN 2 lines, TR 1 -> re-split for review
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | 4 word(s) | ГОСНОМЕРУ ПО ПОДБОР ПРОДУКТА
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | VEHICLE-TO-PRODUCT / MATCHING BY VIN NUMBER
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | EN 2 lines, TR 1 -> re-split for review
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | 5 word(s) | VIN КОДУ ПО ПОДБОР ПРОДУКТА
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | EN 3 lines, TR 1 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | manual selection | 
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | Lubricants market evolution by | joined
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | EN 3 lines, TR 1 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | dropdown menu | 
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | Lubricants market evolution by | joined
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | covers all | split:2
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | segments | split:2
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2 | Let's explore how this service can benef | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | EN 1 lines, TR 2 -> re-split for review
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | Everything the workshop needs to | split:2
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | complete the service | split:2
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | Let's explore how this service can benef | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | EN 2 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | Let's explore how this service can benef | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | Let's explore how this service can benef | 
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | EN 2 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | Let's explore how this service can benef | joined
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | EN 2 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3 | Let's explore how this service can benef | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4 | Benefits  | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4 | Recovers the sales you're losing to rang | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4 | Builds counter confidence and
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4 | 6 word(s) | КЛИЕНТОВ КОНСУЛЬТИРОВАНИИ ПОВЫШАЕТ ПРИ СОТРУДНИКОВ УВЕРЕННОС
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4 | Range reviews backed by parc data, not g | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4 | More revenue per customer through up-sel | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5 |  to return to the main menu | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5 | tap here | 
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1 | The Foundation  of Product Cataloguing D | TR 2 -> EN 3 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1 | The Foundation  of Product Cataloguing D | joined
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1 | Let's explore how this service can benef | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1 | Let's explore how this service can benef | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2 | The highest data quality recognition by  | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2 | Your own sales | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2 | PREMIER TecDoc DATA SUPPLIER
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2 | 5 word(s) | PREMIER TECDOC ДАННЫХ КАТЕГОРИИ ПОСТАВЩИК
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2 | EN 2 lines, TR 1 -> re-split for review
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2 | Let's explore how this service can benef | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3 | of building on the same data | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3 | Benefits  | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3 | Digitalization accelerates processes: da
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3 | 13 word(s) | ДАННЫЕ И И МЕЖДУ МЕНЯЮТСЯ МНОЖЕСТВОМ ОРГАНИЗАЦИИ ПЕРЕДАЮТСЯ 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3 | Let's explore how this service can benef | 
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | Two consultation modes | split:2
+matched_split    WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | for one data source | split:2
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | Let's explore how this service can benef | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | Let's explore how this service can benef | 
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | One source, two delivery mode, | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | One source, two delivery mode, | joined
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | the choice  is yours. | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4 | the choice  is yours. | joined
+break_refit      WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5 | EN 3 lines, TR 2 -> re-split for review
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5 | FEWER SKUs, | 
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5 | for one data source | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5 | Let's explore how this service can benef | 
+reflow           WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5 | Let's explore how this service can benef | TR 1 -> EN 2 rows
+matched_joined   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5 | Let's explore how this service can benef | joined
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5 | One source, two delivery mode, | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5 | the moment it lands in your system. | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6 | Benefits  | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6 | Reduce wrong-oil returns and warranty ri | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6 | Integration in weeks, not quarters. | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6 | Removes manual product-data work. | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6 | One data source under every Wolf service | 
+unmatched_line   WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6 | Boosts e-ordering anc webshop conversion
+copy_lost        WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6 | 8 word(s) | ЗАКАЗОВ И ИНТЕРНЕТ КОНВЕРСИЮ МАГАЗИНА ОНЛАИН ПОВЫШАЕТ ЧИСЛО
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7 |  to return to the main menu | 
+matched          WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7 | tap here | 
+break_refit      EN_CH_COOLANT_0 | EN 7 lines, TR 6 -> re-split for review
+matched          EN_CH_COOLANT_0 | ONE COOLANT FOR MAXIMUM VEHICLE COVERAGE | 
+matched          EN_CH_COOLANT_0 | Extreme wide coverage | 
+matched_joined   EN_CH_COOLANT_0 | ZF TE-ML 05N (approved)  | joined
+matched_joined   EN_CH_COOLANT_0 | Multi-segment | joined
+break_refit      EN_CH_COOLANT_1-PURPOSE | EN 1 lines, TR 4 -> re-split for review
+reflow           EN_CH_COOLANT_1-PURPOSE | WHAT MAKES OUR COOLANT RANGE  STAND OUT? | TR 1 -> EN 3 rows
+matched_joined   EN_CH_COOLANT_1-PURPOSE | WHAT MAKES OUR COOLANT RANGE  STAND OUT? | joined
+break_refit      EN_CH_COOLANT_2 | EN 1 lines, TR 10 -> re-split for review
+matched_part     EN_CH_COOLANT_2 | TEXT BLOCK | part:0:0
+reflow           EN_CH_COOLANT_2 | Our range is engineered to do both, long | TR 1 -> EN 2 rows
+matched_part     EN_CH_COOLANT_2 | Our range is engineered to do both, long | part:1:1
+break_refit      EN_CH_COOLANT_3-COMPOSITION | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_COOLANT_3-COMPOSITION | ENGINEERED to OUTPERFORM | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_3-COMPOSITION | ENGINEERED to OUTPERFORM | joined
+unmatched_line   EN_CH_COOLANT_3-COMPOSITION | ANTIFREEZE / (CONCENTRATE) / DILUTE BEFORE USE
+break_refit_solid EN_CH_COOLANT_3-COMPOSITION | EN 13 lines / TR 13 -> 11 non-blank line(s) paired
+matched          EN_CH_COOLANT_3-COMPOSITION | two formats one purpose | 
+matched          EN_CH_COOLANT_3-COMPOSITION | Additives | 
+matched          EN_CH_COOLANT_3-COMPOSITION | Glycol | 
+matched          EN_CH_COOLANT_3-COMPOSITION | Water | 
+matched_shared   EN_CH_COOLANT_3-COMPOSITION | Text 1 | shared
+matched_shared   EN_CH_COOLANT_3-COMPOSITION | Text 1 | shared
+copy_lost        EN_CH_COOLANT_3-COMPOSITION | 12 word(s) | АНТИФРИЗ ГОТОВАЯ ЖИДКОСТЬ ЗАЛИВАИТЕ К КОНЦЕНТРАТ ОХЛАЖДАЮЩАЯ
+break_refit_solid EN_CH_COOLANT_4 | EN 9 lines / TR 9 -> 8 non-blank line(s) paired
+matched          EN_CH_COOLANT_4 | Inside every bottle a precise blend of  | 
+matched          EN_CH_COOLANT_4 | WATER | 
+reflow           EN_CH_COOLANT_4 | GLYCOL | TR 2 -> EN 3 rows
+matched_joined   EN_CH_COOLANT_4 | GLYCOL | joined
+reflow           EN_CH_COOLANT_4 | ADDITIVES | TR 2 -> EN 3 rows
+matched_joined   EN_CH_COOLANT_4 | ADDITIVES | joined
+matched_shared   EN_CH_COOLANT_4 | Text 1 | shared
+unmatched_line   EN_CH_COOLANT_5-COOLANT | TECHNOLOGIES vs OAT* / AND THE NEXT STEP: / PROTECTION OF CRITITAL AREAS ONLY
+matched          EN_CH_COOLANT_5-COOLANT | OAT 2 | 
+matched          EN_CH_COOLANT_5-COOLANT | *ORGANIC ACID TECHNOLOGY | 
+matched          EN_CH_COOLANT_5-COOLANT | *ORGANIC ACID TECHNOLOGY | 
+matched          EN_CH_COOLANT_5-COOLANT | PSi-OAT** | 
+matched          EN_CH_COOLANT_5-COOLANT | OAT* | 
+reflow           EN_CH_COOLANT_5-COOLANT | Traditional coolant technology | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_5-COOLANT | Traditional coolant technology | joined
+matched_shared   EN_CH_COOLANT_5-COOLANT | Text 1 | shared
+matched_shared   EN_CH_COOLANT_5-COOLANT | *ORGANIC ACID TECHNOLOGY | shared
+matched_shared   EN_CH_COOLANT_5-COOLANT | *ORGANIC ACID TECHNOLOGY | shared
+matched_shared   EN_CH_COOLANT_5-COOLANT | Text 1 | shared
+matched_shared   EN_CH_COOLANT_5-COOLANT | Text 1 | shared
+matched_shared   EN_CH_COOLANT_5-COOLANT | PSi-OAT** | shared
+matched_shared   EN_CH_COOLANT_5-COOLANT | PSi-OAT** | shared
+matched_shared   EN_CH_COOLANT_5-COOLANT | Text 1 | shared
+copy_lost        EN_CH_COOLANT_5-COOLANT | 19 word(s) | OAT А ВАЖНЫХ ЖИДКОСТЕИ ЗАЩИТА И И ИНГИБИТОРЫ КРЕМНИЯ КРИТИЧЕ
+break_refit      EN_CH_COOLANT_6-ESSENTIALS | EN 1 lines, TR 3 -> re-split for review
+reflow           EN_CH_COOLANT_6-ESSENTIALS | the essentials to push BOUNDARIES  | TR 1 -> EN 3 rows
+matched_joined   EN_CH_COOLANT_6-ESSENTIALS | the essentials to push BOUNDARIES  | joined
+unmatched_line   EN_CH_COOLANT_7 | G11, G12, G12+, G12++, G13, G12 EVO
+break_refit      EN_CH_COOLANT_7 | EN 3 lines, TR 7 -> re-split for review
+matched          EN_CH_COOLANT_7 | Gxx codes | 
+reflow           EN_CH_COOLANT_7 | reflect VAG Group  OEM specifications  — | TR 1 -> EN 3 rows
+matched_joined   EN_CH_COOLANT_7 | reflect VAG Group  OEM specifications  — | joined
+copy_lost        EN_CH_COOLANT_7 | 6 word(s) | G11 G12 G12 G12 G13 GXX
+break_refit      EN_CH_COOLANT_8 | EN 3 lines, TR 6 -> re-split for review
+reflow           EN_CH_COOLANT_8 | borates above 0.3%  and 2-EHA (2-ethylhe | TR 1 -> EN 3 rows
+matched_joined   EN_CH_COOLANT_8 | borates above 0.3%  and 2-EHA (2-ethylhe | joined
+reflow           EN_CH_COOLANT_8 | Our entire range  is fully compliant | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_8 | Our entire range  is fully compliant | joined
+reflow           EN_CH_COOLANT_8 | EU 2024 LEGISLATION | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_8 | EU 2024 LEGISLATION | joined
+matched          EN_CH_COOLANT_9 | HOW TO REPLENISH | 
+matched          EN_CH_COOLANT_9 | miscibility 2 | 
+matched          EN_CH_COOLANT_9 | first fill | 
+reflow           EN_CH_COOLANT_9 | miscible, but decreased corrosion protec | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_9 | miscible, but decreased corrosion protec | joined
+reflow           EN_CH_COOLANT_9 | miscible in any ratio | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_9 | miscible in any ratio | joined
+reflow           EN_CH_COOLANT_9 | not miscible | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_9 | not miscible | joined
+matched_shared   EN_CH_COOLANT_9 | Text 1 | shared
+break_refit      EN_CH_COOLANT_10-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_COOLANT_10-KEYBENEFITS | key benefits | 
+break_refit      EN_CH_COOLANT_11 | EN 2 lines, TR 3 -> re-split for review
+matched          EN_CH_COOLANT_11 | key benefits | 
+matched          EN_CH_COOLANT_11 | Efficient HEAT TRANSFER AND corrosion pr | 
+matched          EN_CH_COOLANT_12 | key benefits | 
+matched_joined   EN_CH_COOLANT_12 | Dependable cold-weather performance thro | joined
+matched_shared   EN_CH_COOLANT_12 | Text 1 | shared
+matched          EN_CH_COOLANT_13 | OUTSTANDING MATERIAL PROTECTION  | 
+matched          EN_CH_COOLANT_13 | key benefits | 
+matched          EN_CH_COOLANT_13 | safeguards aluminium, alloys, and modern | 
+matched_shared   EN_CH_COOLANT_13 | Text 1 | shared
+matched          EN_CH_COOLANT_14 | key benefits | 
+reflow           EN_CH_COOLANT_14 | FULLY COMPLIANT WITH EU 2024 LEGISLATION | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_14 | FULLY COMPLIANT WITH EU 2024 LEGISLATION | joined
+matched_shared   EN_CH_COOLANT_14 | Text 1 | shared
+break_refit      EN_CH_COOLANT_15-APPLICATION | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_COOLANT_15-APPLICATION | product application | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_15-APPLICATION | product application | joined
+unmatched_line   EN_CH_COOLANT_16 | READY TO USE
+reflow           EN_CH_COOLANT_16 | ready to use 2 | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_16 | ready to use 2 | joined
+matched_part     EN_CH_COOLANT_16 | No dilution required:  | part:0:0
+reflow           EN_CH_COOLANT_16 | pour straight into the cooling system fo | TR 1 -> EN 2 rows
+matched_part     EN_CH_COOLANT_16 | pour straight into the cooling system fo | part:1:1
+matched_shared   EN_CH_COOLANT_16 | Text 1 | shared
+copy_lost        EN_CH_COOLANT_16 | 3 word(s) | ГОТОВА К ПРИМЕНЕНИЮ
+matched          EN_CH_COOLANT_17 | A premium, cross-segment PSi-OAT solutio | 
+reflow           EN_CH_COOLANT_18 | VW GROUP G12 EVO — the latest specificat | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_18 | VW GROUP G12 EVO — the latest specificat | joined
+reflow           EN_CH_COOLANT_18 | Covers more than  188 million vehicles w | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_18 | Covers more than  188 million vehicles w | joined
+matched          EN_CH_COOLANT_19 | BROAD COMPATIBILITY | 
+matched          EN_CH_COOLANT_19 | usable in applications requiring G12+, G | 
+reflow           EN_CH_COOLANT_19 | Streamlines coolant  selection and inven | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_19 | Streamlines coolant  selection and inven | joined
+break_refit      EN_CH_COOLANT_20-TECHNICALITIES | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_COOLANT_20-TECHNICALITIES | product TECHNICALITIES | TR 1 -> EN 2 rows
+matched_joined   EN_CH_COOLANT_20-TECHNICALITIES | product TECHNICALITIES | joined
+unmatched_line   EN_CH_COOLANT_21 | organic acid technology + phosphorus & s / Deliver maximum defence against corrosio
+matched          EN_CH_COOLANT_21 | PSi-OAT corrosion protection | 
+matched          EN_CH_COOLANT_21 | Borate and 2-EHA free, fully in line wit | 
+matched_shared   EN_CH_COOLANT_21 | Text 1 | shared
+matched_shared   EN_CH_COOLANT_21 | Text 1 | shared
+copy_lost        EN_CH_COOLANT_21 | 15 word(s) | ЗАЩИТУ И ИНГИБИТОРАМИ КИСЛОТ КОРРОЗИИ МАКСИМАЛЬНУЮ НА ОБЕСПЕ
+break_refit      EN_CH_E-PULSE LC COOLANT_0 | EN 7 lines, TR 4 -> re-split for review
+matched          EN_CH_E-PULSE LC COOLANT_0 | ZF TE-ML 05N (approved)  | 
+matched_joined   EN_CH_E-PULSE LC COOLANT_0 |  Extreme  wide coverage | joined
+matched_joined   EN_CH_E-PULSE LC COOLANT_0 |  ZF TE-ML 21N (approved)  | joined
+matched_joined   EN_CH_E-PULSE LC COOLANT_0 | ONE GEAR OIL FOR LIMITED-SLIP HD AXLES  | joined
+reflow           EN_CH_E-PULSE LC COOLANT_1-PURPOSE | Why does the e-pulse  range exist? 2 | TR 1 -> EN 3 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_1-PURPOSE | Why does the e-pulse  range exist? 2 | joined
+reflow           EN_CH_E-PULSE LC COOLANT_2 | TEXT BLOCK | TR 2 -> EN 3 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_2 | TEXT BLOCK | joined
+break_refit      EN_CH_E-PULSE LC COOLANT_3 | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_E-PULSE LC COOLANT_3 | BUILT FOR  ELECTRIC   | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_3 | BUILT FOR  ELECTRIC   | joined
+matched          EN_CH_E-PULSE LC COOLANT_4 | TEXT BLOCK | 
+reflow           EN_CH_E-PULSE LC COOLANT_4 | TEXT BLOCK 2 | TR 3 -> EN 8 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_4 | TEXT BLOCK 2 | joined
+unmatched_line   EN_CH_E-PULSE LC COOLANT_5 | PROPER ELECTRICAL CHARACTERISTICS
+matched          EN_CH_E-PULSE LC COOLANT_5 | dielectric properties for safe operation | 
+copy_lost        EN_CH_E-PULSE LC COOLANT_5 | 3 word(s) | ОПТИМАЛЬНЫЕ ХАРАКТЕРИСТИКИ ЭЛЕКТРИЧЕСКИЕ
+matched          EN_CH_E-PULSE LC COOLANT_6 | For cooling loops with copper, aluminium | 
+matched_inferred EN_CH_E-PULSE LC COOLANT_6 | SUPERIOR CORROSION PROTECTION | inferred
+matched          EN_CH_E-PULSE LC COOLANT_7 | stable heat transfer keeps batteries and | 
+reflow           EN_CH_E-PULSE LC COOLANT_7 | EFFECTIVE THERMAL MANAGEMENT | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_7 | EFFECTIVE THERMAL MANAGEMENT | joined
+matched          EN_CH_E-PULSE LC COOLANT_8 | MATERIAL COMPATIBILITY | 
+matched          EN_CH_E-PULSE LC COOLANT_8 | safe for new plastics, elastomers, and s | 
+matched          EN_CH_E-PULSE LC COOLANT_9 | reduces noise, vibration and harshness ( | 
+reflow           EN_CH_E-PULSE LC COOLANT_9 | SMOOTH FRICTION PERFORMANCE | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_9 | SMOOTH FRICTION PERFORMANCE | joined
+break_refit      EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS | key benefits | 
+matched          EN_CH_E-PULSE LC COOLANT_11 | key benefits | 
+matched          EN_CH_E-PULSE LC COOLANT_11 | wide coverageSUITABLE FOR MOST BATTERY E | 
+matched          EN_CH_E-PULSE LC COOLANT_12 | key benefits | 
+matched          EN_CH_E-PULSE LC COOLANT_12 | BROAD APPLICABILITYthe range covers tran | 
+matched          EN_CH_E-PULSE LC COOLANT_13 | key benefits | 
+matched          EN_CH_E-PULSE LC COOLANT_13 | FUTURE-PROOF designed to evolve with the | 
+break_refit      EN_CH_E-PULSE LC COOLANT_14-APPLICATION | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_E-PULSE LC COOLANT_14-APPLICATION | product application | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_14-APPLICATION | product application | joined
+unmatched_line   EN_CH_E-PULSE LC COOLANT_15 | PLUG AND PLAY
+reflow           EN_CH_E-PULSE LC COOLANT_15 | plug and play.Pour straight into the bat | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_15 | plug and play.Pour straight into the bat | joined
+reflow           EN_CH_E-PULSE LC COOLANT_15 | ready to use 2 | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_15 | ready to use 2 | joined
+copy_lost        EN_CH_E-PULSE LC COOLANT_15 | 3 word(s) | ЗАЛЕИТЕ И ИСПОЛЬЗУИТЕ
+reflow           EN_CH_E-PULSE LC COOLANT_16 | DESIGNED FOR INDIRECT COOLING of battery | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_16 | DESIGNED FOR INDIRECT COOLING of battery | joined
+break_refit      EN_CH_E-PULSE LC COOLANT_17 | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_E-PULSE LC COOLANT_17 | LOW ELECTRICAL CONDUCTIVITY (<100 µS/cm) | TR 1 -> EN 3 rows
+matched_split    EN_CH_E-PULSE LC COOLANT_17 | LOW ELECTRICAL CONDUCTIVITY (<100 µS/cm) | split:2
+reflow           EN_CH_E-PULSE LC COOLANT_17 | for enhanced electrical safety | TR 1 -> EN 2 rows
+matched_split    EN_CH_E-PULSE LC COOLANT_17 | for enhanced electrical safety | split:2
+matched          EN_CH_E-PULSE LC COOLANT_18 | Meeting the requirements of HYUNDAI and  | 
+reflow           EN_CH_E-PULSE LC COOLANT_18 | EXCELLENTLONG-TERMSTABILITY | TR 1 -> EN 3 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_18 | EXCELLENTLONG-TERMSTABILITY | joined
+matched_joined   EN_CH_E-PULSE LC COOLANT_18 | *BATTERY ELECTRIC VEHICLE  | joined
+break_refit      EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES | product TECHNICALITIES | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES | product TECHNICALITIES | joined
+matched          EN_CH_E-PULSE LC COOLANT_20 | organic acids, free of nitrites, amines, | 
+matched          EN_CH_E-PULSE LC COOLANT_20 | OAT CORROSION TECHNOLOGY | 
+matched_joined   EN_CH_E-PULSE LC COOLANT_20 | *ORGANIC ACID TECHNOLOGY   | joined
+break_refit      EN_CH_E-PULSE MULTI E-ATF FLUID_0 | EN 6 lines, TR 4 -> re-split for review
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_0 | new generation E-motor and transmission  | 
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_0 |  for wet motor battery electric vehicles | joined
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_0 |  excellent protection | joined
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_0 | ADVANCED FLUID FOR WET E-MOTOR TRANSMISS | TR 1 -> EN 3 rows
+matched_fuzzy    EN_CH_E-PULSE MULTI E-ATF FLUID_0 | ADVANCED FLUID FOR WET E-MOTOR TRANSMISS | fuzzy
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE | Why does the e-pulse  range exist? | TR 1 -> EN 3 rows
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE | Why does the e-pulse  range exist? | joined
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_2 | TEXT BLOCK | TR 2 -> EN 3 rows
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_2 | TEXT BLOCK | joined
+break_refit      EN_CH_E-PULSE MULTI E-ATF FLUID_3 | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_3 | BUILT FOR  ELECTRIC   | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_3 | BUILT FOR  ELECTRIC   | joined
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_4 | TEXT BLOCK 3 | 
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_4 | TEXT BLOCK 2 | TR 3 -> EN 8 rows
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_4 | TEXT BLOCK 2 | joined
+unmatched_line   EN_CH_E-PULSE MULTI E-ATF FLUID_5 | PROPER ELECTRICAL CHARACTERISTICS
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_5 | high electrical resistivity for safe ope | 
+copy_lost        EN_CH_E-PULSE MULTI E-ATF FLUID_5 | 3 word(s) | ОПТИМАЛЬНЫЕ ХАРАКТЕРИСТИКИ ЭЛЕКТРИЧЕСКИЕ
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_6 | across copper, aluminium and mixed-metal | 
+matched_shared   EN_CH_E-PULSE MULTI E-ATF FLUID_6 | SUPERIOR CORROSION PROTECTION | shared
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_7 | helps remove heat from the e-motor while | 
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_7 | EFFECTIVE THERMAL MANAGEMENT | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_7 | EFFECTIVE THERMAL MANAGEMENT | joined
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_8 | MATERIAL COMPATIBILITY | 
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_8 | safe for new plastics, elastomers, and s | 
+unmatched_line   EN_CH_E-PULSE MULTI E-ATF FLUID_9 | FRICTION PERFORMANCE
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_9 | reduces noise, vibration and harshness ( | 
+copy_lost        EN_CH_E-PULSE MULTI E-ATF FLUID_9 | 3 word(s) | ОПТИМАЛЬНЫЕ ФРИКЦИОННЫЕ ХАРАКТЕРИСТИКИ
+break_refit      EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS | key benefits | 
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_11 | wide coveragenext-generation e-motor and | 
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_11 | key benefits 2 | 
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_12 | key benefits | 
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_12 | WIDE SPECTRUM OF APPLICATIONSthe range c | 
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_13 | key benefits 2 | 
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_13 | FUTURE-PROOF Engineered to adapt alongsi | 
+break_refit      EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION | product application | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION | product application | joined
+matched_split    EN_CH_E-PULSE MULTI E-ATF FLUID_15 | purpose | split:2
+matched_split    EN_CH_E-PULSE MULTI E-ATF FLUID_15 | BUILT FOR WET E-MOTOR APPLICATIONS in Ba | split:2
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_16 | OUTSTANDING MATERIAL AND WEAR PROTECTION | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_16 | OUTSTANDING MATERIAL AND WEAR PROTECTION | joined
+break_refit      EN_CH_E-PULSE MULTI E-ATF FLUID_17 | EN 1 lines, TR 2 -> re-split for review
+matched_part     EN_CH_E-PULSE MULTI E-ATF FLUID_17 | ENGINEERED FOR DIRECT HEAT TRANSFER | part:0:0
+matched_part     EN_CH_E-PULSE MULTI E-ATF FLUID_17 | cools e-motors efficiently while lubrica | part:1:1
+break_refit      EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES | product TECHNICALITIES | TR 1 -> EN 2 rows
+matched_joined   EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES | product TECHNICALITIES | joined
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_19 | API GR III base oil | 
+matched          EN_CH_E-PULSE MULTI E-ATF FLUID_19 | with an additive package designed specif | 
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_0 | EN 4 lines, TR 5 -> re-split for review
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_0 | ZF TE-ML 05N (approved) 2 | 
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_0 |  Low carbon footprint without compromisi | joined
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_0 |  Extreme  wide coverage 2 | joined
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_0 | ONE GEAR OIL FOR LIMITED-SLIP HD AXLES  | joined
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE | EN 1 lines, TR 5 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE | what isthe pro racing range built for? | TR 1 -> EN 4 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE | what isthe pro racing range built for? | joined
+break_refit_items EN_CH_PRO RACING ESTER 10W-60 FS_2 | EN 3 lines / TR 8 -> paired as 2 client item(s)
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_2 | TEXT BLOCK 2 | 
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_2 | TEXT BLOCK | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_2 | TEXT BLOCK | joined
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_3 | EN 1 lines, TR 3 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_3 | THE ESSENTIALS TO PUSH BOUNDARIES | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_3 | THE ESSENTIALS TO PUSH BOUNDARIES | joined
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_4 | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_4 | TEXT BLOCK | 
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_5 | Formulated with re-refined base oils (RR | joined
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_5 | without compromising on peak performance | joined
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_5 | and a lower product carbon footprint  | joined
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_6 | race-grade protection that translates ba | 
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_6 | Validated on track via WOC's racing spon | joined
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS | key benefits | 
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_8 | PROVEN PERFORMANCEunder genuine motorspo | 
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_8 | key benefits | 
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_9 | SUSTAINABILITY AND DURABILITYRRBO + PAO  | TR 3 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_9 | SUSTAINABILITY AND DURABILITYRRBO + PAO  | joined
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION | product application | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION | product application | joined
+break_refit_items EN_CH_PRO RACING ESTER 10W-60 FS_11 | EN 2 lines / TR 7 -> paired as 2 client item(s)
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_11 |   race-bred  performance with road-going | TR 1 -> EN 6 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_11 |   race-bred  performance with road-going | joined
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_11 | ENGINEERED FOR TRACK CONDITIONS | TR 1 -> EN 3 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_11 | ENGINEERED FOR TRACK CONDITIONS | joined
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_12 | EN 3 lines, TR 7 -> re-split for review
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_12 |   and outstanding shear stability under  | joined
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_12 | EXCELLENT FRICTION REDUCTION | joined
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_13 | ROBUST ADDITIVE PACKAGE | 
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_13 |   ➡ resistant to high thermal stress ➡ p | TR 3 -> EN 6 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_13 |   ➡ resistant to high thermal stress ➡ p | joined
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES | product TECHNICALITIES | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES | product TECHNICALITIES | joined
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_15 | Composed of  | 
+matched          EN_CH_PRO RACING ESTER 10W-60 FS_15 | ➡ PAO synthetic base oil  ➡ Fortified wi | 
+break_refit      EN_CH_PRO RACING ESTER 10W-60 FS_16 | EN 1 lines, TR 2 -> re-split for review
+matched_part     EN_CH_PRO RACING ESTER 10W-60 FS_16 | Colour: | part:0:0
+matched_part     EN_CH_PRO RACING ESTER 10W-60 FS_16 | Dark Green  | part:1:1
+break_refit_items EN_CH_PRO RACING ESTER 0W-40 MS_0 | EN 4 lines / TR 5 -> paired as 4 client item(s)
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_0 | ZF TE-ML 05N (approved) 2 | 
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_0 |  Low carbon footprint without compromisi | joined
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_0 |  Extreme  wide coverage 2 | joined
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_0 | ONE GEAR OIL FOR LIMITED-SLIP HD AXLES  | joined
+break_refit      EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE | EN 1 lines, TR 5 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE | what isthe pro racing range built for? | TR 1 -> EN 4 rows
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE | what isthe pro racing range built for? | joined
+break_refit_items EN_CH_PRO RACING ESTER 0W-40 MS_2 | EN 3 lines / TR 8 -> paired as 2 client item(s)
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_2 | TEXT BLOCK 2 | 
+reflow           EN_CH_PRO RACING ESTER 0W-40 MS_2 | TEXT BLOCK | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_2 | TEXT BLOCK | joined
+break_refit      EN_CH_PRO RACING ESTER 0W-40 MS_3 | EN 1 lines, TR 3 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 0W-40 MS_3 | THE ESSENTIALS TO PUSH BOUNDARIES | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_3 | THE ESSENTIALS TO PUSH BOUNDARIES | joined
+break_refit      EN_CH_PRO RACING ESTER 0W-40 MS_4 | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_4 | TEXT BLOCK | 
+break_refit_items EN_CH_PRO RACING ESTER 0W-40 MS_5 | EN 6 lines / TR 9 -> paired as 3 client item(s)
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_5 | maximum protection and peak performance | 
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_5 | Formulated with re-refined base oils (RR | joined
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_5 | without compromising on peak performance | joined
+break_refit_items EN_CH_PRO RACING ESTER 0W-40 MS_6 | EN 2 lines / TR 6 -> paired as 2 client item(s)
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_6 | tested and proven to perform at the raci | 
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_6 | Validated on track via WOC's racing spon | 
+break_refit      EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS | key benefits | 
+break_refit_items EN_CH_PRO RACING ESTER 0W-40 MS_8 | EN 3 lines / TR 5 -> paired as 2 client item(s)
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_8 | key benefits | 
+reflow           EN_CH_PRO RACING ESTER 0W-40 MS_8 | INCREASED ENGINE PERFORMANCEand decrease | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_8 | INCREASED ENGINE PERFORMANCEand decrease | joined
+break_refit_items EN_CH_PRO RACING ESTER 0W-40 MS_9 | EN 4 lines / TR 6 -> paired as 2 client item(s)
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_9 | SUSTAINABILITY AND PROTECTION re-refined | 
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_9 | key benefits | 
+break_refit      EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION | product application | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION | product application | joined
+break_refit      EN_CH_PRO RACING ESTER 0W-40 MS_11 | EN 1 lines, TR 7 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 0W-40 MS_11 | ENGINEERED FOR TRACK CONDITIONS | TR 1 -> EN 3 rows
+matched_part     EN_CH_PRO RACING ESTER 0W-40 MS_11 | ENGINEERED FOR TRACK CONDITIONS | part:0:0
+matched_part     EN_CH_PRO RACING ESTER 0W-40 MS_11 |   race-bred performance with road-going  | part:1:1
+unmatched_line   EN_CH_PRO RACING ESTER 0W-40 MS_12 | OW-40 VISCOSITY STAYS EFFECTIVE FROM COL
+break_refit_items EN_CH_PRO RACING ESTER 0W-40 MS_12 | EN 3 lines / TR 7 -> paired as 2 client item(s)
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_12 | OPTIMAL FLUIDITY  | joined
+copy_lost        EN_CH_PRO RACING ESTER 0W-40 MS_12 | 11 word(s) | 0W 40 ВЯЗКОСТЬ ДО ОБОРОТОВ ОТ ПРЕДЕЛЬНЫХ ПУСКА СОХРАНЯЕТ ХОЛ
+break_refit_items EN_CH_PRO RACING ESTER 0W-40 MS_13 | EN 2 lines / TR 5 -> paired as 2 client item(s)
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_13 | EXCELLENT WEAR PROTECTION  | 
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_13 |   proven performance under the most seve | joined
+break_refit      EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES | EN 1 lines, TR 2 -> re-split for review
+reflow           EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES | product TECHNICALITIES | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES | product TECHNICALITIES | joined
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_15 | Composed of  | 
+matched          EN_CH_PRO RACING ESTER 0W-40 MS_15 | ➡ PAO synthetic base oil  ➡ Fortified wi | 
+break_refit      EN_CH_PRO RACING ESTER 0W-40 MS_16 | EN 1 lines, TR 2 -> re-split for review
+matched_part     EN_CH_PRO RACING ESTER 0W-40 MS_16 | Colour: | part:0:0
+matched_part     EN_CH_PRO RACING ESTER 0W-40 MS_16 | Dark Green  | part:1:1
+break_refit_items_REVIEW EN_CH_PRO MTF 80W90_0 | 1 suspect item(s) -> run-logs/import_review.csv
+matched          EN_CH_PRO MTF 80W90_0 | ZF TE-ML 05N (approved)  | 
+matched_joined   EN_CH_PRO MTF 80W90_0 | ONE GEAR OIL FOR LIMITED-SLIP HD AXLES  | joined
+matched_joined   EN_CH_PRO MTF 80W90_0 | Officially approved ZF TE-ML 05N / 21N | joined
+matched_joined   EN_CH_PRO MTF 80W90_0 | Limited slip (LS) properties | joined
+break_refit      EN_CH_PRO MTF 80W90_1-PURPOSE | EN 1 lines, TR 5 -> re-split for review
+matched_part     EN_CH_PRO MTF 80W90_1-PURPOSE | ONE GEAR OIL.   | part:0:0
+matched_part     EN_CH_PRO MTF 80W90_1-PURPOSE |     wide AXLE AND HYPOID GEAR COVERAGE. | part:1:1
+break_refit_items EN_CH_PRO MTF 80W90_2 | EN 4 lines / TR 8 -> paired as 2 client item(s)
+matched_joined   EN_CH_PRO MTF 80W90_2 | TEXT BLOCK 2 | joined
+reflow           EN_CH_PRO MTF 80W90_2 | a single all-rounder for a wide range of | TR 1 -> EN 2 rows
+matched_joined   EN_CH_PRO MTF 80W90_2 | a single all-rounder for a wide range of | joined
+matched_shared   EN_CH_PRO MTF 80W90_2 | Text 1 | shared
+break_refit      EN_CH_PRO MTF 80W90_3-ESSENTIALS | EN 1 lines, TR 3 -> re-split for review
+reflow           EN_CH_PRO MTF 80W90_3-ESSENTIALS | EXTREME-PRESSURE RESISTANCE | TR 1 -> EN 3 rows
+matched_joined   EN_CH_PRO MTF 80W90_3-ESSENTIALS | EXTREME-PRESSURE RESISTANCE | joined
+break_refit      EN_CH_PRO MTF 80W90_4-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_PRO MTF 80W90_4-KEYBENEFITS | key benefits | 
+unmatched_line   EN_CH_PRO MTF 80W90_5 | GEARS AND DIFFERENTIALS / - STAY IN SERVICE LONGER / - FEWER REPLACEMENTS
+matched          EN_CH_PRO MTF 80W90_5 | key benefits | 
+matched_joined   EN_CH_PRO MTF 80W90_5 | FEWER SKUs, LOWER INVENTORY COST:  | joined
+matched_shared   EN_CH_PRO MTF 80W90_5 | Text 1 | shared
+copy_lost        EN_CH_PRO MTF 80W90_5 | 13 word(s) | В ДИФФЕРЕНЦИАЛЫ ДОЛЬШЕ ЗАМЕНЫ И МЕНЬШЕ НЕЗАПЛАНИРОВАННЫХ ОСТ
+break_refit_items EN_CH_PRO MTF 80W90_6 | EN 5 lines / TR 9 -> paired as 2 client item(s)
+matched_joined   EN_CH_PRO MTF 80W90_6 |     Gears and differentials stay in serv | joined
+matched_joined   EN_CH_PRO MTF 80W90_6 |  2000 ppm phosphorus delivers extreme-pr | joined
+matched_joined   EN_CH_PRO MTF 80W90_6 | LONGER COMPONENT LIFE:  | joined
+matched_shared   EN_CH_PRO MTF 80W90_6 | Text 1 | shared
+matched_fuzzy    EN_CH_PRO MTF 80W90_6 | key benefits 2 | fuzzy
+unmatched_line   EN_CH_PRO MTF 80W90_7 | - fewer warranty disputes / - fewer roadside failures / - more revenue-earning hours.
+break_refit_items EN_CH_PRO MTF 80W90_7 | EN 10 lines / TR 12 -> paired as 4 client item(s)
+matched          EN_CH_PRO MTF 80W90_7 | LESS UNPLANNED DOWNTIME: | 
+matched          EN_CH_PRO MTF 80W90_7 | ONE OIL, EVERY AXLE | 
+matched_joined   EN_CH_PRO MTF 80W90_7 | component-cleaning chemistry protects cl | joined
+matched_shared   EN_CH_PRO MTF 80W90_7 | Text 1 | shared
+matched_shared   EN_CH_PRO MTF 80W90_7 | Text 1 | shared
+matched_shared   EN_CH_PRO MTF 80W90_7 | Text 1 | shared
+matched_fuzzy    EN_CH_PRO MTF 80W90_7 | key benefits | fuzzy
+copy_lost        EN_CH_PRO MTF 80W90_7 | 14 word(s) | БОЛЬШЕ БОЛЬШЕ В В ВРЕМЕНИ ВЫРУЧКИ ГАРАНТИИНЫХ И МЕНЬШЕ МЕНЬШ
+break_refit      EN_CH_PRO MTF 80W90_8-SPECS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_PRO MTF 80W90_8-SPECS | Specs & Approvals | 
+break_refit_items EN_CH_PRO MTF 80W90_9 | EN 3 lines / TR 6 -> paired as 2 client item(s)
+matched_joined   EN_CH_PRO MTF 80W90_9 |  broad ZF coverage means one approved fl | joined
+matched_split    EN_CH_PRO MTF 80W90_9 | ZF TE-ML 05N (approved)  | split:2
+matched_split    EN_CH_PRO MTF 80W90_9 |  ZF TE-ML 21N (approved)  | split:2
+matched_shared   EN_CH_PRO MTF 80W90_9 | Text 1 | shared
+break_refit      EN_CH_OEM SPECIFIC 5W30  C2/C3_0 | EN 5 lines, TR 9 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_0 | Suitable for a wide range of European ve | 
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_0 | Protects modern after-treatment systems  | 
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_0 | Officially approved BMW LL-04   | 
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_0 | Meets the latest API SQ  | 
+matched_joined   EN_CH_OEM SPECIFIC 5W30  C2/C3_0 | C2/C3 ENGINE OIL WITH WIDE COVERAGE    | joined
+break_refit      EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE | EN 1 lines, TR 4 -> re-split for review
+reflow           EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE | why  OEM-SPECIFIC ENGINE OILS?  | TR 1 -> EN 4 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE | why  OEM-SPECIFIC ENGINE OILS?  | joined
+break_refit_items EN_CH_OEM SPECIFIC 5W30  C2/C3_2 | EN 2 lines / TR 8 -> paired as 2 client item(s)
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_2 | TEXT BLOCK 3 | 
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_2 | TEXT BLOCK 2 | 
+break_refit      EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS | EN 1 lines, TR 3 -> re-split for review
+matched_joined   EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS | ENGINEERED TO SPECIFIC OEM REQUIREMENTS  | joined
+break_refit      EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS | key benefits | 
+break_refit_items_REVIEW EN_CH_OEM SPECIFIC 5W30  C2/C3_5 | 1 suspect item(s) -> run-logs/import_review.csv
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_5 | Formulated to meet the latest API SQ ser | 
+matched_joined   EN_CH_OEM SPECIFIC 5W30  C2/C3_5 |  reduced-ash chemistry protects exhaust  | joined
+matched_joined   EN_CH_OEM SPECIFIC 5W30  C2/C3_5 |  Combines fuel economy with extended ser | joined
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W30  C2/C3_5 | key benefits | fuzzy
+break_refit_items EN_CH_OEM SPECIFIC 5W30  C2/C3_6 | EN 2 lines / TR 5 -> paired as 2 client item(s)
+matched_split    EN_CH_OEM SPECIFIC 5W30  C2/C3_6 | recommended when | split:2
+matched_split    EN_CH_OEM SPECIFIC 5W30  C2/C3_6 |  Dexos™ 2 specification is required | split:2
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W30  C2/C3_6 | key benefits 2 | fuzzy
+break_refit      EN_CH_OEM SPECIFIC 5W30  C2/C3_7 | EN 1 lines, TR 3 -> re-split for review
+matched_split    EN_CH_OEM SPECIFIC 5W30  C2/C3_7 | ONE OIL,   | split:2
+matched_split    EN_CH_OEM SPECIFIC 5W30  C2/C3_7 |  MULTIPLE OEMs | split:2
+break_refit      EN_CH_OEM SPECIFIC 5W30  C2/C3_8 | EN 2 lines, TR 4 -> re-split for review
+matched_split    EN_CH_OEM SPECIFIC 5W30  C2/C3_8 | Suitable for  | split:2
+matched_split    EN_CH_OEM SPECIFIC 5W30  C2/C3_8 |  a wide variety of German and French OEM | split:2
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W30  C2/C3_8 | key benefits 2 | fuzzy
+break_refit      EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS | Specs & Approvals | 
+unmatched_line   EN_CH_OEM SPECIFIC 5W30  C2/C3_10 | API SQ (licensed) / BMW LL-04 (approved)
+copy_lost        EN_CH_OEM SPECIFIC 5W30  C2/C3_10 | 8 word(s) | 04 API BMW LL SQ ДОПУСК ЛИЦЕНЗИЯ ОФИЦИАЛЬНЫИ
+break_refit      EN_CH_OEM SPECIFIC 0W-30_0 | EN 5 lines, TR 11 -> re-split for review
+reflow           EN_CH_OEM SPECIFIC 0W-30_0 |  Low carbon footprint without compromisi | TR 1 -> EN 6 rows
+matched_joined   EN_CH_OEM SPECIFIC 0W-30_0 |  Low carbon footprint without compromisi | joined
+matched_joined   EN_CH_OEM SPECIFIC 0W-30_0 | ENGINE OIL FOR STELLANTIS LIGHT COMMERCI | joined
+matched_joined   EN_CH_OEM SPECIFIC 0W-30_0 |  Extreme  wide coverage 2 | joined
+matched_joined   EN_CH_OEM SPECIFIC 0W-30_0 | ZF TE-ML 05N (approved) 2 | joined
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_0 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_0 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_0 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_0 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_0 | Text 1 | shared
+break_refit      EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE | EN 1 lines, TR 4 -> re-split for review
+reflow           EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE | why  OEM-SPECIFIC ENGINE OILS?  | TR 1 -> EN 4 rows
+matched_joined   EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE | why  OEM-SPECIFIC ENGINE OILS?  | joined
+break_refit_items EN_CH_OEM SPECIFIC 0W-30_2 | EN 2 lines / TR 7 -> paired as 2 client item(s)
+matched          EN_CH_OEM SPECIFIC 0W-30_2 | TEXT BLOCK 2 | 
+matched          EN_CH_OEM SPECIFIC 0W-30_2 | TEXT BLOCK 3 | 
+break_refit      EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS | EN 1 lines, TR 3 -> re-split for review
+matched_joined   EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS | ENGINEERED TO EXACT OEM REQUIREMENTS  | joined
+break_refit      EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS | key benefits | 
+break_refit      EN_CH_OEM SPECIFIC 0W-30_5 | EN 5 lines, TR 7 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 0W-30_5 | Meets the requirements of the Stellantis | 
+matched          EN_CH_OEM SPECIFIC 0W-30_5 |  the most recent oil in the portfolio fo | 
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_5 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_5 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_5 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_5 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_5 | Text 1 | shared
+matched_fuzzy    EN_CH_OEM SPECIFIC 0W-30_5 | key benefits | fuzzy
+break_refit      EN_CH_OEM SPECIFIC 0W-30_6 | EN 3 lines, TR 6 -> re-split for review
+matched_split    EN_CH_OEM SPECIFIC 0W-30_6 | Highly advanced base oil | split:2
+matched_split    EN_CH_OEM SPECIFIC 0W-30_6 |  delivers exceptional turbocharger clean | split:2
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_6 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_6 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_6 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_6 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_6 | Text 1 | shared
+matched_fuzzy    EN_CH_OEM SPECIFIC 0W-30_6 | key benefits 2 | fuzzy
+break_refit_items_REVIEW EN_CH_OEM SPECIFIC 0W-30_7 | 2 suspect item(s) -> run-logs/import_review.csv
+matched_part     EN_CH_OEM SPECIFIC 0W-30_7 |  — predominantly light commercial vehicl | part:1:1
+matched_partsplit EN_CH_OEM SPECIFIC 0W-30_7 | Suitable for  | partsplit:0:0:2
+matched_partsplit EN_CH_OEM SPECIFIC 0W-30_7 |  2.2L BlueHDi Stellantis diesel engines  | partsplit:0:0:2
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_7 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_7 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_7 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_7 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 0W-30_7 | Text 1 | shared
+review_overflow  EN_CH_OEM SPECIFIC 0W-30_7 | key benefits 2 | 96 vs 12 chars
+matched_fuzzy    EN_CH_OEM SPECIFIC 0W-30_7 | key benefits 2 | fuzzy
+break_refit      EN_CH_OEM SPECIFIC 0W-30_8-SPECS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 0W-30_8-SPECS | Specs & Approvals | 
+matched          EN_CH_OEM SPECIFIC 0W-30_9 | StellantisFPW9.55535/DH1 | 
+break_refit_items EN_CH_OEM SPECIFIC 5W-30 UHPD_0 | EN 5 lines / TR 13 -> paired as 4 client item(s)
+matched          EN_CH_OEM SPECIFIC 5W-30 UHPD_0 | Simplifies inventory management for mixe | 
+reflow           EN_CH_OEM SPECIFIC 5W-30 UHPD_0 |  Officially approved Volvo, Scania, MAN, | TR 2 -> EN 3 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_0 |  Officially approved Volvo, Scania, MAN, | joined
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_0 |  Extended drain intervals up to 200,000  | joined
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_0 | A SMART CHOICE FOR MIXED HD FLEETS   | joined
+break_refit      EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE | EN 1 lines, TR 4 -> re-split for review
+reflow           EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE | why  OEMSPECIFIC HD ENGINE OILS?  | TR 1 -> EN 5 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE | why  OEMSPECIFIC HD ENGINE OILS?  | joined
+break_refit      EN_CH_OEM SPECIFIC 5W-30 UHPD_2 | EN 5 lines, TR 10 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W-30 UHPD_2 | TEXT BLOCK 2 | 
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_2 | TEXT BLOCK 3 | joined
+reflow           EN_CH_OEM SPECIFIC 5W-30 UHPD_2 | TEXT BLOCK 4 | TR 3 -> EN 5 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_2 | TEXT BLOCK 4 | joined
+break_refit      EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS | EN 1 lines, TR 3 -> re-split for review
+reflow           EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS | BUILT FORTHE LONG HAUL  | TR 1 -> EN 3 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS | BUILT FORTHE LONG HAUL  | joined
+break_refit      EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS | key benefits | 
+break_refit      EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | EN 9 lines, TR 12 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | LOWER COST PER KILOMETRE: | 
+matched          EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | ➡ drain intervals ➡ cutting oil drain in | 
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | broadly applicable engine oil  for on- a | joined
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | High shear resistance extends | joined
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | Text 1 | shared
+review_overflow  EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | key benefits | 138 vs 12 chars
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W-30 UHPD_5 | key benefits | fuzzy
+break_refit_items EN_CH_OEM SPECIFIC 5W-30 UHPD_6 | EN 3 lines / TR 8 -> paired as 3 client item(s)
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_6 | licensed to API CK-4 and approved for DE | joined
+reflow           EN_CH_OEM SPECIFIC 5W-30 UHPD_6 | recommended when | TR 1 -> EN 2 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_6 | recommended when | joined
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W-30 UHPD_6 | key benefits 2 | fuzzy
+break_refit      EN_CH_OEM SPECIFIC 5W-30 UHPD_7 | EN 1 lines, TR 3 -> re-split for review
+matched_split    EN_CH_OEM SPECIFIC 5W-30 UHPD_7 | ONE OIL,   | split:2
+matched_split    EN_CH_OEM SPECIFIC 5W-30 UHPD_7 |  MULTIPLE OEMs | split:2
+break_refit_items_REVIEW EN_CH_OEM SPECIFIC 5W-30 UHPD_8 | 1 suspect item(s) -> run-logs/import_review.csv
+reflow           EN_CH_OEM SPECIFIC 5W-30 UHPD_8 |  ➡ Stretches service intervals ➡ maximis | TR 3 -> EN 5 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 UHPD_8 |  ➡ Stretches service intervals ➡ maximis | joined
+matched_part     EN_CH_OEM SPECIFIC 5W-30 UHPD_8 | FEWER WORKSHOP VISITS PER VEHICLE: | part:0:0
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W-30 UHPD_8 | key benefits 2 | fuzzy
+break_refit      EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS | EN 3 lines, TR 1 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS | Specs & Approvals | 
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS | Text 1 | shared
+unmatched_line   EN_CH_OEM SPECIFIC 5W-30 UHPD_10 | API CK‑4 · DEUTZ DQC‑IV‑18 LA · DTFR‑15C
+break_refit      EN_CH_OEM SPECIFIC 5W-30 UHPD_10 | EN 1 lines, TR 11 -> re-split for review
+copy_lost        EN_CH_OEM SPECIFIC 5W-30 UHPD_10 | 40 word(s) | 15C110 15C120 18 228 228 3 4 4 4 4 5 5 51 52 API CK DEUTZ DQ
+break_refit_items EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0 | EN 7 lines / TR 13 -> paired as 4 client item(s)
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0 |  Low carbon footprint without compromisi | 
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0 | ONE GEAR OIL FOR LIMITED-SLIP HD AXLES  | 
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0 | ZF TE-ML 05N (approved) 2 | 
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0 | Text 1 | shared
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0 |  Extreme  wide coverage 2 | fuzzy
+break_refit      EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE | EN 1 lines, TR 4 -> re-split for review
+reflow           EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE | why  OEM-SPECIFIC HD ENGINE OILS?  | TR 1 -> EN 5 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE | why  OEM-SPECIFIC HD ENGINE OILS?  | joined
+break_refit_items EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2 | EN 5 lines / TR 10 -> paired as 3 client item(s)
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2 | TEXT BLOCK 2 | 
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2 | TEXT BLOCK 3 | 
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2 | TEXT BLOCK 4 | 
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2 | Text 1 | shared
+matched_shared   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2 | Text 1 | shared
+break_refit      EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS | EN 1 lines, TR 4 -> re-split for review
+reflow           EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS | BUILT FOR THE NEXT GENERATION OF TRUCKS | TR 1 -> EN 3 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS | BUILT FOR THE NEXT GENERATION OF TRUCKS | joined
+break_refit      EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS | EN 1 lines, TR 2 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS | key benefits | 
+unmatched_part   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5 | latest technology developed for combusti
+break_refit_items EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5 | EN 3 lines / TR 9 -> paired as 3 client item(s)
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5 | Keeps fleets ahead of tightening emissio | 
+matched_part     EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5 | Meets the requirements of the Stellantis | part:0:0
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5 | key benefits | fuzzy
+copy_lost        EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5 | 17 word(s) | CO ВНУТРЕННЕГО ВОДОРОДНОМ ВЫБРОСАМИ ВЫХЛОПНОИ ДВИГАТЕЛЕИ ДЛЯ
+break_refit_solid EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6 | EN 6 lines / TR 6 -> 6 non-blank line(s) paired
+review_overflow  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6 | Highly advanced base oil | 61 vs 20 chars
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6 | Highly advanced base oil | 
+reflow           EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6 |   ➡ hydrogen combustion challenges  ➡ in | TR 4 -> EN 5 rows
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6 |   ➡ hydrogen combustion challenges  ➡ in | joined
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6 | key benefits 2 | fuzzy
+break_refit      EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7 | EN 4 lines, TR 7 -> re-split for review
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7 | Suitable for  | 
+matched          EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7 | no last-minute sourcing | 
+matched_joined   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7 |  Engineered for hydrogen-fuelled HD engi | joined
+review_overflow  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7 | key benefits 2 | 175 vs 12 chars
+matched_fuzzy    EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7 | key benefits 2 | fuzzy

@@ -1,0 +1,32 @@
+{
+  "name": "Bowling Planet Ekeren (Blacklight Mini-golf & Bowling)",
+  "groupSize": {
+    "couplesOk": true,
+    "capacityMin": 2,
+    "capacityMax": null,
+    "note": "Explicit 2-person price listed for minigolf: €21 for 2 (€10,50 pp), 'reserveren is niet nodig'. No minimum party size; reservation only mandatory from 10 people. Age from 4/5."
+  },
+  "bookingLeadTime": {
+    "shortNoticeOk": true,
+    "minNoticeHours": 0,
+    "note": "Minigolf is walk-in for pairs — 'Reservatie enkel verplicht vanaf 10 personen'; for 2 persons 'reserveren is niet nodig'. Same-day/drop-in possible within opening hours. Groups/bowling can phone 03/665.15.35 or mail."
+  },
+  "availability": {
+    "type": "opening_hours",
+    "openHours": {
+      "mon": "12:00-23:00",
+      "tue": "12:00-23:00",
+      "wed": "12:00-23:00",
+      "thu": "12:00-23:00",
+      "fri": "12:00-23:30",
+      "sat": "10:00-23:30",
+      "sun": "10:00-19:00",
+      "holidays": "12:00-19:00"
+    },
+    "closedDates": ["24/12", "25/12", "31/12", "01/01"],
+    "note": "Venue (Bowling Planet Ekeren) general opening hours; blacklight minigolf bookable/drop-in any time within these. Minigolf round ~1 hour. Kitchen has separate hours (not relevant to activity)."
+  },
+  "bookingChannel": "walk_in",
+  "verdict": "keep",
+  "reason": "Pair can walk in during opening hours; explicit 2-person price, no reservation needed."
+}

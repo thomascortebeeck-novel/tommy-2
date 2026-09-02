@@ -1,0 +1,130 @@
+[
+  {
+    "kind": "activity",
+    "name": "Brasserie Appelmans - Cocktail Workshop & Absinthe Tasting",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://www.brasserieappelmans.be/en/workshops/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site-contact-form",
+      "bookingUrl": "https://www.brasserieappelmans.be/en/workshops/"
+    },
+    "category": "cocktail",
+    "discoveryNotes": "Established Absinthbar in the city center runs a hands-on cocktail workshop plus absinthe tasting in its rustic Private Bar (cava + appetizers, ~5 classic cocktails demoed then you mix your own). Booked via contact form/email request for a chosen date/group; no online prepayment or ticketing - price settled directly with the venue."
+  },
+  {
+    "kind": "activity",
+    "name": "Miraeus Cocktails - Cocktail Workshop & Spirit Tastings",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.miraeus.com/en/cocktail-workshops/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site-quote-request",
+      "bookingUrl": "https://www.miraeus.com/en/cocktail-workshops/"
+    },
+    "category": "cocktail",
+    "discoveryNotes": "Mixologist-led cocktail workshops (from EUR 25pp, typically 3 cocktails / ~1.5h) and gin/rum/whisky spirit tastings at their Meir tasting room or your location. Booking is quote/request based via web form, email or phone - no prepaid ticket or deposit to reserve a date."
+  },
+  {
+    "kind": "activity",
+    "name": "Tensu Private Tastings (Whisky / Gin / Rum)",
+    "city": "Antwerp",
+    "sourceType": "curator",
+    "sourceUrl": "https://www.tensu.be/tastings/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site-reservation-request",
+      "bookingUrl": "https://www.tensu.be/tastings/"
+    },
+    "category": "tasting",
+    "discoveryNotes": "Specialist Antwerp spirits shop offering guided private and public whisky, gin-tonic and rum tastings under professional guidance - a strong tasting-theme pick. Tastings are arranged by reservation request (form/email/phone); no upfront online payment required to book."
+  },
+  {
+    "kind": "activity",
+    "name": "Chocalicious - Belgian Chocolate Workshop",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://chocaliciousworkshops.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site-booking-request",
+      "bookingUrl": "https://chocaliciousworkshops.be/"
+    },
+    "category": "chocolate",
+    "discoveryNotes": "Dedicated chocolate studio in central Antwerp where couples/groups make their own Belgian chocolates with pro Chocolate World equipment and Callebaut chocolate - a hands-on tasting/making experience. Private and fixed-date sessions booked by request/email; no prepaid ticketing to reserve."
+  },
+  {
+    "kind": "activity",
+    "name": "The Playground - Board Game Cafe",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://www.the-playground.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "walk-in / email-or-instagram-for-groups",
+      "bookingUrl": "https://www.the-playground.be/"
+    },
+    "category": "boardgames",
+    "discoveryNotes": "Board-game cafe with 600+ games in central Antwerp (Hoofdkerkstraat); low flat admission paid on site, walk-in friendly, table reservations for larger groups by email/Instagram. Classic social couples/friends activity with zero upfront online payment."
+  },
+  {
+    "kind": "activity",
+    "name": "Latin Dance Studio Antwerp - Salsa & Reggaeton Classes",
+    "city": "Antwerp",
+    "sourceType": "curator",
+    "sourceUrl": "https://latindancestudio.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "momoyoga",
+      "bookingUrl": "https://www.momoyoga.com/latindancestudio/register/"
+    },
+    "category": "dance",
+    "discoveryNotes": "Weekly salsa/reggaeton and partnerwork classes (rotating partners, no partner needed) at Meirbrug in central Antwerp - a lively social couples/friends activity. Reserve a spot online via the Momoyoga scheduling widget (register as leader/follower); no prepaid ticket required to hold a place."
+  },
+  {
+    "kind": "activity",
+    "name": "August Antwerp - Spa & Sauna Wellness",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.august-antwerp.com/wellness/spa/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-site-form / phone / wellness@august-antwerp.com",
+      "bookingUrl": "https://www.august-antwerp.com/book-now/wellness/"
+    },
+    "category": "wellness",
+    "discoveryNotes": "Design-hotel wellness (sauna, hammam, ice scrub, outdoor pond) in a converted convent, open to non-hotel guests by reservation - an upscale wellness pick for couples. Reserve online form, by phone, or by email; reservation required but no prepaid ticket to book a session."
+  },
+  {
+    "kind": "activity",
+    "name": "BeVirtual Antwerpen - Virtual Reality Arcade",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://www.bevirtual.be/en/reserve/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-site-reserve-form / phone",
+      "bookingUrl": "https://www.bevirtual.be/en/reserve/"
+    },
+    "category": "vr",
+    "discoveryNotes": "8-station VR arcade (paintball, archery, ping-pong, ocean/plank experiences, high-score battles) with a lounge - a playful social activity for friends/couples. Reserve a session via the on-site reservation form or phone; pay on site, no prepaid ticketing like the free-roam VR competitors."
+  }
+]

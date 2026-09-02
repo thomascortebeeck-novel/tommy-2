@@ -1,0 +1,33 @@
+---
+description: Waypoint project rules index; use branding, layout, architecture, and verify after edits.
+alwaysApply: true
+---
+# Waypoint project — rules and references
+
+When working on the Waypoint codebase, follow these so we **reuse the same branding, layout, and architecture** every time.
+
+## 1. Documentation (read when adding or changing structure)
+
+- **[architecture.md](../../architecture.md)** — Project structure (models, services, presentation, features), tech stack (Flutter, Firebase, go_router, Provider), Firebase collections, branding summary. Use this to decide where new code lives.
+- **[BRANDING_GUIDELINES.md](../../BRANDING_GUIDELINES.md)** — Canonical fonts, colors, and design tokens. Implementation in `lib/core/theme/` and `lib/theme.dart`.
+
+## 2. Cursor rules in this folder
+
+- **waypoint-branding.mdc** — Colors (single import, design tokens only, no hardcoded hex), layout constants, chart palettes, **light and dark mode** (LightModeColors/DarkModeColors, theme-aware widgets), and **reference screens** (home/marketplace, plan/trip detail) for inspiration. Apply for any UI work.
+- **page-layout.mdc** — Centered content, max-width (e.g. 900px / 1200px), horizontal padding (16 mobile / 24 desktop), back navigation, loading states, and **reference patterns** (home _CenteredSection, plan/trip detail). Apply for screens and forms.
+- **architecture.mdc** — Full deep-dive: where to put code, **database/Firestore** (collections, rules, services), **auth** (Firebase, redirect, theme), **state and providers**, **routing** (go_router), **responsive** (two breakpoint systems, layout helpers), **integrations** (Google, offline; Mapbox deprecated). Apply when adding or moving files or touching backend/auth/routing.
+- **dead-code-and-optimization.mdc** — Mapbox is deprecated (do not add new Mapbox code). Check for **dead code** (unused imports, methods, classes, files) and look for **optimizations** (duplication, heavy work, unnecessary rebuilds). Apply when refactoring or touching map/integration code.
+- **verify-after-edits.mdc** — Before finishing any task: run analyzer, run **flutter test**, then run/hot-reload the app; fix any failure before considering the task done.
+- **unit-tests-new-features.mdc** — When adding a new feature, add or extend unit tests in test/; run flutter test after adding them.
+- **logging.mdc** — Use Log (lib/utils/logger.dart) for essential feature logging; guard verbose/sensitive logs with kDebugMode (dev only).
+- **security-secrets.mdc** — Never commit API keys or secrets; use String.fromEnvironment and GitHub Secrets + --dart-define; document new secrets in .github/DEPLOYMENT_HOSTING.md (or DEPLOYMENT_IOS_ANDROID.md) and add them in GitHub repo Settings → Secrets and variables → Actions.
+
+## 3. Quick checklist for new UI or screens
+
+1. Use **design tokens** for colors (waypoint_colors.dart / BrandingLightTokens); no hex for brand colors.
+2. Use **WaypointSpacing**, **WaypointBreakpoints**, **WaypointRadius** for layout.
+3. **Responsive:** Center content, constrain max-width (e.g. WaypointSpacing.contentMaxWidth), use padding by breakpoint.
+4. Put code in the right **layer** (presentation vs features vs components) per architecture.md.
+5. **Verify:** Run `dart analyze` / `flutter analyze` and run the app (or hot restart) after edits.
+
+Refer to the individual rule files and the docs above for details.

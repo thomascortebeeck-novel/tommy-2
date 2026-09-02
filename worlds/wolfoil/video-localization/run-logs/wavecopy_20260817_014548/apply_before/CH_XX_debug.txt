@@ -1,0 +1,230 @@
+PROJECT CH_e_pulse  lang=XX  layers=106
+      [fit] enHeadH=136.1 enUnit=56.1 enLines=2 trUnit=-5.0
+  EN_CH_E-PULSE LC COOLANT_0[2] ONE GEAR OIL FOR LIMITED-S  x1.00  h=136/EN 136  Geogrotesque-SmBd
+      [fit] enHeadH=87.6 enUnit=87.6 enLines=1 trUnit=87.6
+      [fit] x1.00 headH=87.6 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_1-PURPOSE[3] Why does the e-pulse  rang  x1.00  h=338/EN 595  Geogrotesque-SmBdIt
+      [fit] enHeadH=87.6 enUnit=87.6 enLines=1 trUnit=87.6
+      [fit] x1.00 headH=87.6 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE[4] Why does the e-pulse  rang  x1.00  h=338/EN 595  Geogrotesque-SmBdIt
+      [fit] enHeadH=268.8 enUnit=52.8 enLines=5 trUnit=52.1
+      [fit] x1.00 headH=268.1 lines=5/5
+  EN_CH_E-PULSE LC COOLANT_2[3] TEXT BLOCK  x1.00  h=627/EN 627  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_E-PULSE LC COOLANT_2[5] E-PULSE MULTI E-ATF FLUID   x1.00  h=53/EN 53  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_0[3] E-PULSE MULTI E-ATF FLUID   x1.00  h=53/EN 53  Geogrotesque-SmBdIt
+  _E-PULSE[1] e-pulse  x1.00  h=53/EN 53  Geogrotesque-SmBdIt
+      [fit] enHeadH=87.6 enUnit=87.6 enLines=1 trUnit=87.6
+      [fit] x1.00 headH=87.6 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_3[3] BUILT FOR  ELECTRIC    x1.00  h=213/EN 279  Geogrotesque-SmBdIt
+      [fit] enHeadH=87.6 enUnit=87.6 enLines=1 trUnit=87.6
+      [fit] x1.00 headH=87.6 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_3[2] BUILT FOR  ELECTRIC    x1.00  h=213/EN 279  Geogrotesque-SmBdIt
+      [fit] enHeadH=0.0 enUnit=0.0 enLines=0 trUnit=42.1
+  EN_CH_E-PULSE LC COOLANT_4[2] TEXT BLOCK 2  x1.00  h=186/EN 207  Geogrotesque-Lt
+      [fit] enHeadH=0.0 enUnit=0.0 enLines=0 trUnit=42.1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_4[2] TEXT BLOCK 2  x1.00  h=186/EN 207  Geogrotesque-Lt
+  EN_CH_E-PULSE LC COOLANT_4[3] TEXT BLOCK  x1.00  h=186/EN 186  Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_4[1] TEXT BLOCK 3  x1.00  h=186/EN 186  Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_E-PULSE LC COOLANT_5[4] dielectric properties for   x1.00  h=258/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+  EN_CH_E-PULSE LC COOLANT_6[4] SUPERIOR CORROSION PROTECT  x1.00  h=432/EN 432  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_6[5] For cooling loops with cop  x1.00  h=186/EN 186  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=112.1 enUnit=112.1 enLines=1 trUnit=112.1
+      [fit] x1.00 headH=112.1 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_7[4] EFFECTIVE THERMAL MANAGEME  x1.00  h=432/EN 432  Geogrotesque-SmBdIt
+      [fit] enHeadH=112.1 enUnit=112.1 enLines=1 trUnit=112.1
+      [fit] x1.00 headH=112.1 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_7[4] EFFECTIVE THERMAL MANAGEME  x1.00  h=432/EN 432  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_7[5] stable heat transfer keeps  x1.00  h=258/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_8[4] MATERIAL COMPATIBILITY  x1.00  h=271/EN 271  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_8[4] MATERIAL COMPATIBILITY  x1.00  h=271/EN 271  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_8[5] safe for new plastics, ela  x1.00  h=258/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=112.1 enUnit=112.1 enLines=1 trUnit=112.1
+      [fit] x1.00 headH=112.1 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_9[4] SMOOTH FRICTION PERFORMANC  x1.00  h=432/EN 432  Geogrotesque-SmBdIt
+      [fit] enHeadH=112.1 enUnit=112.1 enLines=1 trUnit=112.1
+      [fit] x1.00 headH=112.1 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_9[4] SMOOTH FRICTION PERFORMANC  x1.00  h=432/EN 432  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_9[5] reduces noise, vibration a  x1.00  h=258/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_9[5] reduces noise, vibration a  x1.00  h=258/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS[2] key benefits  x1.00  h=283/EN 317  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_11[4] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_12[2] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_13[3] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS[6] key benefits  x1.00  h=283/EN 317  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[5] key benefits 2  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[6] key benefits  x1.00  h=157/EN 157  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_12[3] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_13[4] key benefits 2  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [fit] enHeadH=42.1 enUnit=42.1 enLines=1 trUnit=42.1
+      [fit] x1.00 headH=42.1 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_11[6] wide coverageSUITABLE FOR   x1.00  h=195/EN 195  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=42.1 enUnit=42.1 enLines=1 trUnit=42.1
+      [fit] x1.00 headH=42.1 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_12[5] BROAD APPLICABILITYthe ran  x1.00  h=330/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=42.1 enUnit=42.1 enLines=1 trUnit=42.1
+      [fit] x1.00 headH=42.1 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_13[5] FUTURE-PROOF designed to e  x1.00  h=330/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=119.2 enUnit=119.2 enLines=1 trUnit=119.2
+      [fit] x1.00 headH=119.2 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_14-APPLICATION[4] product application  x1.00  h=289/EN 289  Geogrotesque-SmBdIt
+      [fit] enHeadH=119.2 enUnit=119.2 enLines=1 trUnit=119.2
+      [fit] x1.00 headH=119.2 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION[5] product application  x1.00  h=289/EN 289  Geogrotesque-SmBdIt
+      [fit] enHeadH=106.1 enUnit=138.1 enLines=1 trUnit=138.1
+      [fit] x1.00 headH=106.1 lines=1/1
+  _APPLICATION[1] product application   x1.00  h=246/EN 242  Geogrotesque-SmBdIt
+      [fit] enHeadH=143.8 enUnit=143.8 enLines=1 trUnit=143.8
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      [fit] x1.00 headH=143.8 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_15[2] ready to use 2  x1.00  h=286/EN 286  Geogrotesque-SmBdIt,Geogrotesque-LtIt,Geogrotesque-SmBdIt
+      [fit] enHeadH=42.1 enUnit=42.1 enLines=1 trUnit=42.1
+      [fit] x1.00 headH=42.1 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_15[4] plug and play.Pour straigh  x1.00  h=330/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=451.7 enUnit=175.8 enLines=3 trUnit=175.8
+      [fit] x1.00 headH=451.7 lines=3/3
+      [fit] x0.96 headH=433.8 lines=3/3
+      [fit] x0.92 headH=416.0 lines=3/3
+      [fit] x0.88 headH=398.2 lines=3/3
+      [fit] x0.84 headH=380.4 lines=3/3
+      [fit] x0.80 headH=362.5 lines=3/3
+      [fit] x0.76 headH=224.3 lines=2/3
+  EN_CH_E-PULSE LC COOLANT_16[3] DESIGNED FOR INDIRECT COOL  x0.76  h=470/EN 544  Geogrotesque-Rg
+      [fit] enHeadH=119.2 enUnit=119.2 enLines=1 trUnit=119.2
+      [fit] x1.00 headH=119.2 lines=1/1
+      [fit] x0.96 headH=114.4 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_17[3] LOW ELECTRICAL CONDUCTIVIT  x0.96  h=628/EN 608  Geogrotesque-SmBdIt
+      [fit] enHeadH=42.1 enUnit=42.1 enLines=1 trUnit=42.1
+      [fit] x1.00 headH=42.1 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_17[4] for enhanced electrical sa  x1.00  h=114/EN 114  Geogrotesque-Rg
+      [fit] enHeadH=87.6 enUnit=87.6 enLines=1 trUnit=87.6
+      [fit] x1.00 headH=87.6 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_18[4] EXCELLENTLONG-TERMSTABILIT  x1.00  h=338/EN 383  Geogrotesque-SmBdIt
+      [fit] enHeadH=28.9 enUnit=28.9 enLines=1 trUnit=-5.0
+  EN_CH_E-PULSE LC COOLANT_18[5] *BATTERY ELECTRIC VEHICLE   x1.00  h=29/EN 29  Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_18[6] Meeting the requirements o  x1.00  h=258/EN 258  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=119.2 enUnit=119.2 enLines=1 trUnit=87.6
+      [fit] x1.00 headH=87.6 lines=1/1
+  EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES[1] product TECHNICALITIES  x1.00  h=213/EN 244  Geogrotesque-SmBdIt
+      [fit] enHeadH=119.2 enUnit=119.2 enLines=1 trUnit=87.6
+      [fit] x1.00 headH=87.6 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES[2] product TECHNICALITIES  x1.00  h=213/EN 244  Geogrotesque-SmBdIt
+      [fit] enHeadH=106.1 enUnit=138.1 enLines=1 trUnit=138.1
+      [fit] x1.00 headH=106.1 lines=1/1
+  _TECHNICALITIES[1] product technicalities   x1.00  h=246/EN 242  Geogrotesque-SmBdIt
+      [fit] enHeadH=28.9 enUnit=28.9 enLines=1 trUnit=-5.0
+  EN_CH_E-PULSE LC COOLANT_20[2] *ORGANIC ACID TECHNOLOGY    x1.00  h=29/EN 29  Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_20[3] OAT CORROSION TECHNOLOGY  x1.00  h=215/EN 215  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_20[4] organic acids, free of nit  x1.00  h=215/EN 215  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=56.1 enUnit=56.1 enLines=1 trUnit=56.1
+      [fit] x1.00 headH=56.1 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_0[1] ADVANCED FLUID FOR WET E-M  x1.00  h=136/EN 136  Geogrotesque-SmBd
+      [fit] enHeadH=268.8 enUnit=52.8 enLines=5 trUnit=52.1
+      [fit] x1.00 headH=268.1 lines=5/5
+  EN_CH_E-PULSE MULTI E-ATF FLUID_2[3] TEXT BLOCK  x1.00  h=627/EN 627  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_4[4] TEXT BLOCK  x1.00  h=474/EN 474  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_5[4] high electrical resistivit  x1.00  h=330/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_6[4] across copper, aluminium a  x1.00  h=258/EN 258  Geogrotesque-Rg,Geogrotesque-SmBd
+  EN_CH_E-PULSE MULTI E-ATF FLUID_7[5] helps remove heat from the  x1.00  h=258/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_8[5] safe for new plastics, ela  x1.00  h=186/EN 186  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=42.1 enUnit=42.1 enLines=1 trUnit=42.1
+      [fit] x1.00 headH=42.1 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[8] wide coveragenext-generati  x1.00  h=339/EN 339  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=42.1 enUnit=42.1 enLines=1 trUnit=42.1
+      [fit] x1.00 headH=42.1 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_12[6] WIDE SPECTRUM OF APPLICATI  x1.00  h=263/EN 263  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=42.1 enUnit=42.1 enLines=1 trUnit=42.1
+      [fit] x1.00 headH=42.1 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_13[7] FUTURE-PROOF Engineered to  x1.00  h=330/EN 330  Geogrotesque-SmBd,Geogrotesque-Rg
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+  EN_CH_E-PULSE MULTI E-ATF FLUID_15[2] purpose  x1.00  h=147/EN 147  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_15[4] BUILT FOR WET E-MOTOR APPL  x1.00  h=267/EN 267  Geogrotesque-Rg
+      [fit] enHeadH=579.7 enUnit=168.7 enLines=3 trUnit=116.2
+      [fit] x1.00 headH=151.9 lines=1/3
+  EN_CH_E-PULSE MULTI E-ATF FLUID_16[2] OUTSTANDING MATERIAL AND W  x1.00  h=402/EN 834  Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_17[2] ENGINEERED FOR DIRECT HEAT  x1.00  h=629/EN 629  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_17[3] cools e-motors efficiently  x1.00  h=258/EN 258  Geogrotesque-Rg
+      [fit] enHeadH=87.6 enUnit=87.6 enLines=1 trUnit=87.6
+      [fit] x1.00 headH=87.6 lines=1/1
+  EN_CH_E-PULSE MULTI E-ATF FLUID_19[2] API GR III base oil  x1.00  h=213/EN 213  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_19[3] with an additive package d  x1.00  h=215/EN 215  Geogrotesque-Rg,Geogrotesque-SmBd
+  Hexagon twist[2] across the full operating   x1.00  h=215/EN 215  Geogrotesque-Md
+  CH_drumL[1] dilute before use 2  x1.00  h=135/EN 135  Geogrotesque-SmBd
+      [fit] enHeadH=34.2 enUnit=34.2 enLines=1 trUnit=34.2
+      [fit] x1.00 headH=34.2 lines=1/1
+  CH_drumL[2] antifreeze (concentrate)  x1.00  h=92/EN 92  Geogrotesque-SmBd,Geogrotesque-Rg
+  CH_drumR[1] pour straight in  x1.00  h=135/EN 135  Geogrotesque-SmBd
+  CH_drumR[2] ready to use coolant (dilu  x1.00  h=92/EN 92  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=51.4 enUnit=51.4 enLines=1 trUnit=51.4
+      [fit] x1.00 headH=51.4 lines=1/1
+  _AF composition[1] coolants&anti-freeze  x1.00  h=127/EN 127  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  _COOLANT composition[1] coolants&anti-freeze  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  _COOLANTS & ANTI-FREEZE[1] coolants&anti-freeze  x1.00  h=128/EN 128  Geogrotesque-SmBdIt
+      [fit] enHeadH=51.4 enUnit=51.4 enLines=1 trUnit=51.4
+      [fit] x1.00 headH=51.4 lines=1/1
+  ANTIFREEZE G12+ LL[1] ANTIFREEZE G12+ LL  x1.00  h=127/EN 127  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  E-PULSE LC COOLANT[1] E-PULSE LC COOLANT  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  E-PULSE LC COOLANT#1[1] E-PULSE LC COOLANT  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  E-PULSE MULTI E-ATF FLUID[1] E-PULSE MULTI E-ATF FLUID  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+  _GREASES[1] greases  x1.00  h=53/EN 53  Geogrotesque-SmBdIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  _GREASES composition[1] coolants&anti-freeze  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  ANH CA GREASE EP 2[1] ANH CA GREASE EP 2  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  LITHIUM COMPLEX GREASE EP 2[1] LITHIUM COMPLEX GREASE EP   x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+  _PC HERO'S[1] coolants&anti-freeze  x1.00  h=57/EN 57  Geogrotesque-SmBdIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  ECO FLOW CVT-ATF FLUID[1] OEM SPECIFIC 5W-30 MS-SFE  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  OEM SPECIFIC 5W-30 MS-SFE[1] OEM SPECIFIC 5W-30 MS-SFE  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+  _PRO RACING[1] coolants&anti-freeze  x1.00  h=53/EN 53  Geogrotesque-SmBdIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  PRO RACING ESTER 0W-40 MS[1] PRO RACING ESTER 0W-40 MS  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enUnit=52.6 enLines=1 trUnit=52.6
+      [fit] x1.00 headH=52.6 lines=1/1
+  PRO RACING ESTER 10W-60 FS[1] PRO RACING ESTER 10W-60 FS  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=0.0 enUnit=0.0 enLines=0 trUnit=-5.0
+  page 0 list_E-PULSE COOLANT[5]  Extreme  wide coverage  x1.00  h=102/EN 102  Geogrotesque-Rg,Geogrotesque-SmBd
+      [fit] enHeadH=0.0 enUnit=0.0 enLines=0 trUnit=-5.0
+  page 0 list_E-PULSE COOLANT[6]  ZF TE-ML 21N (approved)   x0.96  h=89/EN 110  Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0 list_E-PULSE COOLANT[7] ZF TE-ML 05N (approved)   x1.00  h=171/EN 171  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+      [fit] enHeadH=0.0 enUnit=0.0 enLines=0 trUnit=-5.0
+  page 0 list_E-PULSE MULTI[5]  excellent protection  x1.00  h=42/EN 42  Geogrotesque-Rg,Geogrotesque-SmBd
+      [fit] enHeadH=0.0 enUnit=0.0 enLines=0 trUnit=-5.0
+  page 0 list_E-PULSE MULTI[6]  for wet motor battery ele  x1.00  h=111/EN 111  Geogrotesque-Rg,Geogrotesque-SmBd
+  page 0 list_E-PULSE MULTI[7] new generation E-motor and  x1.00  h=102/EN 102  Geogrotesque-SmBd,Geogrotesque-Rg
+      [fit] enHeadH=98.1 enUnit=98.1 enLines=1 trUnit=98.1
+      [fit] x1.00 headH=98.1 lines=1/1
+  _COMPOSITION[1] composed to beat the odds  x1.00  h=378/EN 382  Geogrotesque-SmBdIt
+      [fit] enHeadH=106.1 enUnit=138.1 enLines=1 trUnit=138.1
+      [fit] x1.00 headH=106.1 lines=1/1
+  _ESSENTIALS[1] THE ESSENTIALS to push bou  x1.00  h=386/EN 385  Geogrotesque-SmBdIt
+      [fit] enHeadH=103.9 enUnit=135.9 enLines=1 trUnit=135.9
+      [fit] x1.00 headH=103.9 lines=1/1
+  _KEY BENEFITS[1] key benefits  x1.00  h=245/EN 241  Geogrotesque-SmBdIt
+      [fit] enHeadH=106.1 enUnit=138.1 enLines=1 trUnit=138.1
+      [fit] x1.00 headH=106.1 lines=1/1
+  _PURPOSE[1] what is the  purpose of th  x1.00  h=386/EN 386  Geogrotesque-SmBdIt
+      [fit] enHeadH=106.1 enUnit=138.1 enLines=1 trUnit=138.1
+      [fit] x1.00 headH=106.1 lines=1/1
+  _SPECIFICATIONS[1] product specifications  x1.00  h=246/EN 242  Geogrotesque-SmBdIt
+  CH_E-PULSE_6_TITLE[3] Great  x1.00  h=112/EN 112  Geogrotesque-SmBdIt
+  cleared 2 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_XX__fit.aep  exists=true
+SUMMARY applied=106 missed=0 shrunk=3 at-floor=0

@@ -1,0 +1,3 @@
+﻿[08-16 09:37:24] === finish_all starting ===
+[08-16 09:37:24] TOTAL                                    870    12
+[08-16 09:37:24] waiting for the E-PULSE re-render (pid 22820)

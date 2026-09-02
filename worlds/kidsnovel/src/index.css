@@ -1,0 +1,252 @@
+/* Fonts loaded via index.html <link> for faster loading and no FOUT flicker */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* KidsNovel Design System — Brand colors from designer */
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --primary: 212 84% 83%;         /* #b3d5f6 — Main brand blue */
+    --primary-foreground: 220 20% 20%;
+    --primary-hover: 212 84% 75%;
+
+    --vanilla: 52 93% 82%;          /* #fbf2a6 — Brand yellow (accent tier, unchanged) */
+    --vanilla-foreground: 220 20% 20%;
+    --vanilla-light: 45 90% 97%;   /* #fefbe8 — very pale cream for section backgrounds */
+    --vanilla-light-foreground: 220 20% 20%;
+
+    --accent: 256 62% 92%;          /* #e2ddf7 — Lavender */
+    --accent-foreground: 220 20% 20%;
+
+    /* Backgrounds & Surfaces — near-white with a subtle warm tint, pushed
+       well above the lemon-yellow of the logo's 's' and 'l' letters (which
+       sit around HSL 52 82%) so they read clearly against the page. */
+    --background: 45 100% 99%;      /* #fffef2 — almost white, warm hint */
+    --foreground: 240 10% 15%;      /* Dark ink */
+    --surface: 45 80% 99%;          /* #fffef5 — slightly lighter surface */
+    --surface-foreground: 240 10% 15%;
+    --ink: 240 10% 15%;
+
+    /* Cards — same near-white as background */
+    --card: 45 100% 99%;
+    --card-foreground: 240 10% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 15%;
+
+    /* Secondary */
+    --secondary: 256 62% 92%;       /* Lavender same as accent */
+    --secondary-foreground: 240 10% 15%;
+    --muted: 45 30% 97%;
+    --muted-foreground: 220 10% 50%;
+
+    /* Destructive / Negative — Brand orange */
+    --destructive: 19 64% 60%;      /* #da805a */
+    --destructive-foreground: 0 0% 100%;
+
+    /* Status Colors */
+    --success: 94 22% 38%;          /* #64754c — Brand green */
+    --success-foreground: 0 0% 100%;
+    --error: 19 64% 60%;            /* #da805a — Same as destructive */
+    --error-foreground: 0 0% 100%;
+    --info: 212 84% 83%;            /* #b3d5f6 — Same as primary */
+    --info-foreground: 220 20% 20%;
+
+    /* UI elements */
+    --border: 45 25% 93%;
+    --input: 45 25% 93%;
+    --ring: 212 84% 83%;
+    --radius: 1rem;
+
+    /* Sidebar */
+    --sidebar-background: 45 80% 99%;
+    --sidebar-foreground: 240 10% 25%;
+    --sidebar-primary: 212 84% 83%;
+    --sidebar-primary-foreground: 220 20% 20%;
+    --sidebar-accent: 256 62% 92%;
+    --sidebar-accent-foreground: 240 10% 15%;
+    --sidebar-border: 45 25% 93%;
+    --sidebar-ring: 212 84% 83%;
+
+    /* Design tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+    --gradient-vanilla: linear-gradient(135deg, hsl(var(--vanilla)), hsl(var(--surface)));
+    --shadow-soft: 0 4px 24px -4px hsl(var(--primary) / 0.15);
+    --shadow-card: 0 8px 32px -8px hsl(var(--foreground) / 0.06);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Hide scrollbars */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .dark {
+    --background: 230 25% 10%;
+    --foreground: 210 40% 98%;
+
+    --card: 230 25% 14%;
+    --card-foreground: 210 40% 98%;
+    --popover: 230 25% 14%;
+    --popover-foreground: 210 40% 98%;
+    --surface: 230 25% 14%;
+    --surface-foreground: 210 40% 98%;
+
+    /* Brand colors are desaturated + darkened in dark mode so they sit on
+       the navy surface instead of glowing against it. Foreground pairs
+       stay dark (the brand pills still read as "a lighter swatch"). */
+    --primary: 212 55% 58%;
+    --primary-foreground: 220 20% 12%;
+    --primary-hover: 212 55% 50%;
+
+    --vanilla: 48 55% 55%;
+    --vanilla-foreground: 220 20% 12%;
+    --vanilla-light: 52 20% 18%;
+    --vanilla-light-foreground: 210 40% 98%;
+    --accent: 256 35% 55%;
+    --accent-foreground: 220 20% 12%;
+
+    --secondary: 230 25% 18%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 230 25% 18%;
+    --muted-foreground: 215 20% 70%;
+    --destructive: 19 64% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 230 25% 22%;
+    --input: 230 25% 16%;
+    --ring: 212 55% 58%;
+
+    --ink: 210 40% 98%;
+
+    --success: 94 30% 50%;
+    --success-foreground: 0 0% 100%;
+    --error: 19 64% 60%;
+    --error-foreground: 0 0% 100%;
+    --info: 212 84% 75%;
+    --info-foreground: 220 20% 15%;
+
+    --sidebar-background: 230 30% 8%;
+    --sidebar-foreground: 210 40% 95%;
+    --sidebar-primary: 212 84% 83%;
+    --sidebar-primary-foreground: 220 20% 15%;
+    --sidebar-accent: 230 25% 18%;
+    --sidebar-accent-foreground: 210 40% 95%;
+    --sidebar-border: 230 25% 20%;
+    --sidebar-ring: 212 84% 83%;
+
+    --gradient-hero: hsl(var(--primary));
+    --gradient-vanilla: hsl(var(--vanilla));
+    --shadow-soft: 0 4px 24px -4px hsl(var(--primary) / 0.2);
+    --shadow-card: 0 8px 32px -8px hsl(230 30% 5% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Urbanist', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    /* Safe area insets for notched devices (iPhone X+, Android cutouts) */
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Schoolbell', cursive;
+    font-weight: 400;
+  }
+}
+
+@keyframes scrollPulse {
+  0%, 100% { transform: scaleY(0.2); transform-origin: top; }
+  50%       { transform: scaleY(1);   transform-origin: top; }
+}
+
+@layer components {
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  .vanilla-gradient {
+    background: var(--gradient-vanilla);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .aspect-story {
+    aspect-ratio: 16 / 9;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.9) translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeInUp 0.6s ease-out forwards;
+    opacity: 0;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.7s ease-out forwards;
+    opacity: 0;
+  }
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}

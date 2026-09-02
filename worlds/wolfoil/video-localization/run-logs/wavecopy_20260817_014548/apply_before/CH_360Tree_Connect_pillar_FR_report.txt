@@ -1,0 +1,14 @@
+PROJECT CH_360Tree_Connect_pillar  lang=FR  layers=3
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Reco Tool_Benefits_EN|6|Recovers the sales you're losing to range gaps|2|2|123.5|171.6|Limite les retours pour erreur de commande et le risque de garantie
+  OVER  CH_Reco Tool_Benefits_EN[6] Recovers the sales you're   x0.72  h=124/EN 172  lines=2/2  Geogrotesque-SmBd
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Reco Tool_Benefits_EN|14|Range reviews backed by parc data, not gut feel.|2|2|145.2|172.0|Soulage votre équipe technique des questions routinières
+  OVER  CH_Reco Tool_Benefits_EN[14] Range reviews backed by pa  x0.84  h=145/EN 172  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.56 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Reco Tool_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.|2|2|96.8|172.2|Optimisé pour les mobiles pour les ateliers et les représentants commerciaux en déplacement
+  OVER  CH_Reco Tool_Benefits_EN[18] More revenue per customer   x0.56  h=97/EN 172  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  harmonized 2 layer(s) down to their screen cohort's shrink factor
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_360Tree_Connect_pillar_FR__fit.aep  exists=true
+SUMMARY applied=3 missed=0 shrunk=0 overflow=3 font-substituted=0 row-mismatch=0 row-forced=0 box-clipped=0 shape-wide=0 frame-clipped=0 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=0 frame-deep-shrunk=0 accent-leading=0 row-gap=0

@@ -1,0 +1,22 @@
+{
+  "name": "Misena Ceramics",
+  "groupSize": {
+    "min": 1,
+    "max": 6,
+    "couplesOk": true,
+    "note": "Public open 'Workshop Draaien - 2u' (€75 pp) is booked per person online into small scheduled sessions of max 6 people, so a party of 2 simply reserves 2 spots in the same session. Private workshops also available from 2 people on weekdays (€115 pp). No min-group barrier for pairs."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": null,
+    "shortNoticeOk": "unknown",
+    "note": "Open workshops are dated Shopify sessions booked in advance; new dates go online the last Monday of each month. Popular slots sell out (bestseller shows 'Sold out - Notify me'), so a spot ~within 48h is not guaranteed. Cancellation/rebooking allowed up to 14 days before with €20 admin fee. Private workshops require emailing to agree a date."
+  },
+  "availability": {
+    "type": "scheduled_sessions",
+    "sessionCalendarUrl": "https://misena-ceramics.com/pages/keramiekworkshops",
+    "note": "Atelier opens weekly ('Wekelijks openen we ons atelier') running scheduled 2h workshops and lesson series. Each workshop product lists its available dated sessions via a date variant/date picker; concrete upcoming dates are behind the product date selector (not scraped as text). Address: Van Rossumstraat 25, 2100 Antwerpen. New dates published last Monday of the month.",
+    "upcomingSessions": []
+  },
+  "verdict": "keep",
+  "reason": "Couples can book open per-person ceramics sessions online; weekly scheduled sessions, but short-notice availability unconfirmed (dates sell out) — admin should confirm near-term open spots."
+}

@@ -1,0 +1,14 @@
+PROJECT CH_Product_Engine_oil_HD  lang=NL  layers=6
+      [widen] ONE GEAR OIL FOR LIMITED  box 860 -> 1147
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0[1] ONE GEAR OIL FOR LIMITED-S  x1.00  h=216/EN 216  Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0 list_HYDRO[7] ZF TE-ML 05N (approved) 2  x1.00  h=102/EN 102  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen]  Low carbon footprint wi  box 822 -> 1296
+  page 0 list_HYDRO[6]  Low carbon footprint with  x1.00  h=102/EN 162  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2[4] TEXT BLOCK 2  x1.00  h=188/EN 189  Geogrotesque-SmBd
+      [widen] BUILT FOR THE NEXT GENER  box 1021 -> 1481
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS[2] BUILT FOR THE NEXT GENERAT  [R4 word 1190 > box 1021 -> 1481, cap x1.00]  x1.00  h=601/EN 571  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS[3] key benefits  [R4 word 1529 > box 1021 -> 2247, cap x1.00]  x1.00  h=319/EN 317  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  cleared 4 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Engine_oil_HD_NL__fit.aep  exists=true
+SUMMARY applied=6 missed=0 shrunk=0 overflow=0 font-substituted=0

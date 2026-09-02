@@ -1,0 +1,14 @@
+﻿[00:04:49] AE free -- starting queue
+[00:04:50] === promtf : render  jobs ===
+[02:23:47] promtf render pass 1 exit=0
+[02:23:47] promtf DONE
+[02:23:47] === epulse : apply ===
+[02:34:51] epulse apply exit=1
+[02:34:51] epulse PROBLEMS: 1 -- see epulse_apply.log
+[02:34:52] === epulse : render  jobs ===
+[08:44:36] epulse render pass 1 exit=0
+[08:44:36] epulse DONE
+[08:44:36] === hydrohd : apply ===
+[08:50:54] hydrohd apply exit=1
+[08:50:54] hydrohd PROBLEMS: 1 -- see hydrohd_apply.log
+[08:50:55] === hydrohd : render  jobs ===

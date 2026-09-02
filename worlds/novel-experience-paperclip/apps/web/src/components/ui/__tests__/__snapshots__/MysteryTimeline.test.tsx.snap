@@ -1,0 +1,204 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MysteryTimeline > matches snapshot in the confirmed (live dot) state 1`] = `
+<div
+  aria-label="Surprise itinerary. Details revealed on your date night"
+  class="flex flex-col items-center "
+  data-testid="mystery-timeline"
+  role="group"
+>
+  <div
+    class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+    style="background: var(--novel-gradient-02);"
+  >
+    <div
+      class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+    >
+      <span
+        class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+      />
+      <p
+        class="relative font-marker text-lg text-ink text-center mb-5"
+      >
+        Your evening
+        <span
+          aria-hidden="true"
+          class="inline-block select-none absolute -top-1 -right-1 motion-safe:animate-[novel-twinkle_2.8s_ease-in-out_infinite]"
+          style="font-size: 12px; color: var(--novel-gold); line-height: 1;"
+        >
+          ✦
+        </span>
+      </p>
+      <div
+        class="relative"
+      >
+        <span
+          class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+        />
+        <ol
+          class="space-y-5"
+        >
+          <li
+            class="relative flex items-center gap-3"
+          >
+            <span
+              class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+            >
+              ✶
+            </span>
+            <span
+              class="flex flex-col leading-tight"
+            >
+              <span
+                class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+              >
+                Activity
+              </span>
+              <span
+                class="font-hand text-xs text-ink-soft"
+              >
+                Locked in
+              </span>
+            </span>
+          </li>
+          <li
+            class="relative flex items-center gap-3"
+          >
+            <span
+              class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors bg-magenta text-ink shadow-novel motion-safe:animate-[novel-stop-pop_0.5s_ease-out]"
+            >
+              ✦
+            </span>
+            <span
+              class="flex flex-col leading-tight"
+            >
+              <span
+                class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+              >
+                Restaurant
+              </span>
+              <span
+                class="font-hand text-xs text-ink-soft"
+              >
+                Locked in
+              </span>
+            </span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <p
+    class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+  >
+    <span
+      aria-hidden="true"
+      class="h-2 w-2 shrink-0 rounded-full bg-periwinkle motion-safe:animate-[novel-live-pulse_1.8s_ease-in-out_infinite]"
+      data-testid="timeline-live-dot"
+    />
+    Locked in. Your evening is ready
+  </p>
+</div>
+`;
+
+exports[`MysteryTimeline > matches snapshot in the locked preview state 1`] = `
+<div
+  aria-label="Surprise itinerary. Details revealed on your date night"
+  class="flex flex-col items-center "
+  data-testid="mystery-timeline"
+  role="group"
+>
+  <div
+    class="w-[260px] rounded-[2.4rem] p-2.5 shadow-novel-long"
+    style="background: var(--novel-gradient-02);"
+  >
+    <div
+      class="relative rounded-[1.9rem] bg-cream px-5 pt-7 pb-6"
+    >
+      <span
+        class="absolute top-3 left-1/2 -translate-x-1/2 h-1.5 w-12 rounded-full bg-ink/15"
+      />
+      <p
+        class="relative font-marker text-lg text-ink text-center mb-5"
+      >
+        Your evening
+      </p>
+      <div
+        class="relative"
+      >
+        <span
+          class="absolute left-[18px] top-3 bottom-3 w-px bg-cream-deep"
+        />
+        <ol
+          class="space-y-5"
+        >
+          <li
+            aria-label="Hidden stop. Revealed on the day"
+            class="relative flex items-center gap-3"
+          >
+            <span
+              class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors text-ink motion-safe:animate-[novel-mystery-pulse_2.6s_ease-in-out_infinite]"
+              style="background: var(--novel-magenta); animation-delay: 0s;"
+            >
+              ?
+            </span>
+            <span
+              class="flex flex-col leading-tight"
+            >
+              <span
+                class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                style="filter: blur(4px);"
+              >
+                Activity
+              </span>
+              <span
+                class="font-hand text-xs text-ink-soft"
+              >
+                Still a surprise
+              </span>
+            </span>
+          </li>
+          <li
+            aria-label="Hidden stop. Revealed on the day"
+            class="relative flex items-center gap-3"
+          >
+            <span
+              class="relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-marker motion-safe:transition-colors text-ink motion-safe:animate-[novel-mystery-pulse_2.6s_ease-in-out_infinite]"
+              style="background: var(--novel-magenta); animation-delay: 0.35s;"
+            >
+              ?
+            </span>
+            <span
+              class="flex flex-col leading-tight"
+            >
+              <span
+                class="font-sans text-sm font-medium text-ink motion-safe:transition-[filter,opacity] motion-safe:duration-500"
+                style="filter: blur(4px);"
+              >
+                Restaurant
+              </span>
+              <span
+                class="font-hand text-xs text-ink-soft"
+              >
+                Still a surprise
+              </span>
+            </span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <p
+    class="mt-4 flex items-center justify-center gap-1.5 font-hand text-sm text-ink-soft text-center max-w-[260px]"
+  >
+    <span
+      aria-hidden="true"
+      class="inline-block select-none "
+      style="font-size: 14px; color: var(--novel-magenta); line-height: 1;"
+    >
+      ✦
+    </span>
+    Stops unlock as your date approaches.
+  </p>
+</div>
+`;

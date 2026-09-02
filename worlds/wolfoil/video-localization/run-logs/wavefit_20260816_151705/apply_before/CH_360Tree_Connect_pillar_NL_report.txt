@@ -1,0 +1,13 @@
+PROJECT CH_360Tree_Connect_pillar  lang=NL  layers=3
+      [accent-leading] Recovers the sales you'r  1 row(s) opened, block +5 pt at x1.00
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Reco Tool_Benefits_EN|6|Recovers the sales you're losing to range gaps|2|2|141.1|171.6|Beperkt retours van verkeerde olie en garantierisico’s
+  OVER  CH_Reco Tool_Benefits_EN[6] Recovers the sales you're   x0.80  h=141/EN 172  lines=2/2  Geogrotesque-SmBd
+  CH_Reco Tool_Benefits_EN[14] Range reviews backed by pa  x1.00  h=172/EN 172  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Reco Tool_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.|2|2|110.1|172.2|Klaar voor mobiel gebruik voor werkplaatsen en vertegenwoordigers op de baan
+  OVER  CH_Reco Tool_Benefits_EN[18] More revenue per customer   x0.64  h=110/EN 172  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  harmonized 2 layer(s) down to their screen cohort's shrink factor
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_360Tree_Connect_pillar_NL__fit.aep  exists=true
+SUMMARY applied=3 missed=0 shrunk=0 overflow=2 font-substituted=0 row-mismatch=0 row-forced=0 box-clipped=0 shape-wide=0 frame-clipped=0 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=0 frame-deep-shrunk=0 accent-leading=1 row-gap=0

@@ -1,0 +1,20 @@
+{
+  "name": "BeVirtual Antwerpen - VR Arcade",
+  "groupSize": {
+    "couplesOk": "unknown",
+    "capacityMin": null,
+    "capacityMax": null
+  },
+  "bookingLeadTime": {
+    "shortNoticeOk": "unknown",
+    "minNoticeHours": null
+  },
+  "availability": {
+    "type": "unknown"
+  },
+  "verdict": "drop",
+  "reason": "Domain dead/repurposed: bevirtual.be root now redirects to parfumeur.be (Perfume Stories); /en/reserve/ redirects to thelittlepottery.be (a pottery studio). No BeVirtual VR arcade or reservation page exists at this domain anymore. Cannot verify any of the 3 booking criteria (couple booking, short-notice, timeslots) or prepayment. Venue's own reserve page is gone — likely closed or relocated. Needs re-discovery of a current URL before it can be kept.",
+  "prepaymentRequired": "unknown",
+  "verifiedVia": "https://www.bevirtual.be/en/reserve/",
+  "verifiedDate": "2026-07-26"
+}

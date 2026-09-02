@@ -1,0 +1,39 @@
+---
+description: Branding and design tokens for Waypoint UI; colors, layout, fonts.
+alwaysApply: true
+---
+# Waypoint branding and design tokens
+
+Apply when editing or adding UI so screens stay consistent with the Waypoint brand.
+
+## Colors
+
+- **Single import:** Use `package:waypoint/theme/waypoint_colors.dart` for all color tokens (or `package:waypoint/core/theme/colors.dart` when you need BrandColors/NeutralColors directly).
+- **Design tokens only:** Use **BrandingLightTokens** (e.g. `background`, `surface`, `surfaceVariant`, `appBarGreen`, `formLabel`, `secondary`, `hint`, `formFieldBorder`, `formFieldBackground`, `onSurface`) and/or **WaypointColors**. Do not use hardcoded hex for brand colors.
+- **Background and cards (match home page):** Use a **cohesive warm cream/beige palette** — no stark white vs brown. **Page background must be #FDFBF7 on every screen** (home, plan/trip, builder, footprint, profile). Do not use white (#FFFFFF) for scaffold or page background. Use `theme.colorScheme.background` or scaffold default so plan/trip and builder match home. Cards/sections = **surface** / **surfaceContainer** (#FAF5EB / #F2E8D0). Cards: rounded corners, minimal shadow, subtle borders.
+- **Charts / segment colors:** Use a dedicated palette from theme (e.g. FootprintPalette in colors.dart) for multi-segment charts; reference that palette in footprint and other chart widgets.
+
+## Layout
+
+- Use `package:waypoint/theme.dart` (or `waypoint/core/theme/spacing.dart` and `waypoint/layout/waypoint_breakpoints.dart`) for layout constants: **WaypointSpacing**, **WaypointBreakpoints**, **WaypointRadius**.
+- For forms and narrow content: `LayoutTokens.formMaxWidth` (from `package:waypoint/core/theme/layout_tokens.dart`) when applicable.
+- For overview/detail pages: centered content with **WaypointSpacing.contentMaxWidth** (900) and horizontal padding from WaypointSpacing / WaypointBreakpoints. See [page-layout.mdc](page-layout.mdc).
+
+## Light and dark mode
+
+- The app supports **light and dark theme**. User choice is persisted via `ThemeProvider`; `main.dart` passes `theme`, `darkTheme`, and `themeMode` to `MaterialApp.router`.
+- Prefer **theme-aware** colors: use `Theme.of(context).colorScheme` and `Theme.of(context).brightness` so the same widget works in both modes.
+- When you need explicit tokens: use **LightModeColors** for light and **DarkModeColors** for dark (from `lib/core/theme/colors.dart`). Check brightness with `Theme.of(context).brightness == Brightness.dark`. See `waypoint_text_field.dart`, `waypoint_chip.dart`, `waypoint_empty_state.dart` for examples.
+- Do not hardcode light-only colors in shared components; use colorScheme or isDark ? DarkModeColors.x : LightModeColors.x.
+
+## Reference screens (for inspiration and consistency)
+
+- **Home / Marketplace** (`lib/presentation/marketplace/marketplace_screen.dart`): **Source of truth for look and feel.** Warm cream background, cards in the same warm family (no harsh white vs brown). Uses `_CenteredSection`, maxWidth, horizontal padding 24/48. Use `context.colors.background`, `context.colors.surfaceContainer` so plan/trip and overview match this sleek, modern look.
+- **Plan / Trip detail** (`lib/presentation/adventure/adventure_detail_screen.dart`): Same warm palette as home; scaffold uses `theme.colorScheme.background`. Overview and all tabs must use theme tokens only so the page never feels "too white" or high-contrast.
+- **Builder** (`lib/presentation/builder/builder_home_screen.dart`, `route_builder_screen.dart`): Same background (#FDFBF7) and layout as home/plan — `context.colors.background`, centered max-width (WaypointBreakpoints.contentMaxWidth), WaypointSpacing padding. Use theme colors (primary, surface, surfaceContainer) for CTAs and cards; no raw amber/white so builder feels aligned with the rest of the app.
+
+When adding or redesigning screens, align with these patterns and the tokens above.
+
+## Reference
+
+- **[BRANDING_GUIDELINES.md](../../BRANDING_GUIDELINES.md)** — Fonts (Fira Sans, Source Sans Pro), light and dark token tables, design tokens (spacing, radius, typography), reference screens. New screens must use these tokens and the centered max-width layout from page-layout.

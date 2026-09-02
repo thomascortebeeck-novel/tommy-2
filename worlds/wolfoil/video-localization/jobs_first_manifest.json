@@ -1,0 +1,1262 @@
+{
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_NL.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 124.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 109.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 106.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 117.0
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 110.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_1-PURPOSE_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 103.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_3|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_3_NL.mp4",
+  "qc": "reference",
+  "seconds": 87.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_3|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_3_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 111.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_3|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_3_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 100.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_3|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_3_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 101.0
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_3|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_3_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 103.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_3|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_3_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 110.8
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS|NL": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS",
+  "lang": "NL",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS_NL.mp4",
+  "qc": "reference",
+  "seconds": 98.2
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS|FR": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS",
+  "lang": "FR",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 196.2
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS|ES": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS",
+  "lang": "ES",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 124.6
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS|IT": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS",
+  "lang": "IT",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 142.7
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS|DE": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS",
+  "lang": "DE",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 108.4
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS|RU": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS",
+  "lang": "RU",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 99.3
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS|NL": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS",
+  "lang": "NL",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS_NL.mp4",
+  "qc": "reference",
+  "seconds": 92.2
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS|FR": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS",
+  "lang": "FR",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 117.1
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS|ES": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS",
+  "lang": "ES",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 112.8
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS|IT": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS",
+  "lang": "IT",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 104.0
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS|DE": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS",
+  "lang": "DE",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 111.1
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS|RU": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS",
+  "lang": "RU",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 109.7
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|NL": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1",
+  "lang": "NL",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 277,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1_NL.mp4",
+  "qc": "reference",
+  "seconds": 300.4
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|FR": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1",
+  "lang": "FR",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 277,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 362.0
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|ES": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1",
+  "lang": "ES",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 277,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 520.3
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|IT": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1",
+  "lang": "IT",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 277,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 515.5
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|DE": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1",
+  "lang": "DE",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 277,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 301.3
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|RU": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1",
+  "lang": "RU",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 277,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 30955.3
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|NL": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6",
+  "lang": "NL",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6_NL.mp4",
+  "qc": "reference",
+  "seconds": 257.0
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|FR": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6",
+  "lang": "FR",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6_FR.mp4",
+  "qc": "PASS",
+  "seconds": 780.2
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|ES": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6",
+  "lang": "ES",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6_ES.mp4",
+  "qc": "PASS",
+  "seconds": 567.6
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|IT": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6",
+  "lang": "IT",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6_IT.mp4",
+  "qc": "PASS",
+  "seconds": 534.4
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|DE": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6",
+  "lang": "DE",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6_DE.mp4",
+  "qc": "PASS",
+  "seconds": 445.7
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|RU": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6",
+  "lang": "RU",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6_RU.mp4",
+  "qc": "PASS",
+  "seconds": 455.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_9_NL.mp4",
+  "qc": "reference",
+  "seconds": 135.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_9_FR.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 65.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_9_ES.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 63.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_9_IT.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 61.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_9_DE.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 75.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_9_RU.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 89.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_5|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_5_NL.mp4",
+  "qc": "reference",
+  "seconds": 49.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_5|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_5_FR.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 73.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_5|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_5_ES.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 79.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_5|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_5_IT.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 70.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_5|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_5_DE.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 52.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_5|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_5_RU.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 51.7
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION|NL": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION",
+  "lang": "NL",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION_NL.mp4",
+  "qc": "reference",
+  "seconds": 67.0
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION|FR": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION",
+  "lang": "FR",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 85.6
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION|ES": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION",
+  "lang": "ES",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 78.6
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION|IT": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION",
+  "lang": "IT",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 185.3
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION|DE": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION",
+  "lang": "DE",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 125.2
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION|RU": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION",
+  "lang": "RU",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 96.2
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION|NL": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION",
+  "lang": "NL",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION_NL.mp4",
+  "qc": "reference",
+  "seconds": 101.6
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION|FR": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION",
+  "lang": "FR",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 99.7
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION|ES": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION",
+  "lang": "ES",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 79.9
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION|IT": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION",
+  "lang": "IT",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 86.8
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION|DE": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION",
+  "lang": "DE",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 106.9
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION|RU": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION",
+  "lang": "RU",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 111.0
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|NL": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6",
+  "lang": "NL",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6_NL.mp4",
+  "qc": "reference",
+  "seconds": 376.8
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|FR": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6",
+  "lang": "FR",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6_FR.mp4",
+  "qc": "PASS",
+  "seconds": 528.7
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|ES": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6",
+  "lang": "ES",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6_ES.mp4",
+  "qc": "PASS",
+  "seconds": 448.2
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|IT": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6",
+  "lang": "IT",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6_IT.mp4",
+  "qc": "PASS",
+  "seconds": 450.5
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|DE": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6",
+  "lang": "DE",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6_DE.mp4",
+  "qc": "PASS",
+  "seconds": 406.3
+ },
+ "WL_Connect_pillar|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|RU": {
+  "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6",
+  "lang": "RU",
+  "project": "WL_Connect_pillar",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6_RU.mp4",
+  "qc": "PASS",
+  "seconds": 341.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS_NL.mp4",
+  "qc": "reference",
+  "seconds": 82.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 113.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 89.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 101.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 111.0
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 94.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_6|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_6_NL.mp4",
+  "qc": "reference",
+  "seconds": 62.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_6|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_6_FR.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 69.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_6|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_6_ES.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 66.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_6|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_6_IT.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 63.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_6|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_6_DE.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 58.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_6|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_6_RU.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 57.1
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|NL": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES",
+  "lang": "NL",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES_NL.mp4",
+  "qc": "reference",
+  "seconds": 72.0
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|FR": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES",
+  "lang": "FR",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 104.8
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|ES": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES",
+  "lang": "ES",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 105.5
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|IT": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES",
+  "lang": "IT",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 102.8
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|DE": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES",
+  "lang": "DE",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 99.5
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|RU": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES",
+  "lang": "RU",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 99.1
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|NL": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES",
+  "lang": "NL",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES_NL.mp4",
+  "qc": "reference",
+  "seconds": 93.6
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|FR": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES",
+  "lang": "FR",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 147.9
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|ES": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES",
+  "lang": "ES",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 137.4
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|IT": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES",
+  "lang": "IT",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 100.3
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|DE": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES",
+  "lang": "DE",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 99.2
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|RU": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES",
+  "lang": "RU",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 111.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_12|NL": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_12",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE LC COOLANT_12_NL.mp4",
+  "qc": "reference",
+  "seconds": 124.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_12|FR": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_12",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE LC COOLANT_12_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 332.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_12|ES": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_12",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE LC COOLANT_12_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 250.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_12|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_12",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_12_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 178.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_12|DE": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_12",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE LC COOLANT_12_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 139.6
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_12|RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_12",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE LC COOLANT_12_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 360.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_7|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_7_NL.mp4",
+  "qc": "reference",
+  "seconds": 180.0
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_7|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_7_FR.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 216.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_7|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_7_ES.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 193.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_7|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_7_IT.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 134.6
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_7|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_7_DE.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 209.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_7|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_7_RU.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 185.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_8|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_8_NL.mp4",
+  "qc": "reference",
+  "seconds": 148.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_8|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_8_FR.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 130.6
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_8|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_8_ES.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 123.6
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_8|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_8_IT.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 104.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_8|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_8_DE.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 94.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_8|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_8_RU.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 94.0
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_9|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_9_NL.mp4",
+  "qc": "reference",
+  "seconds": 78.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_9|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_9_FR.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 112.2
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_9|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_9_ES.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 90.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_9|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_9_IT.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 90.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_9|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_9_DE.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 91.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_9|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 335,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_9_RU.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 94.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_12|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_12_NL.mp4",
+  "qc": "reference",
+  "seconds": 169.5
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_12|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_12_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 165.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_12|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_12_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 160.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_12|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_12_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 162.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_12|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_12_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 182.3
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_12|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_12_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 173.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES_NL.mp4",
+  "qc": "reference",
+  "seconds": 119.1
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|FR": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+  "lang": "FR",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES_FR.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 145.4
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES_ES.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 121.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|IT": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES_IT.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 116.7
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|DE": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+  "lang": "DE",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES_DE.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 122.8
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+  "lang": "RU",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES_RU.mp4",
+  "qc": "NEEDS REVIEW",
+  "seconds": 115.5
+ }
+}

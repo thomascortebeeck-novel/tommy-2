@@ -1,0 +1,381 @@
+{
+ "EN_CH_COOLANT_0": [
+  "FR",
+  "DE"
+ ],
+ "EN_CH_COOLANT_13": [
+  "FR"
+ ],
+ "EN_CH_COOLANT_21": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_0": [
+  "IT"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_15": [
+  "NL",
+  "FR",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_20": [
+  "DE"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_4": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_5": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_6": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_7": [
+  "FR",
+  "IT",
+  "DE"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_8": [
+  "NL",
+  "IT",
+  "DE"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_9": [
+  "NL"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_0": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_17": [
+  "FR"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_4": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_5": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_6": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_7": [
+  "NL",
+  "FR",
+  "IT",
+  "DE"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_8": [
+  "NL",
+  "IT",
+  "DE"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_9": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 0W-30_0": [
+  "NL",
+  "FR",
+  "DE"
+ ],
+ "EN_CH_OEM SPECIFIC 0W-30_5": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 0W-30_6": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 0W-30_7": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 UHPD_0": [
+  "NL",
+  "FR",
+  "DE"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 UHPD_2": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 UHPD_5": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 UHPD_6": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 UHPD_8": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W30  C2/C3_0": [
+  "FR"
+ ],
+ "EN_CH_OEM SPECIFIC 5W30  C2/C3_5": [
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W30  C2/C3_6": [
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_OEM SPECIFIC 5W30  C2/C3_8": [
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_0": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_1-PURPOSE": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_2": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_3-ESSENTIALS": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_4-KEYBENEFITS": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_5": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_6": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_7": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_8-SPECS": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO MTF 80W90_9": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO RACING ESTER 0W-40 MS_0": [
+  "NL",
+  "FR",
+  "DE"
+ ],
+ "EN_CH_PRO RACING ESTER 0W-40 MS_11": [
+  "NL",
+  "FR",
+  "IT"
+ ],
+ "EN_CH_PRO RACING ESTER 0W-40 MS_15": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "EN_CH_PRO RACING ESTER 10W-60 FS_0": [
+  "NL",
+  "FR",
+  "DE"
+ ],
+ "EN_CH_PRO RACING ESTER 10W-60 FS_13": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE"
+ ],
+ "EN_CH_PRO RACING ESTER 10W-60 FS_15": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2": [
+  "NL",
+  "FR",
+  "ES",
+  "IT",
+  "DE",
+  "RU"
+ ],
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3": [
+  "ES",
+  "RU"
+ ]
+}

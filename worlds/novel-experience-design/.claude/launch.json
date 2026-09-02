@@ -1,0 +1,59 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api-e2e",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "cd /d C:\\Users\\ThomasCortebeeck\\novel-experience-comm-flows\\services\\api && set E2E_TEST_MODE=1&& set API_PORT=8091&& set ADMIN_UIDS=e2e-user&& pnpm start"
+      ],
+      "port": 8091,
+      "autoPort": false
+    },
+    {
+      "name": "web-e2e",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["-C", "C:\\Users\\ThomasCortebeeck\\novel-experience-comm-flows", "--filter", "@novel/web", "exec", "vite", "--mode", "e2e", "--port", "5176", "--strictPort"],
+      "port": 5176,
+      "autoPort": false
+    },
+    {
+      "name": "web-landing",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["-C", "C:\\Users\\ThomasCortebeeck\\novel-experience-flowfix", "--filter", "@novel/web", "exec", "vite", "--mode", "e2e", "--port", "5177", "--strictPort"],
+      "port": 5177,
+      "autoPort": false
+    },
+    {
+      "name": "api-taxa",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "cd /d C:\\Users\\ThomasCortebeeck\\novel-experience-flowfix\\services\\api && set API_PORT=8095&& set WORKER_SHARED_SECRET=dev-only-change-me&& set DATABASE_URL=postgres://novel:novel@localhost:5432/novel&& pnpm start"
+      ],
+      "port": 8095,
+      "autoPort": false
+    },
+    {
+      "name": "web-taxa",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "cd /d C:\\Users\\ThomasCortebeeck\\novel-experience-flowfix && set VITE_API_BASE_URL=http://localhost:8095&& pnpm --filter @novel/web exec vite --port 5178 --strictPort"
+      ],
+      "port": 5178,
+      "autoPort": false
+    },
+    {
+      "name": "web-book",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "cd /d C:\\Users\\ThomasCortebeeck\\novel-experience-flowfix && set VITE_API_BASE_URL=http://localhost:8095&& pnpm --filter @novel/web exec vite --mode e2e --port 5179 --strictPort"
+      ],
+      "port": 5179,
+      "autoPort": false
+    }
+  ]
+}

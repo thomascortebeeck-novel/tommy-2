@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "luwte app",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "@luwte/web", "dev", "--port", "5173", "--strictPort"],
+      "port": 5173
+    }
+  ]
+}

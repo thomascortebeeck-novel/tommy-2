@@ -1,0 +1,15 @@
+PROJECT CH_Product_OEM_Specific  lang=FR  layers=8
+      [widen] ENGINE OIL FOR STELLANTI  box 1017 -> 1475
+  EN_CH_OEM SPECIFIC 0W-30_0[1] ENGINE OIL FOR STELLANTIS   x0.92  h=139/EN 136  Geogrotesque-SmBd
+  EN_CH_OEM SPECIFIC 0W-30_2[4] TEXT BLOCK 2  x1.00  h=188/EN 189  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 0W-30_2[2] TEXT BLOCK 3  x1.00  h=189/EN 201  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] ENGINEERED TO EXACT OEM   box 1021 -> 1902
+  EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS[2] ENGINEERED TO EXACT OEM RE  x0.92  h=420/EN 396  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [widen] key benefits  box 1021 -> 1940
+  EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS[4] key benefits  [R4 word 1170 > box 1021 -> 1940, cap x1.00]  x1.00  h=319/EN 317  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_OEM SPECIFIC 0W-30_5[5] Meets the requirements of   x1.00  h=143/EN 143  Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 0W-30_8-SPECS[4] Specs & Approvals  x1.00  h=289/EN 289  Geogrotesque-SmBdIt
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS[4] Specs & Approvals  x1.00  h=289/EN 289  Geogrotesque-SmBdIt
+  cleared 3 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_OEM_Specific_FR__fit.aep  exists=true
+SUMMARY applied=8 missed=0 shrunk=2 overflow=0 font-substituted=0

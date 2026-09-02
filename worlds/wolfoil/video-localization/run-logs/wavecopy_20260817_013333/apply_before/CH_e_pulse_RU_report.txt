@@ -1,0 +1,227 @@
+PROJECT CH_e_pulse  lang=RU  layers=70
+CHAPTER|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|3|125|Why does the e-pulse  range exist? 2
+  [chapter] EN_CH_E-PULSE LC COOLANT_1-PURPOSE[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|1|125|product TECHNICALITIES
+  [chapter] EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES[1] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|4|125|Why does the e-pulse  range exist?
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE[4] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES|2|125|product TECHNICALITIES
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES[2] all runs -> 125 pt (R9.2 one size per section card)
+      [accent-leading] ZF TE-ML 05N (approved)   1 row(s) opened, block +11 pt at x1.00
+OVERFLOW|page 0 list_E-PULSE COOLANT|7|ZF TE-ML 05N (approved) |3|3|115.7|170.8|ДЛЯ ЭЛЕКТРОМОБИЛЕЙ — РАЗРАБОТАНА ДЛЯ НЕПРЯМОГО ОХЛАЖДЕНИЯ АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV)
+  OVER  page 0 list_E-PULSE COOLANT[7] ZF TE-ML 05N (approved)   x0.57  h=116/EN 171  lines=3/3  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading]  Extreme  wide coverage  1 row(s) opened, block +9 pt at x1.00
+  page 0 list_E-PULSE COOLANT[5]  Extreme  wide coverage  x0.60  h=109/EN 102  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [boxfit] shrunk to x0.73 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_E-PULSE COOLANT|6| ZF TE-ML 21N (approved) |0|0|96.6|109.9| / — НИЗКАЯ ЭЛЕКТРОПРОВОДНОСТЬ (<100 МКСМ/СМ) /  /  / 
+  OVER  page 0 list_E-PULSE COOLANT[6]  ZF TE-ML 21N (approved)   x0.73  h=97/EN 110  lines=0/0  Geogrotesque-Rg,NotoSans-SemiBold,Geogrotesque-SmBd,NotoSans-Regular,Geogrotesque-Rg
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +28 pt at x1.00
+      [widen] ONE GEAR OIL FOR LIMITED  box 858 -> 1144
+      [boxfit] shrunk to x0.72 -- whole text inside the EN design's space
+  EN_CH_E-PULSE LC COOLANT_0[2] ONE GEAR OIL FOR LIMITED-S  [R4 word 1052 > box 858 -> 1053, cap x1.00]  x0.72  h=128/EN 136  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] Why does the e-pulse  ra  2 row(s) opened, block +56 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_1-PURPOSE[3] Why does the e-pulse  rang  x1.00  h=398/EN 338  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK  2 row(s) opened, block +21 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_2[3] TEXT BLOCK  x0.84  h=576/EN 627  NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,Geogrotesque-Lt
+      [accent-leading] BUILT FOR  ELECTRIC    2 row(s) opened, block +62 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_3[3] BUILT FOR  ELECTRIC    x0.80  h=208/EN 279  NotoSans-SemiBoldItalic
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +20 pt at x1.00
+      [boxfit] shrunk to x0.71 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_4|3|TEXT BLOCK|4|4|209.6|186.1|ЖИДКОСТИ ДЛЯ ЭЛЕКТРОМОБИЛЕЙ ДОЛЖНЫ ОТВЕЧАТЬ АКТУАЛЬНЫМ ТРЕБОВАНИЯМ В ТРЁХ КЛЮЧЕВЫХ ОБЛАСТЯХ:
+  OVER  EN_CH_E-PULSE LC COOLANT_4[3] TEXT BLOCK  x0.71  h=210/EN 186  lines=4/4  NotoSans-SemiBold,NotoSans-Light
+      [accent-leading] TEXT BLOCK 2  3 row(s) opened, block +26 pt at x1.00
+      [widen] TEXT BLOCK 2  box 782 -> 1549
+  EN_CH_E-PULSE LC COOLANT_4[2] TEXT BLOCK 2  x1.00  h=199/EN 197  NotoSans-Light+EmojiOneColor+NotoSans-Light+EmojiOneColor+NotoSans-Light+EmojiOneColor+NotoSans-Light
+      [accent-leading] dielectric properties fo  1 row(s) opened, block +20 pt at x1.00
+ROWWARN|EN_CH_E-PULSE LC COOLANT_5|4|3|6|122|258|dielectric properties for safe operation
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_5|4|dielectric properties for safe operation around electrical components|3|6|121.9|258.1|ДИЭЛЕКТРИЧЕСКИЕ СВОЙСТВА ДЛЯ БЕЗОПАСНОЙ РАБОТЫ РЯДОМ С ЭЛЕКТРИЧЕСКИМИ КОМПОНЕНТАМИ
+  OVER  EN_CH_E-PULSE LC COOLANT_5[4] dielectric properties for   x0.57  h=122/EN 258  lines=3/6  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] For cooling loops with c  1 row(s) opened, block +1 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_6[5] For cooling loops with cop  x0.76  h=134/EN 186  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] SUPERIOR CORROSION PROTE  1 row(s) opened, block +23 pt at x1.00
+SHAPEWIDE|EN_CH_E-PULSE LC COOLANT_6|4|1201|849|0.40|SUPERIOR CORROSION PROTECTION
+ROWWARN|EN_CH_E-PULSE LC COOLANT_6|4|1|4|56|432|SUPERIOR CORROSION PROTECTION
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_6|4|SUPERIOR CORROSION PROTECTION|1|4|56.4|432.1|ПРЕВОСХОДНАЯ ЗАЩИТА ОТ КОРРОЗИИ
+  OVER  EN_CH_E-PULSE LC COOLANT_6[4] SUPERIOR CORROSION PROTECT  x0.40  h=56/EN 432  lines=1/4  NotoSans-SemiBoldItalic
+      [accent-leading] stable heat transfer kee  1 row(s) opened, block +20 pt at x1.00
+ROWWARN|EN_CH_E-PULSE LC COOLANT_7|5|3|6|278|258|stable heat transfer keeps batteries and
+  EN_CH_E-PULSE LC COOLANT_7[5] stable heat transfer keeps  x0.72  h=278/EN 258  NotoSans-SemiBold,NotoSans-Regular
+      [widen] EFFECTIVE THERMAL MANAGE  box 1389 -> 1692
+  EN_CH_E-PULSE LC COOLANT_7[4] EFFECTIVE THERMAL MANAGEME  [R4 word 1784 > box 1389 -> 1692, cap x0.94]  x0.94  h=262/EN 432  NotoSans-SemiBoldItalic
+  EN_CH_E-PULSE LC COOLANT_8[4] MATERIAL COMPATIBILITY  x1.00  h=278/EN 271  NotoSans-SemiBoldItalic
+      [accent-leading] safe for new plastics, e  1 row(s) opened, block +12 pt at x1.00
+ROWWARN|EN_CH_E-PULSE LC COOLANT_8|5|3|5|267|258|safe for new plastics, elastomers, and s
+  EN_CH_E-PULSE LC COOLANT_8[5] safe for new plastics, ela  x0.80  h=267/EN 258  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] reduces noise, vibration  1 row(s) opened, block +11 pt at x1.00
+ROWWARN|EN_CH_E-PULSE LC COOLANT_9|5|3|5|111|258|reduces noise, vibration and harshness (
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_9|5|reduces noise, vibration and harshness (NVH) inside the vehicle|3|5|110.6|258.1|СНИЖАЕТ ШУМ, ВИБРАЦИЮ И ЖЁСТКОСТЬ РАБОТЫ АВТОМОБИЛЯ (NVH)
+  OVER  EN_CH_E-PULSE LC COOLANT_9[5] reduces noise, vibration a  x0.57  h=111/EN 258  lines=3/5  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] SMOOTH FRICTION PERFORMA  1 row(s) opened, block +24 pt at x1.00
+      [widen] SMOOTH FRICTION PERFORMA  box 1389 -> 2436
+  EN_CH_E-PULSE LC COOLANT_9[4] SMOOTH FRICTION PERFORMANC  x0.96  h=466/EN 432  NotoSans-SemiBoldItalic
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS[2] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE LC COOLANT_11[4] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] wide coverageSUITABLE FO  2 row(s) opened, block +14 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_11[6] wide coverageSUITABLE FOR   x0.76  h=209/EN 195  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE LC COOLANT_12[2] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] BROAD APPLICABILITYthe r  1 row(s) opened, block +12 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_12[5] BROAD APPLICABILITYthe ran  x0.76  h=315/EN 330  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE LC COOLANT_13[3] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] FUTURE-PROOF designed to  2 row(s) opened, block +18 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_13[5] FUTURE-PROOF designed to e  x0.88  h=342/EN 330  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] product application  1 row(s) opened, block +25 pt at x1.00
+      [widen] product application  box 1021 -> 1138
+  EN_CH_E-PULSE LC COOLANT_14-APPLICATION[4] product application  [R4 word 1115 > box 1021 -> 1138, cap x1.00]  x0.96  h=329/EN 289  NotoSans-SemiBoldItalic
+      [accent-leading] plug and play.Pour strai  2 row(s) opened, block +32 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_15[4] plug and play.Pour straigh  x0.76  h=348/EN 330  NotoSans-SemiBold,NotoSans-Regular
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+  EN_CH_E-PULSE LC COOLANT_15[2] ready to use 2  x1.00  h=286/EN 286  NotoSans-SemiBoldItalic,NotoSans-LightItalic,NotoSans-SemiBoldItalic
+      [accent-leading] DESIGNED FOR INDIRECT CO  1 row(s) opened, block +24 pt at x1.00
+      [widen] DESIGNED FOR INDIRECT CO  box 1007 -> 1725
+  EN_CH_E-PULSE LC COOLANT_16[3] DESIGNED FOR INDIRECT COOL  [R4 word 1404 > box 1007 -> 1725, cap x1.00]  x0.88  h=595/EN 544  NotoSans-Regular,NotoSans-Regular
+      [widen] LOW ELECTRICAL CONDUCTIV  box 1103 -> 1653
+  EN_CH_E-PULSE LC COOLANT_17[3] LOW ELECTRICAL CONDUCTIVIT  [R4 word 1914 > box 1103 -> 1653, cap x0.86]  x0.86  h=412/EN 608  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [accent-leading] for enhanced electrical   2 row(s) opened, block +28 pt at x1.00
+      [widen] for enhanced electrical   box 700 -> 1232
+  EN_CH_E-PULSE LC COOLANT_17[4] for enhanced electrical sa  [R4 word 735 > box 700 -> 1232, cap x1.00]  x1.00  h=123/EN 114  NotoSans-Regular
+      [accent-leading] Meeting the requirements  1 row(s) opened, block +8 pt at x1.00
+  EN_CH_E-PULSE LC COOLANT_18[6] Meeting the requirements o  x0.88  h=278/EN 258  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] EXCELLENTLONG-TERMSTABIL  3 row(s) opened, block +68 pt at x1.00
+      [widen] EXCELLENTLONG-TERMSTABIL  box 1103 -> 1597
+  EN_CH_E-PULSE LC COOLANT_18[4] EXCELLENTLONG-TERMSTABILIT  [R4 word 1565 > box 1103 -> 1597, cap x1.00]  x1.00  h=437/EN 383  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [accent-leading] *BATTERY ELECTRIC VEHICL  1 row(s) opened, block +6 pt at x1.00
+      [boxfit] shrunk to x0.61 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_18|5|*BATTERY ELECTRIC VEHICLE |1|1|22.3|28.9|*АККУМУЛЯТОРНЫЙ ЭЛЕКТРОМОБИЛЬ / 
+  OVER  EN_CH_E-PULSE LC COOLANT_18[5] *BATTERY ELECTRIC VEHICLE   x0.61  h=22/EN 29  lines=1/1  NotoSans-Regular
+  EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES[1] product TECHNICALITIES  x0.80  h=174/EN 213  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.45 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_20|2|*ORGANIC ACID TECHNOLOGY  |1|1|13.9|28.9|*ТЕХНОЛОГИЯ НА ОСНОВЕ ОРГАНИЧЕСКИХ КИСЛОТ /  / 
+  OVER  EN_CH_E-PULSE LC COOLANT_20[2] *ORGANIC ACID TECHNOLOGY    x0.45  h=14/EN 29  lines=1/1  NotoSans-Regular
+      [widen] OAT CORROSION TECHNOLOGY  box 972 -> 1967
+  EN_CH_E-PULSE LC COOLANT_20[3] OAT CORROSION TECHNOLOGY  [R4 word 1300 > box 972 -> 1967, cap x1.00]  x1.00  h=217/EN 215  NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+  EN_CH_E-PULSE LC COOLANT_20[4] organic acids, free of nit  x1.00  h=217/EN 215  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] new generation E-motor a  1 row(s) opened, block +9 pt at x1.00
+      [boxfit] shrunk to x0.41 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_E-PULSE MULTI|7|new generation E-motor and transmission fluid|2|2|49.8|102.1|ОХЛАЖДЕНИЕМ — ЖИДКОСТЬ НОВОГО ПОКОЛЕНИЯ ДЛЯ ЭЛЕКТРОДВИГАТЕЛЯ И ТРАНСМИССИИ
+  OVER  page 0 list_E-PULSE MULTI[7] new generation E-motor and  x0.41  h=50/EN 102  lines=2/2  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading]  for wet motor battery e  1 row(s) opened, block +11 pt at x1.00
+  page 0 list_E-PULSE MULTI[6]  for wet motor battery ele  x0.60  h=81/EN 111  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading]  excellent protection  1 row(s) opened, block +9 pt at x1.00
+      [widen]  excellent protection  box 915 -> 1077
+  page 0 list_E-PULSE MULTI[5]  excellent protection  x1.00  h=53/EN 42  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] ADVANCED FLUID FOR WET E  2 row(s) opened, block +39 pt at x1.00
+      [widen] ADVANCED FLUID FOR WET E  box 801 -> 1112
+  EN_CH_E-PULSE MULTI E-ATF FLUID_0[1] ADVANCED FLUID FOR WET E-M  [R4 word 868 > box 801 -> 1112, cap x1.00]  x0.64  h=114/EN 136  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] Why does the e-pulse  ra  2 row(s) opened, block +56 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE[4] Why does the e-pulse  rang  x1.00  h=398/EN 338  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK  2 row(s) opened, block +21 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_2[3] TEXT BLOCK  x0.84  h=580/EN 627  NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,Geogrotesque-Lt
+      [accent-leading] BUILT FOR  ELECTRIC    2 row(s) opened, block +62 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_3[2] BUILT FOR  ELECTRIC    x0.80  h=208/EN 279  NotoSans-SemiBoldItalic
+      [accent-leading] TEXT BLOCK 3  1 row(s) opened, block +20 pt at x1.00
+      [boxfit] shrunk to x0.71 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_4|1|TEXT BLOCK 3|4|4|209.6|186.1|ЖИДКОСТИ ДЛЯ ЭЛЕКТРОМОБИЛЕЙ ДОЛЖНЫ ОТВЕЧАТЬ АКТУАЛЬНЫМ ТРЕБОВАНИЯМ В ТРЁХ КЛЮЧЕВЫХ ОБЛАСТЯХ:
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_4[1] TEXT BLOCK 3  x0.71  h=210/EN 186  lines=4/4  NotoSans-SemiBold,NotoSans-Light
+      [accent-leading] TEXT BLOCK 2  3 row(s) opened, block +26 pt at x1.00
+      [widen] TEXT BLOCK 2  box 782 -> 1549
+  EN_CH_E-PULSE MULTI E-ATF FLUID_4[2] TEXT BLOCK 2  x1.00  h=199/EN 197  NotoSans-Light+EmojiOneColor+NotoSans-Light+EmojiOneColor+NotoSans-Light+EmojiOneColor+NotoSans-Light
+      [accent-leading] high electrical resistiv  1 row(s) opened, block +9 pt at x1.00
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_5|4|3|8|263|330|high electrical resistivity for safe ope
+  EN_CH_E-PULSE MULTI E-ATF FLUID_5[4] high electrical resistivit  x0.68  h=263/EN 330  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] across copper, aluminium  1 row(s) opened, block +2 pt at x1.00
+      [widen] across copper, aluminium  box 678 -> 1162
+  EN_CH_E-PULSE MULTI E-ATF FLUID_6[4] across copper, aluminium a  [R4 word 726 > box 678 -> 1162, cap x1.00]  x1.00  h=291/EN 258  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] helps remove heat from t  1 row(s) opened, block +9 pt at x1.00
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_7|5|helps remove heat from the e-motor while lubricating the transmission|5|6|143.0|258.1|ПОМОГАЕТ ОТВОДИТЬ ТЕПЛО ОТ ЭЛЕКТРОДВИГАТЕЛЯ И ОДНОВРЕМЕННО СМАЗЫВАЕТ ТРАНСМИССИЮ
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_7[5] helps remove heat from the  x0.57  h=143/EN 258  lines=5/6  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [widen] EFFECTIVE THERMAL MANAGE  box 1389 -> 1692
+  EN_CH_E-PULSE MULTI E-ATF FLUID_7[4] EFFECTIVE THERMAL MANAGEME  [R4 word 1784 > box 1389 -> 1692, cap x0.94]  x0.94  h=262/EN 432  NotoSans-SemiBoldItalic
+  EN_CH_E-PULSE MULTI E-ATF FLUID_8[4] MATERIAL COMPATIBILITY  x1.00  h=278/EN 271  NotoSans-SemiBoldItalic
+      [accent-leading] safe for new plastics, e  1 row(s) opened, block +12 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_8[5] safe for new plastics, ela  x0.68  h=178/EN 186  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] reduces noise, vibration  1 row(s) opened, block +11 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_9[5] reduces noise, vibration a  x1.00  h=265/EN 258  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS[6] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+      [accent-leading] wide coveragenext-genera  2 row(s) opened, block +14 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[8] wide coveragenext-generati  x0.72  h=249/EN 339  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits 2  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[5] key benefits 2  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE MULTI E-ATF FLUID_12[3] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] WIDE SPECTRUM OF APPLICA  2 row(s) opened, block +17 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_12[6] WIDE SPECTRUM OF APPLICATI  x0.76  h=269/EN 263  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits 2  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_E-PULSE MULTI E-ATF FLUID_13[4] key benefits 2  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] FUTURE-PROOF Engineered   2 row(s) opened, block +28 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_13[7] FUTURE-PROOF Engineered to  x0.80  h=290/EN 330  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] product application  1 row(s) opened, block +25 pt at x1.00
+      [widen] product application  box 1021 -> 1138
+  EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION[5] product application  [R4 word 1115 > box 1021 -> 1138, cap x1.00]  x0.96  h=329/EN 289  NotoSans-SemiBoldItalic
+      [accent-leading] purpose  1 row(s) opened, block +31 pt at x1.00
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+  EN_CH_E-PULSE MULTI E-ATF FLUID_15[2] purpose  x0.64  h=119/EN 147  NotoSans-SemiBoldItalic
+      [accent-leading] BUILT FOR WET E-MOTOR AP  1 row(s) opened, block +11 pt at x1.00
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_15|4|3|5|254|267|BUILT FOR WET E-MOTOR APPLICATIONS in Ba
+  EN_CH_E-PULSE MULTI E-ATF FLUID_15[4] BUILT FOR WET E-MOTOR APPL  x0.76  h=254/EN 267  NotoSans-Regular
+      [accent-leading] OUTSTANDING MATERIAL AND  2 row(s) opened, block +14 pt at x1.00
+      [widen] OUTSTANDING MATERIAL AND  box 1002 -> 1717
+  EN_CH_E-PULSE MULTI E-ATF FLUID_16[2] OUTSTANDING MATERIAL AND W  [R4 word 1222 > box 1002 -> 1717, cap x1.00]  x1.00  h=721/EN 834  NotoSans-Regular,NotoSans-Regular
+      [accent-leading] ENGINEERED FOR DIRECT HE  1 row(s) opened, block +25 pt at x1.00
+      [widen] ENGINEERED FOR DIRECT HE  box 1090 -> 2029
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_17|2|3|5|515|629|ENGINEERED FOR DIRECT HEAT TRANSFER
+  EN_CH_E-PULSE MULTI E-ATF FLUID_17[2] ENGINEERED FOR DIRECT HEAT  [R4 word 1176 > box 1090 -> 2029, cap x1.00]  x1.00  h=515/EN 629  NotoSans-SemiBoldItalic
+      [accent-leading] cools e-motors efficient  1 row(s) opened, block +9 pt at x1.00
+  EN_CH_E-PULSE MULTI E-ATF FLUID_17[3] cools e-motors efficiently  x0.84  h=269/EN 258  NotoSans-Regular
+  EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES[2] product TECHNICALITIES  x0.80  h=174/EN 213  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [widen] API GR III base oil  box 888 -> 1270
+  EN_CH_E-PULSE MULTI E-ATF FLUID_19[2] API GR III base oil  x1.00  h=217/EN 213  NotoSans-SemiBoldItalic
+      [accent-leading] with an additive package  1 row(s) opened, block +16 pt at x1.00
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_19|3|3|6|255|215|with an additive package designed specif
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_19|3|with an additive package designed specifically for wet-motor BEV transmissions|3|6|255.3|215.0|И ПАКЕТ ПРИСАДОК, РАЗРАБОТАННЫЙ СПЕЦИАЛЬНО ДЛЯ ТРАНСМИССИЙ ЭЛЕКТРОМОБИЛЕЙ С ЭЛЕКТРОДВИГАТЕЛЕМ, РАБОТАЮЩИМ В МАСЛЕ
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_19[3] with an additive package d  x0.68  h=255/EN 215  lines=3/6  NotoSans-Regular,NotoSans-SemiBold
+  [chapter] EN_CH_E-PULSE LC COOLANT_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE LC COOLANT_3  one size x0.80 across 1 part(s)
+  [chapter] EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE LC COOLANT_14-APPLICATION  one size x0.96 across 1 part(s)
+  [chapter] EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES  one size x0.80 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_3  one size x0.80 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION  one size x0.96 across 1 part(s)
+  [chapter] EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES  one size x0.80 across 1 part(s)
+  harmonized 6 layer(s) down to their screen cohort's shrink factor
+  cleared 2 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_RU__fit.aep  exists=true
+SUMMARY applied=70 missed=0 shrunk=39 overflow=12 font-substituted=0 row-mismatch=9 row-forced=3 box-clipped=0 shape-wide=1 frame-clipped=0 word-broken=0 paint-failed=6 paint-swapped=0 chapter-uniform=4 frame-deep-shrunk=0 accent-leading=78 row-gap=0
+SHAPEWARN 1 single-line box layer(s) still wider than the EN span after the rescue -- text can overrun backing artwork.  See SHAPEWIDE| lines above.  Do not ship this output.
+ROWWARN 9 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

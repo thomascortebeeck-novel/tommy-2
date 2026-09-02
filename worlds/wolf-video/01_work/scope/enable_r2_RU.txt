@@ -1,0 +1,4 @@
+# WL ENABLE round-2 scope for RU - 2 comps, head status != Approved
+# comp | new comments | mp4 basename
+PTA_2|1|RU_WL_AMF26_360Tree_HOME-ENABLE-TRAINING_PTA_2.mp4
+Technical Services_3|1|RU_WL_AMF26_360Tree_HOME-ENABLE-TECH SUP+CONSULT_Technical Services_3.mp4

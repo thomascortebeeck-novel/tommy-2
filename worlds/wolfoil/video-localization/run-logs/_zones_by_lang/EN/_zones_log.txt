@@ -1,0 +1,65 @@
+PROJECT C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep
+  text layers seen: 5
+EN_CH_COOLANT_0: 5 zones
+  text layers seen: 3
+EN_CH_COOLANT_1-PURPOSE: 3 zones
+  text layers seen: 2
+EN_CH_COOLANT_10-KEYBENEFITS: 2 zones
+  text layers seen: 3
+EN_CH_COOLANT_11: 3 zones
+  text layers seen: 3
+EN_CH_COOLANT_12: 3 zones
+  text layers seen: 4
+EN_CH_COOLANT_13: 4 zones
+  text layers seen: 3
+EN_CH_COOLANT_14: 3 zones
+  text layers seen: 2
+EN_CH_COOLANT_15-APPLICATION: 2 zones
+  text layers seen: 4
+EN_CH_COOLANT_16: 4 zones
+  text layers seen: 2
+EN_CH_COOLANT_17: 2 zones
+  text layers seen: 3
+EN_CH_COOLANT_18: 3 zones
+  text layers seen: 4
+EN_CH_COOLANT_19: 4 zones
+  text layers seen: 3
+EN_CH_COOLANT_2: 3 zones
+  text layers seen: 2
+EN_CH_COOLANT_20-TECHNICALITIES: 2 zones
+  text layers seen: 4
+EN_CH_COOLANT_21: 4 zones
+  text layers seen: 10
+EN_CH_COOLANT_3-COMPOSITION: 10 zones
+  text layers seen: 5
+EN_CH_COOLANT_4: 5 zones
+  text layers seen: 14
+EN_CH_COOLANT_5-COOLANT: 14 zones
+  text layers seen: 2
+EN_CH_COOLANT_6-ESSENTIALS: 2 zones
+  text layers seen: 4
+EN_CH_COOLANT_7: 4 zones
+  text layers seen: 4
+EN_CH_COOLANT_8: 4 zones
+  text layers seen: 7
+EN_CH_COOLANT_9: 7 zones
+  text layers seen: 5
+EN_CH_PRO MTF 80W90_0: 5 zones
+  text layers seen: 3
+EN_CH_PRO MTF 80W90_1-PURPOSE: 3 zones
+  text layers seen: 3
+EN_CH_PRO MTF 80W90_2: 3 zones
+  text layers seen: 2
+EN_CH_PRO MTF 80W90_3-ESSENTIALS: 2 zones
+  text layers seen: 2
+EN_CH_PRO MTF 80W90_4-KEYBENEFITS: 2 zones
+  text layers seen: 4
+EN_CH_PRO MTF 80W90_5: 4 zones
+  text layers seen: 5
+EN_CH_PRO MTF 80W90_6: 5 zones
+  text layers seen: 6
+EN_CH_PRO MTF 80W90_7: 6 zones
+  text layers seen: 2
+EN_CH_PRO MTF 80W90_8-SPECS: 2 zones
+  text layers seen: 4
+EN_CH_PRO MTF 80W90_9: 4 zones

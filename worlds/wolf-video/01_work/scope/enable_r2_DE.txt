@@ -1,0 +1,9 @@
+# WL ENABLE round-2 scope for DE - 7 comps, head status != Approved
+# comp | new comments | mp4 basename
+Co-Visits_2|2|DE_WL_AMF26_360Tree_HOME-ENABLE-TECH SUP+CONSULT_Co-Visits_2.mp4
+Lubriscan Oil Analysis_3|2|DE_WL_AMF26_360Tree_HOME-ENABLE-TECH SUP+CONSULT_Lubriscan Oil Analysis_3.mp4
+P&O Training_3|1|DE_WL_AMF26_360Tree_HOME-ENABLE-TRAINING_P&O Training_3.mp4
+PTA_1|2|DE_WL_AMF26_360Tree_HOME-ENABLE-TRAINING_PTA_1.mp4
+PTA_2|2|DE_WL_AMF26_360Tree_HOME-ENABLE-TRAINING_PTA_2.mp4
+PTA_3|1|DE_WL_AMF26_360Tree_HOME-ENABLE-TRAINING_PTA_3.mp4
+Technical Services_3|1|DE_WL_AMF26_360Tree_HOME-ENABLE-TECH SUP+CONSULT_Technical Services_3.mp4

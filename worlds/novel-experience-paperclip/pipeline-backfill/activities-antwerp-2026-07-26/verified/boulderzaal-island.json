@@ -1,0 +1,28 @@
+{
+  "name": "Boulderzaal The Island",
+  "groupSize": {
+    "couplesOk": true,
+    "minParty": 1,
+    "note": "Day pass sold per person (€14.50, 'on behalf of one person'); a party of 2 books trivially. Min age 8 with parental supervision, 12 without."
+  },
+  "bookingLeadTime": {
+    "shortNoticeOk": true,
+    "minNoticeHours": 0,
+    "note": "Walk-in gym, no reservation required. Site: 'easy to walk in and get started straight away.' No certification needed; first-timers get a short safety intro on arrival."
+  },
+  "availability": {
+    "type": "opening_hours",
+    "openHours": {
+      "monday": "11:00-23:00",
+      "tuesday": "11:00-23:00",
+      "wednesday": "11:00-23:00",
+      "thursday": "14:00-23:00",
+      "friday": "11:00-23:00",
+      "saturday": "10:00-22:00",
+      "sunday": "10:00-22:00"
+    },
+    "note": "On-demand bouldering; bookable any time within opening hours. Hours may vary on public holidays."
+  },
+  "verdict": "keep",
+  "reason": "Walk-in bouldering gym; per-person day pass, couples/pairs fine; open-hours availability captured."
+}

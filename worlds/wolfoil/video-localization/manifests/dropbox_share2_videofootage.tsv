@@ -1,0 +1,11 @@
+# Share 2 (CH product display Motion folder): the SIX Video footage
+# subfolders, discovered 11 Aug late evening to hold most of the "57 missing"
+# Champion files (designer-side alias paths in the .aep binaries point here).
+# Fetched into _refetch/ then merged, because the early pilot fetch left
+# partial copies that would make fetch_dropbox.py skip the whole folder.
+dir	Assets/Video footage/_refetch/Coolant	https://www.dropbox.com/scl/fo/4xy9mn4v622eds4iypqri/APEsWndLVkDU0k7dQEj-qoQ/Assets/Video%20footage/Coolant?rlkey=n18kijl1qvmgew91ppu63j8ps
+dir	Assets/Video footage/_refetch/E-Pulse	https://www.dropbox.com/scl/fo/4xy9mn4v622eds4iypqri/AJ0Z6cc4EW_60D0Ydjd1FZs/Assets/Video%20footage/E-Pulse?rlkey=n18kijl1qvmgew91ppu63j8ps
+dir	Assets/Video footage/_refetch/Hydro HD	https://www.dropbox.com/scl/fo/4xy9mn4v622eds4iypqri/AJZ6L_y3eKTfIDukDwzaTik/Assets/Video%20footage/Hydro%20HD?rlkey=n18kijl1qvmgew91ppu63j8ps
+dir	Assets/Video footage/_refetch/OEM Specific	https://www.dropbox.com/scl/fo/4xy9mn4v622eds4iypqri/ADwhsTAZPdaqGBmKB9UHxas/Assets/Video%20footage/OEM%20Specific?rlkey=n18kijl1qvmgew91ppu63j8ps
+dir	Assets/Video footage/_refetch/Pro Racing	https://www.dropbox.com/scl/fo/4xy9mn4v622eds4iypqri/AFVBaaPB-fNi58cZradcVC8/Assets/Video%20footage/Pro%20Racing?rlkey=n18kijl1qvmgew91ppu63j8ps
+dir	Assets/Video footage/_refetch/shutterstock	https://www.dropbox.com/scl/fo/4xy9mn4v622eds4iypqri/AAiUqMA-Go0Sttr0UigoLf8/Assets/Video%20footage/shutterstock?rlkey=n18kijl1qvmgew91ppu63j8ps

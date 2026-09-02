@@ -1,0 +1,121 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "Klimzaal Wallstreet (Klimclub KAJOE)",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.klimzaalwallstreet.be/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://www.klimzaalwallstreet.be/"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Klimzaal Wallstreet (Klimclub KAJOE vzw)",
+      "phone": "+32 3 325 17 43",
+      "email": "info@kajoe.be",
+      "website": "https://www.klimzaalwallstreet.be/",
+      "description": "Indoor climbing hall in Deurne (Antwerp) offering rope/length climbing, bouldering, a Kilter board and a large Speleobox. Run in partnership with climbing club KAJOE. Experienced climbers walk in during opening hours without booking; beginners book a monitor or take a course.",
+      "bookingChannel": "walk_in",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://www.klimzaalwallstreet.be/"
+      }
+    },
+    "activity": {
+      "name": "Klimzaal Wallstreet (Klimclub KAJOE)",
+      "lat": 51.2313385,
+      "lng": 4.4435301,
+      "priceTier": 2,
+      "durationMin": 120,
+      "capacityMin": 1,
+      "capacityMax": 20,
+      "indoorOutdoor": "indoor",
+      "weatherSensitive": false,
+      "language": "nl",
+      "address": "Van Duyststraat 16, 2100 Deurne (Antwerpen), Belgium",
+      "descriptionNl": "Klimzaal Wallstreet in hartje Deurne (sinds 1989) is een gezellige indoorklimzaal met lengteklimmen (touwklimmen), boulderen, een verstelbaar Kilter board en een grote speleobox. Ervaren klimmers komen vrij klimmen tijdens de openingsuren zonder reservatie; beginners boeken een monitor of volgen een beginnerscursus. Materiaalverhuur (klimschoenen, gordel en zekeringsmateriaal) is ter plaatse mogelijk.",
+      "descriptionEn": "Klimzaal Wallstreet, in the heart of Deurne since 1989, is a cozy indoor climbing hall offering rope (length) climbing, bouldering, an adjustable Kilter board and a large speleobox (caving box). Experienced climbers walk in during opening hours with no reservation; beginners book an instructor or take a beginner course. Climbing shoes, harness and belay gear can be rented on site.",
+      "accessibilityFlags": [],
+      "themeTags": ["adventurous", "sporty", "active", "challenge"],
+      "categories": [
+        { "category": "sports", "weight": 0.9 },
+        { "category": "adventure", "weight": 0.7 }
+      ]
+    },
+    "imageSourceUrls": [
+      "https://cms.ice.be/images/978/268790965-1716078708586331-1388028418430599446-n.jpg",
+      "https://cms.ice.be/images/978/mg-7419-kopie.jpg",
+      "https://cms.ice.be/images/978/mg-7673-kopie.jpg"
+    ],
+    "funFact": "The hall was created in 1989 in the heart of Deurne; in 2014 it was taken over by the two Mercelis brothers, who as young kids in the hall's early years had helped build the climbing walls by hand themselves.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "18:00-23:00",
+      "tue": "14:00-23:00",
+      "wed": "09:30-23:00",
+      "thu": "14:00-23:00",
+      "fri": "09:30-23:00",
+      "sat": "12:00-18:00",
+      "sun": "11:00-18:00"
+    },
+    "googleRating": null,
+    "phobiaAttributes": ["heights"],
+    "groupSize": {
+      "min": 1,
+      "max": 20,
+      "couplesOk": true,
+      "note": "Drop-in for individuals and small parties (party of 2 fine). Larger groups, birthdays, schools and companies handled via group booking forms; drop-in capacity is flexible."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 0,
+      "shortNoticeOk": true,
+      "note": "Experienced climbers: no booking, just walk in during opening hours. Beginners without rope-technique knowledge must pre-book a monitor (€30/hr) or take a beginner course."
+    },
+    "availability": {
+      "type": "opening_hours",
+      "openHours": {
+        "mon": "18:00-23:00",
+        "tue": "14:00-23:00",
+        "wed": "09:30-23:00",
+        "thu": "14:00-23:00",
+        "fri": "09:30-23:00",
+        "sat": "12:00-18:00",
+        "sun": "11:00-18:00"
+      },
+      "note": "Sept–June schedule. Fri during school holidays/public holidays opens 14:00 instead of 09:30. July–August has separate summer hours (not fully captured — verify before publishing)."
+    },
+    "notes": "Booking: NOT bookable online and no upfront/online payment — pay on-site (klimbeurt/length+boulder €14; student €11; child ≤13 €8; boulder session €11; speleobox €6; 10-turn card €130; 1-month pass €75; monitor €30/hr; shoe rental €3; harness+belay rental €3). Set bookingChannel=walk_in accordingly. Address & coordinates from UiTinVlaanderen + geocoding (Van Duyststraat 16, 2100 Deurne). Phone 03 325 17 43; club email info@kajoe.be (venue uses per-topic contact forms rather than a direct booking email). googleRating omitted: no reliable rating/count found (aggregator listed 'no reviews'; one search claimed '5 stars' but unverified — do not publish a rating without confirming on Google Maps). phobiaAttributes=heights for rope climbing; the OPTIONAL speleobox additionally involves enclosed_spaces + darkness (not the core activity, so not flagged on the main array). accessibilityFlags left empty — a multi-level climbing hall is unlikely wheelchair-accessible and involves stairs/standing; not confirmed either way, so omitted per vocab rules. language=nl confirmed; English likely spoken but unconfirmed. capacityMax=20 is an estimate for drop-in; venue has no strict cap and takes larger groups by arrangement. Optional activities on site: bouldering, Kilter board training wall, speleobox."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.85,
+      "confidence": 0.9,
+      "rationale": "Physically demanding indoor climbing/bouldering — high exertion, adrenaline, sustained effort."
+    },
+    "handson_spectator": {
+      "value": -0.95,
+      "confidence": 0.95,
+      "rationale": "Fully participatory; you climb yourself. Zero spectator component."
+    },
+    "novelty_comfort": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Indoor climbing is an out-of-the-ordinary, slightly adventurous outing for most couples, though climbing gyms are a familiar format."
+    },
+    "heady_sensory": {
+      "value": 0.15,
+      "confidence": 0.4,
+      "rationale": "Embodied, kinesthetic and adrenaline-driven (sensory-leaning), but bouldering routes add a problem-solving/puzzle element that pulls slightly heady."
+    },
+    "lively_intimate": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Social sport-club atmosphere, can get busy on weekends; still self-paced enough for a focused two-person session."
+    }
+  }
+}

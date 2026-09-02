@@ -1,0 +1,86 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Staff's Kantine",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://staffskantine.be",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "phone": "+32 3 293 63 81",
+      "email": "info@staffskantine.be",
+      "note": "No online booking widget/provider found on official site or aggregators; site only exposes Contact (phone + email). Reviews describe reservations arranged by phone/personal contact. Fails the bookable-online-no-prepayment gate — human review needed."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Staff's Kantine",
+      "phone": "+32 3 293 63 81",
+      "email": "info@staffskantine.be",
+      "website": "https://staffskantine.be",
+      "description": "Tiny, cosy neighbourhood restaurant a stone's throw from the Royal Museum of Fine Arts (KMSKA). A 'wild kitchen' of local products and Belgian classics with a personal twist, a short chalkboard menu that changes often, and carefully chosen biodynamic wines.",
+      "bookingChannel": "phone",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "phone": "+32 3 293 63 81",
+        "email": "info@staffskantine.be"
+      }
+    },
+    "restaurant": {
+      "name": "Staff's Kantine",
+      "lat": 51.2068,
+      "lng": 4.393,
+      "priceTier": 3,
+      "address": "Graaf van Egmontstraat 19, 2000 Antwerpen, Belgium",
+      "descriptionNl": "De wilde keuken met harmonieuze smaken. Bij Staff's Kantine brengen we een schilderspalet van lokale producten, Belgische klassiekers en een persoonlijke twist op jouw bord, op een handworp van het Museum van Schone Kunsten. Onze kleine kaart schetsen we op speelse krijtborden in een eclectisch knus interieur, met een waaier aan biodynamische wijnen en vriendelijke bediening.",
+      "descriptionEn": "A wild kitchen of harmonious flavours. At Staff's Kantine we bring a painter's palette of local produce and Belgian classics with a personal twist, a stone's throw from the Museum of Fine Arts. A small menu sketched on playful chalkboards in an eclectic, cosy interior, paired with biodynamic wines and warm, unobtrusive service.",
+      "foodTypes": ["belgian", "seafood"],
+      "themeTags": ["cozy", "intimate"]
+    },
+    "funFact": "The restaurant sits 'op een handworp' (a stone's throw) from the Royal Museum of Fine Arts Antwerp (KMSKA) in the Zuid district.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "tue": "18:00-22:00",
+      "wed": "18:00-22:00",
+      "thu": "18:00-22:00",
+      "fri": "18:00-22:00",
+      "sat": "18:00-22:00"
+    },
+    "gameMenu": {
+      "starter": [{ "name": "Ceviche" }, { "name": "Burrata" }],
+      "main": [{ "name": "Mussels in white wine" }],
+      "dessert": []
+    },
+    "notes": "Booking: NO online reservation channel confirmed — official site and aggregators only surface phone/email contact; reviewers describe securing tables by phone/personal contact. Does not meet the bookable-online, no-upfront-payment requirement; flag for human. Coordinates (51.2068, 4.393) are approximate from the street address (Graaf van Egmontstraat 19, Antwerp Zuid) — verify. gameMenu dishes are examples pulled from reviews (mussels, ceviche, burrata); the chalkboard menu changes frequently, so treat as illustrative, not fixed. capacityMax not confirmed (described as tiny, ~15-20 tables) — omitted. No confirmed aggregate Google rating value/count available (RestaurantGuru shows ~252 platform reviews, sentiment strongly positive, mostly 5/5) — googleRating omitted. accessibilityFlags omitted (unconfirmed). Dietary flags (vegetarian/vegan) not confirmed on the changing menu — omitted."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Tiny, cosy living-room feel; relaxed, unhurried neighbourhood dining rather than high-energy."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Standard served sit-down restaurant; guests are served, no participation."
+    },
+    "novelty_comfort": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "'Wild kitchen' and a frequently changing chalkboard menu lean novel, but Belgian classics and cosy familiarity pull back toward comfort; net near neutral."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, indulgent 'festival for the palate' with biodynamic wine pairings; sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Very small, cosy interior with a mostly-local crowd; intimate and quiet, not a buzzy venue."
+    }
+  }
+}

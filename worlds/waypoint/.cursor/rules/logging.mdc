@@ -1,0 +1,34 @@
+---
+description: Essential logging for features; dev-only where appropriate.
+globs: lib/**/*.dart
+---
+# Logging
+
+Add **essential logging** for features and key code paths so debugging and support are easier. Logging should be **safe for production** (no secrets, minimal PII) and **dev-only** when verbose or sensitive.
+
+## How we log
+
+- **Logger:** Use `package:waypoint/utils/logger.dart`. It provides:
+  - `Log.i(tag, message)` for info
+  - `Log.w(tag, message)` for warning
+  - `Log.e(tag, message, [error, stack])` for error (optionally with exception and stack trace)
+- **Tag:** Use a short, consistent tag per area (e.g. TripService, Footprint, Auth) so logs are filterable in the console.
+- **No raw print() for feature logging:** Prefer Log for consistency and timestamps. Use debugPrint only for one-off debug and guard it (see below).
+
+## Dev-only logging
+
+- For **verbose** or **sensitive** logs (e.g. request/response bodies, detailed state), guard with **kDebugMode** so they never run in production:
+  - `if (kDebugMode) Log.i('Tag', '...');`
+  - Or `if (kDebugMode) debugPrint('...');`
+- Import `package:flutter/foundation.dart` for kDebugMode.
+- **Never log:** Passwords, tokens, API keys, or full payloads that might contain PII. Redact or omit (e.g. key prefix only).
+
+## What to log
+
+- **Errors:** Use Log.e when catching exceptions or when an operation fails (e.g. Firestore error, network failure). Include a short message and optionally the error/stack.
+- **Important actions:** Use Log.i for key user or system actions (e.g. Trip created, Checkout started) so support can correlate behavior. Keep messages short and non-PII.
+- **Warnings:** Use Log.w for recoverable issues (e.g. missing optional config, fallback taken).
+
+## Reference
+
+- Example usage: lib/services/trip_service.dart (debugPrint with [TripService]-style tags), lib/utils/google_maps_loader_web.dart (Log.i with redacted key prefix). Prefer Log over ad-hoc debugPrint for anything that should stay in the codebase.

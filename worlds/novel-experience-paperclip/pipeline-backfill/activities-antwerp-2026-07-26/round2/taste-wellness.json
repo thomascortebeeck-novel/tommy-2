@@ -1,0 +1,192 @@
+[
+  {
+    "name": "Cross Roast – Koffieproeverij Level 1 (coffee cupping)",
+    "category": "tasting",
+    "url": "https://www.crossroast.be/evenement-workshops/koffie-workshops/koffieproeverij-level-1/",
+    "bookingUrl": "https://www.crossroast.be/workshops/koffie/",
+    "address": "Specialty Koffiebranderij Cross Roast, Oude Beurs 28, 2000 Antwerpen",
+    "priceNote": "€55 per person, 2–3h workshop; cup/taste 6 specialty coffees + roasting demo, plantation-to-cup story",
+    "groupSize": {
+      "min": 1,
+      "max": null,
+      "couplesOk": true,
+      "note": "Public scheduled workshop – book individual seats, so a party of 2 simply books 2 spots. No minimum-group requirement (Cross Roast also sells private group workshops separately, but the public cupping is per-seat)."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 48,
+      "shortNoticeOk": true,
+      "note": "Ticketed seats on fixed dates; bookable up to the session while seats remain. Sat 1 Aug 2026 shows 'Volzet' (full), so short-notice depends on the next open Saturday having free seats."
+    },
+    "availability": {
+      "type": "scheduled_sessions",
+      "note": "Runs on scheduled Saturdays 14:00–16:00 at the Antwerp roastery. Dates listed on the workshop/agenda page.",
+      "sessionCalendarUrl": "https://www.crossroast.be/workshops/koffie/",
+      "upcomingSessions": [
+        "Sat 1 Aug 2026 14:00–16:00 (VOLZET/full)",
+        "Sat 8 Aug 2026 14:00–16:00"
+      ]
+    },
+    "upfrontPayment": true,
+    "freeCancel": "unknown – ticketed workshop, check T&C",
+    "verdict": "pass",
+    "reason": "Central Antwerp specialty-coffee cupping; per-seat public booking so a couple books 2 spots; scheduled Saturday sessions"
+  },
+  {
+    "name": "The Tasting Room by Our Daily Bottle (wine tasting flight)",
+    "category": "tasting",
+    "url": "https://ourdailybottle.com/pages/the-tasting-room",
+    "bookingUrl": "https://app.acuityscheduling.com/schedule.php?owner=22371316",
+    "address": "Vlaamsekaai 62, 2000 Antwerpen",
+    "priceNote": "Guided Wine Tasting €25pp (6 wines + snack + sommelier, 1.5h); Premium €40pp (champagne + 6 wines + charcuterie). Also self-serve automated wine wall (16 world wines, prepaid card, taster/small/full glass) during opening hours.",
+    "groupSize": {
+      "min": 2,
+      "max": null,
+      "couplesOk": true,
+      "note": "Organized guided tastings sold per person (2 is fine); the self-serve automated wine bar is walk-in for any party incl. 2. No min-group barrier for couples."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 48,
+      "shortNoticeOk": true,
+      "note": "Guided tastings booked online via Acuity scheduling (pick an open slot, incl. near-term). Self-serve wine wall is walk-in during opening hours – effectively zero notice."
+    },
+    "availability": {
+      "type": "opening_hours_plus_scheduled",
+      "note": "Store/self-serve wine wall open Tue–Sat 10:00–23:00. Guided/premium tastings run on scheduled slots booked through the Acuity calendar.",
+      "sessionCalendarUrl": "https://app.acuityscheduling.com/schedule.php?owner=22371316",
+      "upcomingSessions": [
+        "Tue–Sat 10:00–23:00 walk-in wine wall",
+        "Guided tasting slots via Acuity (dates on booking calendar)"
+      ]
+    },
+    "upfrontPayment": true,
+    "freeCancel": "unknown – Acuity booking; self-serve wall is pay-on-site",
+    "verdict": "pass",
+    "reason": "Antwerp Zuid wine-experience store; €25/€40pp guided flights for 2 + walk-in self-serve wine wall; online + walk-in booking"
+  },
+  {
+    "name": "JOYT Antwerpen – Karaoke Box",
+    "category": "social",
+    "url": "https://www.joyt.eu/antwerpen/karaoke-box/",
+    "bookingUrl": "https://www.joyt.eu/booking/",
+    "address": "Noorderlaan 33, 2030 Antwerpen (naast Kinepolis)",
+    "priceNote": "Karaoke Box + Quiz: €7.50pp for 1H, €17pp for 2H (private box, 4K screens, wireless mics, iPads). Food+drink 'formules' exist too but those are the 6+ packages.",
+    "groupSize": {
+      "min": 2,
+      "max": 25,
+      "couplesOk": true,
+      "note": "22 private karaoke boxes for 2 to 25 people – a couple can book a box. Note: the ENJOY/SUPER/ALL-IN food formules are valid from 6 people online, but the plain per-person karaoke-box rate applies to a party of 2."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 48,
+      "shortNoticeOk": true,
+      "note": "Online booking via joyt.eu/booking selecting box + timeslot; near-term/same-week slots bookable subject to availability."
+    },
+    "availability": {
+      "type": "opening_hours_timeslots",
+      "note": "Evening/daytime timeslots booked online; box reserved per 1H or 2H block. Open most days (bar/restaurant venue).",
+      "sessionCalendarUrl": "https://www.joyt.eu/booking/",
+      "upcomingSessions": [
+        "Bookable 1H (€7.50pp) or 2H (€17pp) box slots via online calendar"
+      ]
+    },
+    "upfrontPayment": true,
+    "freeCancel": "unknown – online reservation, check T&C",
+    "verdict": "pass",
+    "reason": "Private karaoke box for 2 in Antwerp; clear per-person rate, online timeslot booking, short-notice friendly"
+  },
+  {
+    "name": "Chocolate Nation – Weekend chocolate workshop (tasting + making)",
+    "category": "tasting",
+    "url": "https://www.chocolatenation.be/en/chocolate-workshops-courses/weekend-workshops",
+    "bookingUrl": "https://www.chocolatenation.be/en/workshops",
+    "address": "Koningin Astridplein 7, 2018 Antwerpen (heart of Antwerp, near Central Station)",
+    "priceNote": "1h weekend workshop ≈€55pp incl. museum entrance + take-home chocolate; begins with a tasting of chocolate, then hands-on mendiants/lollies. 2h bean-to-bar variant also offered.",
+    "groupSize": {
+      "min": 1,
+      "max": null,
+      "couplesOk": true,
+      "note": "At weekends and during school holidays it can be booked on an INDIVIDUAL basis (you join a mixed group), so a couple books 2 tickets. Private bookings need 10+ (pay for 10 if fewer) – avoided by using the individual weekend option."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 48,
+      "shortNoticeOk": true,
+      "note": "Ticketed dated sessions; dates shown at ticket checkout. Bookable near-term while seats in the mixed group remain."
+    },
+    "availability": {
+      "type": "scheduled_sessions",
+      "note": "Individual-basis 1h workshops run on weekends and during school holidays; specific dates appear when booking a ticket.",
+      "sessionCalendarUrl": "https://www.chocolatenation.be/en/chocolate-workshops-courses/weekend-workshops",
+      "upcomingSessions": [
+        "Weekend + school-holiday sessions (dates at ticket checkout)"
+      ]
+    },
+    "upfrontPayment": true,
+    "freeCancel": "unknown – ticketed, check T&C",
+    "verdict": "pass",
+    "reason": "Central Antwerp chocolate tasting + hands-on making; individual weekend booking works for a couple; not the excluded Chocalicious"
+  },
+  {
+    "name": "Comedy Sessions @ Kavka – English comedy / open-mic night",
+    "category": "social",
+    "url": "https://www.eventbrite.be/e/english-comedy-night-in-antwerp-comedy-sessions-kavka-tickets-1989389384201",
+    "bookingUrl": "https://www.eventbrite.com/d/belgium--antwerpen/comedy/",
+    "address": "Kavka Oudaan, Oudaan 14, 2000 Antwerpen",
+    "priceNote": "Free English-language comedy / open-mic night (free reservation via Eventbrite; pay-what-you-want / bar spend on site).",
+    "groupSize": {
+      "min": 1,
+      "max": null,
+      "couplesOk": true,
+      "note": "General-admission comedy night – reserve 2 free tickets or walk in. No group minimum."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 24,
+      "shortNoticeOk": true,
+      "note": "Free Eventbrite reservation, day-of RSVP possible; walk-in also feasible. The specific 4 Jun 2026 edition has ended – use the recurring Antwerp comedy listing for the next date."
+    },
+    "availability": {
+      "type": "recurring_events",
+      "note": "Recurring English comedy nights at Kavka Oudaan (Comedy Sessions / Fresh Meat Comedy open-mic series). Upcoming dates rotate – check the live Eventbrite Antwerp comedy feed and Kavka agenda.",
+      "sessionCalendarUrl": "https://www.eventbrite.com/d/belgium--antwerpen/comedy/",
+      "upcomingSessions": [
+        "Recurring open-mic nights at Kavka Oudaan – next date from live Eventbrite listing"
+      ]
+    },
+    "upfrontPayment": false,
+    "freeCancel": "n/a – free reservation",
+    "verdict": "review",
+    "reason": "Free English comedy night for a couple in central Antwerp; recurring series but exact upcoming date must be pulled from the live listing"
+  },
+  {
+    "name": "Antwerps Badhuis – Private wellness (sauna / hammam / jacuzzi)",
+    "category": "wellness",
+    "url": "https://www.antwerpsbadhuis.be/",
+    "bookingUrl": "https://www.relaxy.be/prive-sauna/antwerpen/48-antwerps-badhuis",
+    "address": "Beatrijslaan 42, 2050 Antwerpen (Linkeroever)",
+    "priceNote": "Private complex hired for 2: heated indoor pool 32°C, jacuzzi 37°C, Turkish steam bath (hammam), Finnish dry sauna + lounge. ≈€135–145 per 2-hour slot for 2; +€25 per extra person above 2.",
+    "groupSize": {
+      "min": 2,
+      "max": null,
+      "couplesOk": true,
+      "note": "Base booking is fully private for 2 – ideal for a couple. Extra guests +€25pp. Not a min-group/private-event-only barrier; 2 is the standard party."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 24,
+      "shortNoticeOk": true,
+      "note": "Online booking via Relaxy with same-day / next-day last-minute slots available (observed 26 Jul 23:00 and 27 Jul 11:30/14:00 slots), so short-notice booking works."
+    },
+    "availability": {
+      "type": "opening_hours_timeslots",
+      "note": "Private-wellness bookable in 2-hour timeslots throughout the day and evening; select an open slot on the Relaxy calendar.",
+      "sessionCalendarUrl": "https://www.relaxy.be/prive-sauna/antwerpen/48-antwerps-badhuis",
+      "upcomingSessions": [
+        "Sun 26 Jul 2026 23:00–01:00 (€145)",
+        "Mon 27 Jul 2026 11:30–13:30 (€135)",
+        "Mon 27 Jul 2026 14:00–16:00 (€135)"
+      ]
+    },
+    "upfrontPayment": true,
+    "freeCancel": "check Relaxy cancellation terms (prepaid booking)",
+    "verdict": "pass",
+    "reason": "Genuine Antwerp-city private hammam/sauna/jacuzzi for 2; 2-hour timeslots, online prepaid booking with last-minute availability; not the excluded August Antwerp"
+  }
+]

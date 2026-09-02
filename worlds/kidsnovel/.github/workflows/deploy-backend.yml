@@ -1,0 +1,203 @@
+name: Deploy Backend Services
+
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - 'backend/**'
+  workflow_dispatch:
+    inputs:
+      service:
+        description: 'Service to deploy (leave empty for auto-detect, or: 01-auth-profile, 02-characters, ..., gateway, all)'
+        required: false
+        default: ''
+      environment:
+        description: 'Environment (leave empty for branch-based)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  id-token: write
+
+env:
+  PROJECT_ID: kidsnovel-6080e
+  REGION: europe-west1
+  REGISTRY: europe-west1-docker.pkg.dev/kidsnovel-6080e/cloud-run-source-deploy
+  WORKLOAD_IDENTITY_PROVIDER: projects/633811229890/locations/global/workloadIdentityPools/github-pool/providers/github-provider
+  SERVICE_ACCOUNT: github-actions@kidsnovel-6080e.iam.gserviceaccount.com
+
+jobs:
+  detect-changes:
+    runs-on: ubuntu-latest
+    outputs:
+      services: ${{ steps.changes.outputs.services }}
+      prefix: ${{ steps.env.outputs.prefix }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+          # fetch-depth: 2 is enough for the git diff HEAD~1 HEAD change detection below
+
+      - id: env
+        run: |
+          # Determine environment prefix: prod services have no prefix, dev services have "dev-"
+          if [ "${{ github.event.inputs.environment }}" = "prod" ] || [ "${{ github.ref }}" = "refs/heads/main" ]; then
+            echo "prefix=" >> "$GITHUB_OUTPUT"
+            echo "Environment: PRODUCTION"
+          else
+            echo "prefix=dev-" >> "$GITHUB_OUTPUT"
+            echo "Environment: DEVELOPMENT"
+          fi
+
+      - id: changes
+        run: |
+          INPUT="${{ github.event.inputs.service }}"
+          ALL_SERVICES='["01-auth-profile","02-characters","03-story-preview","04-story-generation","05-payments","06-support","07-storage","gateway"]'
+
+          if [ "$INPUT" = "all" ]; then
+            echo "services=$ALL_SERVICES" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [ -n "$INPUT" ]; then
+            echo "services=[\"$INPUT\"]" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          CHANGED=$(git diff --name-only HEAD~1 HEAD -- backend/ 2>/dev/null || echo "backend/shared/")
+
+          if echo "$CHANGED" | grep -q "backend/shared/"; then
+            echo "services=$ALL_SERVICES" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          SVCS=""
+          for svc in 01-auth-profile 02-characters 03-story-preview 04-story-generation 05-payments 06-support 07-storage gateway; do
+            if echo "$CHANGED" | grep -q "backend/$svc/"; then
+              SVCS="${SVCS}\"$svc\","
+            fi
+          done
+
+          if [ -n "$SVCS" ]; then
+            echo "services=[${SVCS%,}]" >> "$GITHUB_OUTPUT"
+          else
+            echo "services=[]" >> "$GITHUB_OUTPUT"
+          fi
+
+  build-and-deploy:
+    needs: detect-changes
+    if: needs.detect-changes.outputs.services != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        service: ${{ fromJson(needs.detect-changes.outputs.services) }}
+      max-parallel: 4
+    steps:
+      - uses: actions/checkout@v5
+
+      - id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ env.WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ env.SERVICE_ACCOUNT }}
+
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@v3
+
+      - name: Build image via Cloud Build
+        working-directory: backend
+        run: |
+          # Submit build asynchronously, then poll status (avoids log streaming permission error)
+          BUILD_ID=$(gcloud builds submit \
+            --config=cloudbuild.yaml \
+            --substitutions="_SERVICE=${{ matrix.service }}" \
+            --project=${{ env.PROJECT_ID }} \
+            --region=${{ env.REGION }} \
+            --async \
+            --format='value(id)' \
+            .)
+          echo "Build ID: $BUILD_ID"
+          # Poll until build completes
+          while true; do
+            STATUS=$(gcloud builds describe "$BUILD_ID" \
+              --project=${{ env.PROJECT_ID }} \
+              --region=${{ env.REGION }} \
+              --format='value(status)' 2>/dev/null || echo "UNKNOWN")
+            echo "Build status: $STATUS"
+            case "$STATUS" in
+              SUCCESS) echo "Build succeeded"; break ;;
+              FAILURE|INTERNAL_ERROR|TIMEOUT|CANCELLED|EXPIRED) echo "Build failed with status: $STATUS"; exit 1 ;;
+              *) sleep 10 ;;
+            esac
+          done
+
+      - name: Deploy to Cloud Run
+        run: |
+          PREFIX="${{ needs.detect-changes.outputs.prefix }}"
+          MEMORY_FLAG=""
+          if [ "${{ matrix.service }}" = "04-story-generation" ]; then
+            MEMORY_FLAG="--memory=2Gi"
+          fi
+          # Bind Secret Manager secrets as env vars per service.
+          # Dev secrets are stored with a _DEV suffix (e.g., DATABASE_URL_DEV).
+          # Some secrets exist only in one environment — those branches diverge
+          # accordingly (FAL_KEY only on dev, monitoring/email-sending secrets
+          # only on prod).
+          SECRETS_FLAG=""
+          if [ "${PREFIX}" = "dev-" ]; then
+            case "${{ matrix.service }}" in
+              01-auth-profile)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL_DEV:latest,UNSUBSCRIBE_SECRET=UNSUBSCRIBE_SECRET_DEV:latest,STRIPE_SECRET_KEY=STRIPE_SECRET_KEY_DEV:latest,COST_REFRESH_SECRET=COST_REFRESH_SECRET_DEV:latest,OPENROUTER_READ_KEY=OPENROUTER_READ_KEY_DEV:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL_DEV:latest"
+                ;;
+              02-characters)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL_DEV:latest,OPENROUTER_API_KEY=OPENROUTER_API_KEY_DEV:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL_DEV:latest,FAL_KEY=FAL_KEY_DEV:latest"
+                ;;
+              03-story-preview)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL_DEV:latest,OPENROUTER_API_KEY=OPENROUTER_API_KEY_DEV:latest,FAL_KEY=FAL_KEY_DEV:latest"
+                ;;
+              04-story-generation)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL_DEV:latest,OPENROUTER_API_KEY=OPENROUTER_API_KEY_DEV:latest,FAL_KEY=FAL_KEY_DEV:latest,UNSUBSCRIBE_SECRET=UNSUBSCRIBE_SECRET_DEV:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL_DEV:latest"
+                ;;
+              05-payments)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL_DEV:latest,STRIPE_SECRET_KEY=STRIPE_SECRET_KEY_DEV:latest,STRIPE_WEBHOOK_SECRET=STRIPE_WEBHOOK_SECRET_DEV:latest,UNSUBSCRIBE_SECRET=UNSUBSCRIBE_SECRET_DEV:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL_DEV:latest"
+                ;;
+              06-support)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL_DEV:latest,LINEAR_API_KEY=LINEAR_API_KEY_DEV:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL_DEV:latest"
+                ;;
+              07-storage)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL_DEV:latest"
+                ;;
+            esac
+          else
+            case "${{ matrix.service }}" in
+              01-auth-profile)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL:latest,UNSUBSCRIBE_SECRET=UNSUBSCRIBE_SECRET:latest,STRIPE_SECRET_KEY=STRIPE_SECRET_KEY:latest,COST_REFRESH_SECRET=COST_REFRESH_SECRET:latest,OPENROUTER_READ_KEY=OPENROUTER_READ_KEY:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL:latest,RESEND_API_KEY=RESEND_API_KEY:latest,MONITORING_API_SECRET=MONITORING_API_SECRET:latest,GITHUB_MONITORING_TOKEN=GITHUB_MONITORING_TOKEN:latest,ADMIN_EMAILS=ADMIN_EMAILS:latest"
+                ;;
+              02-characters)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL:latest,OPENROUTER_API_KEY=OPENROUTER_API_KEY:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL:latest"
+                ;;
+              03-story-preview)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL:latest,OPENROUTER_API_KEY=OPENROUTER_API_KEY:latest,RESEND_API_KEY=RESEND_API_KEY:latest"
+                ;;
+              04-story-generation)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL:latest,OPENROUTER_API_KEY=OPENROUTER_API_KEY:latest,UNSUBSCRIBE_SECRET=UNSUBSCRIBE_SECRET:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL:latest,RESEND_API_KEY=RESEND_API_KEY:latest"
+                ;;
+              05-payments)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL:latest,STRIPE_SECRET_KEY=STRIPE_SECRET_KEY:latest,STRIPE_WEBHOOK_SECRET=STRIPE_WEBHOOK_SECRET:latest,STRIPE_WEBHOOK_SECRET_TEST=STRIPE_WEBHOOK_SECRET_TEST:latest,UNSUBSCRIBE_SECRET=UNSUBSCRIBE_SECRET:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL:latest,RESEND_API_KEY=RESEND_API_KEY:latest"
+                ;;
+              06-support)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL:latest,LINEAR_API_KEY=LINEAR_API_KEY:latest,SLACK_WEBHOOK_URL=SLACK_WEBHOOK_URL:latest"
+                ;;
+              07-storage)
+                SECRETS_FLAG="--set-secrets=DATABASE_URL=DATABASE_URL:latest"
+                ;;
+            esac
+          fi
+          gcloud run deploy "kidsnovel-${PREFIX}${{ matrix.service }}" \
+            --image="${{ env.REGISTRY }}/kidsnovel-${{ matrix.service }}:latest" \
+            --region=${{ env.REGION }} \
+            --project=${{ env.PROJECT_ID }} \
+            $MEMORY_FLAG \
+            $SECRETS_FLAG \
+            --quiet

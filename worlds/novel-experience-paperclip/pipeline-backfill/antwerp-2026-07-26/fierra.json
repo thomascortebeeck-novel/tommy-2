@@ -1,0 +1,79 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Fierra",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://fiera.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "sevenrooms",
+      "bookingUrl": "https://www.sevenrooms.com/explore/fiera/reservations/create/search/?venues=fiera%2Cmadonna"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Fiera",
+      "phone": "+32 3 369 23 32",
+      "email": "welcome@fiera.be",
+      "website": "https://fiera.be",
+      "description": "Restaurant-bar in the historic Schippersbeurs/Handelsbeurs in central Antwerp, serving 'metropolitan' world cuisine with honest, seasonal ingredients and an open bar-kitchen (oysters, sardines, pastrami). Cosmopolitan decor and atmospheric music.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "sevenrooms",
+        "bookingUrl": "https://www.sevenrooms.com/explore/fiera/reservations/create/search/?venues=fiera%2Cmadonna"
+      }
+    },
+    "restaurant": {
+      "name": "Fiera",
+      "address": "Lange Nieuwstraat 14, 2000 Antwerpen, Belgium",
+      "descriptionEn": "Hidden inside the centuries-old Handelsbeurs, Fiera serves honest 'metropolitan' cuisine with worldly flavours, a seasonal daily lunch, and an open bar-kitchen. Cosmopolitan decor and ambient music turn dinner into an immersive experience.",
+      "descriptionNl": "Verscholen in de eeuwenoude Handelsbeurs serveert Fiera eerlijke, kosmopolitische keuken met invloeden van over de hele wereld, een seizoensgebonden lunch en een open barkeuken. Kosmopolitisch decor en sfeermuziek maken van dineren een belevenis.",
+      "priceTier": 3,
+      "foodTypes": ["seafood", "fine_dining"],
+      "accessibilityFlags": ["wheelchair"],
+      "themeTags": ["cosmopolitan", "historic", "atmospheric", "upscale"]
+    },
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "12:00-00:00",
+      "tue": "12:00-00:00",
+      "wed": "12:00-00:00",
+      "thu": "12:00-00:00",
+      "fri": "12:00-00:00",
+      "sat": "12:00-00:00",
+      "sun": "12:00-00:00"
+    },
+    "funFact": "The name 'Fiera' is Italian for a fair/exchange and also 'proud', nodding to its home in the historic Schippersbeurs and Handelsbeurs of Antwerp — a centuries-old former stock-exchange building where products and people have always come together.",
+    "notes": "IMPORTANT: the actual venue spelling is 'Fiera' (single r), not 'Fierra' as given in the task; suggestion.name kept as 'Fierra' per instruction but restaurant.name uses real spelling. The pizza/Italian hint is WRONG — Fiera is an upscale world/'metropolitan' cuisine restaurant-bar (Gault&Millau listed), not a pizzeria. Table reservations go through a SevenRooms widget (venues=fiera,madonna; Madonna is the adjacent sister bar); Zenchef is used ONLY for gift-voucher purchases, not table bookings. No booking prepayment/deposit was advertised, but a card guarantee on the SevenRooms widget could not be ruled out — could not confirm. foodTypes: no vocabulary token covers 'metropolitan/world' cuisine; 'seafood' is confirmed (oysters, sardines) and 'fine_dining' inferred from multi-course menus + Gault&Millau listing; a 'world'/'international' token may be warranted but was omitted to avoid an unconfirmed hard-gate token. priceTier/priceBand inferred from a weekend 4-course lunch at €68 (dinner higher); not exact. Accessibility: the historic building is NOT easily accessible for reduced mobility, but Fiera states it adapted access via the Handelsbeurs entrance with Front-of-House assistance and wheelchair-accessible toilets — hence 'wheelchair' flag WITH this caveat; 'stairs' likely applies but unconfirmed so omitted. Dietary requirements/allergies accommodated on request (mention when booking) but no explicit vegetarian/vegan menu confirmed, so no dietary food_types added. Google rating not retrieved. Groups >10 by email only. Children under 12: tailored menu €45. gameMenu not populated — no published a-la-carte dish list found (seasonal changing menu); menu-roulette dishes need a human/menu pass."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.2,
+      "confidence": 0.5,
+      "rationale": "Seated, served dining is relaxed, but atmospheric music becomes prominent on Fri/Sat evenings, adding energy."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.8,
+      "rationale": "Fully served restaurant; guests watch the open bar-kitchen but do not participate."
+    },
+    "novelty_comfort": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Eclectic 'metropolitan' world cuisine with a seasonal changing menu leans mildly novel, though framed as honest/recognizable."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Flavour-forward indulgent dishes plus immersive decor and ambient music make it a sensory, experiential outing."
+    },
+    "lively_intimate": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "Intimate, enchanting historic setting, but weekend evenings turn buzzier as ambient music takes over."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+/* ==========================================================================
+   TechWolf — Spacing, radii, sizing
+   4px base grid.
+   ========================================================================== */
+:root {
+  /* ---- Spacing scale (4px base) ---------------------------------------- */
+  --tw-space-0: 0;
+  --tw-space-1: 4px;
+  --tw-space-2: 8px;
+  --tw-space-3: 12px;
+  --tw-space-4: 16px;
+  --tw-space-5: 20px;
+  --tw-space-6: 24px;
+  --tw-space-8: 32px;
+  --tw-space-10: 40px;
+  --tw-space-12: 48px;
+  --tw-space-16: 64px;
+  --tw-space-20: 80px;
+  --tw-space-24: 96px;
+  --tw-space-32: 128px;
+
+  /* ---- Radii ----------------------------------------------------------- */
+  --tw-radius-xs: 6px;
+  --tw-radius-sm: 8px;
+  --tw-radius-md: 12px;   /* buttons, inputs                                */
+  --tw-radius-lg: 16px;   /* cards                                          */
+  --tw-radius-xl: 24px;   /* large panels / product visuals                */
+  --tw-radius-2xl: 32px;
+  --tw-radius-pill: 999px;/* chips, tags, pill buttons                      */
+  --tw-radius-squircle: 28%; /* the "T" logo tile                          */
+
+  /* ---- Layout ---------------------------------------------------------- */
+  --tw-container: 1200px;
+  --tw-container-wide: 1320px;
+  --tw-gutter: var(--tw-space-6);
+  --tw-section-y: var(--tw-space-24);
+
+  /* ---- Control sizing -------------------------------------------------- */
+  --tw-control-h-sm: 32px;
+  --tw-control-h-md: 40px;
+  --tw-control-h-lg: 48px;
+  --tw-tap-min: 44px;     /* minimum hit target                            */
+}

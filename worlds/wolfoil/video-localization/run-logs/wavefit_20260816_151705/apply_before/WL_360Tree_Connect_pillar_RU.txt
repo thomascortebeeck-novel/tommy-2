@@ -1,0 +1,1236 @@
+PROJECT|WL_360Tree_Connect_pillar|C:/wolfpkg/WL_360Tree/WL_AMF_2026_360 Tree_Connect pillar.aep|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/WL_360Tree_Connect_pillar_RU.aep
+LANG|RU
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|6|api feed integration
+TEXT|\u0418\u041d\u0422\u0415\u0413\u0420\u0410\u0426\u0418\u042f\u000d\u0427\u0415\u0420\u0415\u0417 API
+SRC|api feed\u000dintegration
+RUN|0|20|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|246.934|1|0.80|2.20|0.62|2.20|976.924
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|10|Let's explore how this service can benefit you.
+TEXT|\u0414\u0430\u043d\u043d\u044b\u0435 \u043e \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u0445 \u0438 \u0438\u0445 \u0441\u043e\u0432\u043c\u0435\u0441\u0442\u0438\u043c\u043e\u0441\u0442\u0438 \u0441 \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u044f\u043c\u0438 \u043f\u043e\u0441\u0442\u0443\u043f\u0430\u044e\u0442 \u043d\u0430\u043f\u0440\u044f\u043c\u0443\u044e \u0432 \u0432\u0430\u0448\u0443 ERP-\u0441\u0438\u0441\u0442\u0435\u043c\u0443 \u0438/\u0438\u043b\u0438 \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u043c\u0430\u0433\u0430\u0437\u0438\u043d.
+SRC|Product and/ or vehicle-fit data flowing straight into your ERP and/ or webshop.
+RUN|0|114|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+BOX|981.857
+FIT|405.738|0|1.00|1.00|0.62|2.20|946.802
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|8|Let's explore how this service can benefit you. 3
+TEXT|\u0418\u0441\u043a\u043b\u044e\u0447\u0430\u0435\u0442 \u043f\u043e\u0442\u0435\u0440\u0438 \u043e\u043d\u043b\u0430\u0439\u043d-\u043f\u0440\u043e\u0434\u0430\u0436 \u0438\u0437-\u0437\u0430 \u0443\u0441\u0442\u0430\u0440\u0435\u0432\u0448\u0435\u0439 \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0438.
+SRC|No e-commerce conversion loss to outdated content. 
+RUN|0|36|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|36|59|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+BOX|943.396
+FIT|276.820|0|1.00|1.00|0.62|2.20|648.018
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|9|Let's explore how this service can benefit you. 2
+TEXT|\u0423\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u043d\u0430\u000d\u0432\u0430\u0448\u0435\u043c \u0441\u0430\u0439\u0442\u0435.
+SRC|Keeps customers \u000don your site.
+RUN|0|11|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+RUN|11|22|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|22|29|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+RUN|29|35|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+BOX|841.843
+FIT|187.014|1|0.80|2.20|0.62|2.20|607.676
+ENDLAYER
+LAYER|Button_Main menu_EN|1|Main menu
+TEXT|\u0413\u043b\u0430\u0432\u043d\u043e\u0435 \u043c\u0435\u043d\u044e
+SRC|Main menu
+RUN|0|12|65.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+FIT|46.021|0|1.00|1.00|0.69|1.00|296.689
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|4|One API key,
+TEXT|\u0414\u041e\u0421\u0422\u0423\u041f \u041a \u0411\u0410\u0417\u0415
+SRC|Database access
+RUN|0|13|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|246.934|0|1.00|1.00|0.62|2.20|748.809
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|5|higher coverage 
+TEXT|\u0414\u0410\u041d\u041d\u042b\u0425 \u041f\u041e \u041a\u041b\u042e\u0427\u0423 API
+SRC|granted per API Key
+RUN|0|19|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1038.491
+FIT|244.814|0|1.00|1.00|0.62|2.20|1001.191
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|13|Let's explore how this service can benefit you.
+TEXT|\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0430\u044f \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f: \u0434\u0430\u043d\u043d\u044b\u0435 \u043e \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u0445 \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 \u043f\u043e \u043f\u043e\u0434\u0431\u043e\u0440\u0443 \u0434\u043b\u044f \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u0435\u0439.
+SRC|Details on: Product Data and Vehicle recommendations.
+RUN|0|21|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|21|83|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1128.909
+FIT|171.853|0|1.00|1.00|0.62|2.20|1039.175
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|11|Let's explore how this service can benefit you. 2
+TEXT|\u041f\u0440\u0435\u0434\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u0432 \u0444\u043e\u0440\u043c\u0430\u0442\u0435 JSON.
+SRC|Provided in JSON-format.
+RUN|0|16|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|16|31|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1128.909
+FIT|63.853|0|0.80|2.20|0.62|2.20|939.551
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|7|Let's explore how this service can benefit you. 3
+TEXT|\u041f\u043e\u0434\u0445\u043e\u0434\u0438\u0442 \u0434\u043b\u044f \u0438\u043d\u0442\u0435\u0433\u0440\u0430\u0446\u0438\u0438 \u043a\u0430\u043a \u0432\u043e \u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0438\u0435 \u0441\u0438\u0441\u0442\u0435\u043c\u044b, \u0442\u0430\u043a \u0438 \u0432 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0435 \u0438\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u044b.
+SRC|Can be integrated for back-end and front-end usage.
+RUN|0|13|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|13|27|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|27|42|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|42|87|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1203.301
+FIT|189.914|0|1.00|1.00|0.62|2.20|1111.509
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|4|Two APIs
+TEXT|\u0414\u041e\u0421\u0422\u0423\u041f\u041d\u042b
+SRC|Two API
+RUN|0|8|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|588.574
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|5|product lookup and vehicle matching
+TEXT|\u0414\u0412\u0415 \u0424\u0423\u041d\u041a\u0426\u0418\u0418 API
+SRC|functionalities available
+RUN|0|15|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|246.934|0|1.00|1.00|0.62|2.20|1295.684
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|28|Let's explore how this service can benefit you. 3
+TEXT|\u041f\u043e\u0434\u0431\u0438\u0440\u0430\u0435\u0442 \u043a \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u044e \u043f\u043e\u0434\u0445\u043e\u0434\u044f\u0449\u0438\u0435 \u043a\u043e\u0434\u044b \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u043e\u0432.
+SRC|Find match between vehicles and product codes.
+RUN|0|49|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1141.318
+FIT|189.738|0|1.00|1.00|0.62|2.20|1042.559
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|29|Let's explore how this service can benefit you.
+TEXT|API \u0420\u0415\u041a\u041e\u041c\u0415\u041d\u0414\u0410\u0426\u0418\u0419
+SRC|Recommendations API
+RUN|0|16|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|957.544
+FIT|63.721|0|0.80|2.20|0.62|2.20|828.677
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|22|Recommended
+TEXT|\u0420\u0415\u041a\u041e\u041c\u0415\u041d\u0414\u0423\u0415\u041c\u042b\u0419 \u041f\u0420\u041e\u0414\u0423\u041a\u0422
+SRC|RECOMMENDED
+RUN|0|21|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+BOX|676.688
+FIT|41.543|0|0.80|2.20|0.75|2.20|466.699
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|23|Alternative 1
+TEXT|\u0410\u041b\u042c\u0422\u0415\u0420\u041d\u0410\u0422\u0418\u0412\u0410
+SRC|ALTERNATIVE
+RUN|0|12|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+BOX|676.688
+FIT|41.543|0|0.80|2.20|0.75|2.20|402.568
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|16|Let's explore how this service can benefit you. 4
+TEXT|API
+SRC|Product API
+RUN|0|3|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+BOX|957.544
+FIT|63.721|0|0.80|2.20|0.62|2.20|438.838
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|15|Let's explore how this service can benefit you. 5
+TEXT|\u041f\u0420\u041e\u0414\u0423\u041a\u0422\u041e\u0412 \u041f\u0440\u0435\u0434\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0435\u0442 \u043f\u043e\u0434\u0440\u043e\u0431\u043d\u0443\u044e \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044e \u043e \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u0445 \u0438\u000d\u0441\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0445 \u0430\u0440\u0442\u0438\u043a\u0443\u043b\u0430\u0445.
+SRC|Retrieve detailed information on products and related \u000dpart numbers.
+RUN|0|79|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1141.318
+FIT|297.738|1|1.00|1.00|0.62|2.20|1059.521
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|14|Alternative 3
+TEXT|\u0421\u043f\u0435\u0446\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u0438 \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430
+SRC|Product specifications
+RUN|0|21|60.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|60.00|NORMAL
+BOX|356.714
+FIT|114.492|0|1.00|1.00|0.75|2.20|326.777
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|12|Alternative 4
+TEXT|\u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u043f\u0430\u0441\u043f\u043e\u0440\u0442
+SRC|Technical data sheet
+RUN|0|19|60.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|60.00|NORMAL
+BOX|574.696
+FIT|42.480|0|0.80|2.20|0.75|2.20|483.809
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|10|Alternative 5
+TEXT|\u0410\u0440\u0442\u0438\u043a\u0443\u043b\u044b
+SRC|Part numbers
+RUN|0|8|60.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|60.00|NORMAL
+BOX|356.714
+FIT|42.480|0|0.80|2.20|0.75|2.20|315.176
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|8|Alternative 6
+TEXT|\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u044b\u0435 \u043e\u0431\u044a\u0451\u043c\u044b \u0443\u043f\u0430\u043a\u043e\u0432\u043a\u0438
+SRC|Available sizes
+RUN|0|25|60.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|60.00|NORMAL
+BOX|574.696
+FIT|42.480|0|0.80|2.20|0.75|2.20|357.832
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|5|Two APIs
+TEXT|\u0418\u041d\u0422\u0415\u0413\u0420\u0410\u0426\u0418\u042f
+SRC|Embedded 
+RUN|0|10|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|92.695|0|0.80|2.20|0.62|2.20|803.975
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|6|product lookup and vehicle matching
+TEXT|\u0421 \u0412\u0410\u0428\u0418\u041c\u0418 \u041a\u0410\u041d\u0410\u041b\u0410\u041c\u0418 \u041f\u0420\u041e\u0414\u0410\u0416
+SRC|where your customers buy
+RUN|0|9|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+RUN|9|24|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|247.002|0|1.00|1.00|0.62|2.20|1215.293
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|11|Let's explore how this service can benefit you.
+TEXT|\u041f\u043e\u0434\u043a\u043b\u044e\u0447\u0438\u0442\u0435 \u0441\u0435\u0440\u0432\u0438\u0441 \u043a \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0443, \u043f\u043b\u0430\u043d\u0448\u0435\u0442\u0443 \u0432,\u000d\u0442\u043e\u0440\u0433\u043e\u0432\u043e\u0439 \u0442\u043e\u0447\u043a\u0435 \u0438\u043b\u0438 \u0441\u0440\u0430\u0437\u0443 \u043a \u043e\u0431\u043e\u0438\u043c \u043a\u0430\u043d\u0430\u043b\u0430\u043c.
+SRC|Plug into your webshop, \u000dyour retail POS tablet, or both.
+RUN|0|39|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|39|50|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|50|60|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|60|83|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|83|92|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1219.438
+FIT|189.914|1|0.80|2.20|0.62|2.20|1100.435
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|8|Let's explore how this service can benefit you. 3
+TEXT|\u041d\u0430 \u0441\u043c\u0430\u0440\u0442\u0444\u043e\u043d\u0435, \u043a\u043e\u043c\u043f\u044c\u044e\u0442\u0435\u0440\u0435 \u0438\u043b\u0438 \u0432 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0435 \u043a\u043b\u0438\u0435\u043d\u0442 \u0432\u0441\u0435\u0433\u0434\u0430 \u043f\u043e\u043b\u0443\u0447\u0430\u0435\u0442 \u043e\u0434\u0438\u043d\u0430\u043a\u043e\u0432\u043e \u0442\u043e\u0447\u043d\u044b\u0439 \u043e\u0442\u0432\u0435\u0442.
+SRC|Mobile, desktop or in-store, the same accurate answer wherever the customer asks.
+RUN|0|40|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|40|53|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|53|86|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1100.254
+FIT|279.721|0|1.00|1.00|0.62|2.20|1012.676
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|4|Benefits 
+TEXT|\u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|Benefits 
+RUN|0|12|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|API Feed_Benefits_EN|6|Keeps customers on your site.
+TEXT|\u0410\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u0435 \u0434\u0430\u043d\u043d\u044b\u0435 \u0431\u0435\u0437 \u0443\u0441\u0442\u0430\u0440\u0435\u0432\u0448\u0435\u0439 \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0438
+SRC|Live data, no outdated information
+RUN|0|43|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|855.048
+FIT|153.721|0|1.00|1.00|0.62|2.20|803.145
+ENDLAYER
+LAYER|API Feed_Benefits_EN|10|Removes manual product-data maintenance
+TEXT|\u041d\u0435 \u0442\u0440\u0435\u0431\u0443\u0435\u0442 \u0440\u0443\u0447\u043d\u043e\u0433\u043e \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0434\u0430\u043d\u043d\u044b\u0445 \u043e \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u0445
+SRC|Removes manual product-data maintenance
+RUN|0|48|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|1105.000
+FIT|153.721|0|1.00|1.00|0.62|2.20|1098.721
+ENDLAYER
+LAYER|API Feed_Benefits_EN|14|Range reviews backed by parc data, not gut feel.
+TEXT|\u0423\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u043d\u0430 \u0432\u0430\u0448\u0435\u043c \u0441\u0430\u0439\u0442\u0435
+SRC|Keeps customers on your site
+RUN|0|11|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+RUN|11|19|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|19|23|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+RUN|23|34|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|689.000
+FIT|169.014|0|1.00|1.00|0.62|2.20|607.676
+ENDLAYER
+LAYER|API Feed_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.
+TEXT|\u041f\u043e\u0432\u044b\u0448\u0430\u0435\u0442 \u0447\u0438\u0441\u043b\u043e \u043e\u043d\u043b\u0430\u0439\u043d-\u0437\u0430\u043a\u0430\u0437\u043e\u0432 \u0438 \u043a\u043e\u043d\u0432\u0435\u0440\u0441\u0438\u044e \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430
+SRC|Boosts e-ordering and webshop conversions
+RUN|0|59|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|1024.000
+FIT|171.738|0|1.00|1.00|0.62|2.20|794.487
+ENDLAYER
+LAYER|API Feed_Benefits_EN|22|Reduces wrong-oil returns and claims
+TEXT|\u0421\u043e\u043a\u0440\u0430\u0449\u0430\u0435\u0442 \u0432\u043e\u0437\u0432\u0440\u0430\u0442\u044b \u0438 \u043f\u0440\u0435\u0442\u0435\u043d\u0437\u0438\u0438 \u0438\u0437-\u0437\u0430 \u043d\u0435\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e \u043f\u043e\u0434\u043e\u0431\u0440\u0430\u043d\u043d\u043e\u0433\u043e \u043c\u0430\u0441\u043b\u0430
+SRC|Reduces wrong-oil returns and claims
+RUN|0|18|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|18|67|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+BOX|878.000
+FIT|153.721|0|1.00|1.00|0.62|2.20|679.922
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|4| to return to the main menu
+TEXT|\u0427\u0422\u041e\u0411\u042b \u0412\u0415\u0420\u041d\u0423\u0422\u042c\u0421\u042f \u0412 \u0413\u041b\u0410\u0412\u041d\u041e\u0415 \u041c\u0415\u041d\u042e
+SRC| to return to the main menu
+RUN|0|18|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|18|30|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|5|tap here
+TEXT|\u041d\u0410\u0416\u041c\u0418\u0422\u0415 \u0417\u0414\u0415\u0421\u042c
+SRC|tap here
+RUN|0|8|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|8|13|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|9|of the lubricants demand in the world
+TEXT|\u041c\u0418\u0420\u041e\u0412\u041e\u0413\u041e \u0421\u041f\u0420\u041e\u0421\u0410 \u041d\u0410 \u0421\u041c\u0410\u0417\u041e\u0427\u041d\u042b\u0415 \u041c\u0410\u0422\u0415\u0420\u0418\u0410\u041b\u042b
+SRC|of the lubricants demand in the world
+RUN|0|38|125.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|135.00|ALL
+BOX|1197.316
+FIT|491.548|0|1.00|1.00|0.62|2.20|1022.644
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|6|representing
+TEXT|\u041e\u0425\u0412\u0410\u0422\u042b\u0412\u0410\u0415\u0422
+SRC|representing
+RUN|0|10|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1679.838
+FIT|96.934|0|0.80|2.20|0.62|2.20|1084.248
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|4|countries
+TEXT|\u0421\u0422\u0420\u0410\u041d
+SRC|countries
+RUN|0|5|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1679.838
+FIT|97.002|0|0.80|2.20|0.62|2.20|812.383
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|5|Counter 2
+TEXT|76
+SRC|76
+RUN|0|2|340.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#ffffff|0.00|150.00|ALL
+BOX|660.171
+FIT|234.414|0|0.80|2.20|0.62|2.20|291.318
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|23|region 2
+TEXT|\u0420\u0415\u0413\u0418\u041e\u041d\u0410\u041c
+SRC|region
+RUN|0|8|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|549.063
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|20|Total addressable market sizing by
+TEXT|\u041e\u0426\u0415\u041d\u041a\u0410 \u041e\u0411\u0429\u0415\u0413\u041e \u0414\u041e\u0421\u0422\u0423\u041f\u041d\u041e\u0413\u041e \u0420\u042b\u041d\u041a\u0410 \u041f\u041e
+SRC|Total addressable market sizing by
+RUN|0|33|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1706.875
+FIT|246.934|0|1.00|1.00|0.62|2.20|1536.924
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|22|segment
+TEXT|\u0421\u0415\u0413\u041c\u0415\u041d\u0422\u0410\u041c
+SRC|segment
+RUN|0|9|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|678.398
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|4|Demand split  by application 
+TEXT|\u0420\u0410\u0421\u041f\u0420\u0415\u0414\u0415\u041b\u0415\u041d\u0418\u0415 \u0421\u041f\u0420\u041e\u0421\u0410\u000d\u041f\u041e \u041e\u0411\u041b\u0410\u0421\u0422\u042f\u041c \u041f\u0420\u0418\u041c\u0415\u041d\u0415\u041d\u0418\u042f
+SRC|Demand split \u000dby application 
+RUN|0|43|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1706.875
+FIT|246.934|1|0.80|2.20|0.62|2.20|1173.594
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|9|engine oil
+TEXT|\u041c\u041e\u0422\u041e\u0420\u041d\u042b\u0415 \u041c\u0410\u0421\u041b\u0410
+SRC|engine oil
+RUN|0|14|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|822.705
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|8|transmission fluid
+TEXT|\u0422\u0420\u0410\u041d\u0421\u041c\u0418\u0421\u0421\u0418\u041e\u041d\u041d\u042b\u0415 \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u0418
+SRC|transmission fluid
+RUN|0|24|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|97.002|0|0.80|2.20|0.62|2.20|1551.006
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|7|segment 2
+TEXT|\u0420\u0415\u0414\u0423\u041a\u0422\u041e\u0420\u041d\u042b\u0415 \u041c\u0410\u0421\u041b\u0410
+SRC|gear oil
+RUN|0|17|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|670.947
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|6|grease
+TEXT|\u0421\u041c\u0410\u0417\u041a\u0410
+SRC|grease
+RUN|0|6|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|560.957
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|5|viscosity grade
+TEXT|\u041a\u041b\u0410\u0421\u0421 \u0412\u042f\u0417\u041a\u041e\u0421\u0422\u0418
+SRC|viscosity grade
+RUN|0|14|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|1302.725
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|20|Lubricants market evolution by
+TEXT|\u0414\u0418\u041d\u0410\u041c\u0418\u041a\u0410 \u0420\u042b\u041d\u041a\u0410 \u0421\u041c\u0410\u0417\u041e\u0427\u041d\u042b\u0425 \u041c\u0410\u0422\u0415\u0420\u0418\u0410\u041b\u041e\u0412
+SRC|Lubricants market evolution by
+RUN|0|35|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1706.875
+FIT|247.002|0|1.00|1.00|0.62|2.20|1572.607
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|18|segment
+TEXT|\u041f\u041e \u0421\u0415\u0413\u041c\u0415\u041d\u0422\u0410\u041c
+SRC|segment
+RUN|0|12|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|678.398
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|17|product category
+TEXT|\u041f\u041e \u041a\u0410\u0422\u0415\u0413\u041e\u0420\u0418\u042f\u041c \u041f\u0420\u041e\u0414\u0423\u041a\u0422\u041e\u0412
+SRC|product category
+RUN|0|23|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|97.002|0|0.80|2.20|0.62|2.20|1489.414
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|4|Country
+TEXT|\u0423\u0437\u043d\u0430\u0439\u0442\u0435, \u043a\u0430\u043a \u043c\u0435\u043d\u044f\u0435\u0442\u0441\u044f \u0440\u044b\u043d\u043e\u043a, \u0432 \u043a\u0430\u043a\u0438\u0445 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f\u0445 \u0432\u0430\u0448 \u0430\u0441\u0441\u043e\u0440\u0442\u0438\u043c\u0435\u043d\u0442-\u000d\u0438\u0437\u0431\u044b\u0442\u043e\u0447\u0435\u043d \u0438\u043b\u0438 \u043d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u0435\u043d \u0438 \u043a\u0430\u043a \u0442\u0435\u043d\u0434\u0435\u043d\u0446\u0438\u0438 \u0440\u043e\u0441\u0442\u0430 \u0438 \u0441\u043f\u0430\u0434\u0430 \u0432\u043b\u0438\u044f\u044e\u0442 \u043d\u0430 \u0441\u043f\u0440\u043e\u0441.
+SRC|See where the market is shifting, where you're over- \u000dor under-exposed, and where the growth and decline trends are pulling demand.
+RUN|0|13|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|13|36|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|36|52|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|52|78|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|78|94|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|94|131|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|131|138|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1153.814
+FIT|513.914|1|1.00|1.00|0.62|2.20|1060.620
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|13|mapped against the addressable market
+TEXT|\u0421 \u0414\u041e\u0421\u0422\u0423\u041f\u041d\u042b\u041c \u0420\u042b\u041d\u041a\u041e\u041c
+SRC|mapped against the addressable market
+RUN|0|18|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1761.507
+FIT|246.934|0|1.00|1.00|0.62|2.20|1703.721
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|12|Your own sales
+TEXT|\u0421\u041e\u041f\u041e\u0421\u0422\u0410\u0412\u041b\u0415\u041d\u0418\u0415 \u0412\u0410\u0428\u0418\u0425 \u041f\u0420\u041e\u0414\u0410\u0416
+SRC|Your own sales
+RUN|0|26|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|246.934|0|1.00|1.00|0.62|2.20|792.285
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|15|Let's explore how this service can benefit you.
+TEXT|\u041f\u043e\u0437\u0432\u043e\u043b\u044f\u0435\u0442 \u0432\u044b\u044f\u0432\u0438\u0442\u044c \u0441\u0435\u0433\u043c\u0435\u043d\u0442\u044b \u0441 \u043d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e\u0439 \u0434\u043e\u043b\u0435\u0439 \u0438 \u043f\u043e\u0442\u0435\u043d\u0446\u0438\u0430\u043b\u043e\u043c \u0440\u043e\u0441\u0442\u0430.
+SRC|Exposing share gaps and growth headroom by segment.
+RUN|0|26|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|26|29|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|29|50|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|50|69|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|919.261
+FIT|297.914|0|1.00|1.00|0.62|2.20|890.684
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|4|Country
+TEXT|\u0414\u0430\u043d\u043d\u044b\u0435 \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b \u0432 \u0438\u043d\u0442\u0435\u0440\u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0439 \u0430\u043d\u0430\u043b\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u0439 \u043f\u0430\u043d\u0435\u043b\u0438 \u0438 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044e\u0442\u0441\u044f \u0432 \u0441\u043e\u0432\u043c\u0435\u0441\u0442\u043d\u044b\u0445 \u043a\u043e\u043c\u043c\u0435\u0440\u0447\u0435\u0441\u043a\u0438\u0445 \u043e\u0431\u0437\u043e\u0440\u0430\u0445. \u0414\u043b\u044f \u043f\u0440\u0438\u043e\u0440\u0438\u0442\u0435\u0442\u043d\u044b\u0445 \u0440\u044b\u043d\u043a\u043e\u0432 \u0442\u0430\u043a\u0436\u0435 \u043f\u0440\u0435\u0434\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u044e\u0442\u0441\u044f \u0438\u043d\u0434\u0438\u0432\u0438\u0434\u0443\u0430\u043b\u044c\u043d\u044b\u0435 \u0441\u0442\u0440\u0430\u043d\u043e\u0432\u044b\u0435 \u043e\u0442\u0447\u0451\u0442\u044b.
+SRC|Delivered through an interactive dashboard and joint commercial reviews, with tailored country reports on priority markets.
+RUN|0|36|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|36|58|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|58|72|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|72|106|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|106|124|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|124|152|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|152|185|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1148.265
+FIT|513.914|0|1.00|1.00|0.62|2.20|1112.563
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|4|Benefits 
+TEXT|\u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|Benefits 
+RUN|0|12|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|6|Replaces gut-feel planning with data.
+TEXT|\u041f\u043b\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u043d\u0430 \u043e\u0441\u043d\u043e\u0432\u0435 \u0434\u0430\u043d\u043d\u044b\u0445, \u0430 \u043d\u0435 \u0438\u043d\u0442\u0443\u0438\u0446\u0438\u0438
+SRC|Replaces gut-feel planning with data
+RUN|0|44|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|995.048
+FIT|153.721|0|1.00|1.00|0.62|2.20|962.446
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|10|Sharper annual business reviews, shared fact base.
+TEXT|\u0411\u043e\u043b\u0435\u0435 \u0442\u043e\u0447\u043d\u044b\u0435 \u0435\u0436\u0435\u0433\u043e\u0434\u043d\u044b\u0435 \u0431\u0438\u0437\u043d\u0435\u0441-\u043e\u0431\u0437\u043e\u0440\u044b \u0438 \u0435\u0434\u0438\u043d\u0430\u044f \u0444\u0430\u043a\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u0431\u0430\u0437\u0430
+SRC|Sharper annual business reviews, shared fact base
+RUN|0|38|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|38|62|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+BOX|1065.667
+FIT|167.476|0|1.00|1.00|0.62|2.20|896.440
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|14|Surfaces under-served segments and growth headroom.
+TEXT|\u0412\u044b\u044f\u0432\u043b\u0435\u043d\u0438\u0435 \u043d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u043e\u0445\u0432\u0430\u0447\u0435\u043d\u043d\u044b\u0445 \u0441\u0435\u0433\u043c\u0435\u043d\u0442\u043e\u0432 \u0438 \u043f\u043e\u0442\u0435\u043d\u0446\u0438\u0430\u043b\u0430 \u0440\u043e\u0441\u0442\u0430
+SRC|Surfaces under-served segments and growth headroom
+RUN|0|10|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+RUN|10|33|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|33|44|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+RUN|44|62|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|1049.000
+FIT|243.721|0|1.00|1.00|0.62|2.20|799.980
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|18|De-risks investment in declining or saturated categories.
+TEXT|\u0421\u043d\u0438\u0436\u0435\u043d\u0438\u0435 \u0440\u0438\u0441\u043a\u043e\u0432 \u0438\u043d\u0432\u0435\u0441\u0442\u0438\u0446\u0438\u0439 \u0432 \u0441\u043e\u043a\u0440\u0430\u0449\u0430\u044e\u0449\u0438\u0435\u0441\u044f \u0438\u043b\u0438 \u043d\u0430\u0441\u044b\u0449\u0435\u043d\u043d\u044b\u0435 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0438
+SRC|De-risks investment in declining or saturated categories
+RUN|0|26|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|26|29|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+RUN|29|42|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|42|43|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|90.00|NORMAL
+RUN|43|57|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|57|67|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+BOX|1024.000
+FIT|261.914|0|1.00|1.00|0.62|2.20|812.944
+ENDLAYER
+LAYER|Market analyzer_Benefits_EN|22|Faster ramp for new sales managers and country leads.
+TEXT|\u0411\u044b\u0441\u0442\u0440\u0430\u044f \u0430\u0434\u0430\u043f\u0442\u0430\u0446\u0438\u044f \u043d\u043e\u0432\u044b\u0445 \u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0438\u0442\u0435\u043b\u0435\u0439 \u043e\u0442\u0434\u0435\u043b\u043e\u0432 \u043f\u0440\u043e\u0434\u0430\u0436 \u0438 \u0440\u0435\u0433\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u044b\u0445 \u043c\u0435\u043d\u0435\u0434\u0436\u0435\u0440\u043e\u0432
+SRC|Faster ramp for new sales managers and country leads
+RUN|0|78|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|972.667
+FIT|243.721|0|1.00|1.00|0.62|2.20|920.786
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|4| to return to the main menu
+TEXT|\u0427\u0422\u041e\u0411\u042b \u0412\u0415\u0420\u041d\u0423\u0422\u042c\u0421\u042f \u0412 \u0413\u041b\u0410\u0412\u041d\u041e\u0415 \u041c\u0415\u041d\u042e
+SRC| to return to the main menu
+RUN|0|18|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|18|30|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|5|tap here
+TEXT|\u041d\u0410\u0416\u041c\u0418\u0422\u0415 \u0417\u0414\u0415\u0421\u042c
+SRC|tap here
+RUN|0|8|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|8|13|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|10|Let's explore how this service can benefit you.
+TEXT|\u041d\u0430\u0439\u0434\u0438\u0442\u0435 \u043f\u0440\u043e\u0431\u0435\u043b\u044b \u0432 \u0430\u0441\u0441\u043e\u0440\u0442\u0438\u043c\u0435\u043d\u0442\u0435, \u0438\u0437-\u0437\u0430 \u043a\u043e\u0442\u043e\u0440\u044b\u0445 \u0432\u044b \u0442\u0435\u0440\u044f\u0435\u0442\u0435 \u043f\u0440\u043e\u0434\u0430\u0436\u0438
+SRC|Find the gaps costing you sales
+RUN|0|18|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+RUN|18|64|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+BOX|798.092
+FIT|189.914|0|1.00|1.00|0.62|2.20|765.308
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|9|Let's explore how this service can benefit you. 2
+TEXT|\u0412\u044b\u044f\u0432\u0438\u0442\u0435 \u043c\u0435\u0434\u043b\u0435\u043d\u043d\u043e \u043f\u0440\u043e\u0434\u0430\u044e\u0449\u0438\u0435\u0441\u044f \u0442\u043e\u0432\u0430\u0440\u044b, \u0437\u0430\u043c\u043e\u0440\u0430\u0436\u0438\u0432\u0430\u044e\u0449\u0438\u0435 \u043e\u0431\u043e\u0440\u043e\u0442\u043d\u044b\u0435 \u0441\u0440\u0435\u0434\u0441\u0442\u0432\u0430
+SRC|Find the slow-movers tying up cash
+RUN|0|17|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+RUN|17|70|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+BOX|900.452
+FIT|189.914|0|1.00|1.00|0.62|2.20|780.908
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|8|Let's explore how this service can benefit you. 3
+TEXT|\u041e\u043f\u0440\u0435\u0434\u0435\u043b\u0438\u0442\u0435 \u043d\u043e\u0432\u044b\u0435 \u043c\u043e\u0434\u0435\u043b\u0438 \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u0435\u0439, \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u044b \u0434\u043b\u044f \u043a\u043e\u0442\u043e\u0440\u044b\u0445 \u043d\u0443\u0436\u043d\u043e \u0432\u0432\u0435\u0441\u0442\u0438 \u0432 \u0430\u0441\u0441\u043e\u0440\u0442\u0438\u043c\u0435\u043d\u0442 \u0432 \u043f\u0435\u0440\u0432\u0443\u044e \u043e\u0447\u0435\u0440\u0435\u0434\u044c
+SRC|Find the new vehicles you should stock for first
+RUN|0|17|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+RUN|17|45|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|45|71|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+RUN|71|84|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|84|101|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+BOX|974.710
+FIT|171.721|0|1.00|1.00|0.62|2.20|943.242
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|24|Let's explore how this service can benefit you.
+TEXT|\u041f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442, \u0434\u043b\u044f \u043a\u0430\u043a\u043e\u0439 \u0447\u0430\u0441\u0442\u0438 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0438\u0440\u0443\u0435\u043c\u043e\u0433\u043e \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a\u0430 \u043f\u043e\u0434\u0445\u043e\u0434\u0438\u0442 \u0441\u043c\u0430\u0437\u043e\u0447\u043d\u044b\u0439 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b.
+SRC|It shows where the lubricant fits in the circulating car parc.
+RUN|0|12|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|12|21|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|21|28|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|28|44|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|44|55|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|55|83|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1059.974
+FIT|297.738|0|1.00|1.00|0.62|2.20|1020.146
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|32|Legend bars
+TEXT|\u041c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435 \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u043c\u0438
+SRC|Top product coverage
+RUN|0|32|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|929.535
+FIT|81.914|0|0.80|2.20|0.75|2.20|778.096
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|30|Legend circle
+TEXT|\u041c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435 \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u043c\u0438 2019
+SRC|Top product coverage 2019
+RUN|0|37|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1159.873
+FIT|81.914|0|0.80|2.20|0.75|2.20|979.277
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|27|Shows vehicles with high car parc coverage in your country. 2
+TEXT|\u041f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442 \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u0438 \u0441 \u0432\u044b\u0441\u043e\u043a\u043e\u0439 \u0434\u043e\u043b\u0435\u0439 \u0432 \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a\u0435 \u0432\u0430\u0448\u0435\u0439 \u0441\u0442\u0440\u0430\u043d\u044b.
+SRC|Shows vehicles with high car parc coverage in your country.
+RUN|0|63|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1341.378
+FIT|189.914|0|1.00|1.00|0.62|2.20|1223.613
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|22|Let's explore how this service can benefit you. 2
+TEXT|\u0412\u044b\u044f\u0432\u043b\u044f\u0435\u0442 \u043d\u043e\u0432\u044b\u0435 \u043c\u043e\u0434\u0435\u043b\u0438 \u0430\u0432\u0442\u043e\u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0438\u0442\u0435\u043b\u0435\u0439.
+SRC|Identifies new vehicles from the manufacturers.
+RUN|0|41|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1033.317
+FIT|171.721|0|1.00|1.00|0.62|2.20|1025.859
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|11|Car park 2
+TEXT|\u041e\u0431\u0449\u0438\u0439 \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a:
+SRC|Total Parc:
+RUN|0|15|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|56.641|0|0.80|2.20|0.62|2.20|338.594
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|18|Car park
+TEXT|\u041e\u0431\u0449\u0438\u0439 \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a:
+SRC|Total Parc:
+RUN|0|15|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|63.721|0|0.80|2.20|0.62|2.20|380.918
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|16|Let's explore how this service can benefit you. 3
+TEXT|\u0423\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442 \u043d\u0430 \u0441\u0442\u0430\u0440\u044b\u0435 \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u0438 \u0438 \u043f\u0440\u043e\u0431\u0435\u043b\u044b \u0432 \u0430\u0441\u0441\u043e\u0440\u0442\u0438\u043c\u0435\u043d\u0442\u0435.
+SRC|Indicates old vehicles or gaps.
+RUN|0|56|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|776.274
+FIT|189.914|0|1.00|1.00|0.62|2.20|595.195
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|13|Percentage
+TEXT|+58,42%
+SRC|+ 58,42 %
+RUN|0|7|80.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|150.00|ALL
+BOX|1665.199
+FIT|71.240|0|0.80|2.20|0.62|2.20|313.240
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|8|Percentage coverage fitted coutner
+TEXT|5,47%
+SRC|05.47%
+RUN|0|5|80.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|150.00|ALL
+BOX|660.171
+FIT|56.367|0|0.80|2.20|0.62|2.20|221.577
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|7|Percentage coverage fitted
+TEXT|\u0414\u043e\u043b\u044f \u043e\u0445\u0432\u0430\u0447\u0435\u043d\u043d\u043e\u0433\u043e \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a\u0430:
+SRC|Percentage Coverage Fitted:
+RUN|0|27|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|662.689
+FIT|160.234|0|1.00|1.00|0.62|2.20|525.938
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|9|Unique links
+TEXT|\u0423\u043d\u0438\u043a\u0430\u043b\u044c\u043d\u044b\u0435 \u0441\u043e\u043e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0438\u044f:
+SRC|Unique Links:
+RUN|0|24|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|72.656|0|0.80|2.20|0.62|2.20|452.930
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|5|Average age
+TEXT|\u0421\u0440\u0435\u0434\u043d\u0438\u0439 \u0432\u043e\u0437\u0440\u0430\u0441\u0442:
+SRC|Average Age:
+RUN|0|16|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|71.445|0|0.80|2.20|0.62|2.20|428.867
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|17|Let's explore how this service can benefit you.
+TEXT|\u041e\u0442\u0447\u0451\u0442\u044b \u043e \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0438 \u0438 \u043f\u0440\u043e\u0431\u0435\u043b\u0430\u0445 \u0432 \u0430\u0441\u0441\u043e\u0440\u0442\u0438\u043c\u0435\u043d\u0442\u0435 \u043f\u043e \u0430\u0432\u0442\u043e\u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0438\u0442\u0435\u043b\u044f\u043c, \u0441\u0435\u0433\u043c\u0435\u043d\u0442\u0430\u043c \u0438 \u0440\u044b\u043d\u043a\u0430\u043c.
+SRC|Range gap and coverage reporting by OEM, segment, and market.
+RUN|0|17|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|17|20|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|20|46|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|46|86|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1013.903
+FIT|297.914|0|1.00|1.00|0.62|2.20|878.950
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|5|Car park
+TEXT|\u041e\u0431\u0449\u0438\u0439 \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a:
+SRC|Total Parc:
+RUN|0|15|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|738.683
+FIT|63.721|0|0.80|2.20|0.62|2.20|380.918
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|14|ATF
+TEXT|\u0416\u0418\u0414\u041a\u041e\u0421\u0422\u0418 \u0414\u041b\u042f \u0410\u0412\u0422\u041e\u041c\u0410\u0422\u0418\u0427\u0415\u0421\u041a\u0418\u0425 \u0422\u0420\u0410\u041d\u0421\u041c\u0418\u0421\u0421\u0418\u0419
+SRC|automatic transmission fluid
+RUN|0|39|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|121.179|0|1.00|1.00|1.00|2.20|330.557
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|13|Engine oil
+TEXT|\u041c\u041e\u0422\u041e\u0420\u041d\u042b\u0415 \u041c\u0410\u0421\u041b\u0410
+SRC|Engine oil
+RUN|0|14|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|31.157|0|0.80|2.20|1.00|2.20|251.785
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|12|Brake fluid
+TEXT|\u0422\u041e\u0420\u041c\u041e\u0417\u041d\u042b\u0415 \u0416\u0418\u0414\u041a\u041e\u0421\u0422\u0418
+SRC|Brake fluid
+RUN|0|18|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|31.179|0|0.80|2.20|1.00|2.20|293.796
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|10|Antifreeze
+TEXT|\u0410\u041d\u0422\u0418\u0424\u0420\u0418\u0417
+SRC|antifreeze
+RUN|0|8|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|45.00|ALL
+BOX|317.570
+FIT|30.959|0|0.80|2.20|1.00|2.20|271.077
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|6|CARPARK Counter
+TEXT|246\u00a0569\u00a0122
+SRC|246,569,122
+RUN|0|11|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|150.00|ALL
+BOX|1665.199
+FIT|75.806|0|0.80|2.20|0.62|2.20|407.485
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|7|Let's explore how this service can benefit you. 2
+TEXT|\u0422\u043e\u0447\u043d\u043e \u043e\u043f\u0440\u0435\u0434\u0435\u043b\u0438\u0442\u0435, \u0434\u043b\u044f \u043a\u0430\u043a\u0438\u0445 \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u0435\u0439 \u043d\u0430 \u0434\u043e\u0440\u043e\u0433\u0430\u0445 \u0438 \u0434\u043b\u044f \u043a\u0430\u043a\u0438\u0445 \u043d\u043e\u0432\u044b\u0445 \u043c\u043e\u0434\u0435\u043b\u0435\u0439 \u043f\u043e\u0434\u0445\u043e\u0434\u0438\u0442 \u0432\u0430\u0448 \u0430\u0441\u0441\u043e\u0440\u0442\u0438\u043c\u0435\u043d\u0442.
+SRC|Check exactly where your range fits the vehicles on the road and emerging car parc.
+RUN|0|102|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1141.779
+FIT|297.914|0|1.00|1.00|0.62|2.20|1029.023
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|4|Title graphic
+TEXT|\u0421\u0432\u043e\u0434\u043a\u0430 \u043f\u043e \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u044e \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a\u0430
+SRC|Parc Coverage Summary
+RUN|0|28|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1186.647
+FIT|54.609|0|0.80|2.20|0.75|2.20|851.309
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|4|FEWER SKUs,
+TEXT|\u041c\u0415\u041d\u042c\u0428\u0415 \u0410\u0420\u0422\u0418\u041a\u0423\u041b\u041e\u0412,
+SRC|FEWER SKUs,
+RUN|0|17|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|NORMAL
+BOX|1285.876
+FIT|118.125|0|0.80|2.20|0.62|2.20|869.600
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|5|higher coverage 
+TEXT|\u0411\u041e\u041b\u042c\u0428\u0415\u0415 \u041f\u041e\u041a\u0420\u042b\u0422\u0418\u0415
+SRC|higher coverage 
+RUN|0|16|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|96.934|0|0.80|2.20|0.62|2.20|1384.414
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|8|Let's explore how this service can benefit you.
+TEXT|\u0412\u044b\u044f\u0432\u043b\u044f\u0439\u0442\u0435 \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u044b, \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u0437\u0430\u043c\u043e\u0440\u0430\u0436\u0438\u0432\u0430\u044e\u0442 \u043e\u0431\u043e\u0440\u043e\u0442\u043d\u044b\u0435 \u0441\u0440\u0435\u0434\u0441\u0442\u0432\u0430, \u0438 \u0432\u043e\u0441\u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u043d\u044b\u0435 \u043f\u043e\u0437\u0438\u0446\u0438\u0438, \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e\u0441\u0442\u044c \u043a\u043e\u0442\u043e\u0440\u044b\u0445 \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e \u043f\u043e\u0432\u044b\u0441\u0438\u0442\u044c.
+SRC|Identify products tying up cash and high-demand SKUs that need better availability.
+RUN|0|27|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|27|41|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|41|50|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|50|51|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#00355b|0.00|-|NORMAL
+RUN|51|77|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|77|127|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1128.909
+FIT|297.914|0|1.00|1.00|0.62|2.20|1118.672
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|11|Title graphic
+TEXT|\u0412\u0435\u0434\u0443\u0449\u0438\u0435 \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0438\u0442\u0435\u043b\u0438
+SRC|Top vehicle manufacturers
+RUN|0|21|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1186.647
+FIT|54.492|0|0.80|2.20|0.75|2.20|634.922
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|7|Let's explore how this service can benefit you. 2
+TEXT|\u041c\u0435\u043d\u044c\u0448\u0435 \u0430\u0440\u0442\u0438\u043a\u0443\u043b\u043e\u0432, \u0431\u043e\u043b\u044c\u0448\u0435\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435\u00a0\u2014 \u044d\u0444\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u0435\u0435 \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u0437\u0430\u043f\u0430\u0441\u0430\u043c\u0438 \u0432 \u0442\u043e\u0440\u0433\u043e\u0432\u043e\u0439 \u0442\u043e\u0447\u043a\u0435.
+SRC|Fewer SKUs, higher coverage - smarter inventory at point of sale. 
+RUN|0|36|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|36|86|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1093.184
+FIT|279.721|0|1.00|1.00|0.62|2.20|1089.888
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|4|Be ready before competitors catch up
+TEXT|\u0411\u0423\u0414\u042c\u0422\u0415 \u0413\u041e\u0422\u041e\u0412\u042b \u0420\u0410\u041d\u042c\u0428\u0415 \u041a\u041e\u041d\u041a\u0423\u0420\u0415\u041d\u0422\u041e\u0412
+SRC|Be ready before competitors catch up
+RUN|0|32|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|547.002|0|1.00|1.00|0.62|2.20|1006.455
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|5|Let's explore how this service can benefit you.
+TEXT|\u041e\u0442\u0441\u043b\u0435\u0436\u0438\u0432\u0430\u0439\u0442\u0435 \u043d\u043e\u0432\u044b\u0435 \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u0438, \u043f\u043e\u0441\u0442\u0443\u043f\u0430\u044e\u0449\u0438\u0435 \u0432 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u044e, \u0438 \u0441\u043c\u0430\u0437\u043e\u0447\u043d\u044b\u0435 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u044b, \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u044b\u0435 \u0434\u043b\u044f \u0438\u0445 \u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u044f.
+SRC|Track new vehicles entering the parc and the lubricants needed to service them. 
+RUN|0|30|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|30|59|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|59|93|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|93|114|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1128.909
+FIT|279.721|0|1.00|1.00|0.62|2.20|1011.709
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|8|Title graphic
+TEXT|\u0413\u043e\u0434\u043e\u0432\u0430\u044f \u0434\u0438\u043d\u0430\u043c\u0438\u043a\u0430 \u043f\u043e \u0442\u0438\u043f\u0430\u043c \u043f\u0440\u0438\u0432\u043e\u0434\u0430
+SRC|Yearly Evolution of Fuel Type
+RUN|0|33|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1186.647
+FIT|54.609|0|0.80|2.20|0.75|2.20|726.299
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|9|ATF
+TEXT|\u0411\u0415\u041d\u0417\u0418\u041d\u041e\u0412\u042b\u0415\u000d\u0413\u0418\u0411\u0420\u0418\u0414\u042b
+SRC|petrol\u000delectric
+RUN|0|18|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|76.157|1|0.80|2.20|0.92|2.20|214.761
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|10|Engine oil
+TEXT|\u042d\u041b\u0415\u041a\u0422\u0420\u041e\u041c\u041e\u0411\u0418\u041b\u0418
+SRC|electric
+RUN|0|13|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|31.157|0|0.80|2.20|0.92|2.20|212.498
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|11|Brake fluid
+TEXT|\u0414\u0418\u0417\u0415\u041b\u042c\u041d\u042b\u0415\u000d\u0413\u0418\u0411\u0420\u0418\u0414\u042b
+SRC|diesel \u000delectric
+RUN|0|17|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|45.00|ALL
+BOX|388.313
+FIT|76.157|1|0.80|2.20|0.92|2.20|214.761
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6|4|Benefits 
+TEXT|\u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|Benefits 
+RUN|0|12|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|6|Recovers the sales you're losing to range gaps.
+TEXT|\u0412\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u043f\u0440\u043e\u0434\u0430\u0436\u0438, \u043f\u043e\u0442\u0435\u0440\u044f\u043d\u043d\u044b\u0435 \u0438\u0437-\u0437\u0430 \u043f\u0440\u043e\u0431\u0435\u043b\u043e\u0432 \u0432 \u0430\u0441\u0441\u043e\u0440\u0442\u0438\u043c\u0435\u043d\u0442\u0435
+SRC|Recovers the sales you're losing to range gaps
+RUN|0|60|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|991.714
+FIT|171.914|0|1.00|1.00|0.62|2.20|904.307
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|10|Cash back from rationalised stock.
+TEXT|\u0412\u044b\u0441\u0432\u043e\u0431\u043e\u0436\u0434\u0430\u0435\u0442 \u0441\u0440\u0435\u0434\u0441\u0442\u0432\u0430 \u0437\u0430 \u0441\u0447\u0451\u0442 \u043e\u043f\u0442\u0438\u043c\u0438\u0437\u0430\u0446\u0438\u0438 \u0441\u043a\u043b\u0430\u0434\u0441\u043a\u0438\u0445 \u0437\u0430\u043f\u0430\u0441\u043e\u0432
+SRC|Cash back from rationalised stock
+RUN|0|21|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|21|59|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+BOX|959.000
+FIT|153.721|0|1.00|1.00|0.62|2.20|632.285
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|14|Range reviews backed by parc data, not gut feel.
+TEXT|\u041f\u043e\u0437\u0432\u043e\u043b\u044f\u0435\u0442 \u043f\u0440\u043e\u0432\u043e\u0434\u0438\u0442\u044c \u0430\u0441\u0441\u043e\u0440\u0442\u0438\u043c\u0435\u043d\u0442\u043d\u044b\u0435 \u043e\u0431\u0437\u043e\u0440\u044b \u043d\u0430 \u043e\u0441\u043d\u043e\u0432\u0435 \u0434\u0430\u043d\u043d\u044b\u0445 \u043e\u0431 \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a\u0435
+SRC|Range reviews backed by parc data
+RUN|0|35|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+RUN|35|71|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|827.100
+FIT|171.914|0|1.00|1.00|0.62|2.20|810.088
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.
+TEXT|\u0423\u0432\u0435\u043b\u0438\u0447\u0438\u0432\u0430\u0435\u0442 \u0432\u044b\u0440\u0443\u0447\u043a\u0443 \u0441 \u043e\u0434\u043d\u043e\u0433\u043e \u043a\u043b\u0438\u0435\u043d\u0442\u0430 \u0431\u043b\u0430\u0433\u043e\u0434\u0430\u0440\u044f \u0434\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u043c \u0438 \u043f\u0435\u0440\u0435\u043a\u0440\u0451\u0441\u0442\u043d\u044b\u043c \u043f\u0440\u043e\u0434\u0430\u0436\u0430\u043c
+SRC|More revenue per customer through up-sell and cross-sell
+RUN|0|47|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+RUN|47|85|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|1024.000
+FIT|240.820|0|1.00|1.00|0.62|2.20|991.758
+ENDLAYER
+LAYER|Range analyzer_Benefits_EN|22|Ready for new vehicles before competitors are.
+TEXT|\u041f\u043e\u043c\u043e\u0433\u0430\u0435\u0442 \u043f\u043e\u0434\u0433\u043e\u0442\u043e\u0432\u0438\u0442\u044c\u0441\u044f \u043a \u043f\u043e\u044f\u0432\u043b\u0435\u043d\u0438\u044e \u043d\u043e\u0432\u044b\u0445 \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u0435\u0439 \u0440\u0430\u043d\u044c\u0448\u0435 \u043a\u043e\u043d\u043a\u0443\u0440\u0435\u043d\u0442\u043e\u0432
+SRC|Ready for new vehicles before competitors are
+RUN|0|34|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|34|71|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+BOX|1046.000
+FIT|171.738|0|1.00|1.00|0.62|2.20|844.233
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|4| to return to the main menu
+TEXT|\u0427\u0422\u041e\u0411\u042b \u0412\u0415\u0420\u041d\u0423\u0422\u042c\u0421\u042f \u0412 \u0413\u041b\u0410\u0412\u041d\u041e\u0415 \u041c\u0415\u041d\u042e
+SRC| to return to the main menu
+RUN|0|18|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|18|30|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|5|tap here
+TEXT|\u041d\u0410\u0416\u041c\u0418\u0422\u0415 \u0417\u0414\u0415\u0421\u042c
+SRC|tap here
+RUN|0|8|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|8|13|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|6|Right product, right vehicle,
+TEXT|\u041d\u0423\u0416\u041d\u042b\u0419 \u041f\u0420\u041e\u0414\u0423\u041a\u0422 \u0414\u041b\u042f \u041d\u0423\u0416\u041d\u041e\u0413\u041e \u0410\u0412\u0422\u041e\u041c\u041e\u0411\u0418\u041b\u042f,
+SRC|Right product, right vehicle,
+RUN|0|38|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|268.125|0|1.00|1.00|0.62|2.20|1185.352
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|5|and where it doesn't.
+TEXT|\u041a\u0410\u0416\u0414\u042b\u0419 \u0420\u0410\u0417.
+SRC|every time.
+RUN|0|11|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|913.117
+FIT|94.814|0|0.80|2.20|0.62|2.20|892.363
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|8|Let's explore how this service can benefit you. 3
+TEXT|\u041f\u043e\u0437\u0432\u043e\u043b\u044f\u0435\u0442 \u0441\u043e\u0442\u0440\u0443\u0434\u043d\u0438\u043a\u0430\u043c \u0437\u0430 \u043f\u0440\u0438\u043b\u0430\u0432\u043a\u043e\u043c \u0443\u0432\u0435\u0440\u0435\u043d\u043d\u043e \u043a\u043e\u043d\u0441\u0443\u043b\u044c\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432
+SRC|Allows counter staff to advise with confidence
+RUN|0|10|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+RUN|10|34|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|34|35|90.00|0|TitilliumWeb-Regular;Titillium-Regular|#ffffff|0.00|-|NORMAL
+RUN|35|43|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|43|60|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+RUN|60|68|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+BOX|1024.772
+FIT|171.721|0|1.00|1.00|0.62|2.20|826.436
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|10|Let's explore how this service can benefit you.
+TEXT|\u0421\u0435\u0440\u0432\u0438\u0441 \u043f\u043e\u0434\u0431\u043e\u0440\u0430 \u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u043d\u0430 \u043d\u0430\u0448\u0435\u043c \u0441\u0430\u0439\u0442\u0435 \u043a\u0440\u0443\u0433\u043b\u043e\u0441\u0443\u0442\u043e\u0447\u043d\u043e
+SRC|24/7 available on our website
+RUN|0|26|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|26|52|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+BOX|772.877
+FIT|171.721|0|1.00|1.00|0.62|2.20|762.275
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|9|Let's explore how this service can benefit you. 2
+TEXT|\u0421\u043e\u043a\u0440\u0430\u0449\u0430\u0435\u0442 \u0432\u043e\u0437\u0432\u0440\u0430\u0442\u044b \u0438\u0437-\u0437\u0430 \u043d\u0435\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e \u043f\u043e\u0434\u043e\u0431\u0440\u0430\u043d\u043d\u043e\u0433\u043e \u043c\u0430\u0441\u043b\u0430
+SRC|Reduces wrong-oil returns
+RUN|0|18|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|18|55|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+BOX|817.274
+FIT|171.721|0|1.00|1.00|0.62|2.20|679.922
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|37|Right product
+TEXT|\u041f\u041e\u0414\u0425\u041e\u0414\u042f\u0429\u0418\u0419 \u041f\u0420\u041e\u0414\u0423\u041a\u0422 \u0414\u041b\u042f
+SRC|Right product
+RUN|0|22|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|1285.876
+FIT|97.002|0|0.80|2.20|0.62|2.20|1161.904
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|38|for any vehicle,  in seconds 
+TEXT|\u041b\u042e\u0411\u041e\u0413\u041e \u0410\u0412\u0422\u041e\u041c\u041e\u0411\u0418\u041b\u042f \u0417\u0410,\u000d\u0421\u0427\u0418\u0422\u0410\u041d\u042b\u0415 \u0421\u0415\u041a\u0423\u041d\u0414\u042b
+SRC|for any vehicle, \u000din seconds 
+RUN|0|21|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+RUN|21|38|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|246.934|1|0.80|2.20|0.62|2.20|1316.123
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|34|manual selection
+TEXT|\u0412\u0420\u0423\u0427\u041d\u0423\u042e
+SRC|manual selection
+RUN|0|7|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|97.002|0|0.80|2.20|0.62|2.20|1470.957
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|31|Lubricants market evolution by
+TEXT|\u041f\u041e\u0414\u0411\u041e\u0420 \u041f\u0420\u041e\u0414\u0423\u041a\u0422\u0410 \u0418\u0417
+SRC|Vehicle-to-product matching by
+RUN|0|18|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1706.875
+FIT|246.934|0|1.00|1.00|0.62|2.20|1598.652
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|35|dropdown menu
+TEXT|\u0420\u0410\u0421\u041a\u0420\u042b\u0412\u0410\u042e\u0429\u0415\u0413\u041e\u0421\u042f \u0421\u041f\u0418\u0421\u041a\u0410
+SRC|dropdown menu
+RUN|0|22|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1706.875
+FIT|97.002|0|0.80|2.20|0.62|2.20|1306.348
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|15|covers all
+TEXT|\u041e\u0425\u0412\u0410\u0422\u042b\u0412\u0410\u0415\u0422 \u0412\u0421\u0415
+SRC|covers all
+RUN|0|14|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1946.875
+FIT|96.934|0|0.80|2.20|0.62|2.20|883.066
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|13|segments
+TEXT|\u0421\u0415\u0413\u041c\u0415\u041d\u0422\u042b
+SRC|segments
+RUN|0|8|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1496.909
+FIT|96.934|0|0.80|2.20|0.62|2.20|757.148
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|4|Let's explore how this service can benefit you.
+TEXT|\u0414\u043b\u044f \u0434\u0432\u0438\u0433\u0430\u0442\u0435\u043b\u0435\u0439, \u0442\u0440\u0430\u043d\u0441\u043c\u0438\u0441\u0441\u0438\u0439, \u0442\u043e\u0440\u043c\u043e\u0437\u043d\u044b\u0445 \u0441\u0438\u0441\u0442\u0435\u043c, \u0441\u0438\u0441\u0442\u0435\u043c \u043e\u0445\u043b\u0430\u0436\u0434\u0435\u043d\u0438\u044f \u0438 \u0434\u0440\u0443\u0433\u0438\u0445 \u0443\u0437\u043b\u043e\u0432.
+SRC|Across engines, transmission, brakes, coolant, and more. 
+RUN|0|80|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1056.404
+FIT|293.476|0|1.00|1.00|0.62|2.20|752.124
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|4|Everything the workshop needs to
+TEXT|\u0412\u0421\u0401 \u041d\u0415\u041e\u0411\u0425\u041e\u0414\u0418\u041c\u041e\u0415 \u0421\u0415\u0420\u0412\u0418\u0421\u0423 \u0414\u041b\u042f
+SRC|Everything the workshop needs to
+RUN|0|27|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1746.034
+FIT|246.934|0|1.00|1.00|0.62|2.20|1544.785
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|5|complete the service
+TEXT|\u041f\u041e\u041b\u041d\u041e\u0413\u041e \u0422\u0415\u0425\u041d\u0418\u0427\u0415\u0421\u041a\u041e\u0413\u041e \u041e\u0411\u0421\u041b\u0423\u0416\u0418\u0412\u0410\u041d\u0418\u042f
+SRC|complete the service
+RUN|0|33|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|1918.962
+FIT|96.934|0|0.80|2.20|0.62|2.20|1726.074
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|7|Let's explore how this service can benefit you.
+TEXT|\u0420\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 \u0444\u043e\u0440\u043c\u0438\u0440\u0443\u044e\u0442\u0441\u044f \u043d\u0430 \u043e\u0441\u043d\u043e\u0432\u0435 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u043e\u0439 \u0431\u0430\u0437\u044b \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u043e\u0432 \u0438 \u0432\u043a\u043b\u044e\u0447\u0430\u044e\u0442:
+SRC|Recommendations are drawn from the latest product database with:
+RUN|0|72|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1431.417
+FIT|189.738|0|1.00|1.00|0.62|2.20|1375.444
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|15|Let's explore how this service can benefit you. 5
+TEXT|\u0423\u0441\u043b\u043e\u0432\u0438\u044f \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u0438
+SRC|Usage Conditions
+RUN|0|20|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|613.040
+FIT|168.952|0|1.00|1.00|0.62|2.20|391.421
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|16|Let's explore how this service can benefit you. 2
+TEXT|\u0417\u0430\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u044b\u0435 \u043e\u0431\u044a\u0451\u043c\u044b
+SRC|Capacities
+RUN|0|18|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|894.791
+FIT|81.738|0|0.80|2.20|0.62|2.20|368.438
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|17|Let's explore how this service can benefit you. 3
+TEXT|\u0418\u043d\u0442\u0435\u0440\u0432\u0430\u043b\u044b \u0437\u0430\u043c\u0435\u043d\u044b
+SRC|Drain Intervals
+RUN|0|16|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|407.767
+FIT|171.721|0|1.00|1.00|0.62|2.20|310.166
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|18|Let's explore how this service can benefit you. 4
+TEXT|\u041f\u0440\u0438\u043e\u0440\u0438\u0442\u0435\u0442\u043d\u043e\u0441\u0442\u044c \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u043e\u0432
+SRC|Product Ranking
+RUN|0|24|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|486.370
+FIT|189.914|0|1.00|1.00|0.62|2.20|301.860
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4|4|Benefits 
+TEXT|\u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|Benefits 
+RUN|0|12|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5|4| to return to the main menu
+TEXT|\u0427\u0422\u041e\u0411\u042b \u0412\u0415\u0420\u041d\u0423\u0422\u042c\u0421\u042f \u0412 \u0413\u041b\u0410\u0412\u041d\u041e\u0415 \u041c\u0415\u041d\u042e
+SRC| to return to the main menu
+RUN|0|18|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|18|30|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5|5|tap here
+TEXT|\u041d\u0410\u0416\u041c\u0418\u0422\u0415 \u0417\u0414\u0415\u0421\u042c
+SRC|tap here
+RUN|0|8|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|8|13|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|5|The Foundation  of Product Cataloguing Data that powers everything else.
+TEXT|\u041e\u0421\u041d\u041e\u0412\u0410 \u041a\u0410\u0422\u0410\u041b\u041e\u0413\u0418\u0417\u0410\u0426\u0418\u0418\u000d\u041f\u0420\u041e\u0414\u0423\u041a\u0422\u041e\u0412 \u0414\u0410\u041d\u041d\u042b\u0415, \u041d\u0410 \u041e\u0421\u041d\u041e\u0412\u0415\u000d\u041a\u041e\u0422\u041e\u0420\u042b\u0425 \u0420\u0410\u0411\u041e\u0422\u0410\u042e\u0422 \u0412\u0421\u0415 \u041e\u0421\u0422\u0410\u041b\u042c\u041d\u042b\u0415 \u0421\u0415\u0420\u0412\u0418\u0421\u042b
+SRC|The Foundation \u000dof Product Cataloguing\u000dData that powers everything else
+RUN|0|48|130.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|135.00|ALL
+RUN|48|87|130.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|135.00|ALL
+BOX|1289.329
+FIT|765.010|1|1.00|1.00|0.62|2.20|1227.256
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|6|Let's explore how this service can benefit you.
+TEXT|\u0414\u0430\u043d\u043d\u044b\u0435 TecDoc \u043c\u043e\u0433\u0443\u0442 \u043f\u0440\u0435\u0434\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0442\u044c\u0441\u044f \u0432 \u0432\u0438\u0434\u0435 \u043f\u0430\u043a\u0435\u0442\u0430 \u0434\u0430\u043d\u043d\u044b\u0445 \u043f\u0440\u0438 \u043d\u0430\u043b\u0438\u0447\u0438\u0438 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430 \u0441 TecAlliance \u0438 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u044c\u0441\u044f \u0432,\u000d\u0432\u0430\u0448\u0435\u0439 ERP-\u0441\u0438\u0441\u0442\u0435\u043c\u0435, \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0435 \u0438\u043b\u0438 \u043b\u044e\u0431\u044b\u0445 \u0434\u0440\u0443\u0433\u0438\u0445 \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0451\u043d\u043d\u044b\u0445 \u0441\u0438\u0441\u0442\u0435\u043c\u0430\u0445.
+SRC|TecDoc data, deliverable via data package if under TA contract, can be used for your ERP, \u000dyour webshop or any other system downstream.
+RUN|0|79|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|79|188|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+BOX|1259.220
+FIT|495.721|1|1.00|1.00|0.62|2.20|1236.357
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|5|The highest data quality recognition by TecAlliance
+TEXT|\u0412\u042b\u0421\u0428\u0410\u042f \u041e\u0426\u0415\u041d\u041a\u0410 \u041a\u0410\u0427\u0415\u0421\u0422\u0412\u0410 \u0414\u0410\u041d\u041d\u042b\u0425 \u041e\u0422 TECALLIANCE
+SRC|The highest data quality recognition by TecAlliance
+RUN|0|7|120.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|130.00|ALL
+RUN|7|32|120.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|130.00|ALL
+RUN|32|44|120.00|0|TitilliumWeb-Light;Titillium-Light|#00355b|0.00|130.00|ALL
+BOX|1761.507
+FIT|343.086|0|1.00|1.00|0.62|2.20|1750.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|4|Your own sales
+TEXT|PREMIER DATA SUPPLIER
+SRC|Premier data supplier
+RUN|0|21|140.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#009de0|0.00|150.00|ALL
+BOX|1761.303
+FIT|247.002|0|1.00|1.00|0.62|2.20|1049.180
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|7|Let's explore how this service can benefit you.
+TEXT|\u0421\u0442\u0430\u0442\u0443\u0441 Premier Data Supplier \u043e\u0442 TecAlliance\u00a0\u2014 \u0432\u044b\u0441\u0448\u0438\u0439 \u0443\u0440\u043e\u0432\u0435\u043d\u044c \u043e\u0442\u0440\u0430\u0441\u043b\u0435\u0432\u043e\u0433\u043e \u043f\u0440\u0438\u0437\u043d\u0430\u043d\u0438\u044f, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u043f\u0440\u0438\u0441\u0432\u0430\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u043f\u043e \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u0430\u043c \u043f\u043e\u0441\u0442\u0440\u043e\u0447\u043d\u043e\u0439 \u043e\u0446\u0435\u043d\u043a\u0438 \u043f\u043e\u043b\u043d\u043e\u0442\u044b, \u0442\u043e\u0447\u043d\u043e\u0441\u0442\u0438 \u0438 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0430 \u0434\u0430\u043d\u043d\u044b\u0445.
+SRC|Premier Data Supplier with TecAlliance \u2014 the highest tier of industry recognition, earned record-by-record for completeness, accuracy, and quality.
+RUN|0|45|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|NORMAL
+RUN|45|175|90.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|NORMAL
+BOX|1518.144
+FIT|405.914|0|1.00|1.00|0.62|2.20|1513.477
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|6|of building on the same data
+TEXT|\u0415\u0414\u0418\u041d\u041e\u0419 \u0411\u0410\u0417\u042b \u0414\u0410\u041d\u041d\u042b\u0425
+SRC|of building on the same data
+RUN|0|18|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1221.421
+FIT|246.934|0|1.00|1.00|0.62|2.20|1174.961
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|5|Benefits 
+TEXT|\u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|Benefits 
+RUN|0|12|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|14|Let's explore how this service can benefit you. 2
+TEXT|\u0422\u043e\u0447\u043d\u0430\u044f \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f \u043e \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u0445 \u043f\u043e\u043c\u043e\u0433\u0430\u0435\u0442 \u0431\u044b\u0441\u0442\u0440\u0435\u0435 \u043f\u0440\u0438\u043d\u0438\u043c\u0430\u0442\u044c \u0440\u0435\u0448\u0435\u043d\u0438\u044f \u0432 \u0442\u043e\u0440\u0433\u043e\u0432\u043e\u0439 \u0442\u043e\u0447\u043a\u0435.
+SRC|Accurate product information facilitates faster decision-making at Point Of Sale.
+RUN|0|39|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|39|64|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|64|67|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|67|82|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1294.544
+FIT|279.853|0|1.00|1.00|0.62|2.20|1278.633
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|8|Let's explore how this service can benefit you. 3
+TEXT|\u041d\u0435\u0432\u0435\u0440\u043d\u043e \u043f\u043e\u0434\u043e\u0431\u0440\u0430\u043d\u043d\u044b\u0435 \u0434\u0435\u0442\u0430\u043b\u0438 \u043f\u0440\u0438\u0432\u043e\u0434\u044f\u0442 \u043a \u043b\u0438\u0448\u043d\u0438\u043c \u0440\u0430\u0441\u0445\u043e\u0434\u0430\u043c \u043d\u0430 \u0432\u043e\u0437\u0432\u0440\u0430\u0442, \u0437\u0430\u043c\u0435\u043d\u0443, \u043f\u0440\u043e\u0441\u0442\u043e\u0439 \u0438 \u0440\u0430\u0441\u0441\u043c\u043e\u0442\u0440\u0435\u043d\u0438\u0435 \u043f\u0440\u0435\u0442\u0435\u043d\u0437\u0438\u0439.
+SRC|Incorrect parts can trigger unnecessary costs of return, replacement, downtime and claims.
+RUN|0|19|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|19|107|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1420.568
+FIT|279.721|0|1.00|1.00|0.62|2.20|1398.911
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|4|Two consultation modes
+TEXT|\u0414\u0412\u0410 \u0421\u041f\u041e\u0421\u041e\u0411\u0410 \u0420\u0410\u0411\u041e\u0422\u042b \u0421
+SRC|Two consultation modes
+RUN|0|20|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|1895.292
+FIT|246.934|0|1.00|1.00|0.62|2.20|1457.900
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|5|for one data source
+TEXT|\u0415\u0414\u0418\u041d\u042b\u041c \u0418\u0421\u0422\u041e\u0427\u041d\u0418\u041a\u041e\u041c \u0414\u0410\u041d\u041d\u042b\u0425
+SRC|for one data source
+RUN|0|24|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1803.831
+FIT|97.002|0|0.80|2.20|0.62|2.20|1640.146
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|12|Let's explore how this service can benefit you.
+TEXT|\u041d\u0443\u0436\u043d\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u0432 \u0440\u0435\u0430\u043b\u044c\u043d\u043e\u043c \u0432\u0440\u0435\u043c\u0435\u043d\u0438?
+SRC|Need a live lookup?
+RUN|0|34|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1417.942
+FIT|81.738|0|0.80|2.20|0.62|2.20|719.824
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|16|Let's explore how this service can benefit you. 3
+TEXT|\u0418\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0439\u0442\u0435 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0443 TecDoc.
+SRC|Use the TecDoc platform.
+RUN|0|29|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|818.434
+FIT|189.738|0|1.00|1.00|0.62|2.20|568.389
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|8|Let's explore how this service can benefit you. 2
+TEXT|\u0425\u043e\u0442\u0438\u0442\u0435 \u0438\u043d\u0442\u0435\u0433\u0440\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0434\u0430\u043d\u043d\u044b\u0435 TecDoc \u0432 \u0441\u043e\u0431\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0435 \u0441\u0438\u0441\u0442\u0435\u043c\u044b?
+SRC|Integrating TecDoc data into your own systems?
+RUN|0|57|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1161.871
+FIT|189.914|0|1.00|1.00|0.62|2.20|1023.794
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|9|Let's explore how this service can benefit you. 4
+TEXT|\u0417\u0430\u043a\u043b\u044e\u0447\u0438\u0442\u0435 \u0434\u043e\u0433\u043e\u0432\u043e\u0440 \u0441 TecAlliance, \u043f\u043e\u043b\u0443\u0447\u0438\u0442\u0435 \u0434\u043e\u0441\u0442\u0443\u043f \u043a \u043f\u0430\u043a\u0435\u0442\u0443 \u0434\u0430\u043d\u043d\u044b\u0445 \u0441 \u043d\u043e\u043c\u0435\u0440\u043e\u043c DS \u0438 \u0438\u043c\u043f\u043e\u0440\u0442\u0438\u0440\u0443\u0439\u0442\u0435 \u0435\u0433\u043e \u0432 ERP-\u0441\u0438\u0441\u0442\u0435\u043c\u0443 \u0438/\u0438\u043b\u0438 \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u043c\u0430\u0433\u0430\u0437\u0438\u043d.
+SRC|Sign a contract with TecAlliance to get access to DS-numbered data package and import this data into your ERP and/or webshop.
+RUN|0|134|70.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1122.363
+FIT|315.574|0|1.00|1.00|0.72|2.20|1085.854
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|18|One source, two delivery mode,
+TEXT|\u041e\u0414\u0418\u041d \u0418\u0421\u0422\u041e\u0427\u041d\u0418\u041a,\u000d\u0414\u0412\u0410 \u0421\u041f\u041e\u0421\u041e\u0411\u0410 \u0420\u0410\u0411\u041e\u0422\u042b
+SRC|One source,\u000dtwo consultation modes
+RUN|0|33|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1572.498
+FIT|396.934|1|0.80|2.20|0.62|2.20|1457.900
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|19|the choice  is yours.
+TEXT|\u0412\u042b\u0411\u041e\u0420 \u0417\u0410\u000d\u0412\u0410\u041c\u0418.
+SRC|the choice \u000dis yours.
+RUN|0|14|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1230.072
+FIT|247.002|1|0.80|2.20|0.62|2.20|860.166
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|4|FEWER SKUs,
+TEXT|\u041d\u0415\u041f\u0420\u0415\u0420\u042b\u0412\u041d\u041e\u0415 \u041e\u0411\u041d\u041e\u0412\u041b\u0415\u041d\u0418\u0415 \u0414\u0410\u041d\u041d\u042b\u0425
+SRC|Data refreshed continuously
+RUN|0|29|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#009de0|0.00|150.00|ALL
+BOX|1736.816
+FIT|247.002|0|1.00|1.00|0.62|2.20|1241.953
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|5|for one data source
+TEXT|\u0411\u041b\u0410\u0413\u041e\u0414\u0410\u0420\u042f \u041c\u0413\u041d\u041e\u0412\u0415\u041d\u041d\u041e\u0419 \u041e\u0411\u0420\u0410\u0411\u041e\u0422\u041a\u0415
+SRC|via Instant Data Processing
+RUN|0|30|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1803.831
+FIT|246.934|0|1.00|1.00|0.62|2.20|1319.473
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|9|Let's explore how this service can benefit you.
+TEXT|IDP\u00a0\u2014 Instant Data Processing, \u0438\u043b\u0438 \u043c\u0433\u043d\u043e\u0432\u0435\u043d\u043d\u0430\u044f \u043e\u0431\u0440\u0430\u0431\u043e\u0442\u043a\u0430 \u0434\u0430\u043d\u043d\u044b\u0445,\u00a0\u2014 \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0438\u0432\u0430\u0435\u0442 \u043d\u0435\u043f\u0440\u0435\u0440\u044b\u0432\u043d\u043e\u0435 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435 \u0441\u043f\u0435\u0446\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u0439 \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u043e\u0432 \u0438 \u0438\u0445 \u043f\u0440\u0438\u0432\u044f\u0437\u043a\u0438 \u043a \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u044f\u043c.
+SRC|IDP (Instant Data Processing) allows continuous updates on product specifications and vehicle linkages.
+RUN|0|3|90.00|0|TitilliumWeb-SemiBold;Titillium-Semibold|#00355b|0.00|-|NORMAL
+RUN|3|35|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|35|45|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|45|56|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|56|78|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|78|153|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+BOX|1429.440
+FIT|297.914|0|1.00|1.00|0.62|2.20|1329.346
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|8|Let's explore how this service can benefit you. 2
+TEXT|\u041a \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u043c \u0442\u0430\u043a\u0436\u0435 \u043f\u0440\u0438\u0432\u044f\u0437\u0430\u043d\u044b \u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043f\u0430\u0441\u043f\u043e\u0440\u0442\u0430, \u043f\u0430\u0441\u043f\u043e\u0440\u0442\u0430 \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 \u0438 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b \u043e \u0434\u043e\u043f\u0443\u0441\u043a\u0430\u0445 \u0430\u0432\u0442\u043e\u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0438\u0442\u0435\u043b\u0435\u0439\u000d\u0418\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u044f \u0443\u043f\u0430\u043a\u043e\u0432\u043a\u0438 \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u044b \u043d\u0430 \u0443\u0440\u043e\u0432\u043d\u0435 \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u044b\u0445 \u0430\u0440\u0442\u0438\u043a\u0443\u043b\u043e\u0432.
+SRC|Also TDS, MSDS and OEM approval documents are linked to products, where packshots are available \u000don part numbers.
+RUN|0|2|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|2|49|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+RUN|49|126|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|-|NORMAL
+RUN|126|174|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|-|NORMAL
+BOX|1429.440
+FIT|405.738|1|1.00|1.00|0.62|2.20|1362.437
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|11|One source, two delivery mode,
+TEXT|\u041f\u041e\u041b\u041d\u042b\u0415, \u0410\u041a\u0422\u0423\u0410\u041b\u042c\u041d\u042b\u0415 \u0418 \u0413\u041e\u0422\u041e\u0412\u042b\u0415 \u041a \u0420\u0410\u0411\u041e\u0422\u0415 \u0414\u0410\u041d\u041d\u042b\u0415
+SRC|Complete, current, and ready to use
+RUN|0|44|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1572.498
+FIT|247.002|0|1.00|1.00|0.62|2.20|1546.084
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|12|the moment it lands in your system.
+TEXT|\u0421\u0420\u0410\u0417\u0423 \u041f\u041e\u0421\u041b\u0415 \u0417\u0410\u0413\u0420\u0423\u0417\u041a\u0418 \u0412 \u0412\u0410\u0428\u0423 \u0421\u0418\u0421\u0422\u0415\u041c\u0423
+SRC|the moment it lands in your system
+RUN|0|35|140.00|0|NotoSans-Light;Noto Sans Light|#00355b|0.00|150.00|ALL
+BOX|1431.757
+FIT|396.934|0|1.00|1.00|0.62|2.20|1135.449
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6|4|Benefits 
+TEXT|\u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|Benefits 
+RUN|0|12|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|150.00|ALL
+BOX|1285.876
+FIT|96.934|0|0.80|2.20|0.62|2.20|677.988
+ENDLAYER
+LAYER|TecDoc_Benefits-2_EN|6|Reduce wrong-oil returns and warranty risk.
+TEXT|\u0421\u043e\u043a\u0440\u0430\u0449\u0430\u0435\u0442 \u0432\u043e\u0437\u0432\u0440\u0430\u0442\u044b \u0438\u0437-\u0437\u0430 \u043d\u0435\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e \u043f\u043e\u0434\u043e\u0431\u0440\u0430\u043d\u043d\u043e\u0433\u043e \u043c\u0430\u0441\u043b\u0430 \u0438 \u0433\u0430\u0440\u0430\u043d\u0442\u0438\u0439\u043d\u044b\u0435 \u0440\u0438\u0441\u043a\u0438
+SRC|Reduce wrong-oil returns and warranty risk
+RUN|0|75|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|991.714
+FIT|171.914|0|1.00|1.00|0.62|2.20|915.029
+ENDLAYER
+LAYER|TecDoc_Benefits-2_EN|10|Integration in weeks, not quarters.
+TEXT|\u0418\u043d\u0442\u0435\u0433\u0440\u0430\u0446\u0438\u044f \u0437\u0430\u043d\u0438\u043c\u0430\u0435\u0442 \u043d\u0435\u0434\u0435\u043b\u0438, \u0430 \u043d\u0435 \u043c\u0435\u0441\u044f\u0446\u044b
+SRC|Integration in weeks, not quarters
+RUN|0|27|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|27|39|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+BOX|885.667
+FIT|171.738|0|1.00|1.00|0.62|2.20|752.168
+ENDLAYER
+LAYER|TecDoc_Benefits-2_EN|14|Removes manual product-data work.
+TEXT|\u0418\u0437\u0431\u0430\u0432\u043b\u044f\u0435\u0442 \u043e\u0442 \u0440\u0443\u0447\u043d\u043e\u0439 \u0440\u0430\u0431\u043e\u0442\u044b \u0441 \u0434\u0430\u043d\u043d\u044b\u043c\u0438 \u043e \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430\u0445
+SRC|Removes manual product-data work
+RUN|0|48|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+BOX|1009.000
+FIT|171.738|0|1.00|1.00|0.62|2.20|663.091
+ENDLAYER
+LAYER|TecDoc_Benefits-2_EN|18|One data source under every Wolf service.
+TEXT|\u0415\u0434\u0438\u043d\u044b\u0439 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a \u0434\u0430\u043d\u043d\u044b\u0445 \u0434\u043b\u044f \u0432\u0441\u0435\u0445 \u0441\u0435\u0440\u0432\u0438\u0441\u043e\u0432 Wolf
+SRC|One data source under every Wolf service
+RUN|0|15|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|90.00|NORMAL
+RUN|15|45|90.00|0|NotoSans-Regular;Noto Sans|#00355b|0.00|90.00|NORMAL
+BOX|1024.000
+FIT|171.914|0|1.00|1.00|0.62|2.20|804.551
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7|4| to return to the main menu
+TEXT|\u0427\u0422\u041e\u0411\u042b \u0412\u0415\u0420\u041d\u0423\u0422\u042c\u0421\u042f \u0412 \u0413\u041b\u0410\u0412\u041d\u041e\u0415 \u041c\u0415\u041d\u042e
+SRC| to return to the main menu
+RUN|0|18|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|18|30|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1157.358
+FIT|397.002|0|1.00|1.00|0.62|2.20|1030.313
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7|5|tap here
+TEXT|\u041d\u0410\u0416\u041c\u0418\u0422\u0415 \u0417\u0414\u0415\u0421\u042c
+SRC|tap here
+RUN|0|8|140.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|150.00|ALL
+RUN|8|13|140.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|150.00|ALL
+BOX|1285.876
+FIT|94.814|0|0.80|2.20|0.62|2.20|670.674
+ENDLAYER
+LAYER|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|11|MTF
+TEXT|\u041c\u0410\u0421\u041b\u0410 \u0414\u041b\u042f \u041c\u0415\u0425\u0410\u041d\u0418\u0427\u0415\u0421\u041a\u0418\u0425 \u0422\u0420\u0410\u041d\u0421\u041c\u0418\u0421\u0421\u0418\u0419
+SRC|Manual transmission oil
+RUN|0|34|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#00355b|0.00|45.00|ALL
+BOX|317.570
+FIT|121.157|0|1.00|1.00|1.00|2.20|299.399
+ENDLAYER

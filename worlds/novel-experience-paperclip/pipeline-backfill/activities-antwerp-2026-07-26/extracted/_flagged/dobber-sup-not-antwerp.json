@@ -1,0 +1,121 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "Dobber SUP & Kajak",
+    "city": "Antwerpen",
+    "sourceUrl": "https://tripnatuur.be/suppen_antwerpen/",
+    "bookableOnline": true,
+    "upfrontPayment": true,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://www.dobber.life/locaties/herentals-jachthaven"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Dobber",
+      "phone": null,
+      "whatsapp": null,
+      "email": null,
+      "website": "https://www.dobber.life",
+      "description": "Dobber is a self-service SUP & kayak sharing platform. Reserve a SUP board, solo kayak or duo kayak online, open the locker with your smartphone (paddle, life vest and dry bag included) and you are on the water within a minute. Seasonal, self-service, no on-site staff.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://www.dobber.life/locaties/herentals-jachthaven"
+      }
+    },
+    "activity": {
+      "name": "Dobber SUP & Kajak",
+      "lat": 51.1793,
+      "lng": 4.8449,
+      "priceTier": 2,
+      "durationMin": 60,
+      "capacityMin": 1,
+      "capacityMax": 10,
+      "indoorOutdoor": "outdoor",
+      "weatherSensitive": true,
+      "language": "nl",
+      "address": "Noordervaart 45, 2200 Herentals (nearest confirmed Dobber location - see notes; NOT Antwerp city)",
+      "descriptionNl": "Huur zelf een SUP-board of (duo)kajak bij Dobber en peddel het water op wanneer je wilt. Volledig self-service: reserveer online, open de locker met je smartphone en binnen een minuut lig je op het water. Peddel, zwemvest en waterdichte zak zitten klaar in de locker. Ideaal voor een sportief-relaxte uitstap met z'n tweeen in een duokajak of op twee SUP-boards.",
+      "descriptionEn": "Rent a SUP board or (duo) kayak yourself at Dobber and head out on the water whenever you like. Fully self-service: reserve online, open the locker with your phone and you are paddling within a minute. Paddle, life vest and dry bag are waiting in the locker. Perfect for an active-yet-relaxed outing for two in a duo kayak or on two SUP boards.",
+      "accessibilityFlags": [],
+      "themeTags": ["outdoors", "nature", "active", "water", "adventure"],
+      "categories": [
+        { "category": "outdoor", "weight": 0.9 },
+        { "category": "watersport", "weight": 0.9 },
+        { "category": "active", "weight": 0.8 },
+        { "category": "nature", "weight": 0.6 }
+      ]
+    },
+    "imageSourceUrls": [
+      "https://cdn.prod.website-files.com/64c7df25f26a93ab1e892e17/67aa44bb833ceef9f4b2cfa4_Dobber-Photography(133).jpg"
+    ],
+    "funFact": "Dobber's lockers are fully self-service: you unlock a SUP or kayak with a QR code and your smartphone, and can be on the water within a minute - no staff, no queue, no key handover.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "sunrise-sunset",
+      "tue": "sunrise-sunset",
+      "wed": "sunrise-sunset",
+      "thu": "sunrise-sunset",
+      "fri": "sunrise-sunset",
+      "sat": "sunrise-sunset",
+      "sun": "sunrise-sunset"
+    },
+    "googleRating": null,
+    "phobiaAttributes": ["water"],
+    "groupSize": {
+      "min": 1,
+      "max": 10,
+      "couplesOk": true,
+      "note": "A pair books one duo kayak or two SUP boards / solo kayaks. Price is per vessel, not per person. Larger groups possible via Dobber groepen/verenigingen/bedrijven arrangements."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 0,
+      "shortNoticeOk": true,
+      "note": "Self-service; reserve online same-day and be on the water within a minute. You pick your own start time."
+    },
+    "availability": {
+      "type": "opening_hours",
+      "note": "seasonal",
+      "openHours": {
+        "mon": "sunrise-sunset",
+        "tue": "sunrise-sunset",
+        "wed": "sunrise-sunset",
+        "thu": "sunrise-sunset",
+        "fri": "sunrise-sunset",
+        "sat": "sunrise-sunset",
+        "sun": "sunrise-sunset"
+      }
+    },
+    "notes": "GEO / ANTWERP GAP (admin must resolve): Dobber has NO locker in Antwerp city. Source page tripnatuur.be/suppen_antwerpen is an affiliate/SEO landing page (rendered near-empty, no own address). Nearest confirmed Dobber locations are all Antwerp PROVINCE, not the city: Herentals (Noordervaart 45, 2200 Herentals - has 2x duo kajak, 2x solo kajak, 10x SUP), Turnhout (Nieuwe Kaai), Mol (Zilvermeerhaven), Kasterlee (Vurig Zomerbar, SUP only), plus Mechelen. I used Herentals as the concrete bookable location because it has duo kayaks matching 'duo kayak/SUP for 2'. lat/lng (51.1793, 4.8449) are approximate for Herentals jachthaven and WILL fail the Antwerp bounding-box (inAntwerp) validator at seed time - intentional flag. If this must be an Antwerp-city SUP entry, a different operator is needed. PREPAY: Dobber requires full online payment at reservation -> upfrontPayment=true (bookable online but NOT no-upfront-payment; flag per skill). SEASON: open daily sunrise-to-sunset, 1 April - 31 October only (closed 1 Nov - 31 Mar); openingHours/availability use the literal 'sunrise-sunset' string rather than HH:MM because hours are astronomical, not fixed - admin should convert if the schema needs HH:MM. PRICE (per vessel, not per person, Flanders-wide): SUP/solo kajak from EUR14.99/hour, EUR19.99/1.5h, EUR24.99/2h; duo kayak similar per boat -> priceTier 2, priceBand EUR EUR. INCLUDED: paddle, life vest (zwemvest), dry bag. contact (phone/email/whatsapp) not published per-location - reach Dobber via dobber.life/contact. googleRating: no confirmed rating for the specific locker -> omitted. categories vocab for activities not documented in SKILL.md venue-flag-vocabulary; tokens used are best-guess descriptive (outdoor/watersport/active/nature) and may need mapping to the app's category enum. accessibilityFlags left empty: getting in/out on open water is physical and not wheelchair-accessible; omitted rather than guessing a token."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.5,
+      "confidence": 0.7,
+      "rationale": "Paddling a SUP or kayak is physically active, though the pace is self-set and can be leisurely/relaxing on calm water."
+    },
+    "handson_spectator": {
+      "value": -0.9,
+      "confidence": 0.9,
+      "rationale": "Entirely participatory - you paddle yourself the whole time; zero spectator element."
+    },
+    "novelty_comfort": {
+      "value": -0.4,
+      "confidence": 0.6,
+      "rationale": "Renting a SUP/kayak is a novel-ish outing for most couples, not an everyday activity, though the format is widely available and not exotic."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Sensory, physical, in-nature experience on the water - the appeal is bodily and scenic, not cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "A quiet self-service paddle in nature for two; intimate rather than a buzzy crowd scene, though shared public waterways add some liveliness."
+    }
+  }
+}

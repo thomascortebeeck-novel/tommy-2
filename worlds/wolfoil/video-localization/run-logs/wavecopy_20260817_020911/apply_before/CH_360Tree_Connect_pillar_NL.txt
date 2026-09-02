@@ -1,0 +1,31 @@
+PROJECT|CH_360Tree_Connect_pillar|C:/wolfpkg/CH_360Tree/CH_AMF_2026_360 Tree_Connect pillar.aep|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_360Tree_Connect_pillar_NL.aep
+LANG|NL
+LAYER|CH_Reco Tool_Benefits_EN|6|Recovers the sales you're losing to range gaps
+TEXT|Beperkt retours van verkeerde olie en garantierisico\u2019s
+SRC|Cuts wrong-oil returns and warranty risk
+RUN|0|54|90.00|0|Geogrotesque-SmBd|#000000|0.00|90.00|NORMAL
+BOX|967.548
+FIT|171.573|0|1.00|1.00|0.62|2.20|860.823
+ENDLAYER
+LAYER|CH_Reco Tool_Benefits_EN|14|Range reviews backed by parc data, not gut feel.
+TEXT|Ontlast je technische team van routinevragen
+SRC|Frees your technical team from routine queries
+RUN|0|7|90.00|0|Geogrotesque-SmBd|#000000|0.00|90.00|NORMAL
+RUN|7|11|90.00|0|Geogrotesque-Rg|#000000|0.00|90.00|NORMAL
+RUN|11|21|90.00|0|Geogrotesque-SmBd|#000000|0.00|90.00|NORMAL
+RUN|21|44|90.00|0|Geogrotesque-Rg|#000000|0.00|90.00|NORMAL
+BOX|1022.333
+FIT|172.027|0|1.00|1.00|0.62|2.20|978.420
+ENDLAYER
+LAYER|CH_Reco Tool_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.
+TEXT|Klaar voor mobiel gebruik voor werkplaatsen en vertegenwoordigers op de baan
+SRC|Mobile-ready for workshops and sales reps on the move
+RUN|0|17|90.00|0|Geogrotesque-SmBd|#000000|0.00|90.00|NORMAL
+RUN|17|26|90.00|0|Geogrotesque-Rg|#000000|0.00|90.00|NORMAL
+RUN|26|43|90.00|0|Geogrotesque-SmBd|#000000|0.00|90.00|NORMAL
+RUN|43|44|90.00|0|Geogrotesque-Rg|#000000|0.00|90.00|NORMAL
+RUN|44|65|90.00|0|Geogrotesque-SmBd|#000000|0.00|90.00|NORMAL
+RUN|65|76|90.00|0|Geogrotesque-Rg|#000000|0.00|90.00|NORMAL
+BOX|1090.667
+FIT|172.208|0|1.00|1.00|0.62|2.20|1062.783
+ENDLAYER

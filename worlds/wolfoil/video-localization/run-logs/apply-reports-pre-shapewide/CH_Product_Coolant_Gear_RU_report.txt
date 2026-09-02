@@ -1,0 +1,124 @@
+PROJECT CH_Product_Coolant_Gear  lang=RU  layers=74
+  EN_CH_COOLANT_0[2] ONE COOLANT FOR MAXIMUM VE  x0.96  h=144/EN 136  NotoSans-SemiBold
+      [widen] Extreme wide coverage  box 830 -> 1416
+  page 0_coolant[5] Extreme wide coverage  x0.92  h=41/EN 42  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [widen] ZF TE-ML 05N (approved)   box 830 -> 979
+  page 0_coolant[7] ZF TE-ML 05N (approved)   x1.00  h=44/EN 42  NotoSans-SemiBold,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] Multi-segment  box 830 -> 854
+  page 0_coolant[6] Multi-segment  x0.84  h=44/EN 42  NotoSans-SemiBold,Geogrotesque-Rg
+      [widen] WHAT MAKES OUR COOLANT R  box 1021 -> 1724
+  EN_CH_COOLANT_1-PURPOSE[6] WHAT MAKES OUR COOLANT RAN  x1.00  h=485/EN 595  NotoSans-SemiBoldItalic,NotoSans-Italic,NotoSans-SemiBoldItalic
+  EN_CH_COOLANT_2[9] TEXT BLOCK  x0.76  h=471/EN 474  NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold
+OVERFLOW|EN_CH_COOLANT_2|4|Our range is engineered to do both, longer|1|1|89.3|127.0|НАША ЛИНЕЙКА ЭФФЕКТИВНО РЕШАЕТ ОБЕ ЗАДАЧИ / И ОБЕСПЕЧИВАЕТ ДЛИТЕЛЬНУЮ ЗАЩИТУ
+  OVER  EN_CH_COOLANT_2[4] Our range is engineered to  x0.62  h=89/EN 127  lines=1/1  NotoSans-Light,NotoSans-SemiBold
+      [widen] ENGINEERED to OUTPERFORM  box 1620 -> 1816
+  EN_CH_COOLANT_3-COMPOSITION[17] ENGINEERED to OUTPERFORM  x0.92  h=242/EN 258  NotoSans-SemiBoldItalic,Geogrotesque-RgIt,NotoSans-Italic
+  EN_CH_COOLANT_3-COMPOSITION[4] two formats one purpose  x0.92  h=216/EN 213  NotoSans-SemiBoldItalic
+  EN_CH_COOLANT_3-COMPOSITION[7] Additives  x0.84  h=44/EN 42  NotoSans-SemiBold
+  EN_CH_COOLANT_3-COMPOSITION[9] Water  x0.80  h=42/EN 41  NotoSans-SemiBold
+  EN_CH_COOLANT_3-COMPOSITION[11] Glycol  x1.00  h=44/EN 42  NotoSans-SemiBold
+      [widen] Inside every bottle a pr  box 1391 -> 1676
+  EN_CH_COOLANT_4[12] Inside every bottle a prec  x0.92  h=222/EN 213  NotoSans-Italic,NotoSans-SemiBoldItalic
+  EN_CH_COOLANT_4[9] WATER  x0.88  h=123/EN 127  NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold
+  EN_CH_COOLANT_4[7] GLYCOL  x0.76  h=106/EN 128  NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,Geogrotesque-Lt
+  EN_CH_COOLANT_4[5] ADDITIVES  x0.96  h=134/EN 128  NotoSans-Regular,NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_[6] OAT 2  x0.92  h=88/EN 86  NotoSans-SemiBold,NotoSans-Regular
+  CH_Coolant Technology_Infographic_[3] *ORGANIC ACID TECHNOLOGY  x1.00  h=52/EN 51  NotoSans-Regular,Geogrotesque-SmBd
+OVERFLOW|CH_Coolant Technology_Infographic_01|1|*ORGANIC ACID TECHNOLOGY|0|0|38.4|49.1|ОХЛАЖДАЮЩАЯ ЖИДКОСТЬ ЗАЩИТА
+  OVER  CH_Coolant Technology_Infographic_01[1] *ORGANIC ACID TECHNOLOGY  x0.62  h=38/EN 49  lines=0/0  NotoSans-Regular
+OVERFLOW|CH_Coolant Technology_Infographic_03|1|PSi-OAT**|0|0|31.9|50.6|ОРГАНИЧЕСКИХ
+  OVER  CH_Coolant Technology_Infographic_03[1] PSi-OAT**  x0.62  h=32/EN 51  lines=0/0  NotoSans-Regular
+  CH_Coolant Technology_Infographic_02[1] OAT*  x1.00  h=52/EN 51  NotoSans-Regular
+      [widen] Traditional coolant tech  box 625 -> 738
+  CH_Coolant Technology_Infographic_[8] Traditional coolant techno  x0.88  h=90/EN 86  NotoSans-SemiBold
+      [widen] the essentials to push B  box 1021 -> 1680
+  EN_CH_COOLANT_6-ESSENTIALS[4] the essentials to push BOU  x1.00  h=378/EN 374  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,NotoSans-Italic
+OVERFLOW|EN_CH_COOLANT_8|7|Our entire range  is fully compliant|1|1|88.7|127.6|ВСЯ НАША ЛИНЕЙКА / ПОЛНОСТЬЮ СООТВЕТСТВУЕТ ЭТИМ ТРЕБОВАНИЯМ
+  OVER  EN_CH_COOLANT_8[7] Our entire range  is fully  x0.62  h=89/EN 128  lines=1/1  NotoSans-Light,NotoSans-SemiBold
+      [widen] EU 2024 LEGISLATION  box 1599 -> 1754
+  EN_CH_COOLANT_8[4] EU 2024 LEGISLATION  x0.92  h=234/EN 230  NotoSans-SemiBoldItalic,NotoSans-Italic
+OVERFLOW|EN_CH_COOLANT_8|6|borates above 0.3%  and 2-EHA (2-ethylhexanoic acid) compounds are no longer permitted in europe|4|1|253.3|330.1|В ЕВРОПЕ БОЛЬШЕ НЕ ДОПУСКАЮТСЯ БОРАТЫ В КОНЦЕНТРАЦИИ СВЫШЕ 0,3% / И / СОЕДИНЕНИЯ 2-ЭГК (2-ЭТИЛГЕКСАНОВОЙ КИСЛОТЫ)
+  OVER  EN_CH_COOLANT_8[6] borates above 0.3%  and 2-  x0.62  h=253/EN 330  lines=4/1  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-SemiBold
+  EN_CH_COOLANT_9[6] HOW TO REPLENISH  x0.84  h=59/EN 56  NotoSans-SemiBold
+  EN_CH_COOLANT_9[2] miscibility 2  x1.00  h=118/EN 112  NotoSans-SemiBoldItalic
+OVERFLOW|EN_CH_COOLANT_9|8|first fill|0|0|36.5|56.1|ПЕРВИЧНАЯ ЗАЛИВКА
+  OVER  EN_CH_COOLANT_9[8] first fill  x0.62  h=37/EN 56  lines=0/0  NotoSans-SemiBold
+  EN_CH_COOLANT_9[4] miscible, but decreased co  x0.80  h=35/EN 43  NotoSans-SemiBold
+OVERFLOW|EN_CH_COOLANT_9|5|miscible in any ratio|1|1|29.2|42.6|СМЕШИВАЮТСЯ В / ЛЮБЫХ ПРОПОРЦИЯХ
+  OVER  EN_CH_COOLANT_9[5] miscible in any ratio  x0.62  h=29/EN 43  lines=1/1  NotoSans-SemiBold
+OVERFLOW|EN_CH_COOLANT_9|3|not miscible|1|1|26.8|42.6|НЕ / СМЕШИВАЮТСЯ
+  OVER  EN_CH_COOLANT_9[3] not miscible  x0.62  h=27/EN 43  lines=1/1  NotoSans-SemiBold
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_COOLANT_12[2] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_COOLANT_11[6] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+  EN_CH_COOLANT_11[9] Efficient HEAT TRANSFER AN  x0.80  h=218/EN 258  NotoSans-SemiBold,NotoSans-Regular
+  EN_CH_COOLANT_12[5] Dependable cold-weather pe  x0.96  h=330/EN 330  NotoSans-SemiBold,NotoSans-Regular
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_COOLANT_13[3] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+  EN_CH_COOLANT_13[6] OUTSTANDING MATERIAL PROTE  x0.96  h=120/EN 114  NotoSans-SemiBold
+  EN_CH_COOLANT_13[2] safeguards aluminium, allo  x1.00  h=188/EN 186  NotoSans-Regular
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_COOLANT_14[4] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [widen] FULLY COMPLIANT WITH EU   box 567 -> 1247
+  EN_CH_COOLANT_14[7] FULLY COMPLIANT WITH EU 20  [R4 word 630 > box 567 -> 1247, cap x1.00]  x1.00  h=260/EN 330  NotoSans-SemiBold,NotoSans-Regular
+      [widen] product application  box 1021 -> 1138
+  EN_CH_COOLANT_15-APPLICATION[5] product application  [R4 word 1115 > box 1021 -> 1138, cap x1.00]  x0.96  h=305/EN 289  NotoSans-SemiBoldItalic
+      [widen] No dilution required:   box 647 -> 818
+  EN_CH_COOLANT_16[6] No dilution required:   x1.00  h=44/EN 53  NotoSans-SemiBold
+  EN_CH_COOLANT_16[5] pour straight into the coo  x0.76  h=267/EN 258  NotoSans-Regular
+  EN_CH_COOLANT_17[8] A premium, cross-segment P  x1.00  h=702/EN 698  NotoSans-Regular
+      [widen] VW GROUP G12 EVO — the l  box 1186 -> 1583
+  EN_CH_COOLANT_18[4] VW GROUP G12 EVO — the lat  x0.92  h=254/EN 263  Geogrotesque-SmBd,NotoSans-Regular,NotoSans-SemiBold
+  EN_CH_COOLANT_18[6] Covers more than  188 mill  x0.72  h=135/EN 186  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [widen] BROAD COMPATIBILITY  box 1103 -> 1566
+  EN_CH_COOLANT_19[4] BROAD COMPATIBILITY  x1.00  h=217/EN 244  NotoSans-SemiBoldItalic
+  EN_CH_COOLANT_19[6] usable in applications req  x1.00  h=260/EN 258  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,Geogrotesque-SmBd,NotoSans-Regular,NotoSans-SemiBold
+  EN_CH_COOLANT_19[7] Streamlines coolant  selec  x0.84  h=220/EN 259  NotoSans-SemiBold,NotoSans-Regular
+  EN_CH_COOLANT_20-TECHNICALITIES[3] product TECHNICALITIES  x1.00  h=250/EN 244  NotoSans-SemiBoldItalic,NotoSans-Italic
+  EN_CH_COOLANT_21[8] Borate and 2-EHA free, ful  x1.00  h=122/EN 119  NotoSans-SemiBold
+  page 0_80W-90[7] ZF TE-ML 05N (approved)   x0.96  h=166/EN 162  NotoSans-Regular,NotoSans-SemiBold
+      [widen] ONE GEAR OIL FOR LIMITED  box 1067 -> 1423
+  EN_CH_OEM SPECIFIC 80W90_0[3] ONE GEAR OIL FOR LIMITED-S  x0.96  h=144/EN 136  NotoSans-SemiBold,Geogrotesque-Rg
+      [widen] Officially approved ZF T  box 614 -> 1144
+  page 0_80W-90[5] Officially approved ZF TE-  x1.00  h=112/EN 111  NotoSans-Regular,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] Limited slip (LS) proper  box 687 -> 1177
+  page 0_80W-90[6] Limited slip (LS) properti  x0.92  h=107/EN 107  NotoSans-SemiBold,NotoSans-Regular
+      [widen] ONE GEAR OIL.    box 912 -> 1699
+OVERFLOW|EN_CH_OEM SPECIFIC 80W90_1-PURPOSE|3|ONE GEAR OIL.  |3|2|339.3|348.0|ОДНО ТРАНСМИССИОННОЕ МАСЛО. / 
+  OVER  EN_CH_OEM SPECIFIC 80W90_1-PURPOSE[3] ONE GEAR OIL.    [R4 word 2180 > box 912 -> 1699, cap x0.78]  x0.62  h=339/EN 348  lines=3/2  NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [widen]     wide AXLE AND HYPOID  box 1200 -> 1601
+  EN_CH_OEM SPECIFIC 80W90_1-PURPOSE[5]     wide AXLE AND HYPOID G  x0.92  h=331/EN 337  Geogrotesque-RgIt,NotoSans-SemiBoldItalic
+      [widen] TEXT BLOCK 2  box 759 -> 1671
+  EN_CH_OEM SPECIFIC 80W90_2[4] TEXT BLOCK 2  [R4 word 796 > box 759 -> 1671, cap x1.00]  x1.00  h=358/EN 440  Geogrotesque-SmBd,NotoSans-Light,NotoSans-SemiBold,Geogrotesque-Lt,NotoSans-SemiBold,NotoSans-Light
+OVERFLOW|EN_CH_OEM SPECIFIC 80W90_2|5|a single all-rounder for a wide range of axles and hypoid gears|1|1|77.3|114.1|ОДНО УНИВЕРСАЛЬНОЕ РЕШЕНИЕ ДЛЯ ШИРОКОГО / СПЕКТРА МОСТОВ И ГИПОИДНЫХ ПЕРЕДАЧ
+  OVER  EN_CH_OEM SPECIFIC 80W90_2[5] a single all-rounder for a  x0.62  h=77/EN 114  lines=1/1  NotoSans-Light,NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold
+      [widen] EXTREME-PRESSURE RESISTA  box 1021 -> 1743
+  EN_CH_OEM SPECIFIC 80W90_3-ESSENTIALS[4] EXTREME-PRESSURE RESISTANC  [R4 word 1079 > box 1021 -> 1743, cap x1.00]  x0.84  h=419/EN 403  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 80W90_4-KEYBENEFITS[4] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=316/EN 317  NotoSans-SemiBoldItalic
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_OEM SPECIFIC 80W90_5[4] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [widen] FEWER SKUs, LOWER INVENT  box 838 -> 1265
+  EN_CH_OEM SPECIFIC 80W90_5[6] FEWER SKUs, LOWER INVENTOR  x0.96  h=39/EN 37  NotoSans-SemiBold,Geogrotesque-Rg
+      [widen]     Gears and differenti  box 829 -> 1307
+  EN_CH_OEM SPECIFIC 80W90_6[8]     Gears and differential  x1.00  h=144/EN 143  NotoSans-Regular
+  EN_CH_OEM SPECIFIC 80W90_6[7]  2000 ppm phosphorus deliv  x0.80  h=121/EN 143  NotoSans-Regular
+      [widen] LONGER COMPONENT LIFE:   box 721 -> 1121
+  EN_CH_OEM SPECIFIC 80W90_6[6] LONGER COMPONENT LIFE:   x0.76  h=33/EN 32  NotoSans-SemiBold,Geogrotesque-Rg
+      [widen] LESS UNPLANNED DOWNTIME:  box 1006 -> 1055
+  EN_CH_OEM SPECIFIC 80W90_7[8] LESS UNPLANNED DOWNTIME:  x1.00  h=34/EN 32  NotoSans-SemiBold
+  EN_CH_OEM SPECIFIC 80W90_7[4] ONE OIL, EVERY AXLE  x1.00  h=0/EN 73  NotoSans-SemiBold
+  EN_CH_OEM SPECIFIC 80W90_7[7] component-cleaning chemist  x1.00  h=151/EN 143  NotoSans-Regular
+      [widen] Specs & Approvals  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 80W90_8-SPECS[4] Specs & Approvals  [R4 word 1366 > box 1021 -> 2247, cap x1.00]  x0.92  h=138/EN 289  NotoSans-SemiBoldItalic
+      [widen]  broad ZF coverage means  box 782 -> 1233
+  EN_CH_OEM SPECIFIC 80W90_9[7]  broad ZF coverage means o  x0.92  h=257/EN 268  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [widen] ZF TE-ML 05N (approved)   box 830 -> 1126
+  check approved[5] ZF TE-ML 05N (approved)   x0.92  h=59/EN 56  NotoSans-Regular
+      [widen]  ZF TE-ML 21N (approved)  box 830 -> 1194
+  check approved[4]  ZF TE-ML 21N (approved)   x0.92  h=59/EN 56  NotoSans-Regular
+  harmonized 15 layer(s) down to their screen cohort's shrink factor
+  cleared 3 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Coolant_Gear_RU__fit.aep  exists=true
+SUMMARY applied=74 missed=0 shrunk=42 overflow=10 font-substituted=0

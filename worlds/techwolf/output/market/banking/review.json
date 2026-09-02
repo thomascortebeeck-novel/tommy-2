@@ -1,0 +1,45 @@
+{
+  "market": "US Banking",
+  "slug": "banking",
+  "generatedAt": "2026-06-20",
+  "errorCount": 0,
+  "warnCount": 0,
+  "scores": {
+    "tone": 88,
+    "seo": 84,
+    "channel": 85
+  },
+  "suggestions": [
+    {
+      "dimension": "Tone of voice",
+      "text": "The landing page insight sections are evidence-strong but could benefit from one human-centric bridge sentence per section — e.g. 'What this means for workforce planning' — to move from data observation to curious implication without becoming a scorecard."
+    },
+    {
+      "dimension": "SEO / GEO",
+      "text": "seo.json keywords are good on sector + skill combinations, but missing role-level terms (e.g. 'chief people officer banking ai', 'CHRO financial services skills'). Adding 2–3 senior-persona phrases would improve GEO visibility for the ICP buying group."
+    },
+    {
+      "dimension": "SEO / GEO",
+      "text": "The landing page has no H2/H3 heading hierarchy visible to crawlers — the .eyebrow paragraphs are styled labels, not headings. Consider promoting the insight card h2s to be the primary semantic structure for GEO discoverability."
+    },
+    {
+      "dimension": "LinkedIn & Google Ads",
+      "text": "Several Google Ads headlines slightly exceed the 30-character limit (e.g. 'Compliance Now #2 Banking Skill' = 31 chars, 'What Banking Is Actually Hiring' = 31 chars). Trim these before uploading to Google Ads to avoid ad disapproval."
+    }
+  ],
+  "flags": [
+    {
+      "rule": "2026-data",
+      "severity": "error",
+      "message": "HTML comment in landing-page.html contained the string '2026'. Fixed: replaced with claim-discipline neutral wording.",
+      "status": "resolved"
+    }
+  ],
+  "nuanceSelfCheck": {
+    "toneNotScorecard": "PASS — no bank named as 'lagging'; bank-level comparisons framed as directional with helpful curiosity; growth concentrated framing is factual not judgmental",
+    "emergingSignalLabels": "PASS — all GenAI sub-skills labelled as emerging signal with <0.3% share qualifier in landing page and LinkedIn post",
+    "noPartialYearString": "PASS — partial year string does not appear in any published asset after fix",
+    "imageStatTraceability": "PASS — image stat 'RAG mentions: +449% YoY in US banking hiring' traces directly to market-brief.json insight id: genai-acceleration",
+    "marketFiguresNotIndexOutput": "PASS — all figures sourced from vacancy/job-posting data (Market Intelligence); no Work Intelligence Index output cited"
+  }
+}

@@ -1,0 +1,32 @@
+PROJECT CH_e_pulse  lang=NL  layers=28
+  EN_CH_E-PULSE LC COOLANT_0[2] ONE GEAR OIL FOR LIMITED-S  x1.00  h=136/EN 136  Geogrotesque-SmBd
+  page 0 list_E-PULSE COOLANT[7] ZF TE-ML 05N (approved)   x1.00  h=175/EN 171  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+  EN_CH_E-PULSE LC COOLANT_1-PURPOSE[3] Why does the e-pulse  rang  x1.00  h=404/EN 595  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_2[3] TEXT BLOCK  x1.00  h=486/EN 627  Geogrotesque-Lt,Geogrotesque-Lt,Geogrotesque-Lt,Geogrotesque-Lt,Geogrotesque-Lt,Geogrotesque-Lt
+  EN_CH_E-PULSE LC COOLANT_3[3] BUILT FOR  ELECTRIC    x1.00  h=213/EN 279  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_4[3] TEXT BLOCK  x0.92  h=175/EN 186  Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_E-PULSE LC COOLANT_6[5] For cooling loops with cop  x1.00  h=101/EN 186  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS[2] key benefits  x0.84  h=268/EN 317  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_11[4] key benefits  x0.56  h=88/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_12[2] key benefits  x0.56  h=88/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_13[3] key benefits  x0.56  h=88/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE LC COOLANT_14-APPLICATION[4] product application  x0.80  h=231/EN 289  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_16[3] DESIGNED FOR INDIRECT COOL  x0.92  h=574/EN 544  Geogrotesque-Rg,Geogrotesque-Rg,Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_18[6] Meeting the requirements o  x1.00  h=185/EN 258  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_18[4] EXCELLENTLONG-TERMSTABILIT  x1.00  h=338/EN 383  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_18[5] *BATTERY ELECTRIC VEHICLE   x1.00  h=29/EN 29  Geogrotesque-Rg
+  EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES[1] product TECHNICALITIES  x1.00  h=244/EN 244  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_20[2] *ORGANIC ACID TECHNOLOGY    x0.80  h=30/EN 29  Geogrotesque-Rg
+  EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE[4] Why does the e-pulse  rang  x1.00  h=404/EN 595  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_2[3] TEXT BLOCK  x1.00  h=486/EN 627  Geogrotesque-Lt,Geogrotesque-Lt,Geogrotesque-Lt,Geogrotesque-Lt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_3[2] BUILT FOR  ELECTRIC    x1.00  h=213/EN 279  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_4[1] TEXT BLOCK 3  x0.92  h=175/EN 186  Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS[6] key benefits  x0.84  h=268/EN 317  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[5] key benefits 2  x0.56  h=88/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_12[3] key benefits  x0.56  h=88/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_13[4] key benefits 2  x0.56  h=88/EN 157  Geogrotesque-LtIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION[5] product application  x0.80  h=231/EN 289  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES[2] product TECHNICALITIES  x1.00  h=244/EN 244  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  cleared 2 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_NLshrink__fit.aep  exists=true
+SUMMARY applied=28 missed=0 shrunk=14 overflow=0

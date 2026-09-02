@@ -1,0 +1,102 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Smudged",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.smudged.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "email": "info@smudged.be",
+      "phone": "+32 491 25 28 92",
+      "notes": "Reservations by email/phone only; no online booking widget found on site or third parties. Bar and window seats are walk-in. No bookings accepted for parties larger than 10."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Smudged",
+      "phone": "+32 491 25 28 92",
+      "email": "info@smudged.be",
+      "website": "https://www.smudged.be/",
+      "description": "A high-energy spot between a bar and a restaurant near St Paul's Church, with an open BBQ kitchen, counter seating, seasonal seafood-forward cooking, natural wines & cocktails, and a vintage vinyl sound system with Saturday DJ sets.",
+      "bookingChannel": "email",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://www.smudged.be/"
+      }
+    },
+    "restaurant": {
+      "name": "Smudged",
+      "lat": 51.2246407,
+      "lng": 4.4006836,
+      "priceTier": 3,
+      "address": "Sint-Paulusplaats 20, 2000 Antwerpen, Belgium",
+      "descriptionEn": "Low-lit, high-energy restaurant-bar wrapped around an open kitchen. Seasonal, creative, seafood-heavy cooking with French technique and Belgian roots. Mostly counter and high-top seating, a powerful vintage sound system and Saturday DJ sets.",
+      "foodTypes": ["seafood", "french", "belgian", "vegetarian"],
+      "themeTags": ["lively", "music", "open_kitchen", "cocktails", "counter_dining"]
+    },
+    "imageSourceUrls": [
+      "https://www-static.smudged.be/wp-content/uploads/2025/05/SMUDGED-255-scaled.jpg",
+      "https://www-static.smudged.be/wp-content/uploads/2025/05/SMUDGED-130.jpg",
+      "https://www-static.smudged.be/wp-content/uploads/2025/05/SMUDGED-334-scaled.jpg"
+    ],
+    "funFact": "Smudged sits on Sint-Paulusplaats beside St Paul's Church, in the space of the former Amadeus spare-rib restaurant; it was opened by Dogma's Didier Van den Broeck and built around an open BBQ kitchen and a vintage vinyl sound system.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "tue": "17:00-01:00",
+      "wed": "17:00-01:00",
+      "thu": "17:00-01:00",
+      "fri": "17:00-01:00",
+      "sat": "17:00-01:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Gerookte Paling - Erwt - Korenaar (smoked eel, pea)" },
+        { "name": "Rundstartaar - Vinaigrette Salee - Rouge des Flandres (beef tartare)" },
+        { "name": "Funghetti - Sinaas - Shiitake", "dietary": ["vegetarian"] }
+      ],
+      "main": [
+        { "name": "Zeebaars Filet - Gnocchi - Courgette - Dugleresaus (sea bass)" },
+        { "name": "Rode Mul - Langoustine Medaglioni - Artisjok (red mullet)" },
+        { "name": "Pluma Iberico - Sperziebonen - Perzik" }
+      ],
+      "dessert": [
+        { "name": "Banaan Gelato - Chocolade - Kokosnoot" },
+        { "name": "Aardbei Sorbet - Mascarpone" },
+        { "name": "Selectie kazen 3st - Shokupan (cheese selection)" }
+      ]
+    },
+    "googleRating": { "value": 4.8, "count": 150 },
+    "notes": "Hours confirmed on official site: Tue-Sat 17:00-01:00 (closed Sun/Mon). Reservations via email/phone only; no online widget or third-party provider (TheFork/Zenchef/Resengo) found, so bookableOnline is best-effort true (email channel) with no upfront payment. Explicitly NO vegan dishes (stated on site) but vegetarian options exist -> vegetarian included, vegan omitted. Price from July menu: appetizers EUR5.5-9, starters EUR19-23, mains EUR36-47, desserts EUR10-14 -> priceTier 3 / EUR EUR EUR. googleRating.value shown is the Tripadvisor 4.8/5; count 150 is RestaurantGuru review count - exact Google Maps rating/count not captured, treat as approximate. Accessibility flags omitted - not confirmed (venue is largely counter/high-top seating around an open kitchen). capacityMax and lat/lng: lat/lng from Fooding map (approximate); capacityMax unknown/omitted. Instagram: @smudged_antwerp."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.6,
+      "confidence": 0.85,
+      "rationale": "Explicitly 'not a quiet restaurant', high-energy bar-restaurant with Saturday DJ sets and a powerful sound system."
+    },
+    "handson_spectator": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Fully served; counter seating around an open kitchen lets guests watch cooking but there is no participation."
+    },
+    "novelty_comfort": {
+      "value": -0.4,
+      "confidence": 0.6,
+      "rationale": "Creative, seasonal, 'refuses to be boxed in' cooking with crudo and unusual pairings; leans novel over familiar."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Flavour-forward, indulgent plates paired with music, cocktails and vintage acoustics - a sensory-first experience."
+    },
+    "lively_intimate": {
+      "value": -0.6,
+      "confidence": 0.8,
+      "rationale": "Loud, social, buzzy counter/bar setting with DJ sets; described as between a bar and a restaurant, not for deep sit-downs."
+    }
+  }
+}

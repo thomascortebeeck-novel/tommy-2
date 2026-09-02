@@ -1,0 +1,26 @@
+---
+description: When adding a new feature, always add or extend unit tests.
+globs: lib/**/*.dart
+---
+# Unit tests for new features
+
+When you add a **new feature** (new screen, new service, new business logic, or a new user-facing capability), you must add or extend **unit tests** so the feature is covered by automated tests.
+
+## What to do
+
+- **New feature in lib:** Add a corresponding test file in `test/` (e.g. `test/features/footprint/footprint_calculator_test.dart` for logic in `lib/features/footprint/footprint_calculator.dart`), or extend an existing test file if the feature fits there.
+- **Test the important behavior:** Prefer tests for pure logic (calculators, formatters, validators, state transitions). For UI or services that depend on Firebase, add tests for the parts that can be unit-tested (e.g. input → output of a calculator, parsing, validation).
+- **Naming:** Use `*_test.dart` and place under `test/` with a structure that mirrors `lib/` when it helps (e.g. `test/features/footprint/`, `test/services/`).
+- **Run tests:** After adding tests, run `flutter test` from the project root and fix any failures. Verification is also required by [verify-after-edits.mdc](verify-after-edits.mdc).
+
+## When to add tests
+
+- **New feature:** Yes — add tests for the new logic.
+- **Bug fix:** Prefer adding a test that reproduces the bug and passes after the fix.
+- **Refactor only:** If behavior is unchanged, existing tests are enough; ensure they still pass.
+- **Tiny UI-only change:** Optional; use judgment. Prefer at least one test if the change touches any logic (e.g. a new helper or formatter).
+
+## Reference
+
+- Existing tests: e.g. `test/route_waypoint_backward_compat_test.dart`. Follow the same style (group, test, expect).
+- Use `package:waypoint/...` imports in test files. Use `test` and `flutter_test` packages.

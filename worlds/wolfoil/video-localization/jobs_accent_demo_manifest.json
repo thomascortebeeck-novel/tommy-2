@@ -1,0 +1,68 @@
+{
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE|ES": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE",
+  "lang": "ES",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE_ES.mp4",
+  "qc": "reference",
+  "seconds": 96.8,
+  "awake_seconds": 96.8
+ },
+ "CH_Product_Engine_oil_HD|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE",
+  "lang": "RU",
+  "project": "CH_Product_Engine_oil_HD",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE_RU.mp4",
+  "qc": "reference",
+  "seconds": 98.1,
+  "awake_seconds": 98.1
+ },
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|FR": {
+  "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES",
+  "lang": "FR",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES_FR.mp4",
+  "qc": "reference",
+  "seconds": 92.3,
+  "awake_seconds": 92.3
+ },
+ "CH_Product_Coolant_Gear|EN_CH_COOLANT_8|DE": {
+  "comp": "EN_CH_COOLANT_8",
+  "lang": "DE",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 264,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\EN_CH_COOLANT_8_DE.mp4",
+  "qc": "reference",
+  "seconds": 56.0,
+  "awake_seconds": 56.0
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_13|IT": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_13",
+  "lang": "IT",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\EN_CH_E-PULSE LC COOLANT_13_IT.mp4",
+  "qc": "reference",
+  "seconds": 126.3,
+  "awake_seconds": 126.3
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE|NL": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE",
+  "lang": "NL",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_OEM SPECIFIC 5W30  C2_C3_1-PURPOSE_NL.mp4",
+  "qc": "reference",
+  "seconds": 110.0,
+  "awake_seconds": 110.0
+ }
+}

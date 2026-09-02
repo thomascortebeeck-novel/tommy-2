@@ -1,0 +1,91 @@
+/*
+ * The check-in, compact, on Today.
+ *
+ * Tighter than the standalone screen on purpose: there it is the only thing
+ * on the page and can breathe, here it shares a screen with medication, what
+ * is planned and the practices. Still generous by ordinary standards —
+ * BRAND 3.5 wants empty space, and cramming four scales together would undo
+ * the reason the wizard was replaced.
+ */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--surface);
+  border-radius: var(--radius-card);
+}
+
+.heading {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: 500;
+  color: var(--text);
+  margin: 0;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/*
+ * Each question is a real visible label, not only the fieldset legend the
+ * ScaleInput carries. Seven identical dots with the question available only
+ * to a screen reader is the defect the activity rating had.
+ */
+.question {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+.hours {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-1);
+}
+
+.hoursInput {
+  min-height: var(--tap-min);
+  width: 5em;
+  padding: 0 var(--space-2);
+  font: inherit;
+  font-family: var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-input);
+}
+
+.hoursSuffix {
+  font-size: var(--text-sm);
+  color: var(--text-quiet);
+}
+
+/* A write failure, sans and quiet — not `.note` above, which is the diary
+   textarea and carries the serif for what a person wrote. */
+.message {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+/* BRAND 3.4 — the serif is for what a person wrote, and this is that. */
+.note {
+  width: 100%;
+  padding: var(--space-2);
+  font-family: var(--font-human);
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-input);
+  resize: vertical;
+}

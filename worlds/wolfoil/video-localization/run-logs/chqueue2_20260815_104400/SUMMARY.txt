@@ -1,0 +1,8 @@
+﻿[10:44:00] AE free -- starting OEM SPECIFIC
+[10:44:00] === oemspec : apply ===
+[10:50:25] oemspec apply exit=1
+[10:50:25] oemspec SOFT: 6 row-mismatch line(s) -- will render, re-render after the fit fix
+[10:50:25] oemspec gate clear
+[10:50:26] === oemspec : render  jobs ===
+[15:08:24] oemspec render pass 1 exit=0
+[15:08:24] oemspec DONE -- UHPD + Pro Racing still need the re-inventory

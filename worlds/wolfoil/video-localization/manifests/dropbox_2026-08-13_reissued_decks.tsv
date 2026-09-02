@@ -1,0 +1,7 @@
+# Wolf Oil re-issued translation decks, provided by Thomas 13 Aug 2026.
+# Two folder shares; a dl=1 folder link returns a zip of its CONTENTS,
+# so each dir entry unpacks straight into the destination named here.
+# Fetch with:
+#   python scripts/fetch_dropbox.py manifests/dropbox_2026-08-13_reissued_decks.tsv --root client/_incoming_2026-08-13
+dir	CH_product_display	https://www.dropbox.com/scl/fo/kdntkhz93j2xhactroyac/AC8Vo_CzREle3NP9O2QLBXE?rlkey=er8c9t3fk0f9aplhhoiz27ui9&st=hx1gdcpl&dl=0
+dir	WL_connect_pillar	https://www.dropbox.com/scl/fo/bcstkt6injucixdantxln/ALDcVbU0z2xAD56cVkBj5LQ?rlkey=zuscpxe6tr1pdt19hnxq3bqiw&st=cbr2jp5n&dl=0

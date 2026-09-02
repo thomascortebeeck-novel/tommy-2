@@ -1,0 +1,191 @@
+{
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_0|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_0",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_2|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_2",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_4|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_4",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_5|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_5",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_6|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_6",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_7|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_7",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_8|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_8",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_9|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_9",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_14-APPLICATION|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_16|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_16",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_18|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_18",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE LC COOLANT_20|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE LC COOLANT_20",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_0|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_0",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_2|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_4|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_5|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_6|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_7|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_8|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_9|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_15|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_15",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_16|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_16",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_17|NL FR ES IT DE RU": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_17",
+  "lang": "NL FR ES IT DE RU",
+  "project": "CH_e_pulse",
+  "state": "failed",
+  "error": "apply failed"
+ }
+}

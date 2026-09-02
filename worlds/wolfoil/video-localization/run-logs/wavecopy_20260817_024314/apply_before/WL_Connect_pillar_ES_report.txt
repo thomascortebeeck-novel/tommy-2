@@ -1,0 +1,4 @@
+PROJECT WL_Connect_pillar  lang=ES  layers=0
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\WL_Connect_pillar_ES__fit.aep  exists=true
+SUMMARY applied=0 missed=0 shrunk=0 overflow=0 font-substituted=0

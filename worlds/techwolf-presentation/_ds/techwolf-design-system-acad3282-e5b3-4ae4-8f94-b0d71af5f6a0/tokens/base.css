@@ -1,0 +1,76 @@
+/* ==========================================================================
+   TechWolf — base element defaults & reusable surface utilities
+   Lightweight resets + brand primitives that aren't React components.
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--tw-font-sans);
+  font-size: var(--tw-text-body);
+  line-height: var(--tw-leading-normal);
+  color: var(--tw-text);
+  background: var(--tw-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--tw-mint-200); color: var(--tw-ink-900); }
+
+a { color: var(--tw-link); text-decoration: none; }
+a:hover { opacity: 0.7; }
+
+:focus-visible { outline: none; box-shadow: var(--tw-ring); border-radius: var(--tw-radius-sm); }
+
+h1, h2, h3, h4, p { margin: 0; }
+
+/* ---- Brand text gradient (e.g. "Ask TechWolf") ------------------------- */
+.tw-text-gradient {
+  background: var(--tw-grad-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---- The TechWolf wordmark: TECHW●LF ----------------------------------- */
+.tw-wordmark {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--tw-font-display);
+  font-weight: var(--tw-weight-semibold);
+  letter-spacing: var(--tw-tracking-overline);
+  text-transform: uppercase;
+  color: currentColor;
+  gap: 0.04em;
+}
+.tw-wordmark .tw-wordmark-dot {
+  display: inline-block;
+  width: 0.62em;
+  height: 0.62em;
+  margin: 0 0.06em;
+  border-radius: 50%;
+  background: var(--tw-mint-500);
+  box-shadow: 0 0 0.7em rgba(22,216,176,0.55);
+}
+
+/* ---- The "T" logo tile (squircle) -------------------------------------- */
+.tw-logo-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4em;
+  height: 2.4em;
+  border-radius: var(--tw-radius-squircle);
+  font-family: var(--tw-font-display);
+  font-weight: var(--tw-weight-bold);
+  font-size: 1em;
+  line-height: 1;
+}
+.tw-logo-tile--dark { background: var(--tw-ink-900); color: var(--tw-white); }
+.tw-logo-tile--light { background: var(--tw-white); color: var(--tw-ink-900); box-shadow: var(--tw-shadow-md); }
+
+/* ---- Aurora background washes ------------------------------------------ */
+.tw-aurora { background: var(--tw-grad-aurora); }
+.tw-aurora-dark { background-color: var(--tw-ink-900); background-image: var(--tw-grad-aurora-dark); }
+.tw-hero-bg { background: var(--tw-grad-hero); }

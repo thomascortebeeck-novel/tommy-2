@@ -1,0 +1,79 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Dancing Chocolat",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.beleefantwerpen.be/horeca/dansing-chocola",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "phone": "+32 3 237 19 05",
+      "reservationSms": "+32 486 60 04 59",
+      "notes": "No online booking. Reservations accepted only for groups of 5+ via SMS to 0486 60 04 59; individuals/small groups are walk-in. No upfront payment."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Dansing Chocola",
+      "phone": "+32 3 237 19 05",
+      "website": "https://dansing-chocola.weeblyte.com/",
+      "description": "Cozy vintage/boho gastropub-cafe on Kloosterstraat in Antwerp's Sint-Andries district, serving a typical Belgian menu with good vegetarian options, Belgian craft beers, wine and cocktails, in a plant-filled townhouse with a mezzanine and an outdoor courtyard terrace.",
+      "bookingChannel": "phone",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "phone": "+32 3 237 19 05"
+      }
+    },
+    "restaurant": {
+      "name": "Dansing Chocola",
+      "lat": 51.2138,
+      "lng": 4.3958,
+      "priceTier": 2,
+      "address": "Kloosterstraat 159, 2000 Antwerpen, Belgium",
+      "descriptionEn": "Cozy vintage gastropub-cafe with boho charm - plants everywhere, high ceilings, a mezzanine overlooking the bar and a courtyard terrace. Typical Belgian menu with strong vegetarian choices, Belgian beers, wine and cocktails.",
+      "foodTypes": ["belgian", "vegetarian"],
+      "themeTags": ["cozy", "vintage", "boho"]
+    },
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "11:00-23:00",
+      "tue": "11:00-23:00",
+      "wed": "11:00-23:00",
+      "thu": "11:00-23:00",
+      "fri": "11:00-23:00",
+      "sat": "11:00-23:00"
+    },
+    "googleRating": { "value": 4.0, "count": 40 },
+    "notes": "Venue's canonical name is 'Dansing Chocola' (not 'Dancing Chocolat'); suggestion name kept as requested but confirm with admin. Address Kloosterstraat 159, Sint-Andries. lat/lng are approximate (street-level estimate) - verify against Google Maps. Hours reported as Mon-Sat 11:00-23:00 by Dutch listing sites; one source listed daily 11:00-22:00 - Sunday closure UNCONFIRMED. NOT bookable online: reservations only for groups of 5+ via SMS (0486 60 04 59); otherwise walk-in. No upfront payment. Rating ~4.0 (Tripadvisor, ~40 reviews) - Google rating not separately confirmed. Accessibility flags omitted (unconfirmed). Capacity, exact menu dishes (gameMenu) and a fun fact not confirmed from public sources; menu references veggie lasagna, stoofvlees, and fish specials."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.2,
+      "confidence": 0.5,
+      "rationale": "Relaxed cozy cafe/pub for lingering over food and drinks, but socially buzzy at peak times; mildly on the calm side."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Standard served dining and drinks; guests are seated and served, no participation."
+    },
+    "novelty_comfort": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Typical familiar Belgian comfort menu (lasagna, stoofvlees, fish, beers); reliable rather than experimental."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward comfort food plus atmospheric plant-filled vintage setting; indulgent and sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "Cozy, intimate boho courtyard feel good for friends, but a popular gastropub that fills up; roughly balanced, slightly intimate."
+    }
+  }
+}

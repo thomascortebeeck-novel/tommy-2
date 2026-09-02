@@ -1,0 +1,61 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "hosting": [
+    {
+      "target": "prod",
+      "public": "dist",
+      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+      "rewrites": [
+        { "//": "Route /api/** to the gateway Cloud Run service so Gmail one-click unsubscribe POSTs to kidsnovel.com/api/profile/unsubscribe reach the backend. Evaluated before the SPA catch-all because Firebase Hosting matches rewrites in order.", "source": "/api/**", "run": { "serviceId": "kidsnovel-gateway", "region": "europe-west1" } },
+        { "//": "Route /stories/* to the gateway for OG meta tag rendering. The gateway serves OG-enriched HTML for social media crawlers, and a full SPA redirect page for regular browsers.", "source": "/stories/**", "run": { "serviceId": "kidsnovel-gateway", "region": "europe-west1" } },
+        { "//": "Missing /assets/** MUST return a real 404 instead of falling through to the SPA catch-all. Without this, a stale chunk hash (e.g. SignIn-4D7fIDPR.js from a previous deploy) gets rewritten to index.html with a 200 OK, the **/*.(js|css|map) header rule tags it immutable for 1 year, and Fastly caches HTML-as-JS at the edge — permanently breaking the chunk URL until the cache TTL expires. Pointing to a path that doesn't exist in dist/ forces a clean 404.", "source": "/assets/**", "destination": "/__stale-asset-404__" },
+        { "source": "**", "destination": "/index.html" }
+      ],
+      "headers": [
+        {
+          "//": "Default for ALL request paths (SPA routes like /auth/signin). Evaluated first; specific patterns below override it for assets. This is critical: Firebase evaluates headers against the REQUEST URL, not the resolved file, so **/*.html never matches /auth/signin which gets rewritten to index.html. Without this rule, the SPA-served index.html is cached by the browser with a default TTL, leading to stale-chunk errors after deploys.",
+          "source": "**",
+          "headers": [
+            { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+          ]
+        },
+        {
+          "source": "**/*.@(js|css|map)",
+          "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+        },
+        {
+          "source": "**/*.@(jpg|jpeg|gif|png|svg|webp|ico)",
+          "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
+        },
+        {
+          "source": "**/*.html",
+          "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }]
+        }
+      ]
+    },
+    {
+      "target": "dev",
+      "public": "dist",
+      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+      "rewrites": [
+        { "source": "/api/**", "run": { "serviceId": "kidsnovel-dev-gateway", "region": "europe-west1" } },
+        { "source": "/assets/**", "destination": "/__stale-asset-404__" },
+        { "source": "**", "destination": "/index.html" }
+      ],
+      "headers": [
+        {
+          "source": "**",
+          "headers": [
+            { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+            { "key": "Cache-Control", "value": "no-cache, no-store" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+title = "kidsnovel-gitleaks"
+
+# Inherit the upstream gitleaks default ruleset.
+[extend]
+useDefault = true
+
+# ---------------------------------------------------------------------
+# Repo-wide allowlist
+# ---------------------------------------------------------------------
+[allowlist]
+description = "Paths and patterns that are known safe."
+
+paths = [
+  '''(^|/)node_modules(/|$)''',
+  '''(^|/)\.tmp-tools(/|$)''',
+  '''(^|/)dist(/|$)''',
+  '''(^|/)\.firebase(/|$)''',
+  '''(^|/)playwright-report(/|$)''',
+  '''(^|/)test-results(/|$)''',
+  '''(^|/)android/(\.gradle|app/build|build)(/|$)''',
+  '''(^|/)ios/App/Pods(/|$)''',
+  '''(^|/)package-lock\.json$''',
+  '''(^|/)backend/\.env\.example$''',
+  '''(^|/)gitleaks-(history|tree|report)\.json$''',
+  '''(^|/)docs/superpowers/runbooks/.*\.md$''',
+]
+
+# Known false-positive substrings (placeholders in docs, example values, etc.)
+regexes = [
+  '''sk_(test|live)_[xX0-9]{4,}''',
+  '''pk_(test|live)_[xX0-9]{4,}''',
+  '''whsec_[xX0-9]{4,}''',
+  '''YOUR_[A-Z_]+_HERE''',
+  '''<your[-_].+?>''',
+  '''example\.com''',
+]

@@ -1,0 +1,160 @@
+﻿[08-17 02:43:14] === wave_copyfix starting: NL,FR,ES,IT,DE,RU (deck re-import, item-aligned) ===
+[08-17 02:43:15] TOTAL                                    872    10
+[08-17 02:43:15] baseline: run-logs\wavecopy_20260817_013333\apply_before  (114 apply input(s), newest 8/17/2026 1:22:32 AM)
+[08-17 02:54:40]     project                      lg   applied  overflow
+[08-17 02:54:40]     CH_Product_Engine_oil_HD     NL        44         1
+[08-17 02:54:40]     CH_Product_Engine_oil_HD     FR        44         4
+[08-17 02:54:40]     CH_Product_Engine_oil_HD     ES        44         4
+[08-17 02:54:40]     CH_Product_Engine_oil_HD     IT        44         2
+[08-17 02:54:40]     CH_Product_Engine_oil_HD     DE        44         5
+[08-17 02:54:40]     CH_Product_Engine_oil_HD     RU        43         9
+[08-17 02:54:40]     
+[08-17 02:54:41]     totals across the run:
+[08-17 02:54:41]        accent-leading         145
+[08-17 02:54:41]        applied                263
+[08-17 02:54:41]        box-clipped            0
+[08-17 02:54:41]        chapter-uniform        24
+[08-17 02:54:41]        font-substituted       0
+[08-17 02:54:41]        frame-clipped          1
+[08-17 02:54:41]        frame-deep-shrunk      0
+[08-17 02:54:41]        missed                 0
+[08-17 02:54:41]        overflow               25
+[08-17 02:54:41]        overflow_lines         25
+[08-17 02:54:41]        paint-failed           0
+[08-17 02:54:41]        paint-swapped          0
+[08-17 02:54:41]        row-forced             8
+[08-17 02:54:41]        row-gap                0
+[08-17 02:54:41]        row-mismatch           23
+[08-17 02:54:41]        shape-wide             1
+[08-17 02:54:41]        shrunk                 125
+[08-17 02:54:41]        word-broken            0
+[08-17 02:54:41]     
+[08-17 02:54:41]     frame-clipped = 1  -- BLOCKING, these must be held
+[08-17 02:54:41]     
+[08-17 02:54:41]     problem lines (2):
+[08-17 02:54:41]         8 PROBLEM(S) -- do not render until these are answered:
+[08-17 02:54:42]         CH_Product_Engine_oil_HD NL: 1 layers render past the comp frame edge
+[08-17 02:54:42] CH_Product_Engine_oil_HD : apply exit=1 (non-zero = review warnings), 6 of 6 .aep file(s) fresh
+[08-17 02:55:24] CH_Product_Engine_oil_HD NL : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 02:56:05] CH_Product_Engine_oil_HD FR : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 02:56:41] CH_Product_Engine_oil_HD ES : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 02:57:18] CH_Product_Engine_oil_HD IT : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 02:58:02] CH_Product_Engine_oil_HD DE : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 02:58:43] CH_Product_Engine_oil_HD RU : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 02:58:47] CH_Product_Engine_oil_HD : changed.txt has this project
+[08-17 02:58:47]     python.exe :   R9.3 CLIP page 0 list_HYDRO (NL) -> EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0  [held per-language at the jobs 
+[08-17 02:58:47]     step]
+[08-17 02:58:47]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_copyfix.ps1:202 char:10
+[08-17 02:58:48]     +   $inc = & python scripts\build_render_scope.py $dir $proj 2>"$dir\sc ...
+[08-17 02:58:48]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 02:58:48]         + CategoryInfo          : NotSpecified: (  R9.3 CLIP pag... the jobs step]:String) [], RemoteException
+[08-17 02:58:48]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 02:58:48]      
+[08-17 02:58:48]     CH_Product_Engine_oil_HD: 10 changed, 13 refit, 0 rebuilt, 0 missing -> 17 comp(s)
+[08-17 02:58:52] CH_Product_Engine_oil_HD : 83 job(s) queued across DE,ES,FR,IT,NL,RU
+[08-17 05:46:11] CH_Product_Engine_oil_HD render pass 1 exit=0
+[08-17 05:46:12] TOTAL                                    872    10
+[08-17 05:52:30]     project                      lg   applied  overflow
+[08-17 05:52:30]     CH_Product_OEM_Specific      NL        43         4
+[08-17 05:52:30]     CH_Product_OEM_Specific      FR        43         5
+[08-17 05:52:30]     CH_Product_OEM_Specific      ES        43         5
+[08-17 05:52:30]     CH_Product_OEM_Specific      IT        44         2
+[08-17 05:52:30]     CH_Product_OEM_Specific      DE        43         5
+[08-17 05:52:30]     CH_Product_OEM_Specific      RU        44         7
+[08-17 05:52:30]     
+[08-17 05:52:30]     totals across the run:
+[08-17 05:52:30]        accent-leading         126
+[08-17 05:52:30]        applied                260
+[08-17 05:52:30]        box-clipped            0
+[08-17 05:52:30]        chapter-uniform        12
+[08-17 05:52:30]        emphasis-lost          1
+[08-17 05:52:30]        font-substituted       0
+[08-17 05:52:30]        frame-clipped          3
+[08-17 05:52:31]        frame-deep-shrunk      0
+[08-17 05:52:31]        missed                 0
+[08-17 05:52:31]        overflow               28
+[08-17 05:52:31]        overflow_lines         28
+[08-17 05:52:31]        paint-failed           0
+[08-17 05:52:31]        paint-swapped          0
+[08-17 05:52:31]        row-forced             6
+[08-17 05:52:31]        row-gap                0
+[08-17 05:52:31]        row-mismatch           28
+[08-17 05:52:31]        shape-wide             3
+[08-17 05:52:31]        shrunk                 118
+[08-17 05:52:31]        word-broken            0
+[08-17 05:52:31]     
+[08-17 05:52:31]     frame-clipped = 3  -- BLOCKING, these must be held
+[08-17 05:52:31]     
+[08-17 05:52:31]     problem lines (4):
+[08-17 05:52:31]         13 PROBLEM(S) -- do not render until these are answered:
+[08-17 05:52:31]         CH_Product_OEM_Specific NL: 1 layers render past the comp frame edge
+[08-17 05:52:31]         CH_Product_OEM_Specific ES: 1 layers render past the comp frame edge
+[08-17 05:52:31]         CH_Product_OEM_Specific IT: 1 layers render past the comp frame edge
+[08-17 05:52:31] CH_Product_OEM_Specific : apply exit=1 (non-zero = review warnings), 6 of 6 .aep file(s) fresh
+[08-17 05:52:58] CH_Product_OEM_Specific NL : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 05:53:24] CH_Product_OEM_Specific FR : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 05:53:48] CH_Product_OEM_Specific ES : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 05:54:14] CH_Product_OEM_Specific IT : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 05:54:38] CH_Product_OEM_Specific DE : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 05:55:04] CH_Product_OEM_Specific RU : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-17 05:55:06] CH_Product_OEM_Specific : changed.txt has this project
+[08-17 05:55:06]     python.exe :   R9.3 CLIP page 0 list_0W30 (ES,IT,NL) -> EN_CH_OEM SPECIFIC 0W-30_0  [held per-language at the jobs 
+[08-17 05:55:06]     step]
+[08-17 05:55:06]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_copyfix.ps1:202 char:10
+[08-17 05:55:06]     +   $inc = & python scripts\build_render_scope.py $dir $proj 2>"$dir\sc ...
+[08-17 05:55:06]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 05:55:06]         + CategoryInfo          : NotSpecified: (  R9.3 CLIP pag... the jobs step]:String) [], RemoteException
+[08-17 05:55:06]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 05:55:06]      
+[08-17 05:55:06]     CH_Product_OEM_Specific: 7 changed, 13 refit, 0 rebuilt, 0 missing -> 15 comp(s)
+[08-17 05:55:08] CH_Product_OEM_Specific : 81 job(s) queued across DE,ES,FR,IT,NL,RU
+[08-17 08:09:55] CH_Product_OEM_Specific render pass 1 exit=0
+[08-17 08:09:56] TOTAL                                    872    10
+[08-17 08:20:04]     project                      lg   applied  overflow
+[08-17 08:20:04]     CH_Product_Pro_Racing        NL        60         1
+[08-17 08:20:04]     CH_Product_Pro_Racing        FR        60         2
+[08-17 08:20:04]     CH_Product_Pro_Racing        ES        60         8
+[08-17 08:20:04]     CH_Product_Pro_Racing        IT        60         4
+[08-17 08:20:04]     CH_Product_Pro_Racing        DE        60         2
+[08-17 08:20:04]     CH_Product_Pro_Racing        RU        60         8
+[08-17 08:20:04]     
+[08-17 08:20:04]     totals across the run:
+[08-17 08:20:04]        accent-leading         234
+[08-17 08:20:04]        applied                360
+[08-17 08:20:04]        box-clipped            0
+[08-17 08:20:04]        chapter-uniform        36
+[08-17 08:20:04]        font-substituted       0
+[08-17 08:20:04]        frame-clipped          0
+[08-17 08:20:04]        frame-deep-shrunk      0
+[08-17 08:20:04]        missed                 0
+[08-17 08:20:04]        overflow               25
+[08-17 08:20:04]        overflow_lines         25
+[08-17 08:20:05]        paint-failed           12
+[08-17 08:20:05]        paint-swapped          0
+[08-17 08:20:05]        row-forced             6
+[08-17 08:20:05]        row-gap                0
+[08-17 08:20:05]        row-mismatch           24
+[08-17 08:20:05]        shape-wide             4
+[08-17 08:20:05]        shrunk                 145
+[08-17 08:20:05]        word-broken            0
+[08-17 08:20:05]     
+[08-17 08:20:05]     frame-clipped = 0  -- R9.3 clean
+[08-17 08:20:05]     
+[08-17 08:20:05]     problem lines (1):
+[08-17 08:20:05]         16 PROBLEM(S) -- do not render until these are answered:
+[08-17 08:20:05] CH_Product_Pro_Racing : apply exit=1 (non-zero = review warnings), 6 of 6 .aep file(s) fresh
+[08-17 08:20:35] CH_Product_Pro_Racing NL : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-17 08:21:06] CH_Product_Pro_Racing FR : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-17 08:21:37] CH_Product_Pro_Racing ES : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-17 08:22:06] CH_Product_Pro_Racing IT : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-17 08:22:35] CH_Product_Pro_Racing DE : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-17 08:23:37] CH_Product_Pro_Racing RU : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-17 08:23:39] CH_Product_Pro_Racing : changed.txt has this project
+[08-17 08:23:40]     python.exe : CH_Product_Pro_Racing: 13 changed, 18 refit, 2 rebuilt, 2 missing -> 25 comp(s)
+[08-17 08:23:40]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_copyfix.ps1:202 char:10
+[08-17 08:23:40]     +   $inc = & python scripts\build_render_scope.py $dir $proj 2>"$dir\sc ...
+[08-17 08:23:40]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 08:23:40]         + CategoryInfo          : NotSpecified: (CH_Product_Pro_...g -> 25 comp(s):String) [], RemoteException
+[08-17 08:23:40]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 08:23:41]      
+[08-17 08:23:44] CH_Product_Pro_Racing : 137 job(s) queued across DE,ES,FR,IT,NL,RU

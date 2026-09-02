@@ -1,0 +1,35 @@
+{
+ "languages": [
+  "DE",
+  "RU"
+ ],
+ "num_jobs": 2,
+ "jobs": [
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Coolant_Gear",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+   "comp": "EN_CH_COOLANT_8",
+   "lang": "DE",
+   "width": 1920,
+   "height": 1707,
+   "duration": 10.56,
+   "fps": 25,
+   "frames": 264,
+   "est_seconds": 119.4,
+   "state": "pending"
+  }
+ ]
+}

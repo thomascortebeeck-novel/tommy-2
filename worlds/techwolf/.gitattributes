@@ -1,0 +1,5 @@
+# Normalize line endings; silence the LF/CRLF warnings on Windows.
+* text=auto eol=lf
+*.png binary
+*.avif binary
+*.ico binary

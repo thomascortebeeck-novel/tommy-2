@@ -1,0 +1,16 @@
+{
+  "projects": {},
+  "targets": {
+    "kidsnovel-6080e": {
+      "hosting": {
+        "prod": [
+          "kidsnovel-6080e"
+        ],
+        "dev": [
+          "kidsnovel-dev"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

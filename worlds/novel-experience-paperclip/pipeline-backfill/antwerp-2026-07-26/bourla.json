@@ -1,0 +1,94 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Bourla",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://bourla.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "easybooker",
+      "bookingUrl": "https://bourla.be/reservation/"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Bourla Café & Restaurant",
+      "phone": "+32 3 232 16 32",
+      "email": "resto@bourla.be",
+      "website": "https://bourla.be",
+      "description": "Grand café & restaurant since 1995, set in a majestic house on the Graanmarkt behind the neoclassical Bourla theatre. Classic Belgian-French brasserie cooking with Mediterranean touches, in an elegant setting of deep-red leather booths and marble-topped tables.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "easybooker",
+        "bookingUrl": "https://bourla.be/reservation/"
+      }
+    },
+    "restaurant": {
+      "name": "Bourla",
+      "lat": 51.2172,
+      "lng": 4.4048,
+      "priceTier": 3,
+      "address": "Graanmarkt 7, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Grand café & restaurant in een statig pand aan de Graanmarkt, achter de neoklassieke Bourlaschouwburg. Klassieke Belgisch-Franse brasseriekeuken met mediterrane toetsen, alles vers bereid.",
+      "descriptionEn": "Grand café & restaurant in a stately house on the Graanmarkt, behind the neoclassical Bourla theatre. Classic Belgian-French brasserie cooking with Mediterranean touches, everything freshly prepared in-house.",
+      "foodTypes": ["belgian", "french", "seafood"],
+      "accessibilityFlags": ["wheelchair"],
+      "themeTags": ["elegant", "historic", "brasserie"]
+    },
+    "imageSourceUrls": [],
+    "funFact": "The restaurant takes its name from the adjoining Bourla theatre (Bourlaschouwburg), a neoclassical playhouse designed by city architect Pierre Bruno Bourla and opened in 1834 — one of the few surviving 19th-century repertory theatres in Europe.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "11:00-23:00",
+      "tue": "11:00-23:00",
+      "wed": "11:00-23:00",
+      "thu": "11:00-23:00",
+      "fri": "11:00-23:00",
+      "sat": "11:00-23:00",
+      "sun": "closed"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Shrimp croquettes with grey North Sea shrimp and fried parsley", "dietary": [] },
+        { "name": "Escargots in garlic butter", "dietary": [] }
+      ],
+      "main": [
+        { "name": "Filet pur with bordelaise sauce and chips", "dietary": [] },
+        { "name": "Mussels and fries", "dietary": [] },
+        { "name": "Steak tartare", "dietary": [] }
+      ],
+      "dessert": []
+    },
+    "notes": "Booking via own site's EasyBooker widget (formv2.easybooker.be) — standard free table reservation, no upfront payment/prepayment observed; bookableOnline=true, upfrontPayment=false. Hours Mon-Sat 11:00-23:00, closed Sundays and public holidays (source: bourla.be). lat/lng approximated from Graanmarkt 7 address — not from an official geo source; verify. priceTier/priceBand (3 / €€€) inferred from grand-café positioning and brasserie mains; not confirmed against a published price list. Menu is French-Belgian brasserie with Mediterranean touches (mediterranean not added as a food_type token to avoid hard-gate risk). gameMenu dishes drawn from review sources (menu is a PDF that could not be text-extracted); dessert candidates unconfirmed — omitted. capacityMax unknown — omitted. Google rating not captured (no reliable count) — omitted. accessibilityFlags: resto.be lists 'Disabled Access' -> wheelchair."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.1,
+      "confidence": 0.5,
+      "rationale": "Elegant seated brasserie dining; relaxed grand-café atmosphere but bustling and well-attended, so near neutral."
+    },
+    "handson_spectator": {
+      "value": 0.8,
+      "confidence": 0.8,
+      "rationale": "Fully served restaurant, no guest participation — a spectator/served experience."
+    },
+    "novelty_comfort": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Classic Belgian-French brasserie staples (croquettes, moules-frites, steak tartare) — familiar comfort food."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, indulgent brasserie plates and rich sauces — sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.3,
+      "confidence": 0.6,
+      "rationale": "Buzzy, social grand café with a mixed theatre-going crowd; extremely well attended, leaning lively over intimate."
+    }
+  }
+}

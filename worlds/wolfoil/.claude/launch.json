@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wolf-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "preview", "--prefix", "wolf-match-it-up", "--", "--port", "5173", "--host", "127.0.0.1"],
+      "port": 5173
+    },
+    {
+      "name": "wolf-dev-worktree",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "wolf-match-it-up/.claude/worktrees/feat+uat-round-3", "--", "--port", "5174", "--host", "127.0.0.1"],
+      "port": 5174
+    }
+  ]
+}

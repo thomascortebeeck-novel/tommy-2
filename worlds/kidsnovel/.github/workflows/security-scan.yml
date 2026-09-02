@@ -1,0 +1,27 @@
+name: Security Scan
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gitleaks:
+    name: gitleaks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0  # full history so gitleaks can scan all commits in a PR
+
+      - name: Run gitleaks
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITLEAKS_CONFIG: .gitleaks.toml
+          # GITLEAKS_NOTIFY_USER_LIST: '@thomascortebeeck-kidsnovel'  # optional
+        # No license token required for public OSS repos; for private repos set:
+        # GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}

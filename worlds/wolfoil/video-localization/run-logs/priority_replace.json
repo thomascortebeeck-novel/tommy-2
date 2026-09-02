@@ -1,0 +1,47 @@
+{
+ "EN_CH_COOLANT_0": [
+  "DE",
+  "FR"
+ ],
+ "EN_CH_COOLANT_13": [
+  "FR"
+ ],
+ "EN_CH_E-PULSE LC COOLANT_9": [
+  "NL"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_5": [
+  "DE",
+  "ES",
+  "FR",
+  "IT",
+  "NL",
+  "RU"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_6": [
+  "DE",
+  "ES",
+  "FR",
+  "IT",
+  "NL",
+  "RU"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_7": [
+  "DE",
+  "FR",
+  "IT",
+  "NL"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_8": [
+  "DE",
+  "IT",
+  "NL"
+ ],
+ "EN_CH_E-PULSE MULTI E-ATF FLUID_9": [
+  "DE",
+  "ES",
+  "FR",
+  "IT",
+  "NL",
+  "RU"
+ ]
+}

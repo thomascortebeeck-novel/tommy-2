@@ -1,0 +1,113 @@
+{
+  "market": "US Banking",
+  "slug": "banking",
+  "headline": "US banking is hiring at record levels — and the skills it asks for are shifting faster than most organisations realise.",
+  "insights": [
+    {
+      "id": "record-volume",
+      "title": "Record hiring volume — but only three of five large banks are growing",
+      "detail": "US financial services posted 1.48M jobs in 2025, the highest annual volume on record (+33% YoY), surpassing the post-pandemic peak. Growth is concentrated: Goldman Sachs +62%, Citi +55%, JPMorgan +47% — Wells Fargo +5%, Bank of America +4%.",
+      "stat": "1,480,296 postings · +33% YoY · highest year on record",
+      "claimType": "robust",
+      "hook": "pulse"
+    },
+    {
+      "id": "excel-decline",
+      "title": "Excel is banking's fastest-declining skill",
+      "detail": "Excel share fell −2.0pp (13.4% → 11.4%), the single largest year-on-year drop in the sector. The only broad-based riser is Stakeholder Management (+0.4pp). Banks are replacing spreadsheet operators with coordinators who bridge automated systems and business stakeholders.",
+      "stat": "Excel −2.0pp (13.4% → 11.4%) · largest YoY fall in US banking",
+      "claimType": "robust",
+      "hook": "daily-pulse"
+    },
+    {
+      "id": "compliance-structural",
+      "title": "Compliance is now banking's #2 skill — a four-year structural shift",
+      "detail": "Compliance has risen +3.3pp since 2021–22 (from 10.9% to 14.1%), overtaking Risk Management as banking's second most in-demand skill. Four consecutive years of growth driven by regulatory pressure, geopolitical risk, and digital-channel expansion.",
+      "stat": "Compliance 14.1% share · +3.3pp since 2021–22 · now #2 in US banking",
+      "claimType": "robust",
+      "hook": "function-guide"
+    },
+    {
+      "id": "genai-acceleration",
+      "title": "GenAI skills more than doubled — RAG grew nearly 5× in one year",
+      "detail": "Every GenAI-adjacent skill at least doubled: RAG +449% (~187 → 1,360 mentions), Prompt Engineering +206%, LangChain +173%, LLM +122%. No individual GenAI skill exceeds 0.3% of postings yet — emerging signal — but acceleration across 1.48M postings is unmistakable. Market moving from model-building to orchestration (MLOps +43%, Databricks +46%).",
+      "stat": "RAG +449% YoY · LLM +122% · Prompt Engineering +206%",
+      "claimType": "emerging-signal",
+      "emergingSignalNote": "All GenAI sub-skills below 0.3% share — directionally reliable at 1.5M total but must be labelled emerging signal in published assets",
+      "hook": "genai-flagship"
+    },
+    {
+      "id": "ml-intensity",
+      "title": "Goldman Sachs overtook JPMorgan on ML hiring intensity",
+      "detail": "Goldman's ML share rose to 4.43% (+1.1pp YoY), moving it to #1 among major US banks; JPMorgan holds at 3.97%. Sector-wide, US financial services ML penetration (1.3%) runs at 2.7× the all-industry US average — one of the most ML-intensive sectors globally. India FS leads globally at 2.21%.",
+      "stat": "Goldman ML share 4.43% (#1, +1.1pp) · sector ML 2.7× all-industry average",
+      "claimType": "directional",
+      "directionalNote": "Bank-level skill-share gaps of <1pp are directional. Frame with helpful curiosity, not competitive scoring.",
+      "hook": "competitive"
+    },
+    {
+      "id": "sales-breakout",
+      "title": "Sales titles are the surprise breakout in banking hiring",
+      "detail": "Account Executive postings grew +372% (8,571 vs 1,815 prior year). BDR, SDR, and B2B Outside Sales Representative titles entered the top 50 for the first time. SaaS-style commercial infrastructure — pipeline-driven, outbound-led — is arriving in banking at scale.",
+      "stat": "Account Executive +372% · BDR and SDR titles new to top-50",
+      "claimType": "robust",
+      "hook": "emerging-roles"
+    }
+  ],
+  "hooks": [
+    {
+      "asset": "sector-landing-page",
+      "headline": "What 1.5 million job postings reveal about skills in US banking",
+      "primaryInsights": ["record-volume", "excel-decline", "compliance-structural", "genai-acceleration", "ml-intensity", "sales-breakout"]
+    },
+    {
+      "asset": "linkedin-post",
+      "headline": "RAG +449% in US banking in a single year: what GenAI hiring signals look like before they're obvious",
+      "primaryInsights": ["genai-acceleration"]
+    },
+    {
+      "asset": "linkedin-post",
+      "headline": "Excel is falling. Stakeholder skills are rising. What banking is actually hiring for.",
+      "primaryInsights": ["excel-decline"]
+    },
+    {
+      "asset": "function-guide",
+      "headline": "Compliance is now banking's #2 skill — four years of structural shift you need to plan for",
+      "primaryInsights": ["compliance-structural"]
+    },
+    {
+      "asset": "competitive-piece",
+      "headline": "Goldman vs JPMorgan: who's winning the ML hiring race — and what it means for the rest of the sector",
+      "primaryInsights": ["ml-intensity"]
+    },
+    {
+      "asset": "pulse-post",
+      "headline": "US banking just hit all-time hiring highs — but only 3 of 5 large banks are growing",
+      "primaryInsights": ["record-volume"]
+    }
+  ],
+  "sources": [
+    {
+      "type": "market-intelligence",
+      "file": "data/banking-market-intelligence.md",
+      "description": "Market Intelligence Agent output — US Financial Services vacancy data, directional",
+      "postingsBase": {
+        "year2025": 1480296,
+        "year2024": 1116294,
+        "combined2024_2025": 2600000
+      },
+      "partialYearExcluded": true,
+      "partialYearNote": "Partial-year data excluded from all claims. The literal year string must not appear in published assets."
+    }
+  ],
+  "operatorNotes": {
+    "sampleReliability": "Robust: 1.48M postings (full year). Company samples: JPM 51K, Citi 51K, WF 35K, BoA 27K, GS 13K — all >10K.",
+    "emergingSignalSkills": ["RAG", "Prompt Engineering", "LangChain", "LLM", "MLOps", "Generative AI", "Databricks"],
+    "directionalFlags": "Bank-level skill-share gaps <1pp are directional. All GenAI sub-skills <0.3% share = emerging signal.",
+    "partialYearStatus": "Excluded from all published claims. Must not appear as a year label in any published asset.",
+    "sourceType": "Vacancy/job-posting data (Market Intelligence). Not Work Intelligence Index scored outputs.",
+    "confidentiality": "Raw Market Intelligence Agent internals are not publish-safe. Only synthesised insights above are cleared for assets."
+  },
+  "generatedAt": "2026-06-20",
+  "generatedBy": "analyse-market"
+}

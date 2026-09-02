@@ -1,0 +1,81 @@
+# Sandcastle (AFK agent runner) — never commit API keys
+.sandcastle/.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+._*
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Firebase
+.firebase/
+
+# Claude Code — per-machine state, keep skills sources tracked
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.claude/skills/*/.config.json
+.claude/skills/*/scripts/.config.json
+.claude/skills/*/.cache/
+.claude/skills/*/.sa-key.json
+.claude/skills/*/.brand-cache.json
+.claude/skills/*/.meta-config.json
+.claude/skills/*/scripts/__pycache__/
+
+# Playwright
+playwright-report/
+playwright-results.json
+test-results/
+tests/playwright/.auth/
+
+# Environment files — never commit
+# (committed values get embedded in JS bundles forever; use GitHub Secrets for CI builds)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Backend
+backend/node_modules
+backend/dist
+backend/.env
+
+# Security tooling — locally downloaded binaries, scan reports
+.tmp-tools/
+.tmp-audit/
+gitleaks-*.json
+
+# Capacitor native builds
+ios/App/Pods/
+android/.gradle/
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/build/
+
+# Android signing (secrets — never commit)
+android/key.properties
+android/app/*.keystore
+android/app/*.jks
+
+# Firebase native config files (contain API keys)
+android/app/google-services.json
+ios/App/App/GoogleService-Info.plist

@@ -1,0 +1,30 @@
+{
+  "projects": {
+    "dev": "luwte-dev",
+    "prod": "luwte-prod"
+  },
+  "targets": {
+    "demo-luwte": {
+      "hosting": {
+        "app": [
+          "demo-luwte"
+        ]
+      }
+    },
+    "luwte-dev": {
+      "hosting": {
+        "app": [
+          "luwte-dev"
+        ]
+      }
+    },
+    "luwte-prod": {
+      "hosting": {
+        "app": [
+          "luwte-prod"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

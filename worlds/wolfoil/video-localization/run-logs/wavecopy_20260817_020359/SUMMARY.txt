@@ -1,0 +1,2 @@
+﻿[08-17 02:03:59] === wave_copyfix starting: NL,FR,ES,IT,DE,RU (deck re-import, item-aligned) ===
+[08-17 02:04:00] TOTAL                                    872    10

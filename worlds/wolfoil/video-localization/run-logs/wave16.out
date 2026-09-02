@@ -1,0 +1,83 @@
+[08-16 09:44:57] === wave_16aug starting ===
+[08-16 09:44:57] TOTAL                                    870    12
+[08-16 09:44:57] === 1: ingest the 16 Aug decks ===
+[08-16 09:44:58] previous decks kept at translations_pre_16aug
+[08-16 09:44:58] copied 6 deck(s) into place
+[08-16 09:44:58] === 2: import + apply ===
+[08-16 09:44:59] previous apply inputs snapshotted
+[08-16 09:45:02] import exit=0
+[08-16 09:45:02]     NL  layers=471   break_mismatch=1  break_refit=107  break_refit_case=2  matched=248  matched_fuzzy=16  matched_inferred=1  matched_joined=149  matched_part=23  matched_partsplit=2  matched_shared=59  matched_split=30  reflow=78  unmatched_line=37  unmatched_part=3
+[08-16 09:45:02]     FR  layers=472   break_refit=116  break_refit_case=2  matched=247  matched_fuzzy=16  matched_inferred=1  matched_joined=147  matched_part=27  matched_partsplit=2  matched_shared=58  matched_split=30  reflow=88  unmatched_line=37  unmatched_part=3
+[08-16 09:45:02]     ES  layers=472   break_refit=123  break_refit_case=6  matched=250  matched_fuzzy=16  matched_inferred=1  matched_joined=148  matched_part=23  matched_partsplit=2  matched_shared=58  matched_split=30  reflow=88  unmatched_line=37  unmatched_part=3
+[08-16 09:45:02]     IT  layers=472   break_refit=108  break_refit_case=2  matched=248  matched_fuzzy=16  matched_inferred=1  matched_joined=146  matched_part=27  matched_partsplit=2  matched_shared=58  matched_split=30  reflow=88  unmatched_line=37  unmatched_part=3
+[08-16 09:45:02]     DE  layers=470   break_mismatch=1  break_refit=102  break_refit_case=2  matched=256  matched_fuzzy=16  matched_inferred=1  matched_joined=148  matched_part=19  matched_partsplit=2  matched_shared=55  matched_split=26  reflow=78  unmatched_line=37  unmatched_part=3
+[08-16 09:45:02]     RU  layers=472   break_refit=122  break_refit_case=2  matched=250  matched_fuzzy=16  matched_inferred=1  matched_joined=148  matched_part=23  matched_partsplit=2  matched_shared=58  matched_split=30  reflow=87  unmatched_line=37  unmatched_part=3
+[08-16 09:45:02]     product names: 10 (9 in this drop) -> client/product-names.txt
+[08-16 12:00:25] apply exit=1
+[08-16 12:00:25]     totals: accent-leading=1053, applied=1798, box-clipped=0, chapter-uniform=120, font-substituted=0, frame-clipped=5, frame-deep-shrunk=0, missed=0, overflow=748, overflow_lines=748, paint-failed=48, paint-swapped=0, row-forced=40, row-gap=0, row-mismatch=166, shape-wide=23, shrunk=256, word-broken=0
+[08-16 12:00:25]     59 PROBLEM(S) -- do not render until these are answered:
+[08-16 12:00:25] === 3: apply-input diff ===
+[08-16 12:00:27]     by language: NL=67  FR=3  ES=2  IT=2  DE=2  RU=12
+[08-16 12:00:27]     71 comp(s) changed across 5 project(s)
+[08-16 12:00:27] === 4: outline rebuild, 5 projects x 6 languages ===
+[08-16 12:01:42] CH_e_pulse NL : SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 12:02:46] CH_e_pulse FR : SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 12:03:50] CH_e_pulse ES : SUMMARY rebuilt=8 failed=0 skipped=2
+[08-16 12:04:46] CH_e_pulse IT : SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 12:05:34] CH_e_pulse DE : SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 12:06:21] CH_e_pulse RU : SUMMARY rebuilt=9 failed=0 skipped=1
+[08-16 12:06:58] CH_Product_Pro_Racing NL : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-16 12:07:26] CH_Product_Pro_Racing FR : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-16 12:07:53] CH_Product_Pro_Racing ES : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-16 12:08:22] CH_Product_Pro_Racing IT : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-16 12:08:49] CH_Product_Pro_Racing DE : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-16 12:09:22] CH_Product_Pro_Racing RU : SUMMARY rebuilt=1 failed=0 skipped=5
+[08-16 12:09:56] CH_Product_Coolant_Gear NL : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:10:28] CH_Product_Coolant_Gear FR : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:10:58] CH_Product_Coolant_Gear ES : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:11:28] CH_Product_Coolant_Gear IT : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:11:53] CH_Product_Coolant_Gear DE : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:12:20] CH_Product_Coolant_Gear RU : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:12:42] CH_Product_Engine_oil_HD NL : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:13:05] CH_Product_Engine_oil_HD FR : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:13:27] CH_Product_Engine_oil_HD ES : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:13:49] CH_Product_Engine_oil_HD IT : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:14:13] CH_Product_Engine_oil_HD DE : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:14:34] CH_Product_Engine_oil_HD RU : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:15:00] CH_Product_OEM_Specific NL : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:15:24] CH_Product_OEM_Specific FR : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:15:49] CH_Product_OEM_Specific ES : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:16:13] CH_Product_OEM_Specific IT : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:16:38] CH_Product_OEM_Specific DE : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:17:02] CH_Product_OEM_Specific RU : SUMMARY rebuilt=0 failed=0 skipped=0
+[08-16 12:17:02] === 5: paint gate ===
+[08-16 12:17:02]     total: 48 PAINTFAIL line(s) cleared, 0 still held
+[08-16 12:17:02] === 6: render ===
+[08-16 12:17:04] 6: CH_e_pulse -- 23 job(s) after the gate
+[08-16 12:49:29] 6: CH_e_pulse render pass 1 exit=0
+[08-16 12:49:32] TOTAL                                    870    12
+[08-16 12:49:33] 6: CH_Product_Pro_Racing -- 14 job(s) after the gate
+[08-16 13:14:19] 6: CH_Product_Pro_Racing render pass 1 exit=0
+[08-16 13:14:20] TOTAL                                    872    10
+[08-16 13:14:22] 6: CH_Product_Coolant_Gear -- 19 job(s) after the gate
+[08-16 14:14:18] 6: CH_Product_Coolant_Gear render pass 1 exit=0
+[08-16 14:14:19] TOTAL                                    872    10
+[08-16 14:14:21] 6: CH_Product_Engine_oil_HD -- 9 job(s) after the gate
+[08-16 14:39:14] 6: CH_Product_Engine_oil_HD render pass 1 exit=0
+[08-16 14:39:15] TOTAL                                    872    10
+[08-16 14:39:16] 6: CH_Product_OEM_Specific -- 4 job(s) after the gate
+[08-16 14:50:14] 6: CH_Product_OEM_Specific render pass 1 exit=0
+[08-16 14:50:15] TOTAL                                    872    10
+[08-16 14:50:15] === 7: EN masters ===
+[08-16 14:50:21]     old set: 170 mp4   new set: 171 mp4
+[08-16 14:50:21]     identical: 132
+[08-16 14:50:21]     replaced 38, added 1 (39 files written); previous copies in C:\Users\ThomasCortebeeck\wolfoil\video-localization\packages\_EN-masters-pre20260816_145020
+[08-16 14:50:21] === 8: zones ===
+[08-16 14:53:29] CH_e_pulse_DE                       188s  41 file(s)
+[08-16 14:56:04] CH_e_pulse_ES                       155s  41 file(s)
+[08-16 14:58:39] CH_e_pulse_FR                       154s  41 file(s)
+[08-16 15:01:10] CH_e_pulse_IT                       152s  41 file(s)
+[08-16 15:03:48] CH_e_pulse_NL                       157s  41 file(s)
+[08-16 15:06:26] CH_e_pulse_RU                       158s  41 file(s)
+[08-16 15:09:36] CH_Product_Coolant_Gear_DE          190s  73 file(s)
+[08-16 15:13:05] CH_Product_Coolant_Gear_ES          209s  73 file(s)

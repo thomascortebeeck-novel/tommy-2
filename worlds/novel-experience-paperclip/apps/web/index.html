@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      Content Security Policy (NOVA-77). Tuned so the app boots in every mode the
+      project relies on:
+        • EMPTY-Firebase render path — no auth/Firestore calls fire, but the policy
+          must still allow them once VITE_FIREBASE_* is set (blank-page gotcha #5).
+        • Self-hosted Outfit/Inter woff2 (font-src 'self') + the Google-hosted
+          Caveat face (style-src/font-src fonts.g*.com).
+        • Violet→magenta gradient + bg-clip-text headline — pure CSS, but Vite and
+          Tailwind inject runtime <style>/style="" so style-src needs 'unsafe-inline'.
+        • Vite dev injects an inline module preamble + an HMR websocket, so
+          script-src keeps 'unsafe-inline' and connect-src allows localhost/ws.
+      connect-src lists the Firebase REST/stream endpoints plus https: so the
+      configured prod API origin (VITE_API_BASE_URL) is reachable. It also names
+      the FCM registration/send hosts (fcm.googleapis.com,
+      fcmregistrations.googleapis.com) used by web push (NOVA-313) — already
+      covered by *.googleapis.com but listed explicitly for intent. The
+      firebase-messaging-sw.js worker importScripts the FCM compat SDK from
+      gstatic; that runs in the WORKER's own CSP context (from the file's
+      response headers), not this page <meta> CSP, so script-src stays tight and
+      needs no gstatic host. NOTE:
+      `frame-ancestors` is intentionally NOT set here — browsers ignore it in a
+      <meta> CSP (it only works as an HTTP response header), and setting it just
+      logs a console warning. Clickjacking protection for the SPA belongs in a
+      hosting response header (firebase.json `headers`: X-Frame-Options / CSP
+      frame-ancestors); the API already sends its own header for its responses.
+      • marketing-attribution-gtm (Task 5): script-src allows
+        googletagmanager.com so the consent-gated GTM loader (gtm.ts) can
+        inject gtm.js; connect-src/img-src explicitly list the GTM/GA hosts
+        the loaded container calls out to (already covered by the broader
+        https:/img-src https: fallback below, but listed explicitly so the
+        policy stays self-documenting if that fallback is ever tightened).
+      • booking address (2026-07-22): script-src allows maps.googleapis.com so
+        the lazy Places loader (AddressAutocomplete) can inject the Maps JS —
+        without it the CSP blocks the script and the field silently falls back
+        to a plain input. Its XHR/img/style needs are covered by the existing
+        connect-src *.googleapis.com, img-src https: and style-src
+        'unsafe-inline' entries.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://maps.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: https://*.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https: wss: http://localhost:* ws://localhost:* https://*.googleapis.com https://fcm.googleapis.com https://fcmregistrations.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com; base-uri 'self'; object-src 'none'; form-action 'self'"
+    />
+
+    <!--
+      SEO baseline (NOVA-36). Social scrapers (Facebook/LinkedIn/Twitter) do NOT
+      run JavaScript, so the share-card tags must be present in the served HTML.
+      Defaults are NL (matches <html lang="nl">); the in-app <Seo> component then
+      localizes title/description/canonical per language for JS-capable crawlers.
+      Keep absolute URLs in sync with VITE_SITE_URL (.env.example).
+    -->
+    <!-- Favicons: Cas the mascot (docs/brand/MASCOT-CAS.md). Tiny cuts use a
+         stroke-thickened derivative of the same artwork so it survives 16 px. -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/brand/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/brand/icon-512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png" />
+    <meta name="theme-color" content="#FBF7F1" />
+
+    <title>novel? — Verrassende date nights voor koppels in Antwerpen</title>
+    <meta
+      name="description"
+      content="Elke vrijdag en zaterdag een verrassende date night, op maat voor jullie gepland. Doe de korte smaakquiz; wij regelen de activiteit, het diner en de drankjes. Jullie komen gewoon opdagen. Live in Antwerpen."
+    />
+    <link rel="canonical" href="https://novelexperience.be/" />
+
+    <!--
+      hreflang alternates (NOVA-267). NL/EN share the route — language is a client
+      preference, not a URL segment — so each alternate carries a `?lang=` the i18n
+      detector reads. x-default points at the clean canonical (NL is the fallback).
+      The in-app <Seo> layer keeps these in sync per route + language.
+    -->
+    <link rel="alternate" hreflang="nl" href="https://novelexperience.be/?lang=nl" />
+    <link rel="alternate" hreflang="en" href="https://novelexperience.be/?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="https://novelexperience.be/" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Novel Experience" />
+    <meta property="og:title" content="novel? — Verrassende date nights voor koppels in Antwerpen" />
+    <meta
+      property="og:description"
+      content="Elke vrijdag en zaterdag een verrassende date night, op maat voor jullie gepland. Wij regelen alles — jullie komen gewoon opdagen. Live in Antwerpen."
+    />
+    <meta property="og:url" content="https://novelexperience.be/" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://novelexperience.be/og-share.svg" />
+    <meta property="og:image:type" content="image/svg+xml" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Novel Experience" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="novel? — Verrassende date nights voor koppels in Antwerpen" />
+    <meta
+      name="twitter:description"
+      content="Elke vrijdag en zaterdag een verrassende date night, op maat voor jullie gepland. Wij regelen alles — jullie komen gewoon opdagen."
+    />
+    <meta name="twitter:image" content="https://novelexperience.be/og-share.svg" />
+    <meta name="twitter:image:alt" content="Novel Experience" />
+
+    <!--
+      Structured data (NOVA-267): an Organization for the brand plus the Service
+      it offers, linked by @id in a @graph. NL baseline for non-JS scrapers; the
+      in-app <Seo> layer re-renders this graph localized + per route on mount.
+    -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://novelexperience.be/#organization",
+            "name": "Novel Experience",
+            "url": "https://novelexperience.be/",
+            "logo": "https://novelexperience.be/og-share.svg",
+            "image": "https://novelexperience.be/og-share.svg",
+            "description": "Verrassende date nights voor koppels in Antwerpen — elke vrijdag en zaterdag, volledig voor jullie gepland.",
+            "knowsLanguage": ["nl", "en"],
+            "areaServed": { "@type": "City", "name": "Antwerpen" },
+            "address": { "@type": "PostalAddress", "addressLocality": "Antwerpen", "addressCountry": "BE" }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://novelexperience.be/#service",
+            "name": "Novel Experience",
+            "serviceType": "Surprise date-night planning for couples",
+            "provider": { "@id": "https://novelexperience.be/#organization" },
+            "areaServed": { "@type": "City", "name": "Antwerpen" },
+            "description": "Verrassende date nights voor koppels in Antwerpen — elke vrijdag en zaterdag, volledig voor jullie gepland.",
+            "inLanguage": "nl",
+            "availableLanguage": ["nl", "en"],
+            "priceRange": "€€-€€€€",
+            "url": "https://novelexperience.be/"
+          }
+        ]
+      }
+    </script>
+
+    <!--
+      Typography (NOVA-61). Outfit (display) + Inter (body) are self-hosted woff2
+      (latin/latin-ext subsets, font-display:swap) — see apps/web/src/index.css.
+      Preload the critical latin weights so the Mystery headline/body paint
+      immediately (crossorigin is required even same-origin: font fetches are
+      CORS-anonymous, and omitting it would double-fetch).
+    -->
+    <link
+      rel="preload"
+      href="/fonts/inter-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/outfit-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <!-- Caveat (font-hand accent) is the only remaining Google-hosted face. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

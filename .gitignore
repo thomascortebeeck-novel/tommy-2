@@ -21,3 +21,76 @@ CLAUDE.local.md
 # OS noise
 Thumbs.db
 Desktop.ini
+
+# ---- vendored worlds/ (see worlds/_VENDOR-MANIFEST.md) ----
+# Belt-and-braces: the vendor script already filters these out, but if anyone
+# re-copies a world by hand these must never reach the remote.
+
+# Employer material — rule 4, never vendored at all
+worlds/dbt*/
+worlds/streamz*/
+worlds/lambda_functions/
+worlds/db/
+
+# Build artifacts & dependency trees
+worlds/**/node_modules/
+worlds/**/dist/
+worlds/**/build/
+worlds/**/.next/
+worlds/**/out/
+worlds/**/.venv/
+worlds/**/venv/
+worlds/**/__pycache__/
+worlds/**/.dart_tool/
+worlds/**/Pods/
+worlds/**/.firebase/
+worlds/**/.terraform/
+worlds/**/.turbo/
+worlds/**/coverage/
+worlds/**/.gradle/
+worlds/**/.parcel-cache/
+worlds/**/.svelte-kit/
+
+# Video / audio / archives / binaries — too big for GitHub, live on disk only
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mxf
+*.webm
+*.m4v
+*.wmv
+*.flv
+*.mpg
+*.mpeg
+*.wav
+*.aiff
+*.aif
+*.flac
+*.zip
+*.7z
+*.rar
+*.tgz
+*.iso
+*.dmg
+*.exe
+*.dll
+*.dylib
+*.psd
+*.prproj
+*.aep
+*.msi
+*.jar
+
+# Raw source photography — kept on disk only (originals in ~/ora-retreats)
+worlds/ora-retreats/Tommy/Beeldmateriaal/
+
+# Secrets that may hide inside a vendored project
+worlds/**/.env
+worlds/**/.env.*
+!worlds/**/.env.example
+!worlds/**/.env.sample
+worlds/**/serviceAccount*.json
+worlds/**/*.p12
+worlds/**/*.jks
+worlds/**/*.keystore

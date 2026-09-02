@@ -1,0 +1,61 @@
+/**
+ * Novel Experience brand tokens — PRD §9. THE single swap point (locked §15.10).
+ * Operator-approved "Mystery" language (docs/design-reference/DESIGN-TARGET.md):
+ * violet→magenta gradient, deep-plum ink, warm off-white bg, gold accent.
+ * Do not duplicate these values anywhere else — components consume them via the
+ * Tailwind preset (bg-amber, text-ink, rounded-novel, bg-novel-01, …).
+ */
+:root {
+  /* colors — Mystery palette */
+  --novel-periwinkle: #7c3aed; /* brand violet */
+  --novel-magenta: #ec4899; /* brand magenta — accent for interactive/primary glyphs */
+  --novel-magenta-deep: #db2777; /* deeper magenta — hover/borders/kickers (AA on cream) */
+  /* legacy `amber` slot — RETIRED (NOVA-67). Aliases magenta so any stale
+   * bg-amber/text-amber renders on-brand, but primary actions now carry the
+   * violet→magenta gradient (--novel-gradient-01). Do NOT use `amber` for new
+   * interactive/primary elements — reach for magenta / the gradient instead. */
+  --novel-amber: var(--novel-magenta);
+  --novel-amber-deep: var(--novel-magenta-deep);
+  --novel-gold: #f6b94a; /* explicit gold alias — for the rare opted-in gold sparkle */
+  --novel-ink: #241439; /* deep-plum ink */
+  --novel-ink-soft: #5b4a73; /* soft plum (AA on bg: 7.4:1) */
+  --novel-cream: #faf7fb; /* warm off-white surface */
+  --novel-cream-deep: #ece6f2; /* hairline / pale lavender fill */
+  --novel-tan: #f3dca6; /* warm gold tint (secondary hover) */
+  --novel-white: #ffffff;
+  /* The signature violet→magenta gradient — large/decorative surfaces carry
+   * white display text (AA large-text); small labels use the solid tokens above. */
+  --novel-gradient-01: linear-gradient(120deg, #7c3aed 0%, #a855f7 45%, #ec4899 100%);
+  --novel-gradient-02: linear-gradient(120deg, #ec4899 0%, #a855f7 50%, #7c3aed 100%);
+
+  /* typography — Outfit for display/wordmark, Inter for body. Self-hosted woff2
+   * (see apps/web index.css @font-face); the *-Fallback faces carry capsize
+   * metric overrides so first paint matches the webfont box (no layout shift). */
+  --novel-font-sans: "Inter", "Inter Fallback", system-ui, sans-serif;
+  --novel-font-display: "Outfit", "Outfit Fallback", system-ui, sans-serif;
+  --novel-font-marker: "Outfit", "Outfit Fallback", system-ui, sans-serif; /* display slot (legacy `marker` name) */
+  --novel-font-hand: "Caveat", cursive;
+  /* Outfit display-type settings: weight 700–800 midpoint, tight -0.02em tracking.
+   * Consumed via Tailwind `tracking-display` (letterSpacing) and font-weight utilities.
+   * Use these any time you reach for Outfit at headline scale. */
+  --novel-font-display-weight: 750;
+  --novel-font-display-tracking: -0.02em;
+
+  /* shape & depth */
+  --novel-radius: 22px;
+  --novel-radius-lg: 28px;
+  --novel-radius-panel: 32px; /* large warm panels (e.g. "what's included") */
+  --novel-radius-pill: 999px;
+  --novel-shadow: 0 18px 40px -24px rgba(80, 30, 130, 0.32);
+  --novel-shadow-lift: 0 26px 60px -28px rgba(80, 30, 130, 0.42);
+  --novel-shadow-long: 0 24px 60px -28px rgba(80, 30, 130, 0.45);
+  /* Coloured CTA glow — the gradient pill's depth. Violet at rest, warming to
+   * magenta on hover, matching the reference .btn-primary lift (DESIGN-TARGET). */
+  --novel-glow: 0 10px 24px -10px rgba(124, 58, 237, 0.7);
+  --novel-glow-hover: 0 16px 30px -12px rgba(236, 72, 153, 0.7);
+
+  /* glass (Mystery sticky nav) */
+  --novel-glass: rgba(250, 247, 251, 0.82);
+  --novel-glass-blur: 14px;
+  --novel-hairline: #ece6f2;
+}

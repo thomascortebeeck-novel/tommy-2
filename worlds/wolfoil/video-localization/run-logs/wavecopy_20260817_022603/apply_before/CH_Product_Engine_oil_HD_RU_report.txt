@@ -1,0 +1,156 @@
+PROJECT CH_Product_Engine_oil_HD  lang=RU  layers=43
+CHAPTER|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|2|125|why  OEMSPECIFIC HD ENGINE OILS? 
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE[2] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS|2|140|BUILT FORTHE LONG HAUL 
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS[2] all runs -> 140 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|1|125|why  OEM-SPECIFIC HD ENGINE OILS? 
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE[1] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS|2|125|BUILT FOR THE NEXT GENERATION OF TRUCKS
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS[2] all runs -> 125 pt (R9.2 one size per section card)
+      [accent-leading] Simplifies inventory man  1 row(s) opened, block +21 pt at x1.00
+ROWWARN|page 0 list_UHPD|7|3|4|183|162|Simplifies inventory management for mixe
+  page 0 list_UHPD[7] Simplifies inventory manag  x0.84  h=183/EN 162  NotoSans-SemiBold
+      [accent-leading]  Officially approved Vol  1 row(s) opened, block +15 pt at x1.00
+      [widen]  Officially approved Vol  box 792 -> 1392
+      [boxfit] shrunk to x0.92 -- whole text inside the EN design's space
+  page 0 list_UHPD[5]  Officially approved Volvo  x0.92  h=185/EN 167  Geogrotesque-SmBd,NotoSans-Regular
+      [accent-leading]  Extended drain interval  1 row(s) opened, block +1 pt at x1.00
+  page 0 list_UHPD[6]  Extended drain intervals   x0.64  h=113/EN 107  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] A SMART CHOICE FOR MIXED  1 row(s) opened, block +27 pt at x1.00
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_0[2] A SMART CHOICE FOR MIXED H  x0.76  h=147/EN 136  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] why  OEMSPECIFIC HD ENGI  2 row(s) opened, block +61 pt at x1.00
+      [widen] why  OEMSPECIFIC HD ENGI  box 1095 -> 1884
+      [boxfit] shrunk to x0.76 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE[2] why  OEMSPECIFIC HD ENGINE  [R4 word 1461 > box 1095 -> 1595, cap x1.00]  x0.76  h=524/EN 462  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-SmBdIt,NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +24 pt at x1.00
+      [boxfit] shrunk to x0.48 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_OEM SPECIFIC 5W-30 UHPD_2|4|2|4|171|189|TEXT BLOCK 2
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_2|4|TEXT BLOCK 2|2|4|171.4|189.1|ПАРКАМ ТЯЖЁЛОЙ ТЕХНИКИ НУЖНЫ МОТОРНЫЕ МАСЛА, РАССЧИТАННЫЕ НА САМЫЕ СУРОВЫЕ УСЛОВИЯ ЭКСПЛУАТАЦИИ. ЛИНЕЙКА OEM SPECIFIC HD ВКЛЮЧАЕТ ПРОДУКТЫ С ДОПУСКАМИ ПРОИЗВОДИТЕЛЕЙ
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_2[4] TEXT BLOCK 2  x0.48  h=171/EN 189  lines=2/4  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,NotoSans-Regular
+ROWWARN|EN_CH_OEM SPECIFIC 5W-30 UHPD_2|3|1|2|51|119|TEXT BLOCK 3
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_2[3] TEXT BLOCK 3  x1.00  h=51/EN 119  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] TEXT BLOCK 4  2 row(s) opened, block +19 pt at x1.00
+      [widen] TEXT BLOCK 4  box 954 -> 1628
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_2[2] TEXT BLOCK 4  x0.96  h=218/EN 192  NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular
+      [widen] BUILT FORTHE LONG HAUL   box 997 -> 1573
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS[2] BUILT FORTHE LONG HAUL   x0.96  h=315/EN 303  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS[3] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+      [accent-leading] LOWER COST PER KILOMETRE  1 row(s) opened, block +16 pt at x1.00
+      [widen] LOWER COST PER KILOMETRE  box 723 -> 1346
+      [boxfit] shrunk to x0.54 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_5|4|LOWER COST PER KILOMETRE:|1|1|26.9|32.2|ВЫСОКАЯ СТОЙКОСТЬ К СДВИГУ УВЕЛИЧИВАЕТ ИНТЕРВАЛЫ ЗАМЕНЫ И СОКРАЩАЕТ:
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[4] LOWER COST PER KILOMETRE:  x0.54  h=27/EN 32  lines=1/1  NotoSans-SemiBold
+      [widen] ➡ drain intervals ➡ cutt  box 959 -> 1237
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[7] ➡ drain intervals ➡ cuttin  x0.84  h=217/EN 205  EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[6] High shear resistance exte  x1.00  h=34/EN 32  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] key benefits  1 row(s) opened, block +76 pt at x1.00
+      [widen] key benefits  box 1524 -> 2838
+      [boxfit] shrunk to x0.36 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_5|2|key benefits|1|1|263.1|157.0|КЛЮЧЕВОЕ ПРЕИМУЩЕСТВО НИЖЕ ЗАТРАТЫ НА КИЛОМЕТР ПРОБЕГА: МОТОРНОЕ МАСЛО С ШИРОКОЙ ПРИМЕНЯЕМОСТЬЮ ДЛЯ ТЯЖЁЛОЙ ДОРОЖНОЙ И ВНЕДОРОЖНОЙ ТЕХНИКИ
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[2] key benefits  [R4 word 2048 > box 1524 -> 2402, cap x1.00]  x0.36  h=263/EN 157  lines=1/1  NotoSans-LightItalic
+      [accent-leading] licensed to API CK-4 and  1 row(s) opened, block +2 pt at x1.00
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_6[5] licensed to API CK-4 and a  x0.96  h=168/EN 191  NotoSans-Regular
+      [accent-leading] recommended when  2 row(s) opened, block +22 pt at x1.00
+      [widen] recommended when  box 985 -> 1175
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_6[4] recommended when  x0.92  h=140/EN 143  NotoSans-SemiBold
+      [accent-leading] key benefits 2  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2741
+      [boxfit] shrunk to x0.76 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_6[3] key benefits 2  [R4 word 1723 > box 1524 -> 2320, cap x1.00]  x0.76  h=150/EN 157  NotoSans-LightItalic
+      [accent-leading] ONE OIL,    1 row(s) opened, block +3 pt at x1.00
+      [widen] ONE OIL,    box 908 -> 1093
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_7[2] ONE OIL,    x1.00  h=132/EN 122  NotoSans-SemiBold,Geogrotesque-Rg
+      [widen]  MULTIPLE OEMs  box 844 -> 1299
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_7[4]  MULTIPLE OEMs  [R4 word 899 > box 844 -> 1299, cap x1.00]  x1.00  h=260/EN 254  NotoSans-SemiBold
+      [accent-leading]  ➡ Stretches service int  3 row(s) opened, block +6 pt at x1.00
+      [widen]  ➡ Stretches service int  box 1088 -> 1229
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_8|5| ➡ Stretches service intervals ➡ maximises asset uptime ➡ pushes more revenue-earning kilometres     between drain intervals|0|0|222.9|216.9| / ➡ МЕНЬШЕ ЗАЕЗДОВ В СЕРВИС ДЛЯ КАЖДОГО АВТОМОБИЛЯ / ➡ ИНТЕРВАЛ ЗАМЕНЫ ДО 200 000 КМ / ➡ УВЕЛИЧИВАЕТ МЕЖСЕРВИСНЫЙ ИНТЕРВАЛ ПОВЫШАЕТ ВРЕМЯ ПОЛЕЗНОЙ РАБОТЫ ТЕХНИКИ ПОЗВОЛЯЕТ ПРОЕЗЖАТЬ / БОЛЬШЕ КОММЕРЧЕСКИ ЭФФЕКТИВНЫХ КИЛОМЕТРОВ МЕЖДУ ЗАМЕНАМИ МАСЛА
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_8[5]  ➡ Stretches service inter  x0.64  h=223/EN 217  lines=0/0  NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular
+      [accent-leading] FEWER WORKSHOP VISITS PE  1 row(s) opened, block +11 pt at x1.00
+ROWWARN|EN_CH_OEM SPECIFIC 5W-30 UHPD_8|3|1|3|66|143|FEWER WORKSHOP VISITS PER VEHICLE:
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_8[3] FEWER WORKSHOP VISITS PER   x1.00  h=66/EN 143  NotoSans-SemiBold
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_8[2] key benefits 2  x1.00  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] Specs & Approvals  1 row(s) opened, block +25 pt at x1.00
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS[3] Specs & Approvals  x1.00  h=150/EN 119  NotoSans-SemiBoldItalic
+      [accent-leading]  Low carbon footprint wi  1 row(s) opened, block +20 pt at x1.00
+  page 0 list_HYDRO[6]  Low carbon footprint with  x0.68  h=152/EN 162  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +27 pt at x1.00
+ROWWARN|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|1|3|4|228|216|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES 
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0[1] ONE GEAR OIL FOR LIMITED-S  x0.80  h=228/EN 216  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] ZF TE-ML 05N (approved)   1 row(s) opened, block +20 pt at x1.00
+  page 0 list_HYDRO[7] ZF TE-ML 05N (approved) 2  x0.72  h=104/EN 102  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading]  Extreme  wide coverage   1 row(s) opened, block +20 pt at x1.00
+  page 0 list_HYDRO[5]  Extreme  wide coverage 2  x0.60  h=74/EN 102  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold
+      [accent-leading] why  OEM-SPECIFIC HD ENG  2 row(s) opened, block +61 pt at x1.00
+      [widen] why  OEM-SPECIFIC HD ENG  box 1095 -> 1884
+      [boxfit] shrunk to x0.76 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE[1] why  OEM-SPECIFIC HD ENGIN  [R4 word 1461 > box 1095 -> 1595, cap x1.00]  x0.76  h=524/EN 462  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-SmBdIt,NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +24 pt at x1.00
+      [boxfit] shrunk to x0.60 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|4|2|4|214|189|TEXT BLOCK 2
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|4|TEXT BLOCK 2|2|4|214.0|189.1|ПАРКАМ ТЯЖЁЛОЙ ТЕХНИКИ НУЖНЫ МОТОРНЫЕ МАСЛА, РАССЧИТАННЫЕ НА САМЫЕ СУРОВЫЕ УСЛОВИЯ ЭКСПЛУАТАЦИИ
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2[4] TEXT BLOCK 2  x0.60  h=214/EN 189  lines=2/4  NotoSans-SemiBold
+      [accent-leading] TEXT BLOCK 3  1 row(s) opened, block +2 pt at x1.00
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2[3] TEXT BLOCK 3  x0.76  h=155/EN 189  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold
+      [accent-leading] TEXT BLOCK 4  1 row(s) opened, block +31 pt at x1.00
+      [boxfit] shrunk to x0.46 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|2|TEXT BLOCK 4|2|2|100.0|153.1|ЛИНЕЙКА OEM SPECIFIC HD ПРЕДЛАГАЕТ РЕШЕНИЯ ДЛЯ ОБЕИХ ЗАДАЧ
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2[2] TEXT BLOCK 4  x0.46  h=100/EN 153  lines=2/2  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold
+      [widen] BUILT FOR THE NEXT GENER  box 1021 -> 1473
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS[2] BUILT FOR THE NEXT GENERAT  x1.00  h=575/EN 571  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS[3] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+      [accent-leading] Keeps fleets ahead of ti  1 row(s) opened, block +16 pt at x1.00
+      [boxfit] shrunk to x0.62 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5|6|Keeps fleets ahead of tightening emissions rules and decarbonisation goals|3|3|101.8|87.4|ПОМОГАЕТ АВТОПАРКАМ ЗАРАНЕЕ СООТВЕТСТВОВАТЬ УЖЕСТОЧАЮЩИМСЯ ЭКОЛОГИЧЕСКИМ НОРМАМ И ДОСТИГАТЬ ЦЕЛЕЙ ДЕКАРБОНИЗАЦИИ
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5[6] Keeps fleets ahead of tigh  x0.62  h=102/EN 87  lines=3/3  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold
+      [accent-leading] Meets the requirements o  1 row(s) opened, block +9 pt at x1.00
+      [widen] Meets the requirements o  box 1014 -> 1233
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5[4] Meets the requirements of   x1.00  h=53/EN 42  NotoSans-SemiBold,Geogrotesque-Rg
+  NOTE unlocked EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5[2] key benefits
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2741
+      [boxfit] shrunk to x0.76 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5[2] key benefits  [R4 word 1723 > box 1524 -> 2320, cap x1.00]  x0.76  h=150/EN 157  NotoSans-LightItalic
+      [accent-leading] Highly advanced base oil  1 row(s) opened, block +9 pt at x1.00
+      [widen] Highly advanced base oil  box 985 -> 1208
+      [boxfit] shrunk to x0.44 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6|4|Highly advanced base oil|1|1|25.1|45.6|ФОРМУЛА РАССЧИТАНА НА СПЕЦИФИЧЕСКИЕ УСЛОВИЯ СГОРАНИЯ ВОДОРОДА
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6[4] Highly advanced base oil  x0.44  h=25/EN 46  lines=1/1  NotoSans-SemiBold
+      [accent-leading]   ➡ hydrogen combustion   4 row(s) opened, block +9 pt at x1.00
+      [FRAMEWARN]   ➡ hydrogen combustion   widening could not fit the frame (edge 1883 > 1853), reverted to the master box 1255
+      [boxfit] shrunk to x0.88 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6[5]   ➡ hydrogen combustion ch  x0.88  h=168/EN 210  NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular
+      [accent-leading] key benefits 2  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2741
+      [boxfit] shrunk to x0.76 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6[3] key benefits 2  [R4 word 1723 > box 1524 -> 2320, cap x1.00]  x0.76  h=150/EN 157  NotoSans-LightItalic
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7[3] Suitable for   x1.00  h=55/EN 53  NotoSans-SemiBold
+      [accent-leading] no last-minute sourcing  1 row(s) opened, block +26 pt at x1.00
+      [widen] no last-minute sourcing  box 898 -> 1478
+      [boxfit] shrunk to x0.64 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7[5] no last-minute sourcing  x0.64  h=52/EN 53  NotoSans-SemiBold
+ROWWARN|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7|4|0|0|34|95| Engineered for hydrogen-fuelled HD engi
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7[4]  Engineered for hydrogen-f  x1.00  h=34/EN 95  NotoSans-Regular
+      [accent-leading] key benefits 2  1 row(s) opened, block +76 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2611
+      [boxfit] shrunk to x0.36 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7|2|key benefits 2|1|1|359.2|157.0|КЛЮЧЕВОЕ ПРЕИМУЩЕСТВО ГОТОВО, КОГДА БУДЕТ ГОТОВ АВТОПАРК: РАЗРАБОТАНО ДЛЯ ТЯЖЁЛЫХ ДВИГАТЕЛЕЙ НА ВОДОРОДНОМ ТОПЛИВЕ — КВАЛИФИЦИРОВАННОЕ СМАЗОЧНОЕ РЕШЕНИЕ ДОСТУПНО С ПЕРВОГО ДНЯ
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7[2] key benefits 2  [R4 word 2455 > box 1524 -> 2402, cap x1.00]  x0.36  h=359/EN 157  lines=1/1  NotoSans-LightItalic
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE  one size x0.76 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS  one size x0.96 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_7  one size x1.00 across 2 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE  one size x0.76 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  harmonized 10 layer(s) down to their screen cohort's shrink factor
+  cleared 4 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Engine_oil_HD_RU__fit.aep  exists=true
+SUMMARY applied=43 missed=0 shrunk=20 overflow=9 font-substituted=0 row-mismatch=7 row-forced=0 box-clipped=0 shape-wide=0 frame-clipped=0 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=4 frame-deep-shrunk=0 accent-leading=43 row-gap=0
+ROWWARN 7 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

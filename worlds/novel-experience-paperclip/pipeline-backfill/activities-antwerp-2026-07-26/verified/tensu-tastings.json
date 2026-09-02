@@ -1,0 +1,22 @@
+{
+  "name": "Tensu Private Tastings (Whisky / Gin / Rum)",
+  "groupSize": {
+    "min": 6,
+    "max": null,
+    "couplesOk": false,
+    "note": "Private tastings are fixed group packages: whisky 'vanaf 8 deelnemers' (€280), gin 'vanaf 8' (€280), rum 'vanaf 6' (€270). Lowest private minimum is 6 participants. A party of 2 cannot book a PRIVATE tasting. Fixed base package price acts as an effective min spend (€270-360). Couples CAN attend the PUBLIC tastings at the Tensu Speakeasy instead (register individually, max 12, no stated minimum) or ThirstDays (€25 pp consumption budget)."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": null,
+    "shortNoticeOk": false,
+    "note": "Private tastings are booked by quote request ('Offerte aanvragen') and delivered at your home/location ('bij uw thuis of op locatie', excl. travel costs) or in the Speakeasy — an arranged/advance booking, not spontaneous. Public tastings run monthly on Wednesdays 20:00 with advance registration ('inschrijven verplicht'); ThirstDays weekly Thursdays 20:00-23:00 with reservation required."
+  },
+  "availability": {
+    "type": "scheduled_sessions",
+    "note": "Private tasting = by appointment / on demand via quote at your location. Couples-viable path = PUBLIC scheduled sessions: monthly whisky & rum tastings on Wednesdays 20:00 (max 12) plus weekly ThirstDays Thursdays 20:00-23:00, both booked through the webshop calendar.",
+    "sessionCalendarUrl": "https://www.tensuspiritsboutique.be/Tastings-c28152835",
+    "upcomingSessions": []
+  },
+  "verdict": "review",
+  "reason": "Private tasting min 6-8; couples served only via public scheduled sessions; venue based in Limburg not Antwerp"
+}

@@ -1,0 +1,55 @@
+PROJECT CH_e_pulse  lang=RU  layers=20
+  EN_CH_E-PULSE LC COOLANT_2[5] E-PULSE MULTI E-ATF FLUID   x1.00  h=53/EN 53  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_0[3] E-PULSE MULTI E-ATF FLUID   x1.00  h=53/EN 53  Geogrotesque-SmBdIt
+  _E-PULSE[1] e-pulse  x1.00  h=53/EN 53  Geogrotesque-SmBdIt
+  EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS[2] key benefits  x0.88  h=277/EN 317  Bahnschrift-SemiBoldSemiCondensed
+  SMALL EN_CH_E-PULSE LC COOLANT_11[4] key benefits  x0.56  h=108/EN 157  Bahnschrift-LightSemiCondensed
+  SMALL EN_CH_E-PULSE LC COOLANT_12[2] key benefits  x0.56  h=108/EN 157  Bahnschrift-LightSemiCondensed
+  SMALL EN_CH_E-PULSE LC COOLANT_13[3] key benefits  x0.56  h=108/EN 157  Bahnschrift-LightSemiCondensed
+  EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS[6] key benefits  x0.88  h=277/EN 317  Bahnschrift-SemiBoldSemiCondensed
+  SMALL EN_CH_E-PULSE MULTI E-ATF FLUID_11[5] key benefits 2  x0.56  h=108/EN 157  Bahnschrift-LightSemiCondensed
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[6] key benefits  x0.92  h=355/EN 346  Bahnschrift-SemiBoldSemiCondensed
+  SMALL EN_CH_E-PULSE MULTI E-ATF FLUID_12[3] key benefits  x0.56  h=108/EN 157  Bahnschrift-LightSemiCondensed
+  SMALL EN_CH_E-PULSE MULTI E-ATF FLUID_13[4] key benefits 2  x0.56  h=108/EN 157  Bahnschrift-LightSemiCondensed
+      [fit] enHeadH=42.1 enLineH=42.1 enLines=1 trLineH1=43.5
+      [fit] x1.00 headH=55.2 limit=50.0 -> no
+      [fit] x0.96 headH=53.0 limit=48.0 -> no
+      [fit] x0.92 headH=50.8 limit=46.0 -> no
+      [fit] x0.88 headH=48.6 limit=44.0 -> no
+      [fit] x0.84 headH=46.4 limit=42.0 -> no
+      [fit] x0.80 headH=44.2 limit=40.0 -> no
+      [fit] x0.76 headH=42.0 limit=38.0 -> no
+      [fit] x0.72 headH=39.8 limit=36.0 -> no
+      [fit] x0.68 headH=37.6 limit=34.0 -> no
+      [fit] x0.64 headH=35.3 limit=32.0 -> no
+      [fit] x0.60 headH=33.1 limit=30.0 -> no
+      [fit] x0.56 headH=30.9 limit=28.0 -> no
+      [fit] x0.52 headH=28.7 limit=26.0 -> no
+      [fit] x0.48 headH=26.5 limit=24.0 -> no
+      [fit] x0.44 headH=24.3 limit=22.0 -> no
+      [fit] x0.40 headH=22.1 limit=20.0 -> no
+  SMALL EN_CH_E-PULSE MULTI E-ATF FLUID_12[6] WIDE SPECTRUM OF APPLICATI  x0.40  h=55/EN 263  Bahnschrift-SemiBoldSemiCondensed,Bahnschrift-SemiCondensed
+      [fit] enHeadH=51.4 enLineH=52.6 enLines=1 trLineH1=52.6
+      [fit] x1.00 headH=51.4 limit=60.5 -> ok
+  ANTIFREEZE G12+ LL[1] ANTIFREEZE G12+ LL  x1.00  h=127/EN 127  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enLineH=52.6 enLines=1 trLineH1=52.6
+      [fit] x1.00 headH=52.6 limit=60.5 -> ok
+  E-PULSE MULTI E-ATF FLUID[1] E-PULSE MULTI E-ATF FLUID  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enLineH=52.6 enLines=1 trLineH1=52.6
+      [fit] x1.00 headH=52.6 limit=60.5 -> ok
+  ANH CA GREASE EP 2[1] ANH CA GREASE EP 2  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enLineH=52.6 enLines=1 trLineH1=52.6
+      [fit] x1.00 headH=52.6 limit=60.5 -> ok
+  LITHIUM COMPLEX GREASE EP 2[1] LITHIUM COMPLEX GREASE EP   x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enLineH=52.6 enLines=1 trLineH1=52.6
+      [fit] x1.00 headH=52.6 limit=60.5 -> ok
+  OEM SPECIFIC 5W-30 MS-SFE[1] OEM SPECIFIC 5W-30 MS-SFE  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enLineH=52.6 enLines=1 trLineH1=52.6
+      [fit] x1.00 headH=52.6 limit=60.5 -> ok
+  PRO RACING ESTER 0W-40 MS[1] PRO RACING ESTER 0W-40 MS  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+      [fit] enHeadH=52.6 enLineH=52.6 enLines=1 trLineH1=52.6
+      [fit] x1.00 headH=52.6 limit=60.5 -> ok
+  PRO RACING ESTER 10W-60 FS[1] PRO RACING ESTER 10W-60 FS  x1.00  h=128/EN 128  Geogrotesque-SmBdIt,Geogrotesque-LtIt
+  cleared 2 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_RU__fit.aep  exists=true
+SUMMARY applied=20 missed=0 shrunk=9 at-floor=1

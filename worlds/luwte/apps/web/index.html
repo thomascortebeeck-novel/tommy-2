@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="nl" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Dark opens first, so the browser chrome must not flash white on launch. -->
+    <meta name="theme-color" content="#131A19" />
+    <meta name="description" content="Uit de wind." />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <!-- iOS Safari has no SVG support here at all — an SVG href silently
+         produces a blank or screenshot-derived home screen icon. 180x180 is
+         the current largest size iOS actually requests; apple-touch-icon.png
+         is rasterised (opaque, no transparency — iOS fills transparent
+         pixels with solid black) from icon-maskable.svg. -->
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- The manifest's display: standalone already covers this on iOS
+         16.4+, but a family pilot runs on whatever iOS version somebody's
+         phone happens to have, and this meta tag is the pre-16.4 way to get
+         "Add to Home Screen" to open without Safari's own chrome. Harmless
+         to leave in on newer iOS. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <!-- Only takes effect alongside apple-mobile-web-app-capable above.
+         black-translucent draws the status bar over the page rather than
+         reserving its own bar — matches the app's existing
+         env(safe-area-inset-top) padding (App.module.css) — and gives light
+         status-bar icons, which a white default bar would not on this
+         dark-only background. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>luwte</title>
+  </head>
+  <body>
+    <!--
+      Inside #root on purpose: React replaces this the moment it mounts, so it
+      is visible only when the app failed to start at all.
+
+      Without it a misconfigured build is a **blank white screen** — which for
+      this app is the worst failure there is. Somebody opens luwte to write
+      down how their day went and gets nothing, with no way to tell whether it
+      is them, their phone, or the app. A build with no Firebase config throws
+      while its modules are still evaluating, before any React error boundary
+      exists to catch it, so the fallback has to be plain markup that was
+      already on the page.
+
+      No inline script, deliberately: the Content-Security-Policy in
+      firebase.json is `script-src 'self'` and would block one.
+
+      **The numbers are written out here rather than linked to.** This block
+      previously carried a link to /crisis, which is a React route inside the
+      very bundle that just failed to load — and firebase.json rewrites every
+      path to this same file, so tapping it re-served these two lines again.
+      During the one failure this fallback exists to cover, somebody in crisis
+      would have been handed a loop instead of a phone number. A `tel:` link
+      needs no router, no bundle and no JavaScript, so it works precisely when
+      nothing else does. Keep them in sync with CRISIS_SERVICES in
+      packages/core/src/crisis.ts; a test asserts they match.
+    -->
+    <div id="root">
+      <main style="
+        max-width: 34rem; margin: 0 auto; padding: 3rem 1.5rem;
+        font-family: system-ui, sans-serif; color: #E7EDEA; line-height: 1.6;
+      ">
+        <p>luwte kan nu niet opstarten. Probeer het later opnieuw.</p>
+        <p style="color: #9AAAA5">luwte cannot start right now. Please try again later.</p>
+        <p>Hulp nu · Help now</p>
+        <ul style="list-style: none; padding: 0">
+          <li><a href="tel:1813" style="color: #7FB3A0">Zelfmoordlijn 1813</a></li>
+          <li><a href="tel:080032123" style="color: #7FB3A0">Centre de Prévention du Suicide 0800 32 123</a></li>
+          <li><a href="tel:112" style="color: #7FB3A0">Noodnummer · Emergency 112</a></li>
+        </ul>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

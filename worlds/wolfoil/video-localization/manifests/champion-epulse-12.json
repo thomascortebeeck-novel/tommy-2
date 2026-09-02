@@ -1,0 +1,39 @@
+{
+  "video": "wolf-match-it-up/assets-video/EN_CH_E-PULSE MULTI E-ATF FLUID_12.mp4",
+  "size": [1920, 1706],
+  "fps": 25,
+  "frames": 458,
+  "brand_font": "Geogrotesque (Emtype) — SmBd/SmBdIt/Rg/Md/Lt/LtIt cuts; PoC substitute: Bahnschrift + synthetic shear",
+  "colors": { "purple": [116, 80, 156], "white": [255, 255, 255] },
+  "blocks": [
+    {
+      "id": "title_kb",
+      "en": "KEY BENEFITS",
+      "kind": "purple_italic_light",
+      "ink_left": 150, "ink_top": 404, "cap_height": 100, "max_width": 1250,
+      "region": [390, 530, 130, 1400],
+      "animation": "static frames 0-457"
+    },
+    {
+      "id": "body",
+      "region": [545, 940, 230, 1470],
+      "lines": [
+        { "id": "body1", "en": "WIDE SPECTRUM OF APPLICATIONS", "weight": "bold", "ink_left": 252, "ink_top": 570, "cap_height": 54 },
+        { "id": "body2", "en": "THE RANGE COVERS", "weight": "regular", "ink_left": 252, "ink_top": 665, "cap_height": 54 },
+        { "id": "body3", "en": "TRANSMISSIONS, BATTERY COOLING,", "weight": "regular", "ink_left": 252, "ink_top": 759, "cap_height": 54 },
+        { "id": "body4", "en": "BRAKES, AND WHEEL HUBS", "weight": "regular", "ink_left": 252, "ink_top": 854, "cap_height": 54 }
+      ],
+      "animation": {
+        "entrance": "per-line alpha fade, ramps from measured curves (timing.json), window f14-f28",
+        "steady": "f28-f435",
+        "exit": "slide-left dx=-14.2*(f-435.5)^2 with horizontal motion blur len=28.4*(f-435.5), window f436-f446"
+      }
+    }
+  ],
+  "untouched": [
+    "header E-PULSE / MULTI E-ATF FLUID (product names, stay English)",
+    "rotating impeller icon (y>1050)",
+    "background video",
+    "audio (aac, stream-copied)"
+  ]
+}

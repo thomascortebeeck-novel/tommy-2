@@ -1,0 +1,99 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Cobra",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://cobra-antwerp.com/cobra-city/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "sevenrooms",
+      "bookingUrl": "https://www.sevenrooms.com/explore/cobracity/reservations/create/search/?venues=cobracity,cobrahouse"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Cobra",
+      "phone": "+32 3 321 39 29",
+      "email": "info@cobra-antwerp.com",
+      "website": "https://cobra-antwerp.com",
+      "description": "Hip, lively sharing-plates bistro on Leopoldplaats in central Antwerp, inspired by the CoBrA art movement. Casual-chic room with colourful pop art; bold, seasonal dishes designed to be shared, blending traditional and contemporary cooking with Parisian-bistro allure.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "sevenrooms",
+        "bookingUrl": "https://www.sevenrooms.com/explore/cobracity/reservations/create/search/?venues=cobracity,cobrahouse"
+      }
+    },
+    "restaurant": {
+      "name": "Cobra",
+      "lat": 51.2145,
+      "lng": 4.408,
+      "priceTier": 3,
+      "address": "Leopoldplaats 3, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Hippe, levendige plek op de Leopoldplaats in het centrum van Antwerpen met Parijse bistro-allures. Bekend om zijn sharing-voorgerechten en sfeervolle, ongedwongen momenten; zowel traditionele als hedendaagse gerechten met bold, seizoensgebonden smaken.",
+      "descriptionEn": "Lively, casual-chic sharing restaurant on Leopoldplaats in central Antwerp with a Parisian-bistro feel. Known for shared starters and bold, seasonal dishes that mix traditional and contemporary cooking; colourful CoBrA-inspired pop-art interior.",
+      "foodTypes": ["french", "belgian", "seafood", "vegetarian"],
+      "themeTags": ["lively", "sharing", "artsy", "bistro"]
+    },
+    "imageSourceUrls": [
+      "https://cdn.gaultmillau.be/WOgGCWNkvWBsVpQGeWYjFMt5m6vmLvngDl3GEBM9/s_full__c_wide__WOgGCWNkvWBsVpQGeWYjFMt5m6vmLvngDl3GEBM9.jpg",
+      "https://cdn.gaultmillau.be/ahd7xgHwydLDv2ikBKtCoGctcLmBDYoACb5MHs4l/s_full__ahd7xgHwydLDv2ikBKtCoGctcLmBDYoACb5MHs4l.jpg"
+    ],
+    "funFact": "Cobra takes its name and colourful pop-art identity from the post-war CoBrA art movement (COpenhagen, BRussels, Amsterdam); it grew out of the venue's 'Cobra House' DNA, so playlists and live music are woven into the dining experience.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "lunch & dinner",
+      "tue": "closed",
+      "wed": "closed",
+      "thu": "lunch & dinner",
+      "fri": "lunch & dinner",
+      "sat": "lunch & dinner",
+      "sun": "lunch & dinner"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Gambero rosso carpaccio with cabbage, celeriac and sobrasada" },
+        { "name": "Lobster roll" },
+        { "name": "Pate en croute" }
+      ],
+      "main": [
+        { "name": "Oedslach beef entrecote" },
+        { "name": "Cod with broccolini and sauce Dugleire" },
+        { "name": "Soy- and honey-lacquered barbecued spring chicken (piepkuiken)" }
+      ],
+      "dessert": [
+        { "name": "Tarte Tatin" }
+      ]
+    },
+    "notes": "Bookable online with no upfront payment via SevenRooms widget (venues=cobracity,cobrahouse); also by phone/email, reservations up to 4 months ahead, waiting list offered. No deposit/prepayment mentioned for standard reservations. Open Thu-Mon lunch & dinner, closed Tue-Wed; EXACT open/close clock times not published (site/Gault&Millau list only 'Lunch & Dinner'; Michelin notes food served 'from noon onwards') - openingHours values are day-level, not clock ranges. priceTier 3 / priceBand EUR-EUR-EUR is an estimate from Gault&Millau/Michelin selection and sharing-plate positioning; exact average spend not confirmed. lat/lng are approximate for Leopoldplaats 3 - verify. foodTypes inferred: 'french' (Parisian-bistro allure), 'belgian' (traditional+contemporary local cooking), 'seafood' (lobster/cod/gambero prominent), 'vegetarian' (FAQ confirms vegetarian dishes always available) - none are strongly declared cuisine labels, treat as best-guess. Accessibility flags omitted (not confirmed). Google rating not confirmed - omitted. capacityMax omitted; FAQ caps parties at 6 guests per table (intimate policy), not total venue capacity. Sister venue 'Cobra House' (nightlife/events) shares the brand and booking system but is a separate location; this extraction is Cobra City, the Leopoldplaats restaurant."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.4,
+      "confidence": 0.7,
+      "rationale": "Buzzy, high-energy room that fills up multiple times daily with music/live sets; leans active, not calm."
+    },
+    "handson_spectator": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Full-service seated dining; food is prepared and served, no guest participation - spectator/served."
+    },
+    "novelty_comfort": {
+      "value": -0.1,
+      "confidence": 0.5,
+      "rationale": "Menu mixes 'familiar favourites' with 'unexpected combinations' and bold seasonal flavours; slightly toward novel but broadly approachable."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Bold, indulgent, flavour-forward sharing plates - a sensory rather than cerebral experience."
+    },
+    "lively_intimate": {
+      "value": -0.4,
+      "confidence": 0.6,
+      "rationale": "Described as levendige/lively and frequently full; venue also aims to feel 'intimate and personal' (max 6 per table), so lively but not raucous."
+    }
+  }
+}

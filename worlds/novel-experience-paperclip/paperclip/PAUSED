@@ -1,0 +1,12 @@
+ARCHIVED by operator request 2026-07-12 (was: PAUSED 2026-07-02).
+
+The Paperclip autonomous agent company is RETIRED. Do NOT resume it.
+
+While this file exists the autonomous agents are disabled:
+  - supervise.mjs will NOT spawn the orchestrator (idles instead).
+  - orchestrator.mjs skips every cycle (no ceo-inspect / ceo-plan / builds),
+    so NO Claude / Claude Max tokens are spent.
+
+Do NOT delete this file, and do NOT start supervise.mjs / orchestrator.mjs /
+start-server.mjs / any ceo-* or builder driver. The operator no longer uses
+Paperclip; all development is human-directed. See CLAUDE.md (top banner).

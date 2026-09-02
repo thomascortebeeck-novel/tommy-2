@@ -1,0 +1,1005 @@
+{
+ "floor_em": 0.050000000000000044,
+ "layers": [
+  {
+   "comp": "EN_CH_COOLANT_2",
+   "idx": 4,
+   "lang": "DE",
+   "gap_em": 0.03711340054556245,
+   "prev": "UNSER SORTIMENT WURDE ENTWICKELT, UM BEIDES ZU LEISTEN",
+   "next": "UND DAS ÜBER EINEN LÄNGEREN ZEITRAUM",
+   "size": 70.0,
+   "lead": 70.0
+  },
+  {
+   "comp": "EN_CH_COOLANT_8",
+   "idx": 6,
+   "lang": "DE",
+   "gap_em": -0.08899999999999997,
+   "prev": "% UND 2-EHA-VERBINDUNGEN (2-ETHYLHEXANSÄURE)",
+   "next": "SIND IN EUROPA NICHT MEHR ZULÄSSIG",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_COOLANT_9",
+   "idx": 4,
+   "lang": "ES",
+   "gap_em": 0.004421540496767573,
+   "prev": "MISCIBLE, PERO CON",
+   "next": "MENOR PROTECCIÓN ANTICORROSIÓN",
+   "size": 25.05,
+   "lead": 25.05
+  },
+  {
+   "comp": "EN_CH_COOLANT_9",
+   "idx": 4,
+   "lang": "FR",
+   "gap_em": 0.004421540496767573,
+   "prev": "MISCIBLE, MAIS PROTECTION",
+   "next": "ANTICORROSION RÉDUITE",
+   "size": 25.05,
+   "lead": 25.05
+  },
+  {
+   "comp": "EN_CH_COOLANT_4",
+   "idx": 12,
+   "lang": "FR",
+   "gap_em": -0.05343897433790101,
+   "prev": "CHAQUE FLACON CONTIENT",
+   "next": "UN MÉLANGE PRÉCIS",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_COOLANT_1-PURPOSE",
+   "idx": 6,
+   "lang": "RU",
+   "gap_em": -0.08200000000000007,
+   "prev": "ЧЕМ ВЫДЕЛЯЕТСЯ НАША",
+   "next": "ЛИНЕЙКА",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_COOLANT_7",
+   "idx": 7,
+   "lang": "RU",
+   "gap_em": -0.05400000000000005,
+   "prev": "КОНЦЕРНА VOLKSWAGEN И",
+   "next": "— ФАКТИЧЕСКИ СЛУЖАТ ОТРАСЛЕВЫМ ОРИЕНТИРОМ ЭФФЕКТИВНОСТИ ОХЛАЖДАЮЩИХ ЖИДКОСТЕЙ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_COOLANT_16",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.11947619047619051,
+   "prev": "ЗАЛЕЙТЕ",
+   "next": "И ИСПОЛЬЗУЙТЕ",
+   "size": 210.0,
+   "lead": 170.0
+  },
+  {
+   "comp": "EN_CH_COOLANT_18",
+   "idx": 6,
+   "lang": "RU",
+   "gap_em": -0.08100000000000007,
+   "prev": "ПОДХОДИТ БОЛЕЕ ЧЕМ ДЛЯ",
+   "next": "188 МИЛЛИОНОВ АВТОМОБИЛЕЙ ПО ВСЕМУ МИРУ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE",
+   "idx": 2,
+   "lang": "DE",
+   "gap_em": -0.027785714285714302,
+   "prev": "WARUM",
+   "next": "HD-MOTORÖLE",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE",
+   "idx": 2,
+   "lang": "ES",
+   "gap_em": -0.1313482142857143,
+   "prev": "¿POR",
+   "next": "QUÉ",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE",
+   "idx": 2,
+   "lang": "RU",
+   "gap_em": -0.20834400000000008,
+   "prev": "СПЕЦИАЛИЗИРОВАННЫЕ МОТОРНЫЕ",
+   "next": "МАСЛА ДЛЯ ТЯЖЁЛОЙ ТЕХНИКИ?",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+   "idx": 1,
+   "lang": "DE",
+   "gap_em": -0.027785714285714302,
+   "prev": "WARUM",
+   "next": "HD-MOTORÖLE",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+   "idx": 1,
+   "lang": "ES",
+   "gap_em": -0.1313482142857143,
+   "prev": "¿POR",
+   "next": "QUÉ",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE",
+   "idx": 1,
+   "lang": "RU",
+   "gap_em": -0.20834400000000008,
+   "prev": "СПЕЦИАЛИЗИРОВАННЫЕ МОТОРНЫЕ",
+   "next": "МАСЛА ДЛЯ ТЯЖЁЛОЙ ТЕХНИКИ?",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS",
+   "idx": 2,
+   "lang": "FR",
+   "gap_em": -0.08608823529411769,
+   "prev": "CONÇUE POUR",
+   "next": "LA PROCHAINE GÉNÉRATION",
+   "size": 170.0,
+   "lead": 161.0
+  },
+  {
+   "comp": "page 0 list_UHPD",
+   "idx": 5,
+   "lang": "RU",
+   "gap_em": -0.05400000000000005,
+   "prev": "ОФИЦИАЛЬНЫЕ ДОПУСКИ",
+   "next": "VOLVO, SCANIA, MAN, RENAULT, DAIMLER TRUCK И ДРУГИХ ПРОИЗВОДИТЕЛЕЙ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE",
+   "idx": 3,
+   "lang": "DE",
+   "gap_em": -0.027785714285714302,
+   "prev": "WARUM",
+   "next": "MOTORÖLE",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE",
+   "idx": 3,
+   "lang": "ES",
+   "gap_em": -0.1313482142857143,
+   "prev": "¿POR",
+   "next": "QUÉ",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE",
+   "idx": 3,
+   "lang": "NL",
+   "gap_em": -0.03132142857142861,
+   "prev": "OEM-SPECIFIEKE",
+   "next": "MOTOROLIËN?",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE",
+   "idx": 1,
+   "lang": "DE",
+   "gap_em": -0.027785714285714302,
+   "prev": "WARUM",
+   "next": "MOTORÖLE",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE",
+   "idx": 1,
+   "lang": "ES",
+   "gap_em": -0.1313482142857143,
+   "prev": "¿POR",
+   "next": "QUÉ",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE",
+   "idx": 1,
+   "lang": "NL",
+   "gap_em": -0.03132142857142861,
+   "prev": "OEM-SPECIFIEKE",
+   "next": "MOTOROLIËN?",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "page 0 list_0W30",
+   "idx": 6,
+   "lang": "RU",
+   "gap_em": -0.08100000000000007,
+   "prev": "РАЗРАБОТАНО ДЛЯ",
+   "next": "ДИЗЕЛЬНЫХ ДВИГАТЕЛЕЙ STELLANTIS 2.2L BLUEHDI, УСТАНАВЛИВАЕМЫХ НА ЛЁГКИЕ КОММЕРЧЕСКИЕ АВТОМОБИЛИ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_2",
+   "idx": 4,
+   "lang": "DE",
+   "gap_em": 0.03711340054556245,
+   "prev": "NACHHALTIGE SCHMIERUNG, DIE AUCH UNTER HÄRTESTEN BEDINGUNGEN AUF DER RENNSTRECKE ODER AUF,",
+   "next": "DER STRASSE STANDHÄLT",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_2",
+   "idx": 4,
+   "lang": "NL",
+   "gap_em": 0.035113400545562445,
+   "prev": "DUURZAME SMEERMIDDELEN DIE ZELFS IN DE ZWAARSTE OMSTANDIGHEDEN BLIJVEN PRESTEREN, OP DE WEG,",
+   "next": "ÉN HET CIRCUIT",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_2",
+   "idx": 4,
+   "lang": "RU",
+   "gap_em": -0.07700000000000007,
+   "prev": "ЭКОЛОГИЧНОЕ СМАЗЫВАНИЕ, ВЫДЕРЖИВАЮЩЕЕ САМЫЕ СУРОВЫЕ УСЛОВИЯ — И НА ГОНОЧНОЙ ТРАССЕ, И,",
+   "next": "НА ОБЫЧНОЙ ДОРОГЕ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_3",
+   "idx": 2,
+   "lang": "DE",
+   "gap_em": -0.08670059942979247,
+   "prev": "DAS WESENTLICHE, UM",
+   "next": "GRENZEN ZU ÜBERSCHREITEN",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_3",
+   "idx": 2,
+   "lang": "RU",
+   "gap_em": -0.0037599999999999856,
+   "prev": "ВСЁ НЕОБХОДИМОЕ, ЧТОБЫ",
+   "next": "РАСШИРЯТЬ ГРАНИЦЫ ВОЗМОЖНОГО",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_2",
+   "idx": 3,
+   "lang": "DE",
+   "gap_em": 0.03711340054556245,
+   "prev": "NACHHALTIGE SCHMIERUNG, DIE AUCH UNTER HÄRTESTEN BEDINGUNGEN AUF DER RENNSTRECKE ODER AUF,",
+   "next": "DER STRASSE STANDHÄLT",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_2",
+   "idx": 3,
+   "lang": "NL",
+   "gap_em": 0.035113400545562445,
+   "prev": "DUURZAME SMEERMIDDELEN DIE ZELFS IN DE ZWAARSTE OMSTANDIGHEDEN BLIJVEN PRESTEREN, OP DE WEG,",
+   "next": "ÉN HET CIRCUIT",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_2",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.07700000000000007,
+   "prev": "ЭКОЛОГИЧНОЕ СМАЗЫВАНИЕ, ВЫДЕРЖИВАЮЩЕЕ САМЫЕ СУРОВЫЕ УСЛОВИЯ — И НА ГОНОЧНОЙ ТРАССЕ, И,",
+   "next": "НА ОБЫЧНОЙ ДОРОГЕ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_3",
+   "idx": 3,
+   "lang": "DE",
+   "gap_em": -0.08670059942979247,
+   "prev": "DAS WESENTLICHE, UM",
+   "next": "GRENZEN ZU ÜBERSCHREITEN",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_3",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.0037599999999999856,
+   "prev": "ВСЁ НЕОБХОДИМОЕ, ЧТОБЫ",
+   "next": "РАСШИРЯТЬ ГРАНИЦЫ ВОЗМОЖНОГО",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE",
+   "idx": 3,
+   "lang": "ES",
+   "gap_em": -0.1383482142857143,
+   "prev": "¿PARA QUÉ",
+   "next": "ESTÁ DISEÑADA LA",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE",
+   "idx": 3,
+   "lang": "FR",
+   "gap_em": -0.001619314030229413,
+   "prev": "QUELLE EST",
+   "next": "L’APPLICATION DE LA",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.16081696428571435,
+   "prev": "ДЛЯ",
+   "next": "ЧЕГО СОЗДАНА ЛИНЕЙКА",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_9",
+   "idx": 5,
+   "lang": "ES",
+   "gap_em": -0.060915133133307986,
+   "prev": "SOSTENIBILIDAD Y DURABILIDAD LA COMBINACIÓN QUÍMICA",
+   "next": "DE RRBO + PAO + ÉSTER OFRECE UNA MENOR HUELLA DE CARBONO Y UNA EXTRAORDINARIA RESISTENCIA TÉRMICA",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_9",
+   "idx": 5,
+   "lang": "RU",
+   "gap_em": -0.05400000000000005,
+   "prev": "ЭКОЛОГИЧНОСТЬ И ДОЛГОВЕЧНОСТЬ ФОРМУЛА",
+   "next": "RRBO + PAO + СЛОЖНЫЕ ЭФИРЫ СОЧЕТАЕТ СНИЖЕННЫЙ УГЛЕРОДНЫЙ СЛЕД С ЭКСТРЕМАЛЬНОЙ ТЕРМОСТОЙКОСТЬЮ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE",
+   "idx": 3,
+   "lang": "ES",
+   "gap_em": -0.1383482142857143,
+   "prev": "¿PARA QUÉ",
+   "next": "ESTÁ DISEÑADA LA",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE",
+   "idx": 3,
+   "lang": "FR",
+   "gap_em": -0.001619314030229413,
+   "prev": "QUELLE EST",
+   "next": "L’APPLICATION DE LA",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.16081696428571435,
+   "prev": "ДЛЯ",
+   "next": "ЧЕГО СОЗДАНА ЛИНЕЙКА",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_13",
+   "idx": 2,
+   "lang": "FR",
+   "gap_em": -0.05303110681051704,
+   "prev": "➡ RÉSISTE AUX CONTRAINTES THERMIQUES ÉLEVÉES ➡",
+   "next": "➡ PRÉVIENT LES PANNES D’HUILE ➡",
+   "size": 45.0,
+   "lead": 45.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_11",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.07500000000000007,
+   "prev": "СОЗДАНО",
+   "next": "ДЛЯ ГОНОЧНОЙ ТРАССЫ",
+   "size": 100.0,
+   "lead": 100.0
+  },
+  {
+   "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_11",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.07500000000000007,
+   "prev": "СОЗДАНО",
+   "next": "ДЛЯ ГОНОЧНОЙ ТРАССЫ",
+   "size": 100.0,
+   "lead": 100.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_2",
+   "idx": 3,
+   "lang": "DE",
+   "gap_em": 0.013421540496767581,
+   "prev": "ELEKTROFAHRZEUGE FÜHREN NEUE ANTRIEBSEINHEITEN EIN, WAS ZU SPEZIFISCHEN ANFORDERUNGEN AN DIE FLÜSSIGKEITEN FÜHRT.",
+   "next": "DIE E-PULSE-PRODUKTREIHE WURDE SPEZIELL FÜR BATTERIEELEKTRISCHE FAHRZEUGE (BEVS) ENTWICKELT.",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_2",
+   "idx": 3,
+   "lang": "ES",
+   "gap_em": -0.060915133133307986,
+   "prev": "LOS VEHÍCULOS ELÉCTRICOS INCORPORAN NUEVOS SISTEMAS DE PROPULSIÓN QUE REQUIEREN LÍQUIDOS CON PRESTACIONES ESPECÍFICAS.",
+   "next": "LA GAMA E-PULSE SE HA DESARROLLADO ESPECÍFICAMENTE PARA VEHÍCULOS ELÉCTRICOS DE BATERÍA.",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_2",
+   "idx": 3,
+   "lang": "FR",
+   "gap_em": -0.060915133133307986,
+   "prev": "LES VÉHICULES ÉLECTRIQUES SONT ÉQUIPÉS DE NOUVELLES UNITÉS DE PUISSANCE AUX EXIGENCES SPÉCIFIQUES EN MATIÈRE DE FLUIDE.",
+   "next": "LA GAMME E-PULSE EST SPÉCIALEMENT CONÇUE POUR LES VÉHICULES ÉLECTRIQUES À BATTERIE (VEB).",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_2",
+   "idx": 3,
+   "lang": "IT",
+   "gap_em": -0.060915133133307986,
+   "prev": "I VEICOLI ELETTRICI INTRODUCONO NUOVI SISTEMI DI ALIMENTAZIONE CHE COMPORTANO REQUISITI SPECIFICI IN TERMINI DI FLUIDI.",
+   "next": "LA GAMMA E-PULSE È STATA PROGETTATA SPECIFICAMENTE PER I VEICOLI ELETTRICI A BATTERIA (BEV).",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_2",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.050000000000000044,
+   "prev": "НОВЫЕ ТИПЫ СИЛОВЫХ УСТАНОВОК ЭЛЕКТРОМОБИЛЕЙ ТРЕБУЮТ ТЕХНИЧЕСКИХ ЖИДКОСТЕЙ С ОСОБЫМИ ХАРАКТЕРИСТИКАМИ.",
+   "next": "ЛИНЕЙКА E-PULSE РАЗРАБОТАНА СПЕЦИАЛЬНО ДЛЯ АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV).",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+   "idx": 3,
+   "lang": "DE",
+   "gap_em": 0.013421540496767581,
+   "prev": "ELEKTROFAHRZEUGE FÜHREN NEUE ANTRIEBSEINHEITEN EIN, WAS ZU SPEZIFISCHEN ANFORDERUNGEN AN DIE FLÜSSIGKEITEN FÜHRT.",
+   "next": "DIE E-PULSE-PRODUKTREIHE WURDE SPEZIELL FÜR BATTERIEELEKTRISCHE FAHRZEUGE (BEVS) ENTWICKELT.",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+   "idx": 3,
+   "lang": "ES",
+   "gap_em": -0.060915133133307986,
+   "prev": "LOS VEHÍCULOS ELÉCTRICOS INCORPORAN NUEVOS SISTEMAS DE PROPULSIÓN QUE REQUIEREN LÍQUIDOS CON PRESTACIONES ESPECÍFICAS.",
+   "next": "LA GAMA E-PULSE SE HA DESARROLLADO ESPECÍFICAMENTE PARA VEHÍCULOS ELÉCTRICOS DE BATERÍA.",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+   "idx": 3,
+   "lang": "FR",
+   "gap_em": -0.060915133133307986,
+   "prev": "LES VÉHICULES ÉLECTRIQUES SONT ÉQUIPÉS DE NOUVELLES UNITÉS DE PUISSANCE AUX EXIGENCES SPÉCIFIQUES EN MATIÈRE DE FLUIDE.",
+   "next": "LA GAMME E-PULSE EST SPÉCIALEMENT CONÇUE POUR LES VÉHICULES ÉLECTRIQUES À BATTERIE (VEB).",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+   "idx": 3,
+   "lang": "IT",
+   "gap_em": -0.060915133133307986,
+   "prev": "I VEICOLI ELETTRICI INTRODUCONO NUOVI SISTEMI DI ALIMENTAZIONE CHE COMPORTANO REQUISITI SPECIFICI IN TERMINI DI FLUIDI.",
+   "next": "LA GAMMA E-PULSE È STATA PROGETTATA SPECIFICAMENTE PER I VEICOLI ELETTRICI A BATTERIA (BEV).",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.050000000000000044,
+   "prev": "НОВЫЕ ТИПЫ СИЛОВЫХ УСТАНОВОК ЭЛЕКТРОМОБИЛЕЙ ТРЕБУЮТ ТЕХНИЧЕСКИХ ЖИДКОСТЕЙ С ОСОБЫМИ ХАРАКТЕРИСТИКАМИ.",
+   "next": "ЛИНЕЙКА E-PULSE РАЗРАБОТАНА СПЕЦИАЛЬНО ДЛЯ АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV).",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_0",
+   "idx": 1,
+   "lang": "ES",
+   "gap_em": -0.060915133133307986,
+   "prev": "LÍQUIDO AVANZADO",
+   "next": "PARA MOTORES ELÉCTRICOS HÚMEDOS",
+   "size": 80.0,
+   "lead": 80.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_0",
+   "idx": 1,
+   "lang": "RU",
+   "gap_em": -0.07500000000000007,
+   "prev": "ПЕРЕДОВАЯ ЖИДКОСТЬ",
+   "next": "ДЛЯ ЭЛЕКТРОДВИГАТЕЛЕЙ С МАСЛЯНЫМ ОХЛАЖДЕНИЕМ",
+   "size": 80.0,
+   "lead": 80.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+   "idx": 3,
+   "lang": "FR",
+   "gap_em": -0.1276193140302294,
+   "prev": "QUELLE EST",
+   "next": "L’UTILITÉ DE",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.07990178571428574,
+   "prev": "ЗАЧЕМ",
+   "next": "СОЗДАНА ЛИНЕЙКА",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_3",
+   "idx": 3,
+   "lang": "FR",
+   "gap_em": -0.08899999999999997,
+   "prev": "CONÇUE POUR LES",
+   "next": "VÉHICULES ÉLECTRIQUES",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_3",
+   "idx": 3,
+   "lang": "RU",
+   "gap_em": -0.08200000000000007,
+   "prev": "СОЗДАНО ДЛЯ",
+   "next": "ЭЛЕКТРОМОБИЛЕЙ",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_4",
+   "idx": 2,
+   "lang": "FR",
+   "gap_em": -0.05128725367670617,
+   "prev": "➡ DES PROPRIÉTÉS DIÉLECTRIQUES",
+   "next": "➡ DES PROPRIÉTÉS THERMIQUES",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_4",
+   "idx": 2,
+   "lang": "RU",
+   "gap_em": -0.052000000000000046,
+   "prev": "➡ ДИЭЛЕКТРИЧЕСКИЕ СВОЙСТВА",
+   "next": "➡ ТЕПЛОФИЗИЧЕСКИЕ СВОЙСТВА СОВМЕСТИМОСТЬ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_13",
+   "idx": 5,
+   "lang": "FR",
+   "gap_em": -0.08899999999999997,
+   "prev": "CONÇU POUR DURER",
+   "next": "FORMULÉ POUR ÉVOLUER EN MÊME TEMPS QUE LE PARC DE VÉHICULES ÉLECTRIQUES ET LA PROCHAINE GÉNÉRATION DE MOBILITÉ ÉLECTRIQUE",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_15",
+   "idx": 2,
+   "lang": "FR",
+   "gap_em": -0.06847619047619047,
+   "prev": "PRÊT",
+   "next": "À L’EMPLOI",
+   "size": 210.0,
+   "lead": 170.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+   "idx": 4,
+   "lang": "FR",
+   "gap_em": -0.1276193140302294,
+   "prev": "QUELLE EST",
+   "next": "L’UTILITÉ DE",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+   "idx": 4,
+   "lang": "RU",
+   "gap_em": -0.07990178571428574,
+   "prev": "ЗАЧЕМ",
+   "next": "СОЗДАНА ЛИНЕЙКА",
+   "size": 224.0,
+   "lead": 191.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+   "idx": 2,
+   "lang": "FR",
+   "gap_em": -0.08899999999999997,
+   "prev": "CONÇUE POUR LES",
+   "next": "VÉHICULES ÉLECTRIQUES",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+   "idx": 2,
+   "lang": "RU",
+   "gap_em": -0.08200000000000007,
+   "prev": "СОЗДАНО ДЛЯ",
+   "next": "ЭЛЕКТРОМОБИЛЕЙ",
+   "size": 125.0,
+   "lead": 125.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+   "idx": 2,
+   "lang": "FR",
+   "gap_em": -0.05128725367670617,
+   "prev": "➡ DES PROPRIÉTÉS DIÉLECTRIQUES",
+   "next": "➡ DES PROPRIÉTÉS THERMIQUES",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+   "idx": 2,
+   "lang": "RU",
+   "gap_em": -0.052000000000000046,
+   "prev": "➡ ДИЭЛЕКТРИЧЕСКИЕ СВОЙСТВА",
+   "next": "➡ ТЕПЛОФИЗИЧЕСКИЕ СВОЙСТВА СОВМЕСТИМОСТЬ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+   "idx": 7,
+   "lang": "FR",
+   "gap_em": -0.08899999999999997,
+   "prev": "CONÇU POUR DURER",
+   "next": "FORMULÉ POUR S’ADAPTER AUX ÉVOLUTIONS DU PARC DE VÉHICULES ÉLECTRIQUES ET À LA PROCHAINE GÉNÉRATION DE MOBILITÉ ÉLECTRIQUE",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+   "idx": 7,
+   "lang": "RU",
+   "gap_em": -0.061000000000000054,
+   "prev": "ГОТОВНОСТЬ К БУДУЩЕМУ",
+   "next": "РАЗРАБОТАНО С УЧЁТОМ ДАЛЬНЕЙШЕГО РАЗВИТИЯ РЫНКА BEV И СЛЕДУЮЩЕГО ПОКОЛЕНИЯ ЭЛЕКТРОТРАНСПОРТА",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_17",
+   "idx": 4,
+   "lang": "RU",
+   "gap_em": -0.06000000000000005,
+   "prev": "ДЛЯ",
+   "next": "ПОВЫШЕННОЙ ЭЛЕКТРОБЕЗОПАСНОСТИ",
+   "size": 60.0,
+   "lead": 60.0
+  },
+  {
+   "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_16",
+   "idx": 2,
+   "lang": "RU",
+   "gap_em": 0.03037500000000004,
+   "prev": "ПРЕВОСХОДНАЯ ЗАЩИТА ОТ ИЗНОСА И ПОВРЕЖДЕНИЯ",
+   "next": "МАТЕРИАЛОВ ДЛЯ ЗУБЧАТЫХ ПЕРЕДАЧ, ПОДШИПНИКОВ И ЭЛЕКТРИЧЕСКИХ КОМПОНЕНТОВ ЭЛЕКТРООСИ",
+   "size": 80.0,
+   "lead": 85.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3",
+   "idx": 15,
+   "lang": "DE",
+   "gap_em": 0.04700000000000004,
+   "prev": "Rufen Sie detaillierte Informationen zu Produkten und zugehörigen",
+   "next": "Teilenummern ab.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3",
+   "idx": 15,
+   "lang": "ES",
+   "gap_em": 0.038000000000000034,
+   "prev": "Obtén información detallada sobre los productos y sus números de",
+   "next": "artículo asociados.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3",
+   "idx": 15,
+   "lang": "FR",
+   "gap_em": 0.038000000000000034,
+   "prev": "Extraire des informations détaillées sur les produits et les",
+   "next": "références correspondantes.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3",
+   "idx": 15,
+   "lang": "IT",
+   "gap_em": 0.04700000000000004,
+   "prev": "Recupera informazioni dettagliate sui prodotti e sui codici",
+   "next": "articolo correlati.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3",
+   "idx": 15,
+   "lang": "NL",
+   "gap_em": 0.04700000000000004,
+   "prev": "Vind gedetailleerde informatie over producten en",
+   "next": "bijhorende onderdeelnummers.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4",
+   "idx": 11,
+   "lang": "DE",
+   "gap_em": 0.04700000000000004,
+   "prev": "Integrieren Sie die Lösung in,",
+   "next": "Ihren Webshop, Ihr Einzelhandel-POS-Tablet oder beides.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4",
+   "idx": 11,
+   "lang": "ES",
+   "gap_em": 0.04700000000000004,
+   "prev": "Integra la API en tu tienda web,",
+   "next": "en la tablet TPV de tu establecimiento o en ambos.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4",
+   "idx": 11,
+   "lang": "IT",
+   "gap_em": 0.04700000000000004,
+   "prev": "Collegalo al tuo negozio online, al,",
+   "next": "tablet del punto vendita o a entrambi.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4",
+   "idx": 11,
+   "lang": "NL",
+   "gap_em": 0.03700000000000003,
+   "prev": "Plug in op je,",
+   "next": "webshop, je winkeltablet of beide.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4",
+   "idx": 11,
+   "lang": "RU",
+   "gap_em": -0.010000000000000009,
+   "prev": "Подключите сервис к интернет-магазину, планшету в,",
+   "next": "торговой точке или сразу к обоим каналам.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5",
+   "idx": 8,
+   "lang": "DE",
+   "gap_em": 0.04400000000000004,
+   "prev": "Zudem sind TDS, MSDS und OEM-Freigabedokumente mit den Produkten verknüpft, und zu den Teilenummern sind",
+   "next": "Produktbilder verfügbar.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5",
+   "idx": 8,
+   "lang": "ES",
+   "gap_em": 0.025000000000000022,
+   "prev": "Además, las fichas técnicas, las fichas de datos de seguridad y los documentos de homologación de los OEM se vinculan automáticamente a los productos, con imágenes del envase",
+   "next": "disponibles por número de referencia.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5",
+   "idx": 8,
+   "lang": "FR",
+   "gap_em": 0.025000000000000022,
+   "prev": "Les fiches techniques, les FDS et les homologations des équipementiers sont également reliées aux produits lorsque des packshots sont disponibles",
+   "next": "pour des références.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5",
+   "idx": 8,
+   "lang": "IT",
+   "gap_em": 0.04700000000000004,
+   "prev": "Inoltre, i documenti TDS, MSDS e di approvazione OEM sono collegati ai prodotti, mentre le immagini dei prodotti sono disponibili in",
+   "next": "base ai codici articolo.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5",
+   "idx": 8,
+   "lang": "NL",
+   "gap_em": 0.04700000000000004,
+   "prev": "Ook TDS, MSDS en OEM-goedkeuringen zijn aan de producten gekoppeld, met productfoto’s bij",
+   "next": "de onderdeelnummers.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5",
+   "idx": 8,
+   "lang": "RU",
+   "gap_em": -0.010000000000000009,
+   "prev": "К продуктам также привязаны технические паспорта, паспорта безопасности и документы о допусках автопроизводителей",
+   "next": "Изображения упаковки доступны на уровне отдельных артикулов.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3",
+   "idx": 4,
+   "lang": "ES",
+   "gap_em": 0.017000000000000015,
+   "prev": "Descubre hacia dónde evoluciona el mercado, en qué segmentos tu oferta tiene-",
+   "next": "una presencia excesiva o insuficiente y dónde están modificando la demanda las tendencias de crecimiento o descenso.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3",
+   "idx": 4,
+   "lang": "FR",
+   "gap_em": 0.017000000000000015,
+   "prev": "Repérez l’évolution du marché, les points à corriger-",
+   "next": "dans votre offre et les tendances haussières et baissières de la demande.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3",
+   "idx": 4,
+   "lang": "RU",
+   "gap_em": -0.01100000000000001,
+   "prev": "Узнайте, как меняется рынок, в каких категориях ваш ассортимент-",
+   "next": "избыточен или недостаточен и как тенденции роста и спада влияют на спрос.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2",
+   "idx": 38,
+   "lang": "ES",
+   "gap_em": 0.02042857142857135,
+   "prev": "PARA CADA VEHÍCULO, EN,",
+   "next": "CUESTIÓN DE SEGUNDOS",
+   "size": 140.0,
+   "lead": 150.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1",
+   "idx": 6,
+   "lang": "FR",
+   "gap_em": 0.027000000000000024,
+   "prev": "Les données TecDoc, fournies via Data Package si le contrat d’assistance technique le prévoit, peuvent être utilisées pour votre ERP,",
+   "next": "votre webshop ou tout autre système en aval.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1",
+   "idx": 6,
+   "lang": "NL",
+   "gap_em": 0.040000000000000036,
+   "prev": "TecDoc-gegevens, die in het kader van een TA-contract via een gegevenspakket worden geleverd, zijn bruikbaar voor,",
+   "next": "je ERP-systeem, je webshop of elk ander downstream-systeem.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1",
+   "idx": 6,
+   "lang": "RU",
+   "gap_em": -0.010000000000000009,
+   "prev": "Данные TecDoc могут предоставляться в виде пакета данных при наличии договора с TecAlliance и использоваться в,",
+   "next": "вашей ERP-системе, интернет-магазине или любых других подключённых системах.",
+   "size": 90.0,
+   "lead": 90.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4",
+   "idx": 18,
+   "lang": "IT",
+   "gap_em": 0.009428571428571453,
+   "prev": "UN'UNICA FONTE,",
+   "next": "DUE MODALITÀ DI CONSULTAZIONE",
+   "size": 140.0,
+   "lead": 150.0
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1",
+   "idx": 9,
+   "lang": "RU",
+   "gap_em": 0.020000000000000018,
+   "prev": "Удерживает клиентов на",
+   "next": "вашем сайте.",
+   "size": 90.0,
+   "lead": 90.0
+  }
+ ]
+}

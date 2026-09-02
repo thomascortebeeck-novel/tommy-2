@@ -1,0 +1,2 @@
+PROJECT|WL_Connect_pillar|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/WL_Connect_pillar_LINKED.aep|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/WL_Connect_pillar_NL.aep
+LANG|NL

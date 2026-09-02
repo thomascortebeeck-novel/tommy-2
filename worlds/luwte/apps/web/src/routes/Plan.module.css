@@ -1,0 +1,114 @@
+.intro {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+.note {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+/* One step of the plan: its heading, its intro, its entries, its add form. */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sectionTitle {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: 500;
+  color: var(--text);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/*
+ * What the person notices, in their own words — so the serif, the same as the
+ * diary. BRAND 3.4: sans is the app talking, serif is what a person wrote.
+ */
+.sign {
+  font-family: var(--font-human);
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text);
+}
+
+/* What they do about it. Also theirs, and quieter, because on a bad day the
+   sign is what you scan for and the answer is what you then read. */
+.action {
+  font-family: var(--font-human);
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text-quiet);
+}
+
+/* Save / Weghalen / Terug while a row is being edited. Wraps rather than
+   scrolling — WCAG 1.4.10 at 320px; three short Dutch words never need it,
+   but nothing here depends on that staying true. */
+.rowActions {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+/* The always-open add form at the foot of each section — set apart from the
+   entries above it. `--line` because it is decoration, never a control. */
+.add {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--line);
+}
+
+/* Worked examples, offered under `warning` only — the one open-ended
+   question of the six. Grouped tightly so the "Bijvoorbeeld" label reads
+   with its own list rather than as another child of the section. */
+.examplesBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.examplesLabel {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+/* Phrased the way a person would think it, but sans, not serif: BRAND 3.4
+   reserves the serif for what a person actually wrote, and nobody wrote
+   these — they are the same four translated strings for everyone. Quieter
+   and smaller than a real entry so they never read as one. Never a
+   checklist: no list-style, because there is nothing here to tick. */
+.examples {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+}

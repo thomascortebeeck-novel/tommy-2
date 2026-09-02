@@ -1,0 +1,86 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Tap Out",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.osaka-camino-tapout.com/tap-out",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "notes": "No reservation system. Unlike sibling venues Osaka (Zenchef rid 366779) and Camino (Zenchef rid 366784), the Tap Out section of osaka-camino-tapout.com has NO reservation link (button points to '#'). It is a quick-bite burger counter with automated self-ordering screens; walk-in / eat-in or takeaway only. Uber Eats offers delivery/takeaway ordering but no table booking. Fails the bookable-online-with-no-upfront-payment constraint."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Tap Out (Osaka-Camino-Tap Out group)",
+      "email": "tapout.antwerp@gmail.com",
+      "website": "https://www.osaka-camino-tapout.com/tap-out",
+      "description": "Burger concept in central Antwerp serving a small, select set of high-quality burgers from an industrial-brutalist space of concrete and stainless steel with automated self-ordering screens. Quick bite or takeaway. Part of the Osaka / Camino / Tap Out group led by David Copmans, Lynn Schevelenbos and chef Max Simons.",
+      "bookingChannel": "walk_in",
+      "bookingChannelDetails": {
+        "provider": "direct"
+      }
+    },
+    "restaurant": {
+      "name": "Tap Out",
+      "lat": 51.2161,
+      "lng": 4.4051,
+      "priceTier": 2,
+      "address": "Schermersstraat 15, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Tap Out is een burgerconcept met een beperkte, zorgvuldig samengestelde selectie burgers van topkwaliteit. Een industrieel-brutalistische ruimte van beton en roestvrij staal met geautomatiseerde bestelschermen. Kom langs voor een snelle hap of neem mee naar huis.",
+      "descriptionEn": "Tap Out is a burger concept with only a select set of burgers on the menu, each made with high-quality ingredients. Set in an industrial-brutalist space of concrete and stainless steel with automated ordering screens. Pass by for a quick bite or take them home.",
+      "foodTypes": ["burgers", "american"],
+      "themeTags": ["burgers", "casual", "industrial", "quick_bite", "takeaway"]
+    },
+    "imageSourceUrls": [
+      "https://cdn.prod.website-files.com/6571c6959b794cc0c00059d3/663dfe29889ee9f91de3a3e1_logo-Tap-Out.png"
+    ],
+    "funFact": "Tap Out's signature is 'The Butter Bun' — a made-from-scratch sweet potato bun loaded with a beef patty from Carnivale butcher's, oozy cheddar and ultra-thin onion rounds, all doused in salted butter. It's the burger arm of the Osaka / Camino / Tap Out trio, whose team is on a mission to elevate street food to its finest form.",
+    "priceBand": "€€",
+    "openingHours": {
+      "wed": "17:00-21:30",
+      "thu": "17:00-21:30",
+      "fri": "12:00-22:00",
+      "sat": "12:00-22:00",
+      "sun": "12:00-20:00"
+    },
+    "gameMenu": {
+      "starter": [],
+      "main": [
+        { "name": "The Butter Bun" }
+      ],
+      "dessert": []
+    },
+    "notes": "BOOKING GATE FAIL: Tap Out takes no reservations. Its section on the official site (osaka-camino-tapout.com/tap-out) has no Zenchef/reservation link (button href='#'), unlike siblings Osaka and Camino. It is a walk-in burger counter with automated self-ordering screens; Uber Eats provides delivery/takeaway only. Marked bookableOnline:false, bookingChannel:walk_in, upfrontPayment:false. Do not fabricate a booking path. UNCERTAIN: (1) foodTypes 'burgers'/'american' are NEW tokens — no burger/american token exists in the venue-flag vocabulary (cuisine list is belgian/french/japanese/ramen/vietnamese/asian/spanish/tapas/seafood/fine_dining); human should confirm the canonical token. (2) lat/lng are approximate geocodes for Schermersstraat 15, 2000 Antwerpen (just off Mechelseplein) — verify. (3) Group site markets it as 'near Mechelseplein'; registered street address is Schermersstraat 15. (4) No phone published (email tapout.antwerp@gmail.com; Instagram @tapoutantwerp). (5) Full burger lineup not captured beyond 'The Butter Bun'; gameMenu partial — starter/dessert empty (burger counter, likely fries/sides only). (6) capacityMax and accessibilityFlags omitted — unconfirmed. (7) googleRating not captured (Tripadvisor/Wheree listings exist but no confirmed value). (8) Dietary flags omitted — unconfirmed."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.1,
+      "confidence": 0.5,
+      "rationale": "Casual quick-bite burger counter with self-ordering screens; slightly buzzy fast-casual energy but small and not high-energy — roughly neutral, leaning mildly active."
+    },
+    "handson_spectator": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Burgers are prepared and served to the guest; the diner is a spectator with no participation (self-ordering screen aside)."
+    },
+    "novelty_comfort": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Burgers are quintessential comfort food and familiar in format; only the signature sweet-potato 'butter bun' adds a mild novel twist."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Rich, indulgent smashed-patty burgers doused in salted butter — strongly sensory and indulgent rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Casual grab-a-bite counter, industrial and street-food-forward rather than intimate; small room keeps it from being loudly lively."
+    }
+  }
+}

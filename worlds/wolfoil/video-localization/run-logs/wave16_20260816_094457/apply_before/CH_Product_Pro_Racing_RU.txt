@@ -1,0 +1,487 @@
+PROJECT|CH_Product_Pro_Racing|C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_Pro_Racing_RU.aep
+LANG|RU
+LAYER|page 0 list _ 10W-60|7|ZF TE-ML 05N (approved) 2
+TEXT|\u0424\u041e\u0420\u041c\u0423\u041b\u0410 \u041d\u0410 \u041e\u0421\u041d\u041e\u0412\u0415 RRBO, PAO \u0418 \u0421\u041b\u041e\u0416\u041d\u042b\u0425
+SRC|Formulated with RRBO, PAO, and ESTER technology 
+RUN|0|11|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+RUN|11|29|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|29|37|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+BOX|773.047
+FIT|108.823|0|1.00|1.00|0.62|2.20|743.285
+ENDLAYER
+LAYER|page 0 list _ 10W-60|6| Low carbon footprint without compromising performance 
+TEXT|\u000d\u042d\u0424\u0418\u0420\u041e\u0412\u00a0\u2014 \u041d\u0418\u0417\u041a\u0418\u0419 \u0423\u0413\u041b\u0415\u0420\u041e\u0414\u041d\u042b\u0419 \u0421\u041b\u0415\u0414 \u0411\u0415\u0417 \u0423\u0429\u0415\u0420\u0411\u0410 \u0414\u041b\u042f\u0003\u0003\u0003
+SRC|\u000dLow carbon footprint without compromising performance \u0003\u0003\u0003
+RUN|0|16|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|16|50|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+BOX|822.433
+FIT|162.056|1|1.00|1.00|0.62|2.20|633.321
+ENDLAYER
+LAYER|page 0 list _ 10W-60|5| Extreme  wide coverage 2
+TEXT|\u000d\u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u0418\u00a0\u2014 \u041f\u0420\u041e\u0412\u0415\u0420\u0415\u041d\u041e \u0412 \u0416\u0401\u0421\u0422\u041a\u0418\u0425 \u0413\u041e\u041d\u041e\u0427\u041d\u042b\u0425 \u0423\u0421\u041b\u041e\u0412\u0418\u042f\u0425\u0003\u0003\u0003
+SRC|\u000dTrack proven in harsh racing conditions\u0003\u0003\u0003
+RUN|0|29|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+RUN|29|54|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|54|57|60.00|0|Geogrotesque-Rg|#ffffff|0.00|60.00|ALL
+BOX|822.433
+FIT|102.056|1|1.00|1.00|0.62|2.20|630.287
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_0|2|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES 
+TEXT|\u042d\u041a\u041e\u041b\u041e\u0413\u0418\u0427\u041d\u041e\u0415 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0415 \u041c\u0410\u0421\u041b\u041e, \u041f\u0420\u041e\u0412\u0415\u0420\u0415\u041d\u041d\u041e\u0415 \u041d\u0410 \u0422\u0420\u0410\u0421\u0421\u0415:\u000d
+SRC|TRACK-PROVEN SUSTAINABLE RACING OIL:  \u000d
+RUN|0|50|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+RUN|50|51|80.00|0|Geogrotesque-Rg|#ffffff|0.00|80.00|ALL
+BOX|996.090
+FIT|136.074|1|1.00|1.00|0.62|2.20|868.821
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE|3|what isthe pro racing range built for?
+TEXT|\u0414\u041b\u042f\u0003\u0427\u0415\u0413\u041e \u0421\u041e\u0417\u0414\u0410\u041d\u0410 \u041b\u0418\u041d\u0415\u0419\u041a\u0410\u000dPRO\u000dRACING?
+SRC|what is\u0003the pro racing\u000drange built\u000dfor?
+RUN|0|4|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+RUN|4|24|224.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|191.00|ALL
+RUN|24|36|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1203.273
+FIT|719.616|1|0.80|2.20|0.62|2.20|796.758
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_2|3|TEXT BLOCK 2
+TEXT|\u0421\u041e\u0417\u0414\u0410\u041d\u041e \u0421\u041e\u0412\u041c\u0415\u0421\u0422\u041d\u041e \u0421 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0419 \u041a\u041e\u041c\u0410\u041d\u0414\u041e\u0419 \u0418 \u0418\u0421\u041f\u042b\u0422\u0410\u041d\u041e \u041d\u0410 \u041d\u042e\u0420\u0411\u0423\u0420\u0413\u0420\u0418\u041d\u0413\u0415
+SRC|Born in collaboration with a competition team and validated at the N\u00fcrburgring 
+RUN|0|37|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|37|64|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|258.056|0|1.00|1.00|0.75|2.20|681.041
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_2|4|TEXT BLOCK
+TEXT|\u042d\u041a\u041e\u041b\u041e\u0413\u0418\u0427\u041d\u041e\u0415 \u0421\u041c\u0410\u0417\u042b\u0412\u0410\u041d\u0418\u0415, \u0412\u042b\u0414\u0415\u0420\u0416\u0418\u0412\u0410\u042e\u0429\u0415\u0415 \u0421\u0410\u041c\u042b\u0415 \u0421\u0423\u0420\u041e\u0412\u042b\u0415 \u0423\u0421\u041b\u041e\u0412\u0418\u042f\u00a0\u2014 \u0418 \u041d\u0410 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0419 \u0422\u0420\u0410\u0421\u0421\u0415, \u0418,\u0003\u041d\u0410 \u041e\u0411\u042b\u0427\u041d\u041e\u0419 \u0414\u041e\u0420\u041e\u0413\u0415
+SRC|sustainable lubrication that holds up under the harshest conditions, \u0003on track or road
+RUN|0|76|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|76|104|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|258.056|1|1.00|1.00|0.75|2.20|684.311
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_3|2|THE ESSENTIALS TO PUSH BOUNDARIES
+TEXT|\u0412\u0421\u0401 \u041d\u0415\u041e\u0411\u0425\u041e\u0414\u0418\u041c\u041e\u0415, \u0427\u0422\u041e\u0411\u042b\u000d\u0420\u0410\u0421\u0428\u0418\u0420\u042f\u0422\u042c \u0413\u0420\u0410\u041d\u0418\u0426\u042b \u0412\u041e\u0417\u041c\u041e\u0416\u041d\u041e\u0413\u041e
+SRC|THE ESSENTIALS\u000dTO PUSH BOUNDARIES
+RUN|0|22|224.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|191.00|ALL
+RUN|22|51|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1203.273
+FIT|470.406|1|0.80|2.20|0.62|2.20|1170.689
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_4|5|TEXT BLOCK
+TEXT|\u042d\u041a\u041e\u041b\u041e\u0413\u0418\u0427\u041d\u041e\u0415 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0415 \u041c\u0410\u0421\u041b\u041e
+SRC|SUSTAINABLE RACING OIL
+RUN|0|26|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|42.056|0|0.80|2.20|0.75|2.20|637.674
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_5|5|Formulated with re-refined base oils (RRBO) for measurable CO\u2082 reduction 
+TEXT|\u0421\u041e\u0417\u0414\u0410\u041d\u041e \u041d\u0410 \u041e\u0421\u041d\u041e\u0412\u0415 \u041f\u041e\u0412\u0422\u041e\u0420\u041d\u041e \u041e\u0427\u0418\u0429\u0415\u041d\u041d\u042b\u0425 \u0411\u0410\u0417\u041e\u0412\u042b\u0425 \u041c\u0410\u0421\u0415\u041b (RRBO)
+SRC|Formulated with re-refined base oils (RRBO) for measurable CO\u2082 reduction 
+RUN|0|11|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|11|17|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|17|18|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+RUN|18|36|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|36|57|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|805.551
+FIT|194.636|0|1.00|1.00|0.62|2.20|793.826
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_5|3|without compromising on peak performance.
+TEXT|\u0003\u0003\u0003\u0411\u0415\u0417 \u0423\u0429\u0415\u0420\u0411\u0410 \u0414\u041b\u042f \u041c\u0410\u041a\u0421\u0418\u041c\u0410\u041b\u042c\u041d\u041e\u0419 \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u0418.
+SRC|\u0003\u0003\u0003without compromising on peak performance.
+RUN|0|45|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|809.133
+FIT|114.056|1|1.00|1.00|0.62|2.20|717.870
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_5|4|and a lower product carbon footprint 
+TEXT|\u0427\u0422\u041e \u041f\u041e\u0417\u0412\u041e\u041b\u042f\u0415\u0422 \u0418\u0417\u041c\u0415\u0420\u0418\u041c\u041e \u0421\u041e\u041a\u0420\u0410\u0422\u0418\u0422\u042c \u0412\u042b\u0411\u0420\u041e\u0421\u042b CO\u2082 \u0418 \u0421\u041d\u0418\u0417\u0418\u0422\u042c \u0423\u0413\u041b\u0415\u0420\u041e\u0414\u041d\u042b\u0419 \u0421\u041b\u0415\u0414 \u041f\u0420\u041e\u0414\u0423\u041a\u0422\u0410
+SRC|and a lower product carbon footprint 
+RUN|0|14|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|14|44|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|44|45|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+RUN|45|79|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|809.133
+FIT|114.056|0|1.00|1.00|0.62|2.20|596.655
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_6|3|race-grade protection that translates back to the open road
+TEXT|\u0417\u0410\u0429\u0418\u0422\u0410 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0413\u041e \u0423\u0420\u041e\u0412\u041d\u042f, \u041a\u041e\u0422\u041e\u0420\u0410\u042f \u0420\u0410\u0411\u041e\u0422\u0410\u0415\u0422 \u0418 \u041d\u0410 \u0414\u041e\u0420\u041e\u0413\u0410\u0425 \u041e\u0411\u0429\u0415\u0413\u041e \u041f\u041e\u041b\u042c\u0417\u041e\u0412\u0410\u041d\u0418\u042f
+SRC|race-grade protection that translates back to the open road
+RUN|0|32|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|32|73|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|809.133
+FIT|186.056|0|1.00|1.00|0.62|2.20|795.309
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_6|4|Validated on track via WOC's racing sponsorships 
+TEXT|\u041f\u0420\u041e\u0412\u0415\u0420\u0415\u041d\u041e \u041d\u0410 \u0422\u0420\u0410\u0421\u0421\u0415 \u0412 \u0420\u0410\u041c\u041a\u0410\u0425 \u0410\u0412\u0422\u041e\u0421\u041f\u041e\u0420\u0422\u0418\u0412\u041d\u042b\u0425 \u041f\u0410\u0420\u0422\u041d\u0401\u0420\u0421\u0422\u0412 WOC
+SRC|Validated on track via WOC's racing sponsorships 
+RUN|0|21|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|21|58|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|805.551
+FIT|114.056|0|1.00|1.00|0.62|2.20|797.183
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS|2|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|175.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|162.00|ALL
+BOX|1021.405
+FIT|316.808|0|0.80|2.20|0.62|2.20|707.106
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_8|6|PROVEN PERFORMANCEunder genuine motorsport racing conditions \u2014 the toughest races, rally & road environments
+TEXT|\u0414\u041e\u041a\u0410\u0417\u0410\u041d\u041d\u0410\u042f \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u042c\u0003\u0412 \u0420\u0415\u0410\u041b\u042c\u041d\u042b\u0425 \u0423\u0421\u041b\u041e\u0412\u0418\u042f\u0425 \u0410\u0412\u0422\u041e\u0421\u041f\u041e\u0420\u0422\u0410\u00a0\u2014 \u041d\u0410 \u0421\u0410\u041c\u042b\u0425 \u0421\u041b\u041e\u0416\u041d\u042b\u0425 \u0413\u041e\u041d\u041a\u0410\u0425, \u0420\u0410\u041b\u041b\u0418 \u0418 \u0414\u041e\u0420\u041e\u0413\u0410\u0425
+SRC|PROVEN PERFORMANCE\u0003under genuine motorsport racing conditions \u2014 the toughest races, rally & road environments
+RUN|0|24|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|24|98|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|970.827
+FIT|258.056|1|1.00|1.00|0.62|2.20|958.263
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_8|4|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#ff0000|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_9|5|SUSTAINABILITY AND DURABILITYRRBO + PAO + ESTER chemistry combines lower carbon footprint with extreme thermal resistance
+TEXT|\u042d\u041a\u041e\u041b\u041e\u0413\u0418\u0427\u041d\u041e\u0421\u0422\u042c \u0418 \u0414\u041e\u041b\u0413\u041e\u0412\u0415\u0427\u041d\u041e\u0421\u0422\u042c \u0424\u041e\u0420\u041c\u0423\u041b\u0410\u0003RRBO + PAO + \u0421\u041b\u041e\u0416\u041d\u042b\u0415 \u042d\u0424\u0418\u0420\u042b \u0421\u041e\u0427\u0415\u0422\u0410\u0415\u0422 \u0421\u041d\u0418\u0416\u0415\u041d\u041d\u042b\u0419 \u0423\u0413\u041b\u0415\u0420\u041e\u0414\u041d\u042b\u0419 \u0421\u041b\u0415\u0414 \u0421 \u042d\u041a\u0421\u0422\u0420\u0415\u041c\u0410\u041b\u042c\u041d\u041e\u0419 \u0422\u0415\u0420\u041c\u041e\u0421\u0422\u041e\u0419\u041a\u041e\u0421\u0422\u042c\u042e
+SRC|SUSTAINABILITY AND DURABILITY\u0003RRBO + PAO + ESTER chemistry combines lower carbon footprint with extreme thermal resistance
+RUN|0|37|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|37|131|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|855.472
+FIT|330.056|1|1.00|1.00|0.62|2.20|839.800
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION|2|product application
+TEXT|\u041f\u0420\u0418\u041c\u0415\u041d\u0415\u041d\u0418\u0415\u000d\u041f\u0420\u041e\u0414\u0423\u041a\u0422\u0410
+SRC|product\u000dapplication
+RUN|0|19|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+BOX|1021.405
+FIT|289.158|1|0.80|2.20|0.62|2.20|947.990
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_11|2|  race-bred  performance with road-going reliability
+TEXT|\u000d\u000d\u0003\u0003\u0413\u041e\u041d\u041e\u0427\u041d\u042b\u0415\u000d\u0425\u0410\u0420\u0410\u041a\u0422\u0415\u0420\u0418\u0421\u0422\u0418\u041a\u0418 \u0418 \u041d\u0410\u0414\u0401\u0416\u041d\u041e\u0421\u0422\u042c \u041d\u0410 \u041e\u0411\u042b\u0427\u041d\u041e\u0419 \u0414\u041e\u0420\u041e\u0413\u0415
+SRC|\u000d\u000d\u0003\u0003race-bred \u000dperformance with road-going reliability
+RUN|0|58|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|750.816
+FIT|186.056|1|0.80|2.20|0.62|2.20|623.636
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_11|3|ENGINEERED FOR TRACK CONDITIONS
+TEXT|\u0421\u041e\u0417\u0414\u0410\u041d\u041e\u0003\u0414\u041b\u042f \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0419 \u0422\u0420\u0410\u0421\u0421\u042b\u0003
+SRC|ENGINEERED \u0003FOR TRACK CONDITIONS\u0003
+RUN|0|27|100.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|100.00|ALL
+RUN|27|28|100.00|0|Geogrotesque-Rg|#ffffff|0.00|100.00|ALL
+BOX|750.816
+FIT|270.093|1|0.80|2.20|0.62|2.20|524.652
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_12|2|  and outstanding shear stability under sustained high-rpm load
+TEXT|\u000d\u000d\u0003\u0003\u0412\u042b\u0421\u041e\u041a\u0423\u042e \u0421\u0422\u0410\u0411\u0418\u041b\u042c\u041d\u041e\u0421\u0422\u042c \u041a \u0421\u0414\u0412\u0418\u0413\u0423 \u041f\u0420\u0418 \u0414\u041b\u0418\u0422\u0415\u041b\u042c\u041d\u041e\u0419 \u0420\u0410\u0411\u041e\u0422\u0415 \u041d\u0410 \u0412\u042b\u0421\u041e\u041a\u0418\u0425 \u041e\u0411\u041e\u0420\u041e\u0422\u0410\u0425
+SRC|\u000d\u000d\u0003\u0003and outstanding shear stability under sustained high-rpm load
+RUN|0|12|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|12|37|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|37|75|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|586.260
+FIT|258.056|1|1.00|1.00|0.62|2.20|473.315
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_12|3|EXCELLENT FRICTION REDUCTION
+TEXT|\u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e \u0421\u041d\u0418\u0416\u0410\u0415\u0422 \u0422\u0420\u0415\u041d\u0418\u0415 \u0418 \u0421\u041e\u0425\u0420\u0410\u041d\u042f\u0415\u0422\u0003\u0003
+SRC|EXCELLENT FRICTION REDUCTION\u0003\u0003
+RUN|0|37|100.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|100.00|ALL
+RUN|37|39|100.00|0|Geogrotesque-Rg|#ffffff|0.00|100.00|ALL
+BOX|586.260
+FIT|270.093|1|1.00|1.00|0.62|2.20|477.043
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_13|3|ROBUST ADDITIVE PACKAGE
+TEXT|\u041c\u041e\u0429\u041d\u042b\u0419 \u041f\u0410\u041a\u0415\u0422 \u041f\u0420\u0418\u0421\u0410\u0414\u041e\u041a
+SRC|ROBUST ADDITIVE PACKAGE
+RUN|0|21|100.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|100.00|ALL
+BOX|774.104
+FIT|170.093|0|1.00|1.00|0.62|2.20|741.884
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_13|2|  \u27a1 resistant to high thermal stress \u27a1 prevents oil breakdown \u27a1 decreases engine wear
+TEXT|\u000d\u000d\u0003\u27a1 \u0423\u0421\u0422\u041e\u0419\u0427\u0418\u0412 \u041a \u0412\u042b\u0421\u041e\u041a\u0418\u041c \u0422\u0415\u041f\u041b\u041e\u0412\u042b\u041c \u041d\u0410\u0413\u0420\u0423\u0417\u041a\u0410\u041c\u000d\u27a1 \u041f\u0420\u0415\u0414\u041e\u0422\u0412\u0420\u0410\u0429\u0410\u0415\u0422 \u0420\u0410\u0417\u0420\u0423\u0428\u0415\u041d\u0418\u0415 \u041c\u0410\u0421\u041b\u0410\u0003\u27a1 \u0421\u041d\u0418\u0416\u0410\u0415\u0422 \u0418\u0417\u041d\u041e\u0421 \u0414\u0412\u0418\u0413\u0410\u0422\u0415\u041b\u042f
+SRC|\u000d\u000d\u0003\u27a1 resistant to high thermal stress\u000d\u27a1 prevents oil breakdown \u0003\u27a1 decreases engine wear
+RUN|0|101|45.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|775.821
+FIT|150.830|1|0.80|2.20|0.79|2.20|757.374
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|2|product TECHNICALITIES
+TEXT|\u0422\u0415\u0425\u041d\u0418\u0427\u0415\u0421\u041a\u0418\u0415\u000d\u0425\u0410\u0420\u0410\u041a\u0422\u0415\u0420\u0418\u0421\u0422\u0418\u041a\u0418
+SRC|product\u000dTECHNICALITIES
+RUN|0|11|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+RUN|11|26|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1203.404
+FIT|243.795|1|0.80|2.20|0.62|2.20|842.285
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_15|2|Composed of 
+TEXT|\u0421\u041e\u0421\u0422\u0410\u0412
+SRC|Composed of 
+RUN|0|6|150.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1174.697
+FIT|105.139|0|0.80|2.20|0.62|2.20|913.571
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_15|3|\u27a1 PAO synthetic base oil  \u27a1 Fortified with ESTER \u27a1 re-refined base oil (RRBO)
+TEXT|\u27a1 \u0421\u0418\u041d\u0422\u0415\u0422\u0418\u0427\u0415\u0421\u041a\u041e\u0415 \u0411\u0410\u0417\u041e\u0412\u041e\u0415 \u041c\u0410\u0421\u041b\u041e PAO\u000d\u27a1 \u0421\u041b\u041e\u0416\u041d\u042b\u0415 \u042d\u0424\u0418\u0420\u042b\u000d\u27a1 \u041f\u041e\u0412\u0422\u041e\u0420\u041d\u041e \u041e\u0427\u0418\u0429\u0415\u041d\u041d\u041e\u0415 \u0411\u0410\u0417\u041e\u0412\u041e\u0415 \u041c\u0410\u0421\u041b\u041e (RRBO)
+SRC|\u27a1 PAO synthetic base oil \u000d\u27a1 Fortified with ESTER\u000d\u27a1 re-refined base oil (RRBO)
+RUN|0|2|54.00|0|EmojiOneColor|#ffffff|0.00|-|ALL
+RUN|2|33|54.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|33|36|54.00|0|EmojiOneColor|#ffffff|0.00|-|ALL
+RUN|36|49|54.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|49|52|54.00|0|EmojiOneColor|#ffffff|0.00|-|ALL
+RUN|52|91|54.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|803.644
+FIT|177.760|1|0.80|2.20|0.98|2.20|716.926
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_16|2|Colour:
+TEXT|\u0426\u0412\u0415\u0422:
+SRC|Colour:
+RUN|0|5|150.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1174.697
+FIT|105.139|0|0.80|2.20|0.62|2.20|544.686
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 10W-60 FS_16|3|Dark Green 
+TEXT|\u0422\u0401\u041c\u041d\u041e-\u0417\u0415\u041b\u0401\u041d\u042b\u0419
+SRC|Dark Green 
+RUN|0|13|54.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|378.670
+FIT|37.850|0|0.80|2.20|0.68|2.20|281.417
+ENDLAYER
+LAYER|page 0 list _ 0W-40|7|ZF TE-ML 05N (approved) 2
+TEXT|\u0424\u041e\u0420\u041c\u0423\u041b\u0410 \u041d\u0410 \u041e\u0421\u041d\u041e\u0412\u0415 RRBO, PAO \u0418 \u0421\u041b\u041e\u0416\u041d\u042b\u0425
+SRC|Formulated with RRBO, PAO, and ESTER technology 
+RUN|0|11|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+RUN|11|29|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|29|37|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+BOX|752.348
+FIT|108.823|0|1.00|1.00|0.62|2.20|743.285
+ENDLAYER
+LAYER|page 0 list _ 0W-40|6| Low carbon footprint without compromising performance 
+TEXT|\u000d\u042d\u0424\u0418\u0420\u041e\u0412\u00a0\u2014 \u041d\u0418\u0417\u041a\u0418\u0419 \u0423\u0413\u041b\u0415\u0420\u041e\u0414\u041d\u042b\u0419 \u0421\u041b\u0415\u0414 \u0411\u0415\u0417 \u0423\u0429\u0415\u0420\u0411\u0410 \u0414\u041b\u042f\u0003\u0003\u0003
+SRC|\u000dLow carbon footprint without compromising performance \u0003\u0003\u0003
+RUN|0|16|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|16|50|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+BOX|774.878
+FIT|162.056|1|1.00|1.00|0.62|2.20|633.321
+ENDLAYER
+LAYER|page 0 list _ 0W-40|5| Extreme  wide coverage 2
+TEXT|\u000d\u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u0418\u00a0\u2014 \u041f\u0420\u041e\u0412\u0415\u0420\u0415\u041d\u041e \u0412 \u0416\u0401\u0421\u0422\u041a\u0418\u0425 \u0413\u041e\u041d\u041e\u0427\u041d\u042b\u0425 \u0423\u0421\u041b\u041e\u0412\u0418\u042f\u0425\u0003\u0003\u0003
+SRC|\u000dTrack proven in harsh racing conditions\u0003\u0003\u0003
+RUN|0|27|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|60.00|ALL
+RUN|27|54|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|60.00|ALL
+RUN|54|57|60.00|0|Geogrotesque-Rg|#ffffff|0.00|60.00|ALL
+BOX|771.556
+FIT|102.056|1|1.00|1.00|0.62|2.20|630.287
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_0|2|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES 
+TEXT|\u042d\u041a\u041e\u041b\u041e\u0413\u0418\u0427\u041d\u041e\u0415 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0415 \u041c\u0410\u0421\u041b\u041e, \u041f\u0420\u041e\u0412\u0415\u0420\u0415\u041d\u041d\u041e\u0415 \u041d\u0410 \u0422\u0420\u0410\u0421\u0421\u0415:\u000d
+SRC|TRACK-PROVEN SUSTAINABLE RACING OIL:  \u000d
+RUN|0|50|80.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|80.00|ALL
+RUN|50|51|80.00|0|Geogrotesque-Rg|#ffffff|0.00|80.00|ALL
+BOX|996.090
+FIT|136.074|1|1.00|1.00|0.62|2.20|868.821
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE|3|what isthe pro racing range built for?
+TEXT|\u0414\u041b\u042f\u0003\u0427\u0415\u0413\u041e \u0421\u041e\u0417\u0414\u0410\u041d\u0410 \u041b\u0418\u041d\u0415\u0419\u041a\u0410\u000dPRO\u000dRACING?
+SRC|what is\u0003the pro racing\u000drange built\u000dfor?
+RUN|0|4|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+RUN|4|24|224.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|191.00|ALL
+RUN|24|36|125.00|0|Geogrotesque-SmBdIt|#ffffff|0.00|125.00|ALL
+BOX|1203.273
+FIT|719.616|1|0.80|2.20|0.62|2.20|796.758
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_2|2|TEXT BLOCK 2
+TEXT|\u0421\u041e\u0417\u0414\u0410\u041d\u041e \u0421\u041e\u0412\u041c\u0415\u0421\u0422\u041d\u041e \u0421 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0419 \u041a\u041e\u041c\u0410\u041d\u0414\u041e\u0419 \u0418 \u0418\u0421\u041f\u042b\u0422\u0410\u041d\u041e \u041d\u0410 \u041d\u042e\u0420\u0411\u0423\u0420\u0413\u0420\u0418\u041d\u0413\u0415
+SRC|Born in collaboration with a competition team and validated at the N\u00fcrburgring 
+RUN|0|37|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|37|64|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|258.056|0|1.00|1.00|0.75|2.20|681.041
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_2|3|TEXT BLOCK
+TEXT|\u042d\u041a\u041e\u041b\u041e\u0413\u0418\u0427\u041d\u041e\u0415 \u0421\u041c\u0410\u0417\u042b\u0412\u0410\u041d\u0418\u0415, \u0412\u042b\u0414\u0415\u0420\u0416\u0418\u0412\u0410\u042e\u0429\u0415\u0415 \u0421\u0410\u041c\u042b\u0415 \u0421\u0423\u0420\u041e\u0412\u042b\u0415 \u0423\u0421\u041b\u041e\u0412\u0418\u042f\u00a0\u2014 \u0418 \u041d\u0410 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0419 \u0422\u0420\u0410\u0421\u0421\u0415, \u0418,\u0003\u041d\u0410 \u041e\u0411\u042b\u0427\u041d\u041e\u0419 \u0414\u041e\u0420\u041e\u0413\u0415
+SRC|sustainable lubrication that holds up under the harshest conditions, \u0003on track or road
+RUN|0|76|60.00|0|NotoSans-Light;Noto Sans Light|#ffffff|0.00|-|ALL
+RUN|76|104|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|258.056|1|1.00|1.00|0.75|2.20|684.311
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_3|3|THE ESSENTIALS TO PUSH BOUNDARIES
+TEXT|\u0412\u0421\u0401 \u041d\u0415\u041e\u0411\u0425\u041e\u0414\u0418\u041c\u041e\u0415, \u0427\u0422\u041e\u0411\u042b\u000d\u0420\u0410\u0421\u0428\u0418\u0420\u042f\u0422\u042c \u0413\u0420\u0410\u041d\u0418\u0426\u042b \u0412\u041e\u0417\u041c\u041e\u0416\u041d\u041e\u0413\u041e
+SRC|THE ESSENTIALS\u000dTO PUSH BOUNDARIES
+RUN|0|22|224.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|191.00|ALL
+RUN|22|51|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1203.273
+FIT|470.406|1|0.80|2.20|0.62|2.20|1170.689
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_4|4|TEXT BLOCK
+TEXT|\u042d\u041a\u041e\u041b\u041e\u0413\u0418\u0427\u041d\u041e\u0415 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0415 \u041c\u0410\u0421\u041b\u041e
+SRC|SUSTAINABLE RACING OIL
+RUN|0|26|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|781.893
+FIT|42.056|0|0.80|2.20|0.75|2.20|637.674
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_5|4|maximum protection and peak performance
+TEXT|\u0411\u0410\u0417\u041e\u0412\u042b\u041c \u041c\u0410\u0421\u041b\u041e\u041c (RRBO) \u041c\u0410\u041a\u0421\u0418\u041c\u0410\u041b\u042c\u041d\u0410\u042f \u0417\u0410\u0429\u0418\u0422\u0410 \u0418
+SRC|maximum protection and peak performance
+RUN|0|8|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|8|21|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|21|22|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+RUN|22|43|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|809.133
+FIT|114.056|0|1.00|1.00|0.62|2.20|686.523
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_5|5|Formulated with re-refined base oils (RRBO) for measurable CO\u2082 reduction 
+TEXT|\u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0415 \u041c\u0410\u0421\u041b\u041e \u041d\u0410 \u041e\u0421\u041d\u041e\u0412\u0415 PAO \u0418 \u0421\u041b\u041e\u0416\u041d\u042b\u0425 \u042d\u0424\u0418\u0420\u041e\u0412 \u0423\u0421\u0418\u041b\u0415\u041d\u041e \u041f\u041e\u0412\u0422\u041e\u0420\u041d\u041e \u041e\u0427\u0418\u0429\u0415\u041d\u041d\u042b\u041c
+SRC|PAO + ESTER racing oil fortified with re-refined base oil (RRBO) 
+RUN|0|28|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|28|63|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|63|72|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|805.551
+FIT|194.845|0|1.00|1.00|0.62|2.20|717.432
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_5|3|without compromising on peak performance.
+TEXT|\u0003\u0003\u0003\u041f\u0420\u0415\u0414\u0415\u041b\u042c\u041d\u0410\u042f \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u042c \u0411\u0415\u0417 \u0423\u0429\u0415\u0420\u0411\u0410 \u0414\u041b\u042f \u041c\u0410\u041a\u0421\u0418\u041c\u0410\u041b\u042c\u041d\u041e\u0419 \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u0418.
+SRC|\u0003\u0003\u0003without compromising on peak performance.
+RUN|0|70|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|809.133
+FIT|114.056|1|1.00|1.00|0.62|2.20|717.870
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_6|3|tested and proven to perform at the racing track
+TEXT|\u041d\u0410 \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0419 \u0422\u0420\u0410\u0421\u0421\u0415 \u0418 \u0414\u041e\u041a\u0410\u0417\u0410\u041b\u041e \u0421\u0412\u041e\u042e \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u042c
+SRC|tested and proven to perform at the racing track
+RUN|0|18|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|18|48|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|587.727
+FIT|186.056|0|1.00|1.00|0.62|2.20|524.030
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_6|4|Validated on track via WOC's racing sponsorships 
+TEXT|\u041f\u0420\u041e\u0412\u0415\u0420\u0415\u041d\u041e \u0412 \u0420\u0410\u041c\u041a\u0410\u0425 \u0410\u0412\u0422\u041e\u0421\u041f\u041e\u0420\u0422\u0418\u0412\u041d\u042b\u0425 \u041f\u0410\u0420\u0422\u041d\u0401\u0420\u0421\u0422\u0412 WOC \u0418\u0421\u041f\u042b\u0422\u0410\u041d\u041e
+SRC|Validated through WOC's racing sponsorships 
+RUN|0|11|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|11|57|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|805.551
+FIT|114.056|0|1.00|1.00|0.62|2.20|699.803
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS|2|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|175.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|162.00|ALL
+BOX|1021.405
+FIT|316.808|0|0.80|2.20|0.62|2.20|707.106
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_8|4|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#ff0000|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_8|6|INCREASED ENGINE PERFORMANCEand decreased engine wear, even under sustained thermal stress
+TEXT|\u041f\u041e\u0412\u042b\u0428\u0410\u0415\u0422 \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u042c \u0414\u0412\u0418\u0413\u0410\u0422\u0415\u041b\u042f \u0418\u0003\u0421\u041d\u0418\u0416\u0410\u0415\u0422 \u0415\u0413\u041e \u0418\u0417\u041d\u041e\u0421 \u0414\u0410\u0416\u0415 \u041f\u0420\u0418 \u0414\u041b\u0418\u0422\u0415\u041b\u042c\u041d\u042b\u0425 \u0412\u042b\u0421\u041e\u041a\u0418\u0425 \u0422\u0415\u041f\u041b\u041e\u0412\u042b\u0425 \u041d\u0410\u0413\u0420\u0423\u0417\u041a\u0410\u0425
+SRC|INCREASED ENGINE PERFORMANCE\u0003and decreased engine wear, even under sustained thermal stress
+RUN|0|22|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|22|99|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|970.827
+FIT|186.056|1|1.00|1.00|0.62|2.20|926.672
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_9|5|SUSTAINABILITY AND PROTECTION re-refined base oil chemistry with motorsport-grade durability
+TEXT|\u042d\u041a\u041e\u041b\u041e\u0413\u0418\u0427\u041d\u041e\u0421\u0422\u042c \u0418 \u0417\u0410\u0429\u0418\u0422\u0410\u0003\u041f\u041e\u0412\u0422\u041e\u0420\u041d\u041e \u041e\u0427\u0418\u0429\u0415\u041d\u041d\u041e\u0415 \u0411\u0410\u0417\u041e\u0412\u041e\u0415 \u041c\u0410\u0421\u041b\u041e \u0418 \u0414\u041e\u041b\u0413\u041e\u0412\u0415\u0427\u041d\u041e\u0421\u0422\u042c \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0413\u041e \u0423\u0420\u041e\u0412\u041d\u042f
+SRC|SUSTAINABILITY AND PROTECTION \u0003re-refined base oil chemistry with motorsport-grade durability
+RUN|0|22|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|22|88|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|910.066
+FIT|258.056|1|1.00|1.00|0.62|2.20|854.924
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_9|2|key benefits
+TEXT|\u041a\u041b\u042e\u0427\u0415\u0412\u042b\u0415 \u041f\u0420\u0415\u0418\u041c\u0423\u0429\u0415\u0421\u0422\u0412\u0410
+SRC|key benefits
+RUN|0|21|224.00|1|NotoSans-LightItalic;NotoSans-Italic|#ff0000|0.00|191.00|ALL
+BOX|1523.969
+FIT|157.008|0|0.80|2.20|0.62|2.20|1288.930
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION|2|product application
+TEXT|\u041f\u0420\u0418\u041c\u0415\u041d\u0415\u041d\u0418\u0415\u000d\u041f\u0420\u041e\u0414\u0423\u041a\u0422\u0410
+SRC|product\u000dapplication
+RUN|0|19|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+BOX|1021.405
+FIT|289.158|1|0.80|2.20|0.62|2.20|947.990
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_11|3|ENGINEERED FOR TRACK CONDITIONS
+TEXT|\u0421\u041e\u0417\u0414\u0410\u041d\u041e\u0003\u0414\u041b\u042f \u0413\u041e\u041d\u041e\u0427\u041d\u041e\u0419 \u0422\u0420\u0410\u0421\u0421\u042b\u0003
+SRC|ENGINEERED \u0003FOR TRACK CONDITIONS\u0003
+RUN|0|27|100.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|100.00|ALL
+RUN|27|28|100.00|0|Geogrotesque-Rg|#ffffff|0.00|100.00|ALL
+BOX|750.816
+FIT|270.093|1|0.80|2.20|0.62|2.20|524.652
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_11|2|  race-bred performance with road-going reliability and e-fuel compatible
+TEXT|\u000d\u000d\u0003\u0003\u0413\u041e\u041d\u041e\u0427\u041d\u042b\u0415 \u0425\u0410\u0420\u0410\u041a\u0422\u0415\u0420\u0418\u0421\u0422\u0418\u041a\u0418 \u0418 \u041d\u0410\u0414\u0401\u0416\u041d\u041e\u0421\u0422\u042c \u041d\u0410 \u041e\u0411\u042b\u0427\u041d\u041e\u0419 \u0414\u041e\u0420\u041e\u0413\u0415
+SRC|\u000d\u000d\u0003\u0003race-bred performance with road-going reliability 
+RUN|0|13|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|13|29|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|29|30|60.00|0|Geogrotesque-Rg|#ffffff|0.00|-|ALL
+RUN|30|51|60.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|51|58|60.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+BOX|750.816
+FIT|185.572|1|1.00|1.00|0.62|2.20|686.768
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_12|3|OPTIMAL FLUIDITY 
+TEXT|\u041e\u041f\u0422\u0418\u041c\u0410\u041b\u042c\u041d\u0410\u042f \u0422\u0415\u041a\u0423\u0427\u0415\u0421\u0422\u042c \u0412\u042f\u0417\u041a\u041e\u0421\u0422\u042c\u000d\u0003\u0003
+SRC|OPTIMAL FLUIDITY\u000d\u0003\u0003
+RUN|0|30|100.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|100.00|ALL
+RUN|30|33|100.00|0|Geogrotesque-Rg|#ffffff|0.00|100.00|ALL
+BOX|586.260
+FIT|170.093|1|1.00|1.00|0.62|2.20|373.440
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_13|3|EXCELLENT WEAR PROTECTION 
+TEXT|\u041f\u0420\u0415\u0412\u041e\u0421\u0425\u041e\u0414\u041d\u0410\u042f \u0417\u0410\u0429\u0418\u0422\u0410 \u041e\u0422
+SRC|EXCELLENT WEAR PROTECTION 
+RUN|0|22|100.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|100.00|ALL
+BOX|774.104
+FIT|170.093|0|1.00|1.00|0.62|2.20|726.441
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_13|2|  proven performance under the most severe operating conditions
+TEXT|\u000d\u000d\u0003\u0418\u0417\u041d\u041e\u0421\u0410 \u0414\u041e\u041a\u0410\u0417\u0410\u041d\u041d\u0410\u042f \u042d\u0424\u0424\u0415\u041a\u0422\u0418\u0412\u041d\u041e\u0421\u0422\u042c \u0412 \u0421\u0410\u041c\u042b\u0425 \u0421\u0423\u0420\u041e\u0412\u042b\u0425 \u0423\u0421\u041b\u041e\u0412\u0418\u042f\u0425 \u042d\u041a\u0421\u041f\u041b\u0423\u0410\u0422\u0410\u0426\u0418\u0418
+SRC|\u000d\u000d\u0003proven performance under the most severe operating conditions
+RUN|0|21|45.00|0|NotoSans-Regular;Noto Sans|#ffffff|0.00|-|ALL
+RUN|21|72|45.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|775.821
+FIT|85.542|1|0.80|2.20|0.76|2.20|723.422
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|2|product TECHNICALITIES
+TEXT|\u0422\u0415\u0425\u041d\u0418\u0427\u0415\u0421\u041a\u0418\u0415\u000d\u0425\u0410\u0420\u0410\u041a\u0422\u0415\u0420\u0418\u0421\u0422\u0418\u041a\u0418
+SRC|product\u000dTECHNICALITIES
+RUN|0|11|170.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|170.00|ALL
+RUN|11|26|125.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1203.404
+FIT|243.795|1|0.80|2.20|0.62|2.20|842.285
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_15|2|Composed of 
+TEXT|\u0421\u041e\u0421\u0422\u0410\u0412
+SRC|Composed of 
+RUN|0|6|150.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1174.697
+FIT|105.139|0|0.80|2.20|0.62|2.20|913.571
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_15|3|\u27a1 PAO synthetic base oil  \u27a1 Fortified with ESTER \u27a1 re-refined base oil (RRBO)
+TEXT|\u27a1 \u0421\u0418\u041d\u0422\u0415\u0422\u0418\u0427\u0415\u0421\u041a\u041e\u0415 \u0411\u0410\u0417\u041e\u0412\u041e\u0415 \u041c\u0410\u0421\u041b\u041e PAO\u000d\u27a1 \u0421\u041b\u041e\u0416\u041d\u042b\u0415 \u042d\u0424\u0418\u0420\u042b\u000d\u27a1 \u041f\u041e\u0412\u0422\u041e\u0420\u041d\u041e \u041e\u0427\u0418\u0429\u0415\u041d\u041d\u041e\u0415 \u0411\u0410\u0417\u041e\u0412\u041e\u0415 \u041c\u0410\u0421\u041b\u041e (RRBO)
+SRC|\u27a1 PAO synthetic base oil \u000d\u27a1 Fortified with ESTER\u000d\u27a1 re-refined base oil (RRBO)
+RUN|0|2|54.00|0|EmojiOneColor|#ffffff|0.00|-|ALL
+RUN|2|33|54.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|33|36|54.00|0|EmojiOneColor|#ffffff|0.00|-|ALL
+RUN|36|49|54.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+RUN|49|52|54.00|0|EmojiOneColor|#ffffff|0.00|-|ALL
+RUN|52|91|54.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|803.644
+FIT|177.760|1|0.80|2.20|0.74|2.20|716.926
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_16|2|Colour:
+TEXT|\u0426\u0412\u0415\u0422:
+SRC|Colour:
+RUN|0|5|150.00|1|NotoSans-SemiBoldItalic;NotoSans-BoldItalic|#ffffff|0.00|125.00|ALL
+BOX|1174.697
+FIT|105.139|0|0.80|2.20|0.62|2.20|544.686
+ENDLAYER
+LAYER|EN_CH_PRO RACING ESTER 0W-40 MS_16|3|Dark Green 
+TEXT|\u0422\u0401\u041c\u041d\u041e-\u0417\u0415\u041b\u0401\u041d\u042b\u0419
+SRC|Dark Green 
+RUN|0|13|54.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#ffffff|0.00|-|ALL
+BOX|378.670
+FIT|37.850|0|0.80|2.20|0.68|2.20|281.417
+ENDLAYER

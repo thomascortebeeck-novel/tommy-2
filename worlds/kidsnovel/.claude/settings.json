@@ -1,0 +1,52 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(node *)",
+      "Bash(firebase *)",
+      "Bash(gcloud *)"
+    ],
+    "deny": [
+      "Bash(rm -rf /)",
+      "Bash(rm -rf /*)",
+      "Bash(git push --force origin main)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean -f *)",
+      "Bash(DROP TABLE*)",
+      "Bash(* --no-verify *)",
+      "Bash(*api.resend.com*)",
+      "Bash(*resend.emails.send*)",
+      "Bash(*RESEND_API_KEY*)",
+      "WebFetch(domain:api.resend.com)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "input=$(cat); echo \"$input\" | grep -qiE '(api\\.resend\\.com|resend\\.emails\\.send|sendEmail\\(|send_email\\(|/emails/send|/notify/email|RESEND_API_KEY)' && echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"AI agents are NOT permitted to send emails to kidsnovel users. Only human admins may trigger user-facing email sends (Resend or internal email endpoints). Reading templates, reviewing logs, and editing email code is fine — execution is what is blocked. If you need to test an email flow, ask a human admin to run the command. See CLAUDE.md > Email Safety.\"}}' || true",
+            "timeout": 5,
+            "statusMessage": "Checking email-send safety..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd C:/Users/ThomasCortebeeck/chunking_claude/kidsnovel-232100a0 && changed=$(git diff --name-only HEAD 2>/dev/null; git diff --cached --name-only 2>/dev/null; git diff --name-only 2>/dev/null) && docs_needed='' && echo \"$changed\" | grep -qE '^backend/' && docs_needed=\"$docs_needed CLAUDE.md CODING_RULES.md KIDSNOVEL_INFRASTRUCTURE.md\" ; echo \"$changed\" | grep -qE 'src/index\\.css|BRAND_GUIDELINES' && docs_needed=\"$docs_needed BRAND_GUIDELINES.md\" ; echo \"$changed\" | grep -qE 'src/integrations/|capacitor\\.config|firebase\\.json|firestore\\.rules' && docs_needed=\"$docs_needed CLAUDE.md KIDSNOVEL_INFRASTRUCTURE.md\" ; echo \"$changed\" | grep -qE 'src/contexts/AuthContext|src/routes/' && docs_needed=\"$docs_needed CODING_RULES.md\" ; if [ -n \"$docs_needed\" ]; then echo \"{\\\"systemMessage\\\": \\\"Reminder: Files changed that may require documentation updates. Check if these docs need updating:$docs_needed\\\"}\"; fi",
+            "timeout": 5,
+            "statusMessage": "Checking if docs need updating..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Osaka",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://osaka-camino-tapout.com/osaka",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "notes": "No reservations accepted. Multiple sources (official site, Barts Boekje) state spontaneity is paramount and reservations are not possible; walk-in only. Fails the bookable-online-with-no-upfront-payment constraint."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Osaka (Osaka-Camino-Tap Out group)",
+      "website": "https://osaka-camino-tapout.com/osaka",
+      "description": "Bar and informal restaurant in Antwerp's Theatre District with a large selection of natural wines by the bottle and a seasonal menu of Asian-leaning sharing dishes. Walk-in only, no reservations.",
+      "bookingChannel": "walk_in",
+      "bookingChannelDetails": {
+        "provider": "direct"
+      }
+    },
+    "restaurant": {
+      "name": "Osaka",
+      "address": "Bollandusstraat 17, 2000 Antwerpen, Belgium",
+      "lat": 51.2195,
+      "lng": 4.4085,
+      "priceTier": 2,
+      "descriptionEn": "A bar and informal restaurant offering a large selection of natural wines by the bottle alongside a seasonal menu of Asian-influenced sharing plates (kimchi and cheese croquettes, veggies with bagna cauda, beef tartare with coriander and sesame, sea bass ceviche, cheese and charcuterie). Minimalist, industrial space (concrete, metal, cool lighting) with signature yellow furniture; former gentlemen's club.",
+      "foodTypes": ["asian", "seafood"],
+      "themeTags": ["natural_wine", "small_plates", "casual"]
+    },
+    "imageSourceUrls": [],
+    "funFact": "The space was once a gentlemen's club (a former 'dive bar') and now wears that history with pride as a minimalist, industrial bar in Antwerp's Theatre District, its grey interior brightened by signature yellow tables and chairs.",
+    "priceBand": "€€",
+    "openingHours": {
+      "tue": "17:00-late",
+      "wed": "17:00-late",
+      "thu": "17:00-late",
+      "fri": "17:00-late",
+      "sat": "17:00-late"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Kimchi and cheese croquettes" },
+        { "name": "Veggies with bagna cauda", "dietary": ["vegetarian"] }
+      ],
+      "main": [
+        { "name": "Beef tartare with coriander and sesame" },
+        { "name": "Sea bass ceviche" }
+      ],
+      "dessert": []
+    },
+    "notes": "UNCERTAIN / needs human review: (1) BOOKING GATE FAIL - Osaka does not take reservations; walk-in only per official site and press. Marked bookableOnline:false, bookingChannel:walk_in. Do not fabricate a booking path. (2) Opening hours conflict across sources: mindtrip/newer listing says Tue-Sat kitchen & bar from 17:00; older Barts Boekje (2021) says Wed-Sat 15:00-22:00 and Sun 14:00-21:00. Used the newer Tue-Sat-from-17:00 version but human should confirm exact days/closing times. (3) lat/lng are approximate geocodes for Bollandusstraat 17, 2000 Antwerpen - verify. (4) foodTypes: cuisine is fusion 'Asian small plates' + natural wine; used 'asian' (+ 'seafood' for ceviche/sea bass). No exact 'small_plates'/'natural_wine' cuisine token exists - placed those in themeTags, not foodTypes. (5) Vegetarian/vegan options appear available (veggie dishes, cheese) but not confirmed as a formal capability - omitted from foodTypes. (6) accessibilityFlags omitted - no confirmed info. (7) No phone/email published on site; Instagram @osakaantwerp. (8) capacityMax unknown - small venue. (9) googleRating not captured."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Lively natural-wine bar with draft beer and cocktails and a social buzz; leans active but a wine bar still allows relaxed sipping."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Dishes and wine are served; guest is a spectator/diner with no participation."
+    },
+    "novelty_comfort": {
+      "value": -0.1,
+      "confidence": 0.4,
+      "rationale": "Natural wine and fusion small plates (kimchi croquettes, bagna cauda) are mildly novel/experimental, but the casual sharing format feels familiar."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward 'drinking food' paired with expressive natural wines; sensory and indulgent rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Buzzy dive-bar energy and social crowd push toward lively, tempered by the small minimalist room."
+    }
+  }
+}

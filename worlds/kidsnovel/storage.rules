@@ -1,0 +1,51 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Character images — authenticated users can upload to their own folder
+    match /characters/{userId}/{allPaths=**} {
+      allow read: if true;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Profile images
+    match /profile-images/{userId}/{allPaths=**} {
+      allow read: if true;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Ticket images
+    match /ticket-images/{userId}/{allPaths=**} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Story images, covers — public read, backend writes only
+    match /story-images/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /story-covers/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Style example images — public read
+    match /style-examples/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // PDFs — authenticated read only, backend writes
+    match /pdfs/{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Deny all other access
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

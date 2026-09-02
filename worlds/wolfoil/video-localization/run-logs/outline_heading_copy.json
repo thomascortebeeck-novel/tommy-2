@@ -1,0 +1,231 @@
+{
+ "generated_by": "import_client_copy wave 3 (outline-heading copy handoff)",
+ "purpose": [
+  "Copy source for scripts/ae_rebuild_outline_headings.jsx for headings that",
+  "have NO editable text layer anywhere in the project, so the rebuild's",
+  "layer-based lookup finds nothing and skips with 'no bound copy'.",
+  "The importer cannot fix these by registering a workbook unit: the apply",
+  "addresses layers as comp.layer(job.index) and MISSes when the index is not",
+  "an existing TextLayer, and neither make_apply nor ae_apply_workbook.jsx can",
+  "CREATE a layer. Only the rebuild creates text layers (addText/addBoxText),",
+  "so the rebuild is the only place this copy can enter the project.",
+  "Read this file keyed by (title_precomp + deliverable_comp) -- NOT by comp",
+  "name alone: see name_collision_warning below."
+ ],
+ "en_verified_against": [
+  "The client's own EN master mp4s in",
+  "packages/EN-masters/CH_product_display/<product>/<comp>.mp4, frame at t=6s.",
+  "Each en_heading below was read off that frame, and independently confirmed",
+  "by glyph-contour arithmetic over inventory/_outline_census_CH_e_pulse.json",
+  "(e.g. PROPER = 11 masks = P2+R2+O2+P2+E1+R2)."
+ ],
+ "name_collision_warning": [
+  "The E-PULSE project contains TWO comps named CH_E-PULSE_<n>_TITLE, one per",
+  "product (LC COOLANT and MULTI E-ATF FLUID). ae_rebuild_outline_headings.jsx",
+  "builds parentsOf keyed by comp NAME (line ~185), so both title precomps",
+  "share one parent pool containing the layers of BOTH deliverable comps.",
+  "For _6 that is not cosmetic: LC COOLANT_6 reads GREAT CORROSION PROTECTION",
+  "and MULTI E-ATF FLUID_6 reads SUPERIOR CORROSION PROTECTION -- different",
+  "words, different translations. Only LC COOLANT_6 has a bound text layer, so",
+  "a name-keyed lookup will hand the FLUID_6 artwork the LC COOLANT wording",
+  "(IT: 'OTTIMA' where the master says 'PROTEZIONE SUPERIORE'). Resolve the",
+  "title precomp by the layer reference that embeds it, or key off this file.",
+  "Flagged from code reading, not from a render -- please confirm in AE."
+ ],
+ "headings": [
+  {
+   "deliverable_comp": "EN_CH_E-PULSE LC COOLANT_5",
+   "title_precomp": "CH_E-PULSE_5_TITLE",
+   "en_heading": "PROPER ELECTRICAL CHARACTERISTICS",
+   "en_lines": [
+    "PROPER",
+    "ELECTRICAL",
+    "CHARACTERISTICS"
+   ],
+   "outline_masks_per_line": [
+    11,
+    12,
+    19
+   ],
+   "bindable_text_layer": null,
+   "status": "SEEDED-FROM-UNMATCHED-DECK-LINE",
+   "translations": {
+    "NL": "JUISTE ELEKTRISCHE EIGENSCHAPPEN",
+    "FR": "CARACTÉRISTIQUES ÉLECTRIQUES APPROPRIÉES",
+    "ES": "LAS CARACTERÍSTICAS ELÉCTRICAS ADECUADAS",
+    "IT": "CARATTERISTICHE ELETTRICHE ADEGUATE",
+    "DE": "GEEIGNETE ELEKTRISCHE EIGENSCHAFTEN",
+    "RU": "ОПТИМАЛЬНЫЕ ЭЛЕКТРИЧЕСКИЕ ХАРАКТЕРИСТИКИ"
+   },
+   "nl_harmonised": {
+    "was": "JUISTE ELEKTRISCHE KENMERKEN",
+    "now": "JUISTE ELEKTRISCHE EIGENSCHAPPEN",
+    "why": "CH_E-PULSE_5_TITLE is ONE shared comp and both products render the IDENTICAL English \"PROPER ELECTRICAL CHARACTERISTICS\" (verified in both EN masters: delivery/_reports/audit_champion/pair_EPULSE_5_headings.png). FR/ES/IT/DE/RU translations are byte-identical across the two products; ONLY NL differed (KENMERKEN vs EIGENSCHAPPEN). Five languages agreeing and one disagreeing on identical source text is translator variance, not a product distinction -- so the fix is to pick one reading, NOT to un-share the comp. EIGENSCHAPPEN chosen: it is the standard Dutch technical term for electrical properties and it matches the German EIGENSCHAFTEN the same translator used for the same string.",
+    "contrast": "CH_E-PULSE_6_TITLE is the opposite case and must stay un-shared: there the ENGLISH itself differs (GREAT vs SUPERIOR CORROSION PROTECTION) and ALL SIX languages differ accordingly."
+   },
+   "note": "Outline art with no text layer, so the importer could not bind this line and reported it in workbooks-client/_unmatched_<LANG>.csv every run. Copy taken verbatim from that report -- the client's own translation, not a new one."
+  },
+  {
+   "deliverable_comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+   "title_precomp": "CH_E-PULSE_5_TITLE",
+   "en_heading": "PROPER ELECTRICAL CHARACTERISTICS",
+   "en_lines": [
+    "PROPER",
+    "ELECTRICAL",
+    "CHARACTERISTICS"
+   ],
+   "outline_masks_per_line": [
+    11,
+    12,
+    19
+   ],
+   "bindable_text_layer": null,
+   "status": "SEEDED-FROM-UNMATCHED-DECK-LINE",
+   "note": "Outline art with no text layer, so the importer could not bind this line and reported it in workbooks-client/_unmatched_<LANG>.csv every run. Copy taken verbatim from that report -- the client's own translation, not a new one.",
+   "translations": {
+    "NL": "JUISTE ELEKTRISCHE EIGENSCHAPPEN",
+    "FR": "CARACTÉRISTIQUES ÉLECTRIQUES APPROPRIÉES",
+    "ES": "LAS CARACTERÍSTICAS",
+    "IT": "CARATTERISTICHE ELETTRICHE ADEGUATE",
+    "DE": "GEEIGNETE ELEKTRISCHE EIGENSCHAFTEN",
+    "RU": "ОПТИМАЛЬНЫЕ ЭЛЕКТРИЧЕСКИЕ ХАРАКТЕРИСТИКИ"
+   }
+  },
+  {
+   "deliverable_comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+   "title_precomp": "CH_E-PULSE_6_TITLE",
+   "en_heading": "SUPERIOR CORROSION PROTECTION",
+   "en_lines": [
+    "SUPERIOR",
+    "CORROSION",
+    "PROTECTION"
+   ],
+   "outline_masks_per_line": [
+    12,
+    14,
+    14
+   ],
+   "bindable_text_layer": null,
+   "status": "NEEDS-REBUILD-COPY",
+   "note": "See name_collision_warning: without it this comp inherits LC COOLANT_6's 'GREAT' wording.",
+   "translations": {
+    "NL": "SUPERIEURE CORROSIEBESCHERMING",
+    "FR": "PROTECTION ANTICORROSION SUPÉRIEURE",
+    "ES": "PROTECCIÓN SUPERIOR CONTRA LA CORROSIÓN",
+    "IT": "PROTEZIONE SUPERIORE CONTRO LA CORROSIONE",
+    "DE": "ÜBERLEGENER KORROSIONSSCHUTZ",
+    "RU": "ПРЕВОСХОДНАЯ ЗАЩИТА ОТ КОРРОЗИИ"
+   }
+  },
+  {
+   "deliverable_comp": "EN_CH_E-PULSE LC COOLANT_6",
+   "title_precomp": "CH_E-PULSE_6_TITLE",
+   "en_heading": "GREAT CORROSION PROTECTION",
+   "en_lines": [
+    "Great",
+    "CORROSION",
+    "PROTECTION"
+   ],
+   "outline_masks_per_line": [
+    7,
+    14,
+    14
+   ],
+   "bindable_text_layer": "EN_CH_E-PULSE LC COOLANT_6::4::SUPERIOR CORROSION PROTECTION",
+   "status": "ALREADY-BOUND",
+   "note": "Bound by the importer's INFERRED pass: the hidden text layer still carries the stale SUPERIOR wording while the artwork (and the EN master) spell GREAT. Listed here so the rebuild can disambiguate the shared title-precomp name rather than guess.",
+   "translations": {
+    "NL": "UITSTEKENDE CORROSIEBESCHERMING",
+    "FR": "BONNE PROTECTION ANTICORROSION",
+    "ES": "EXCELENTE PROTECCIÓN CONTRA LA CORROSIÓN",
+    "IT": "OTTIMA PROTEZIONE CONTRO LA CORROSIONE",
+    "DE": "HERVORRAGENDER KORROSIONSSCHUTZ",
+    "RU": "ЭФФЕКТИВНАЯ ЗАЩИТА ОТ КОРРОЗИИ"
+   }
+  },
+  {
+   "deliverable_comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+   "title_precomp": "CH_E-PULSE_9_TITLE",
+   "title_precomp_id": 8428,
+   "en_heading": "FRICTION PERFORMANCE",
+   "en_lines": [
+    "FRICTION",
+    "PERFORMANCE"
+   ],
+   "outline_masks_per_line": [
+    10,
+    16
+   ],
+   "bindable_text_layer": null,
+   "status": "SEEDED-FROM-UNMATCHED-DECK-LINE",
+   "note": "Outline art with no text layer, so the importer could not bind this line and reported it in workbooks-client/_unmatched_<LANG>.csv every run. Copy taken verbatim from that report -- the client's own translation, not a new one.",
+   "mechanism": "The two CH_E-PULSE_9_TITLE comps are separate items (ids 7490 = LC COOLANT_9, 8428 = MULTI E-ATF FLUID_9) holding IDENTICAL artwork: three solids, SMOOTH (8 masks) / FRICTION (10) / PERFORMANCE (16), every one enabled with Stroke End = 1. The ONLY difference is that in id 8428 the SMOOTH solid is held at a static OPACITY OF 0 and the embedding layer in EN_CH_E-PULSE MULTI E-ATF FLUID_9 sits 160 px (one row of leading) higher to close the hole. All three solids are collectively NAMED 'SMOOTH FRICTION PERFORMANCE Outlines' in BOTH comps, so the layer NAME is not the copy and never was -- that name is exactly what produced the wrong client question. ae_rebuild_outline_headings.jsx now skips a statically-opacity-0 outline solid (drawsInk()), so this heading rebuilds over TWO rows, not three.",
+   "bound_by": "item.id -- sidecarFor() matches on the deliverable comps that EMBED this title precomp, and that parent pool is built from parentsOf[comp.id]. Comp NAME is never the key: 'CH_E-PULSE_9_TITLE' names two different comps.",
+   "translations": {
+    "NL": "WRIJVINGSPRESTATIES",
+    "FR": "PERFORMANCE ANTI-FROTTEMENT",
+    "ES": "COMPORTAMIENTO FRENTE A LA FRICCIÓN",
+    "IT": "PRESTAZIONI DI ATTRITO",
+    "DE": "REIBUNGSVERHALTEN",
+    "RU": "ОПТИМАЛЬНЫЕ ФРИКЦИОННЫЕ ХАРАКТЕРИСТИКИ"
+   }
+  },
+  {
+   "deliverable_comp": "EN_CH_PRO RACING ESTER 0W-40 MS_4",
+   "title_precomp": "EN_CH_PRO RACING ESTER 10W-60 FS_4_title",
+   "en_heading": "SUSTAINABLE RACING OIL",
+   "en_lines": [
+    "SUSTAINABLE RACING OIL"
+   ],
+   "status": "SEEDED-FROM-APPLY-INPUT",
+   "note": "Outline art with no editable text layer anywhere in the project, so the rebuild skipped it with 'no bound copy'. Copy lifted verbatim from the TEXT| line the apply bound to the unreachable layer under the artwork -- the client's own translation, not a new one. One shared title precomp (id 9814) serves both products and both decks give the same words in all six languages.",
+   "translations": {
+    "NL": "DUURZAME RACE-OLIE",
+    "FR": "HUILE DE COMPÉTITION DURABLE",
+    "ES": "ACEITE DE COMPETICIÓN SOSTENIBLE",
+    "IT": "OLIO DA GARA SOSTENIBILE",
+    "DE": "NACHHALTIGES RENNÖL",
+    "RU": "ЭКОЛОГИЧНОЕ ГОНОЧНОЕ МАСЛО"
+   }
+  },
+  {
+   "deliverable_comp": "EN_CH_PRO RACING ESTER 10W-60 FS_4",
+   "title_precomp": "EN_CH_PRO RACING ESTER 10W-60 FS_4_title",
+   "en_heading": "SUSTAINABLE RACING OIL",
+   "en_lines": [
+    "SUSTAINABLE RACING OIL"
+   ],
+   "status": "SEEDED-FROM-APPLY-INPUT",
+   "note": "Outline art with no editable text layer anywhere in the project, so the rebuild skipped it with 'no bound copy'. Copy lifted verbatim from the TEXT| line the apply bound to the unreachable layer under the artwork -- the client's own translation, not a new one. One shared title precomp (id 9814) serves both products and both decks give the same words in all six languages.",
+   "translations": {
+    "NL": "DUURZAME RACE-OLIE",
+    "FR": "HUILE DE COMPÉTITION DURABLE",
+    "ES": "ACEITE DE COMPETICIÓN SOSTENIBLE",
+    "IT": "OLIO DA GARA SOSTENIBILE",
+    "DE": "NACHHALTIGES RENNÖL",
+    "RU": "ЭКОЛОГИЧНОЕ ГОНОЧНОЕ МАСЛО"
+   }
+  }
+ ],
+ "client_asks": [],
+ "client_asks_closed": [
+  {
+   "deliverable_comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+   "was": "Why does the deck omit SMOOTH from 'SMOOTH FRICTION PERFORMANCE'?",
+   "ruling": "There is nothing to omit. The export renders FRICTION PERFORMANCE on two rows. The deck was correct; the .aep layer name was not evidence (R9.7).",
+   "closed": "2026-08-13",
+   "now": "bound as a normal headings[] row above"
+  }
+ ],
+ "census_false_positives": [
+  {
+   "comps": [
+    "EN_CH_PRO RACING ESTER 0W-40 MS_5_TITLE",
+    "EN_CH_PRO RACING ESTER 0W-40 MS_6_TITLE",
+    "EN_CH_PRO RACING ESTER 10W-60 FS_5_TITLE",
+    "EN_CH_PRO RACING ESTER 10W-60 FS_6_TITLE"
+   ],
+   "issue": "run-logs/untranslated_census.json lists these as NOT-TEXT client asks for PROPER ELECTRICAL CHARACTERISTICS / SUPERIOR CORROSION PROTECTION on Pro Racing frames 5 and 6. They are unused leftovers: the designer duplicated the E-PULSE title precomps into the Pro Racing project. The Pro Racing deck frames 5/6 carry entirely different copy ('PAO + Ester racing oil...', 'Validated through WOC's racing sponsorships'), which the deliverable comps' own text layers already hold and which is already translated. Do NOT put these in a client email."
+  }
+ ]
+}

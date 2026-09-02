@@ -1,0 +1,120 @@
+{
+  "campaign": "banking-radar",
+  "adGroups": [
+    {
+      "name": "GenAI & RAG Banking Hiring",
+      "structure": "topic + role + intent",
+      "keywords": [
+        { "text": "rag banking engineer hire", "matchType": "exact" },
+        { "text": "genai skills banking", "matchType": "broad" },
+        { "text": "prompt engineering financial services", "matchType": "phrase" },
+        { "text": "llm skills banking workforce", "matchType": "broad" },
+        { "text": "genai banking skills assessment", "matchType": "phrase" }
+      ],
+      "ad": {
+        "headlines": [
+          "RAG Skills in Banking: +449%",
+          "GenAI Hiring Signals in FS",
+          "Is Your Bank Ready for AI?"
+        ],
+        "descriptions": [
+          "Every GenAI skill in US banking doubled in a year. See the full signal picture before it becomes consensus.",
+          "1.48M postings reveal where AI skills are emerging in banking. Understand the shift before your competitors do."
+        ],
+        "landingPage": "http://localhost:3000/market/banking?utm_source=google-ads&utm_medium=cpc&utm_campaign=banking-radar&utm_content=genai-rag-hiring"
+      }
+    },
+    {
+      "name": "Compliance Skills Demand",
+      "structure": "topic + role + intent",
+      "keywords": [
+        { "text": "compliance skills banking demand", "matchType": "exact" },
+        { "text": "banking compliance upskilling", "matchType": "phrase" },
+        { "text": "compliance analyst skills gap financial services", "matchType": "broad" },
+        { "text": "regulatory skills banking workforce", "matchType": "phrase" },
+        { "text": "compliance workforce planning bank", "matchType": "broad" }
+      ],
+      "ad": {
+        "headlines": [
+          "Compliance Now #2 Banking Skill",
+          "4 Years of Regulatory Shift",
+          "Banking Compliance Skills Radar"
+        ],
+        "descriptions": [
+          "Compliance is now banking's #2 in-demand skill — up +3.3pp since 2021. See what your sector is hiring for.",
+          "Four consecutive years of compliance demand growth. Find out what skills are rising and what's falling in US banking."
+        ],
+        "landingPage": "http://localhost:3000/market/banking?utm_source=google-ads&utm_medium=cpc&utm_campaign=banking-radar&utm_content=compliance-skills"
+      }
+    },
+    {
+      "name": "Banking Skills Assessment & Gap",
+      "structure": "role + intent + outcome",
+      "keywords": [
+        { "text": "banking skills gap assessment", "matchType": "exact" },
+        { "text": "workforce skills intelligence banking", "matchType": "phrase" },
+        { "text": "skills gap analysis financial services", "matchType": "broad" },
+        { "text": "bank workforce capability assessment", "matchType": "phrase" },
+        { "text": "financial services talent skills mapping", "matchType": "broad" }
+      ],
+      "ad": {
+        "headlines": [
+          "What Skills Does Your Bank Need?",
+          "Banking Workforce Intelligence",
+          "Skills Gap: US Banking Sector"
+        ],
+        "descriptions": [
+          "Hiring data shows where demand is moving. Skills Intelligence shows whether your workforce can meet it. Start with the radar.",
+          "From Excel to RAG — banking's skill demands shifted sharply. See where the gaps are forming and what to do about them."
+        ],
+        "landingPage": "http://localhost:3000/market/banking?utm_source=google-ads&utm_medium=cpc&utm_campaign=banking-radar&utm_content=skills-assessment"
+      }
+    },
+    {
+      "name": "ML & Data Skills in Banking",
+      "structure": "topic + sector + intent",
+      "keywords": [
+        { "text": "machine learning banking workforce", "matchType": "phrase" },
+        { "text": "ml skills financial services hiring", "matchType": "broad" },
+        { "text": "data science banking talent", "matchType": "phrase" },
+        { "text": "mlops banking engineer upskill", "matchType": "exact" },
+        { "text": "banking ml penetration benchmark", "matchType": "broad" }
+      ],
+      "ad": {
+        "headlines": [
+          "ML Hiring in Banking: 2.7× Avg",
+          "Data Skills Gap in Banking",
+          "Banking Sector ML Intelligence"
+        ],
+        "descriptions": [
+          "US banking ML penetration runs at 2.7× the all-industry average. See which skills are driving growth and where gaps are forming.",
+          "MLOps up 43%, Databricks up 46%. The market is moving to AI deployment — see the full skill picture for US banking."
+        ],
+        "landingPage": "http://localhost:3000/market/banking?utm_source=google-ads&utm_medium=cpc&utm_campaign=banking-radar&utm_content=ml-data-skills"
+      }
+    },
+    {
+      "name": "Workforce Transformation Banking",
+      "structure": "topic + outcome + role",
+      "keywords": [
+        { "text": "banking workforce transformation strategy", "matchType": "broad" },
+        { "text": "excel decline banking skills shift", "matchType": "phrase" },
+        { "text": "stakeholder management banking hire", "matchType": "exact" },
+        { "text": "future skills banking sector", "matchType": "broad" },
+        { "text": "banking skills intelligence platform", "matchType": "phrase" }
+      ],
+      "ad": {
+        "headlines": [
+          "Excel Is Falling in Banking",
+          "What Banking Is Actually Hiring",
+          "Banking Skills: What's Rising?"
+        ],
+        "descriptions": [
+          "Excel fell −2.0pp — the biggest single-skill drop in US banking. See what's replacing it and what this means for your workforce.",
+          "1.48M postings reveal a quiet redesign of the banking workforce. See where skills are shifting before your hiring strategy falls behind."
+        ],
+        "landingPage": "http://localhost:3000/market/banking?utm_source=google-ads&utm_medium=cpc&utm_campaign=banking-radar&utm_content=workforce-transformation"
+      }
+    }
+  ]
+}

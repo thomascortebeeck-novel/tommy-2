@@ -1,0 +1,41 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Cards & Eyebrow" subtitle="Light, dark, aurora & glass surfaces + section eyebrow" -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;font-family:var(--tw-font-sans);background:var(--tw-paper-50);padding:24px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .t{font-size:18px;font-weight:600;margin:8px 0 4px}
+  .m{font-size:13px;color:var(--tw-text-muted)}
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+</head><body>
+<div id="root"></div>
+<script type="text/babel">
+  const { Card, Eyebrow } = window.TechWolfDesignSystem_acad32;
+  ReactDOM.createRoot(document.getElementById("root")).render(
+    <div className="grid">
+      <Card variant="light" interactive>
+        <Eyebrow>Skills intelligence</Eyebrow>
+        <div className="t">Look inward</div>
+        <div className="m">A dynamic, evidence-based view of your talent supply and demand.</div>
+      </Card>
+      <Card variant="dark">
+        <Eyebrow tone="accent">Work intelligence</Eyebrow>
+        <div className="t" style={{color:'#fff'}}>Look outward</div>
+        <div className="m" style={{color:'var(--tw-slate-300)'}}>Where AI can automate, augment or boost — at task level.</div>
+      </Card>
+      <Card variant="aurora">
+        <Eyebrow tone="accent">Market intelligence</Eyebrow>
+        <div className="t" style={{color:'#fff'}}>Look forward</div>
+        <div className="m" style={{color:'var(--tw-slate-300)'}}>Where the labour market and competitors are heading.</div>
+      </Card>
+      <Card variant="glass" style={{background:'var(--tw-ink-800)'}}>
+        <Eyebrow tone="invert">Glass overlay</Eyebrow>
+        <div className="t" style={{color:'#fff'}}>Floating panel</div>
+        <div className="m" style={{color:'var(--tw-slate-300)'}}>Translucent blur, for UI over imagery.</div>
+      </Card>
+    </div>
+  );
+</script>
+</body></html>

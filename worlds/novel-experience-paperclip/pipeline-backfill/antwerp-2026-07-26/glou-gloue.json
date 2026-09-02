@@ -1,0 +1,87 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Glou Gloue",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://glouglou-borgerhout.be/nl",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "resengo",
+      "bookingUrl": "https://wwc.resengo.com/Glou-Glou_Borgerhout"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Glou Glou - Bar à Faim",
+      "phone": "+32 3 765 97 76",
+      "website": "https://glouglou-borgerhout.be/nl",
+      "description": "Gastronomic natural-wine bar in Borgerhout combining a casual bar-à-vin vibe with modern bistro sharing plates.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "resengo",
+        "bookingUrl": "https://wwc.resengo.com/Glou-Glou_Borgerhout"
+      }
+    },
+    "restaurant": {
+      "name": "Glou Glou",
+      "lat": 51.2116,
+      "lng": 4.4338,
+      "priceTier": 3,
+      "address": "Moorkensplein 27, 2140 Borgerhout (Antwerpen), Belgium",
+      "descriptionNl": "Glou Glou is een gastronomische wijnbar in het hart van Borgerhout die het casual sfeertje van een bar à vin combineert met gerechten om te delen. Chef Christophe Van Remoortere brengt een moderne bistrotkeuken met wereldse invloeden en dagverse producten, met een uitgebreide kaart biodynamische en natuurlijke wijnen.",
+      "descriptionEn": "Glou Glou is a gastronomic wine bar in the heart of Borgerhout that pairs the casual feel of a bar à vin with sharing plates. Chef Christophe Van Remoortere serves modern bistro cooking with global influences and day-fresh produce, alongside an extensive list of biodynamic and natural wines.",
+      "foodTypes": ["french", "belgian", "tapas", "seafood"],
+      "themeTags": ["wine_bar", "natural_wine", "cozy", "plants", "sharing_plates"]
+    },
+    "funFact": "\"Glou glou\" is French for the glugging sound of wine pouring from a bottle; in natural-wine slang it means a light, easy-drinking wine with low alcohol and lively acidity. The bar leans on a Louis Pasteur line that wine is the healthiest, most hygienic drink there is.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "tue": "17:00-00:00",
+      "wed": "17:00-00:00",
+      "thu": "12:00-00:00",
+      "fri": "12:00-00:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Asperges met karnemelk, venkel en grijze garnalen" },
+        { "name": "Romige dragon-vichyssoise" }
+      ],
+      "main": [
+        { "name": "Langoustines met artisjok en fregola sarda" },
+        { "name": "Hanger steak tataki" }
+      ],
+      "dessert": []
+    },
+    "notes": "Requested name 'Glou Gloue' — the actual venue is spelled 'Glou Glou' (Glou Glou - Bar à Faim). Closed Mon, Sat, Sun; kitchen service Tue/Wed 17:30-21:00, Thu/Fri 12:00-14:00 & 17:30-21:00 (bar hours listed in openingHours). Booking confirmed via Resengo web widget (wwc.resengo.com/Glou-Glou_Borgerhout); Resengo standard table reservations take no upfront payment (not independently verified for this venue). Email present on site but obfuscated (Cloudflare) — not captured. priceTier/priceBand estimated (gastronomic natural-wine bar with sharing plates), not from a published menu. foodTypes: modern bistro with world influences + shared plates + natural wine; no dedicated vegetarian/vegan/wine token in vocabulary so 'natural_wine'/'wine_bar' placed in themeTags. Accessibility flags unconfirmed — omitted. gameMenu dishes are illustrative/seasonal (menu changes); dessert candidates unknown. Google rating not confirmed — omitted. Coordinates approximated from Moorkensplein, Borgerhout."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.3,
+      "confidence": 0.6,
+      "rationale": "Sit-down wine bar with relaxed bar-à-vin atmosphere; leisurely eating and drinking, not high-energy."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Food and wine are served and curated by the team; guest is a diner, no participation."
+    },
+    "novelty_comfort": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Natural/biodynamic wine focus and a seasonal modern-bistro menu with global influences lean experimental rather than familiar."
+    },
+    "heady_sensory": {
+      "value": 0.4,
+      "confidence": 0.5,
+      "rationale": "Flavour- and wine-forward, indulgent sharing plates; sensory more than cerebral, though wine appreciation adds a connoisseur angle."
+    },
+    "lively_intimate": {
+      "value": -0.2,
+      "confidence": 0.4,
+      "rationale": "Small, cozy, plant-filled space with an intimate feel, though sited in buzzy Borgerhout and framed as a social meeting place."
+    }
+  }
+}

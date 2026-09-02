@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /leaderboard/{entry} {
+      // Public reads, no client writes (writes go through submitScore only).
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Post-game 1-question feedback. Clients write directly with the SDK
+    // because the write payload is trivial and the fields are strictly
+    // validated below. No reads from the client — the collection is
+    // admin-only via the Firebase Console for aggregate analytics.
+    match /feedback/{doc} {
+      allow read: if false;
+      allow create: if
+        request.resource.data.keys().hasOnly(
+          ['deviceId', 'leaderboardId', 'fun', 'createdAt']
+        )
+        && request.resource.data.deviceId is string
+        && request.resource.data.deviceId.size() >= 8
+        && request.resource.data.deviceId.size() <= 64
+        && request.resource.data.leaderboardId is string
+        && request.resource.data.leaderboardId.size() >= 8
+        && request.resource.data.leaderboardId.size() <= 64
+        && request.resource.data.fun is int
+        && request.resource.data.fun >= 1
+        && request.resource.data.fun <= 5
+        && request.resource.data.createdAt is timestamp;
+      allow update, delete: if false;
+    }
+  }
+}

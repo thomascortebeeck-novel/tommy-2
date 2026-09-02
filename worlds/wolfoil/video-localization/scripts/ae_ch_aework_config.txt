@@ -1,0 +1,21 @@
+# The projects the RENDERER actually opens, not the client originals.
+#
+# `ae_ch_only_config.txt` points at the .aep files as Wolf Oil sent them --
+# four of the five sit in `Downloads`, with no `Assets/` folder beside them.
+# Footage resolves relative to the project file (rule 4), so a scan of those
+# copies reports every relative reference as missing, whether or not we hold
+# the file.
+#
+# `run_batch.py` renders `ae-work/<project>_<LANG>.aep`, and `ae-work/Assets/`
+# IS a sibling of those.  So this config measures what is missing at the moment
+# of rendering, which is the only number that decides what can be built.
+# NL stands in for all six: the language swap touches text, never footage.
+#
+# Output still lands in inventory/_missing_by_comp.json -- back that file up
+# before running, and keep the two results side by side.
+
+CH_e_pulse|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_NL.aep
+CH_Product_Pro_Racing|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_Pro_Racing_NL.aep
+CH_Product_Coolant_Gear|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_Coolant_Gear_NL.aep
+CH_Product_Engine_oil_HD|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_Engine_oil_HD_NL.aep
+CH_Product_OEM_Specific|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_OEM_Specific_NL.aep

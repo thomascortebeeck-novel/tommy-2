@@ -1,0 +1,113 @@
+name: E2E
+
+on:
+  # Cost policy (2026-07-17): E2E gates every PR into develop/main; the merge
+  # commit itself is covered by the nightly develop run instead of a per-push
+  # run (the PR head was just tested). workflow_dispatch for ad-hoc runs.
+  # ⚠️ BROKEN AS OF 2026-08-06 — the nightly run below has NEVER fired (zero
+  # schedule-event runs in this repo's history). GitHub runs a scheduled
+  # workflow from the DEFAULT branch's file, and this repo's default branch is
+  # the stale `feat/novel-experience-initial-build` (~332 commits behind
+  # develop) — NOT develop, as the 2026-07-17 cost-hygiene note assumed. So the
+  # per-push trigger was removed in favour of a nightly that does not exist.
+  # PRs into develop/main are still gated (below). FIX: repoint the repo's
+  # default branch to develop (admin, GitHub settings) — that also removes the
+  # `gh workflow run Deploy --ref develop` footgun. Until then, treat "nightly
+  # E2E" as absent.
+  pull_request:
+    branches: [develop, main]
+  schedule:
+    - cron: "0 3 * * *" # nightly 03:00 UTC — inert until the default branch is develop
+  workflow_dispatch:
+
+concurrency:
+  group: e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+# The former bundle-check job was removed (2026-07-17): it duplicated ci.yml's
+# bundle-size budget job on every PR.
+
+jobs:
+  e2e:
+    name: Playwright · booking funnel
+    runs-on: ubuntu-latest
+    # 290 tests on a 2-core runner; 20 min was too tight once retries kick in
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # Cache the chromium download (~130 MB) across runs; keyed on the locked
+      # Playwright version so browser bumps refresh it. System deps are not
+      # cacheable, so install-deps still runs on every hit (fast, apt-only).
+      - name: Resolve Playwright version
+        id: pw
+        run: echo "version=$(pnpm --filter @novel/web exec playwright --version | tr -d 'Version ')" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Playwright browsers
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.pw.outputs.version }}
+
+      - name: Install Playwright browsers
+        if: steps.pw-cache.outputs.cache-hit != 'true'
+        run: pnpm --filter @novel/web exec playwright install --with-deps chromium
+
+      - name: Install Playwright system deps (cache hit)
+        if: steps.pw-cache.outputs.cache-hit == 'true'
+        run: pnpm --filter @novel/web exec playwright install-deps chromium
+
+      - name: Run E2E (booking funnel + Mystery guards)
+        run: pnpm --filter @novel/web test:e2e
+
+      # Visual-regression baselines (NOVA-30, extended NOVA-268). Locks the Mystery
+      # look on the landing (hero + how-it-works) and the browse / quiz / booking
+      # funnel at mobile 390px + desktop 1440px, failing on palette/depth/layout
+      # diffs (incl. amber creep) beyond the configured threshold. Baselines are
+      # OS-specific and must be generated on Linux — see
+      # apps/web/e2e/VISUAL-SNAPSHOTS.md. Until they're committed this step is
+      # non-blocking (continue-on-error) and uploads the generated PNGs as an
+      # artifact for a maintainer to commit; flip to blocking (remove
+      # continue-on-error) once `e2e/__screenshots__/` is checked in.
+      - name: Run visual-regression snapshots (Mystery look · landing + funnel)
+        id: visual
+        continue-on-error: true
+        run: pnpm --filter @novel/web test:e2e:visual
+
+      - name: Upload visual baselines / diffs
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-snapshots
+          path: |
+            apps/web/e2e/__screenshots__/
+            apps/web/test-results/
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Upload Playwright report (traces + screenshots)
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: apps/web/playwright-report/
+          retention-days: 7
+
+      - name: Upload failure traces
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-traces
+          path: apps/web/test-results/
+          retention-days: 7

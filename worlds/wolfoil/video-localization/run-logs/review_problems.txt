@@ -1,0 +1,155 @@
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|DE|untranslated English (deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|ES|untranslated English (deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|FR|untranslated English (deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|IT|untranslated English (deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|NL|untranslated English (deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|RU|untranslated English (deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|DE|untranslated English (no apply entries; deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|ES|untranslated English (no apply entries; deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|FR|untranslated English (no apply entries; deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|IT|untranslated English (no apply entries; deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|NL|untranslated English (no apply entries; deck lines unmatched)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|RU|untranslated English (no apply entries; deck lines unmatched)
+PROBLEM|EN_CH_COOLANT_8|NL|old banner overrun confirmed by reviewer (re-render with shrink rule in tonight's chain)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_0|IT|REFIRGERANTE deck typo confirmed (task #42)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|RU|bullet 2 wraps 4 rows vs EN 2, crowds next bullet, checkbox detached (needs row repair)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_12|RU|body 5 rows vs EN 3, two extra rows beyond allowance (needs shrink-to-rows or accept call)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|DE|headline layer renders ENGLISH though apply report claims x1.00; body verbless (TRAGT on unapplied row)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|IT|same silent-paint defect: title English, body missing verb CONTRIBUISCE - dangling A
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|RU|body complete but headline stays ENGLISH - same unapplied-title defect
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|ES|garbled: heading word CORROSION stranded onto body by deck split; heading layer renders EN
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|DE|SUSPECT same class: outline heading renders EN (deck translates it); body complete - held pending zone-level check
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|DE|body drops UNBEDENKLICH (SAFE) - split onto non-rendering outline heading
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|IT|body drops SICURA (SAFE) - same class
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|NL|body drops VEILIG (SAFE) - same class
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|ALL|title layer stays EN in every language (deck gap) - FR/IT/NL retracted from reviewed-ok, held with task #44
+PROBLEM|EN_CH_PRO RACING ESTER 10W-60 FS_0|FR|stray bullet prefixes '-FORMULEE / -FAIBLE / -TESTEE (leading-dash class recurrence)
+PROBLEM|EN_CH_PRO RACING ESTER 10W-60 FS_0|NL|stray bullet prefixes '-SAMENGESTELD / -LAGE / -GETEST (leading-dash class recurrence)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|RU|mid-word break: final letter of СПЕЦИАЛИЗИРОВАННЫЕ wraps alone (word-break class)
+PROBLEM|EN_CH_OEM SPECIFIC 5W30  C2_C3_0|FR|stray leading dashes on all 4 bullets (leading-dash class)
+PROBLEM|EN_CH_OEM SPECIFIC 5W30  C2_C3_0|RU|title row 2 off right frame edge, final glyph cut (frame-edge class)
+PROBLEM|EN_CH_PRO RACING ESTER 0W-40 MS_0|FR|stray '- prefixes on bullets (leading-dash class)
+PROBLEM|EN_CH_PRO RACING ESTER 0W-40 MS_0|IT|bullet 2 wraps 4 rows consuming inter-bullet gap, bullets merge (crowding class)
+PROBLEM|EN_CH_PRO RACING ESTER 0W-40 MS_0|NL|bad deck split merges bullets + stranded segments + stray prefix
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|DE|headline clipped at frame edge + duplicate MOTOROL + bullet 3 untranslated English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|ES|bullet 3 untranslated English (deck gap: OUR COMMITMENT TO HD FLEET DECARBONISATION)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|IT|bullet 3 untranslated English (same deck gap)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|NL|bullet 3 untranslated English (same deck gap)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|RU|bullet 3 untranslated English (same deck gap)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|ES|row overruns right frame edge, final E clipped (frame-edge class)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|RU|mid-word break, final letter stranded (word-break class)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_0|DE|stray leading dashes on 3 bullets (leading-dash class)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_0|ES|bullet 2 untranslated English + bullet merge (deck split defect)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_0|IT|bullet row clipped mid-K at right edge (frame-edge class)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_0|NL|stray leading dashes on 3 bullets (leading-dash class)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|ES|row overruns right frame edge, final E clipped (shared purpose layer)
+PROBLEM|EN_CH_COOLANT_0|FR|stray '- prefix on bullet 1 (leading-dash class)
+PROBLEM|EN_CH_COOLANT_0|NL|bad deck split: headline noun missing, stranded word in bullet 1
+PROBLEM|EN_CH_COOLANT_5-COOLANT|FR|headline block + 3 icon captions + footnotes ENGLISH; only banner translated (partial deck gap)
+PROBLEM|EN_CH_COOLANT_5-COOLANT|IT|same partial-English class
+PROBLEM|EN_CH_COOLANT_5-COOLANT|NL|same partial-English class
+PROBLEM|EN_CH_OEM SPECIFIC 0W-30_0|DE|stray prefixes on all 3 bullets (leading-dash class)
+PROBLEM|EN_CH_OEM SPECIFIC 0W-30_0|FR|stray prefixes on all 3 bullets (leading-dash class)
+PROBLEM|EN_CH_OEM SPECIFIC 0W-30_0|IT|bullet 2 truncated mid-word COMMERCIALI->COM (word-cut class)
+PROBLEM|EN_CH_OEM SPECIFIC 0W-30_0|NL|stray prefixes on all 3 bullets (leading-dash class)
+PROBLEM|EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE|DE|headline ? half-clipped at right frame edge (frame-edge class)
+PROBLEM|EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE|FR|headline row runs off frame edge mid-glyph (frame-edge class)
+PROBLEM|EN_CH_PRO RACING ESTER 0W-40 MS_13|RU|body line overlaps title row - glyph collision
+PROBLEM|EN_CH_PRO RACING ESTER 10W-60 FS_12|ES|title row 4 overprints body lines - two text blocks collide
+PROBLEM|EN_CH_PRO RACING ESTER 10W-60 FS_13|ES|bullet arrows displaced to line ends instead of leading; body glued under title
+PROBLEM|EN_CH_PRO RACING ESTER 10W-60 FS_13|FR|arrow displacement to line ends, line 3 unbulleted; body glued under title
+PROBLEM|EN_CH_PRO RACING ESTER 10W-60 FS_13|IT|arrows misplaced to line ends, line 3 unbulleted; body glued under title
+PROBLEM|EN_CH_PRO RACING ESTER 10W-60 FS_13|NL|title row overprints body line 1 + arrows inline mid-text
+PROBLEM|EN_CH_PRO RACING ESTER 10W-60 FS_13|RU|body block shifted up flush under title, bullet arrows hollow vs EN solid
+PROBLEM|EN_CH_OEM SPECIFIC 0W-30_8-SPECS|IT|title row 2 clipped at right frame edge mid-word
+PROBLEM|EN_CH_COOLANT_1-PURPOSE|FR|headline hierarchy lost - display rows render body-size + extra lone DE row
+PROBLEM|EN_CH_COOLANT_1-PURPOSE|IT|headline hierarchy lost - display rows render body-size
+PROBLEM|EN_CH_COOLANT_1-PURPOSE|NL|headline hierarchy lost - display rows render body-size
+PROBLEM|EN_CH_COOLANT_4|FR|badges read bare prepositions; key words demoted to grey sub-lines
+PROBLEM|EN_CH_COOLANT_4|NL|garbled badge text glued words, dangling glycol line, overflows shape edge
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|ES|outlined heading English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|FR|outlined heading English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|DE|title stays English (bullets translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|ES|title stays English (bullets translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|FR|title English + stray leading dashes on all bullets
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|IT|title stays English (bullets translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|NL|title English + stray leading dashes on all bullets
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|IT|CLIENT-REPORTED 13 Aug: purple outline heading GREAT CORROSION PROTECTION renders English - reviewer cleared on body only, retracted
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|FR|retracted with IT: same outline-heading class, reviewer checked body only
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|NL|retracted with IT: same outline-heading class, reviewer checked body only
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|RU|retracted with IT: same outline-heading class, reviewer checked body only
+PROBLEM|EN_CH_COOLANT_5-COOLANT|DE|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_COOLANT_5-COOLANT|ES|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_COOLANT_5-COOLANT|FR|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_COOLANT_5-COOLANT|IT|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_COOLANT_5-COOLANT|NL|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_COOLANT_5-COOLANT|RU|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|DE|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|ES|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|FR|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|IT|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|NL|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_6|RU|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|DE|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|ES|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|FR|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|IT|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|NL|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_8|RU|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE LC COOLANT_9|DE|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_9|ES|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_9|FR|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_9|IT|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE LC COOLANT_9|NL|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE LC COOLANT_9|RU|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|DE|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|ES|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|FR|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|IT|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|NL|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_0|RU|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|DE|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|ES|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|IT|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|NL|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_5|RU|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|DE|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|ES|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|IT|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|NL|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_6|RU|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|DE|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|ES|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|IT|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|NL|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_7|RU|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_8|DE|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_8|ES|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_8|FR|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_8|IT|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_8|NL|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_8|RU|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_9|DE|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_9|ES|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_9|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_9|IT|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_9|NL|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_E-PULSE MULTI E-ATF FLUID_9|RU|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0|FR|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|NL|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_0|FR|HEADING AUDIT 13 Aug: heading renders English (body translated)
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|NL|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS|DE|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS|ES|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS|FR|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS|IT|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS|NL|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS|RU|HEADING AUDIT 13 Aug: whole video still English
+PROBLEM|EN_CH_OEM SPECIFIC 5W30  C2_C3_0|NL|HEADING AUDIT 13 Aug: heading renders English (body translated)

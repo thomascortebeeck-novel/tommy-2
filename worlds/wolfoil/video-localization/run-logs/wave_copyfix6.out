@@ -1,0 +1,39 @@
+[08-17 02:09:11] === wave_copyfix starting: NL,FR,ES,IT,DE,RU (deck re-import, item-aligned) ===
+[08-17 02:09:11] TOTAL                                    872    10
+[08-17 02:20:07]     project                      lg   applied  overflow
+[08-17 02:20:07]     CH_Product_Engine_oil_HD     NL        44         1
+[08-17 02:20:07]     CH_Product_Engine_oil_HD     FR        44         4
+[08-17 02:20:07]     CH_Product_Engine_oil_HD     ES        44         4
+[08-17 02:20:07]     CH_Product_Engine_oil_HD     IT        44         2
+[08-17 02:20:07]     CH_Product_Engine_oil_HD     DE        44         5
+[08-17 02:20:07]     CH_Product_Engine_oil_HD     RU        43         9
+[08-17 02:20:07]     
+[08-17 02:20:07]     totals across the run:
+[08-17 02:20:07]        accent-leading         145
+[08-17 02:20:07]        applied                263
+[08-17 02:20:07]        box-clipped            0
+[08-17 02:20:07]        chapter-uniform        24
+[08-17 02:20:07]        font-substituted       0
+[08-17 02:20:07]        frame-clipped          1
+[08-17 02:20:07]        frame-deep-shrunk      0
+[08-17 02:20:07]        missed                 0
+[08-17 02:20:07]        overflow               25
+[08-17 02:20:07]        overflow_lines         25
+[08-17 02:20:07]        paint-failed           0
+[08-17 02:20:07]        paint-swapped          0
+[08-17 02:20:07]        row-forced             8
+[08-17 02:20:07]        row-gap                0
+[08-17 02:20:07]        row-mismatch           23
+[08-17 02:20:07]        shape-wide             1
+[08-17 02:20:07]        shrunk                 125
+[08-17 02:20:08]        word-broken            0
+[08-17 02:20:08]     
+[08-17 02:20:08]     frame-clipped = 1  -- BLOCKING, these must be held
+[08-17 02:20:08]     
+[08-17 02:20:08]     problem lines (2):
+[08-17 02:20:08]         8 PROBLEM(S) -- do not render until these are answered:
+[08-17 02:20:08]         CH_Product_Engine_oil_HD NL: 1 layers render past the comp frame edge
+[08-17 02:20:08] CH_Product_Engine_oil_HD : apply exit=1, 6 of 6 .aep file(s) fresh
+[08-17 02:20:08] CH_Product_Engine_oil_HD : APPLY FAILED -- skipping this project entirely.  Rendering on
+[08-17 02:20:08] CH_Product_Engine_oil_HD : stale .aep files would reproduce the copy defect this wave
+[08-17 02:20:08] CH_Product_Engine_oil_HD : exists to remove.  See C:\Users\ThomasCortebeeck\wolfoil\video-localization\run-logs\wavecopy_20260817_020911\apply_CH_Product_Engine_oil_HD.log

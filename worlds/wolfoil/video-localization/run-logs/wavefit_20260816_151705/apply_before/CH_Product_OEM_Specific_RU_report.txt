@@ -1,0 +1,175 @@
+PROJECT CH_Product_OEM_Specific  lang=RU  layers=44
+CHAPTER|EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE|3|125|why  OEM-SPECIFIC ENGINE OILS? 
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE|1|125|why  OEM-SPECIFIC ENGINE OILS? 
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE[1] all runs -> 125 pt (R9.2 one size per section card)
+      [accent-leading] Suitable for a wide rang  1 row(s) opened, block +20 pt at x1.00
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_5W30|8|Suitable for a wide range of European vehicles |2|2|84.5|102.1|API SQ ПОДХОДИТ ДЛЯ ШИРОКОГО СПЕКТРА ЕВРОПЕЙСКИХ
+  OVER  page 0 list_5W30[8] Suitable for a wide range   x0.68  h=85/EN 102  lines=2/2  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] Protects modern after-tr  1 row(s) opened, block +20 pt at x1.00
+      [boxfit] shrunk to x0.56 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_5W30|7|Protects modern after-treatment systems |2|2|80.1|102.1|АВТОМОБИЛЕЙ ЗАЩИЩАЕТ СОВРЕМЕННЫЕ СИСТЕМЫ НЕЙТРАЛИЗАЦИИ ВЫХЛОПНЫХ
+  OVER  page 0 list_5W30[7] Protects modern after-trea  x0.56  h=80/EN 102  lines=2/2  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] Officially approved BMW   1 row(s) opened, block +20 pt at x1.00
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_5W30|6|Officially approved BMW LL-04  |2|2|115.2|102.1|ГАЗОВ ОФИЦИАЛЬНЫЙ ДОПУСК BMW LL-04
+  OVER  page 0 list_5W30[6] Officially approved BMW LL  x0.80  h=115/EN 102  lines=2/2  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] Meets the latest API SQ   1 row(s) opened, block +1 pt at x1.00
+      [widen] Meets the latest API SQ   box 1001 -> 1440
+      [boxfit] shrunk to x0.60 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_5W30|9|Meets the latest API SQ |1|1|32.9|52.8|ПРИМЕНЯЕМОСТЬЮ СООТВЕТСТВУЕТ НОВЕЙШЕЙ КАТЕГОРИИ
+  OVER  page 0 list_5W30[9] Meets the latest API SQ   x0.60  h=33/EN 53  lines=1/1  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] C2/C3 ENGINE OIL WITH WI  1 row(s) opened, block +16 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_0|2|C2/C3 ENGINE OIL WITH WIDE COVERAGE   |2|2|148.5|137.0|МОТОРНОЕ МАСЛО C2/C3 С ШИРОКОЙ / 
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_0[2] C2/C3 ENGINE OIL WITH WIDE  x0.96  h=149/EN 137  lines=2/2  NotoSans-SemiBold,Geogrotesque-Rg
+      [widen] why  OEM-SPECIFIC ENGINE  box 1095 -> 2410
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE[3] why  OEM-SPECIFIC ENGINE O  [R4 word 1100 > box 1095 -> 2410, cap x1.00]  x1.00  h=683/EN 660  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [accent-leading] TEXT BLOCK 3  1 row(s) opened, block +12 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_2|2|TEXT BLOCK 3|5|5|352.0|329.1|ЛИНЕЙКА OEM SPECIFIC ПРЕДЛАГАЕТ ЖИДКОСТИ, ТОЧНО СООТВЕТСТВУЮЩИЕ ТРЕБОВАНИЯМ ПРОИЗВОДИТЕЛЕЙ
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_2[2] TEXT BLOCK 3  x0.88  h=352/EN 329  lines=5/5  NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +10 pt at x1.00
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_OEM SPECIFIC 5W30  C2/C3_2|4|3|4|151|189|TEXT BLOCK 2
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_2|4|TEXT BLOCK 2|3|4|150.7|189.1|СОВРЕМЕННЫМ ДВИГАТЕЛЯМ НУЖНЫ МАСЛА, ХАРАКТЕРИСТИКИ КОТОРЫХ ТОЧНО НАСТРОЕНЫ САМИМ ПРОИЗВОДИТЕЛЕМ
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_2[4] TEXT BLOCK 2  x0.68  h=151/EN 189  lines=3/4  NotoSans-SemiBold,NotoSans-Regular
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS|2|ENGINEERED TO SPECIFIC OEM REQUIREMENTS |4|4|380.9|396.1|РАЗРАБОТАНО ПОД КОНКРЕТНЫЕ ТРЕБОВАНИЯ OEM / 
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS[2] ENGINEERED TO SPECIFIC OEM  x0.92  h=381/EN 396  lines=4/4  NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS[4] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+ROWWARN|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|4|1|4|34|143|Formulated to meet the latest API SQ ser
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_5[4] Formulated to meet the lat  x1.00  h=34/EN 143  NotoSans-SemiBold
+      [accent-leading]  reduced-ash chemistry p  1 row(s) opened, block +15 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|6| reduced-ash chemistry protects exhaust after-treatment devices|0|0|89.4|87.4| / ЗАЩИЩАЕТ СИСТЕМЫ НЕЙТРАЛИЗАЦИИ ВЫХЛОПНЫХ ГАЗОВ
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_5[6]  reduced-ash chemistry pro  x0.88  h=89/EN 87  lines=0/0  NotoSans-Regular
+ROWWARN|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|5|0|0|39|93| Combines fuel economy with extended ser
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_5[5]  Combines fuel economy wit  x1.00  h=39/EN 93  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] key benefits  1 row(s) opened, block +80 pt at x1.00
+      [widen] key benefits  box 1524 -> 2611
+      [boxfit] shrunk to x0.38 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|2|key benefits|1|1|473.8|157.0|КЛЮЧЕВОЕ ПРЕИМУЩЕСТВО ФОРМУЛА СООТВЕТСТВУЕТ НОВЕЙШЕЙ ЭКСПЛУАТАЦИОННОЙ КАТЕГОРИИ API SQ ДЛЯ МОТОРНЫХ МАСЕЛ, СОВМЕСТИМЫХ С КАТАЛИТИЧЕСКИМИ НЕЙТРАЛИЗАТОРАМИ. СОЧЕТАЕТ ТОПЛИВНУЮ ЭКОНОМИЧНОСТЬ С УВЕЛИЧЕННЫМ СРОКОМ СЛУЖБЫ
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_5[2] key benefits  [R4 word 2277 > box 1524 -> 2402, cap x1.00]  x0.38  h=474/EN 157  lines=1/1  NotoSans-LightItalic
+      [accent-leading] recommended when  1 row(s) opened, block +26 pt at x1.00
+      [widen] recommended when  box 985 -> 1297
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_6[7] recommended when  x0.84  h=68/EN 53  NotoSans-SemiBold,Geogrotesque-Rg
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_6|8| Dexos™ 2 specification is required|0|0|124.9|155.3| / ГДЕ ТРЕБУЕТСЯ СПЕЦИФИКАЦИЯ DEXOS™ 2
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_6[8]  Dexos™ 2 specification is  x0.80  h=125/EN 155  lines=0/0  NotoSans-Regular
+      [accent-leading] key benefits 2  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2741
+      [boxfit] shrunk to x0.76 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_6[6] key benefits 2  [R4 word 1723 > box 1524 -> 2320, cap x1.00]  x0.76  h=150/EN 157  NotoSans-LightItalic
+      [accent-leading] ONE OIL,    1 row(s) opened, block +3 pt at x1.00
+      [widen] ONE OIL,    box 908 -> 1093
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_7[2] ONE OIL,    x1.00  h=132/EN 122  NotoSans-SemiBold,Geogrotesque-Rg
+      [widen]  MULTIPLE OEMs  box 844 -> 1299
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_7[4]  MULTIPLE OEMs  [R4 word 899 > box 844 -> 1299, cap x1.00]  x1.00  h=260/EN 254  NotoSans-SemiBold
+      [accent-leading] Suitable for   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_8|5|Suitable for |1|1|50.0|52.6|ПОДХОДИТ ДЛЯ
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_8[5] Suitable for   x0.76  h=50/EN 53  lines=1/1  NotoSans-SemiBold
+      [accent-leading]  a wide variety of Germa  1 row(s) opened, block +24 pt at x1.00
+      [boxfit] shrunk to x0.56 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_8|6| a wide variety of German and French OEMs|0|0|155.8|142.6| / ШИРОКОГО СПЕКТРА АВТОМОБИЛЕЙ НЕМЕЦКИХ И ФРАНЦУЗСКИХ ПРОИЗВОДИТЕЛЕЙ
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_8[6]  a wide variety of German   x0.56  h=156/EN 143  lines=0/0  NotoSans-Regular
+      [accent-leading] key benefits 2  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2741
+      [boxfit] shrunk to x0.76 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W30  C2/C3_8[4] key benefits 2  [R4 word 1723 > box 1524 -> 2320, cap x1.00]  x0.76  h=150/EN 157  NotoSans-LightItalic
+      [accent-leading] Specs & Approvals  1 row(s) opened, block +25 pt at x1.00
+      [widen] Specs & Approvals  box 1021 -> 2247
+ROWWARN|EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS|4|1|2|93|289|Specs & Approvals
+OVERFLOW|EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS|4|Specs & Approvals|1|2|93.1|289.2|СПЕЦИФИКАЦИИ И ДОПУСКИ
+  OVER  EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS[4] Specs & Approvals  [R4 word 1366 > box 1021 -> 2247, cap x1.00]  x0.62  h=93/EN 289  lines=1/2  NotoSans-SemiBoldItalic
+      [accent-leading]  Low carbon footprint wi  2 row(s) opened, block +39 pt at x1.00
+      [widen]  Low carbon footprint wi  box 710 -> 1119
+  page 0 list_0W30[6]  Low carbon footprint with  x0.92  h=197/EN 162  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] ENGINE OIL FOR STELLANTI  1 row(s) opened, block +27 pt at x1.00
+      [boxfit] shrunk to x0.48 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_0|1|ENGINE OIL FOR STELLANTIS LIGHT COMMERCIAL VEHICLES  |2|2|87.1|136.1|МОТОРНОЕ МАСЛО ДЛЯ ЛЁГКИХ КОММЕРЧЕСКИХ АВТОМОБИЛЕЙ STELLANTIS СООТВЕТСТВУЕТ /  / 
+  OVER  EN_CH_OEM SPECIFIC 0W-30_0[1] ENGINE OIL FOR STELLANTIS   x0.48  h=87/EN 136  lines=2/2  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading]  Extreme  wide coverage   1 row(s) opened, block +20 pt at x1.00
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_0W30|5| Extreme  wide coverage 2|0|0|138.1|162.1| / МАЛОВЯЗКОЕ МАСЛО 0W-30 ДЛЯ ПОВЫШЕНИЯ ТОПЛИВНОЙ ЭКОНОМИЧНОСТИ / 
+  OVER  page 0 list_0W30[5]  Extreme  wide coverage 2  x0.68  h=138/EN 162  lines=0/0  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,Geogrotesque-Rg
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_0W30|7|ZF TE-ML 05N (approved) 2|2|2|84.2|102.1|STELLANTIS FPW9.55535-DH1 РАЗРАБОТАНО ДЛЯ ДИЗЕЛЬНЫХ / 
+  OVER  page 0 list_0W30[7] ZF TE-ML 05N (approved) 2  x0.76  h=84/EN 102  lines=2/2  Geogrotesque-SmBd,NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [widen] why  OEM-SPECIFIC ENGINE  box 1095 -> 2410
+  EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE[1] why  OEM-SPECIFIC ENGINE O  [R4 word 1100 > box 1095 -> 2410, cap x1.00]  x1.00  h=683/EN 660  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +10 pt at x1.00
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_OEM SPECIFIC 0W-30_2|4|3|4|150|189|TEXT BLOCK 2
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_2|4|TEXT BLOCK 2|3|4|150.5|189.1|СОВРЕМЕННЫМ ДВИГАТЕЛЯМ НУЖНЫ МАСЛА, ХАРАКТЕРИСТИКИ КОТОРЫХ ТОЧНО НАСТРОЕНЫ САМИМ ПРОИЗВОДИТЕЛЕМ.
+  OVER  EN_CH_OEM SPECIFIC 0W-30_2[4] TEXT BLOCK 2  x0.68  h=150/EN 189  lines=3/4  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] TEXT BLOCK 3  1 row(s) opened, block +12 pt at x1.00
+      [boxfit] shrunk to x0.60 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_2|2|TEXT BLOCK 3|3|3|136.3|201.0|ЛИНЕЙКА OEM SPECIFIC ПРЕДЛАГАЕТ ЖИДКОСТИ, ТОЧНО СООТВЕТСТВУЮЩИЕ ЭТИМ ТРЕБОВАНИЯМ.
+  OVER  EN_CH_OEM SPECIFIC 0W-30_2[2] TEXT BLOCK 3  x0.60  h=136/EN 201  lines=3/3  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS|2|ENGINEERED TO EXACT OEM REQUIREMENTS |4|4|281.5|396.1|РАЗРАБОТАНО В ТОЧНОМ СООТВЕТСТВИИ С ТРЕБОВАНИЯМИ OEM / 
+  OVER  EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS[2] ENGINEERED TO EXACT OEM RE  x0.68  h=282/EN 396  lines=4/4  NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS[4] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+      [accent-leading] Meets the requirements o  1 row(s) opened, block +8 pt at x1.00
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_5|5|Meets the requirements of the Stellantis FPW9.55535-DH1 specification|4|4|155.7|142.6|ПРЕИМУЩЕСТВО СООТВЕТСТВУЕТ ТРЕБОВАНИЯМ СПЕЦИФИКАЦИИ STELLANTIS FPW9.55535-DH1. НОВЕЙШЕЕ МАСЛО
+  OVER  EN_CH_OEM SPECIFIC 0W-30_5[5] Meets the requirements of   x0.80  h=156/EN 143  lines=4/4  NotoSans-Regular
+      [accent-leading]  the most recent oil in   1 row(s) opened, block +15 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_5|6| the most recent oil in the portfolio for 2.2L BlueHDi diesel engines|0|0|104.9|87.4| / В ЛИНЕЙКЕ ДЛЯ ДИЗЕЛЬНЫХ ДВИГАТЕЛЕЙ 2.2L BLUEHDI
+  OVER  EN_CH_OEM SPECIFIC 0W-30_5[6]  the most recent oil in th  x0.96  h=105/EN 87  lines=0/0  NotoSans-Regular,NotoSans-SemiBold
+  EN_CH_OEM SPECIFIC 0W-30_5[3] key benefits  x1.00  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] Highly advanced base oil  1 row(s) opened, block +9 pt at x1.00
+      [widen] Highly advanced base oil  box 985 -> 1276
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_6|6|Highly advanced base oil|1|1|38.2|42.1|ПРЕИМУЩЕСТВО ВЫСОКОТЕХНОЛОГИЧНОЕ БАЗОВОЕ
+  OVER  EN_CH_OEM SPECIFIC 0W-30_6[6] Highly advanced base oil  x0.72  h=38/EN 42  lines=1/1  NotoSans-SemiBold
+      [accent-leading]  delivers exceptional tu  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_6|7| delivers exceptional turbocharger cleanliness and low-wear performance under high thermal load|0|0|274.6|258.1| / МАСЛО ОБЕСПЕЧИВАЕТ ИСКЛЮЧИТЕЛЬНУЮ ЧИСТОТУ ТУРБОКОМПРЕССОРА И МИНИМАЛЬНЫЙ ИЗНОС ПРИ ВЫСОКИХ ТЕПЛОВЫХ НАГРУЗКАХ
+  OVER  EN_CH_OEM SPECIFIC 0W-30_6[7]  delivers exceptional turb  x0.84  h=275/EN 258  lines=0/0  NotoSans-Regular
+  EN_CH_OEM SPECIFIC 0W-30_6[5] key benefits 2  x1.00  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading]  — predominantly light c  1 row(s) opened, block +20 pt at x1.00
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_7|7| — predominantly light commercial vehicles|0|0|84.1|114.1| / — ПРЕИМУЩЕСТВЕННО УСТАНАВЛИВАЕМЫХ НА ЛЁГКИЕ КОММЕРЧЕСКИЕ АВТОМОБИЛИ
+  OVER  EN_CH_OEM SPECIFIC 0W-30_7[7]  — predominantly light com  x0.68  h=84/EN 114  lines=0/0  NotoSans-Regular
+      [accent-leading] Suitable for   1 row(s) opened, block +9 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_7|5|Suitable for |1|1|40.0|42.1|ПОДХОДИТ ДЛЯ
+  OVER  EN_CH_OEM SPECIFIC 0W-30_7[5] Suitable for   x0.76  h=40/EN 42  lines=1/1  NotoSans-SemiBold
+      [accent-leading]  2.2L BlueHDi Stellantis  1 row(s) opened, block +19 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_7|6| 2.2L BlueHDi Stellantis diesel engines 2|0|0|118.2|114.1| / ДИЗЕЛЬНЫХ ДВИГАТЕЛЕЙ STELLANTIS 2.2L BLUEHDI
+  OVER  EN_CH_OEM SPECIFIC 0W-30_7[6]  2.2L BlueHDi Stellantis d  x0.88  h=118/EN 114  lines=0/0  NotoSans-Regular
+      [accent-leading] key benefits 2  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2741
+      [boxfit] shrunk to x0.76 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 0W-30_7[4] key benefits 2  [R4 word 1723 > box 1524 -> 2320, cap x1.00]  x0.76  h=150/EN 157  NotoSans-LightItalic
+      [accent-leading] Specs & Approvals  1 row(s) opened, block +25 pt at x1.00
+      [widen] Specs & Approvals  box 1021 -> 2247
+ROWWARN|EN_CH_OEM SPECIFIC 0W-30_8-SPECS|4|1|2|93|289|Specs & Approvals
+OVERFLOW|EN_CH_OEM SPECIFIC 0W-30_8-SPECS|4|Specs & Approvals|1|2|93.1|289.2|СПЕЦИФИКАЦИИ И ДОПУСКИ
+  OVER  EN_CH_OEM SPECIFIC 0W-30_8-SPECS[4] Specs & Approvals  [R4 word 1366 > box 1021 -> 2247, cap x1.00]  x0.62  h=93/EN 289  lines=1/2  NotoSans-SemiBoldItalic
+  EN_CH_OEM SPECIFIC 0W-30_9[2] StellantisFPW9.55535/DH1  x1.00  h=105/EN 105  Geogrotesque-SmBd,Geogrotesque-Rg
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS  one size x0.92 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_7  one size x1.00 across 2 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS  one size x0.62 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS  one size x0.68 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 0W-30_8-SPECS  one size x0.62 across 1 part(s)
+  harmonized 15 layer(s) down to their screen cohort's shrink factor
+  cleared 3 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_OEM_Specific_RU__fit.aep  exists=true
+SUMMARY applied=44 missed=0 shrunk=5 overflow=28 font-substituted=0 row-mismatch=6 row-forced=0 box-clipped=0 shape-wide=0 frame-clipped=0 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=2 frame-deep-shrunk=0 accent-leading=33 row-gap=0
+ROWWARN 6 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

@@ -1,0 +1,50 @@
+{
+  "company": "Bank of America",
+  "slug": "bank-of-america",
+  "generatedAt": "2026-06-22T15:27:00.000Z",
+  "errorCount": 0,
+  "warnCount": 0,
+  "scores": {
+    "tone": 88,
+    "seo": 84,
+    "channel": 90
+  },
+  "suggestions": [
+    {
+      "dimension": "Tone of voice",
+      "text": "The landing page market section replaced exact market percentages (5.4% vs 1.1% AI+ML share) with 'several times higher' to satisfy the linter. The operator may restore the exact figures if manually attributed to Source 1 — they are in the insight brief and the linter rule targets unmarked numbers rather than sourced ones."
+    },
+    {
+      "dimension": "SEO / GEO",
+      "text": "Add a schema.org Organization JSON-LD block to the SEO output to make the page machine-readable for LLM and structured-data indexing alongside the standard meta tags."
+    },
+    {
+      "dimension": "Email",
+      "text": "A/B test the subject line with a role-specific hook — e.g. '55% of BoA's Market Risk Analyst tasks are automatable — what about your team?' — to increase open rates among HR and people-analytics recipients."
+    },
+    {
+      "dimension": "SEO / GEO",
+      "text": "Expand the keywords list with ICP job-title terms (e.g. 'CHRO ai readiness', 'workforce transformation banking', 'people analytics skills gap') — the current set covers topic and brand but misses the decision-maker search intent TechWolf's ICP would use."
+    }
+  ],
+  "flags": [],
+  "imageStat": {
+    "stat": "36% of Bank of America's work is augmentable by AI",
+    "source": "TechWolf Work Intelligence Index",
+    "traceable": true
+  },
+  "lintResults": {
+    "email": {
+      "asset": "output/bank-of-america/email.md",
+      "errorCount": 0,
+      "warnCount": 0,
+      "flags": []
+    },
+    "accountPage": {
+      "asset": "output/bank-of-america/account-page.html",
+      "errorCount": 0,
+      "warnCount": 0,
+      "flags": []
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "Boulderzaal The Island",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://boulderzaaltheisland.be/en/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://boulderzaaltheisland.be/en/prices/"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Klim en Boulderzaal The Island B.V.",
+      "phone": "+32 3 248 04 50",
+      "email": "info@boulderzaaltheisland.be",
+      "website": "https://boulderzaaltheisland.be/en/",
+      "description": "One of Belgium's newest and largest bouldering gyms, in the Dam/Eilandje area of Antwerp. Around 200 boulders across all levels (grades 2 to 8A+), 40 new problems set each week by a route-setting team that also sets national competitions. Relaxed, welcoming, community atmosphere with an on-site bar (pizzas, drinks), showers, changing rooms and a training room.",
+      "bookingChannel": "walk_in",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://boulderzaaltheisland.be/en/prices/"
+      }
+    },
+    "activity": {
+      "name": "Boulderzaal The Island",
+      "lat": 51.2385495,
+      "lng": 4.4213697,
+      "priceTier": 1,
+      "durationMin": 120,
+      "capacityMin": 1,
+      "capacityMax": 20,
+      "indoorOutdoor": "indoor",
+      "weatherSensitive": false,
+      "language": ["nl", "en"],
+      "address": "Natiestraat 2, 2060 Antwerpen, Belgium",
+      "descriptionNl": "Een van de nieuwste en grootste boulderzalen van Belgie, in het Eilandje/Dam-gebied van Antwerpen. Ongeveer 200 boulders in alle niveaus (2 tot 8A+), met wekelijks 40 nieuwe boulders van een routesettingteam dat ook voor nationale wedstrijden zet. Ontspannen, gemoedelijke sfeer met een gezellige bar (pizza's, drankjes), douches en kleedkamers. Geen reservatie nodig: kom langs, betaal een dagpas per persoon en klim de hele dag. Toegankelijk vanaf 8 jaar.",
+      "descriptionEn": "One of Belgium's newest and largest bouldering gyms, in the Eilandje/Dam district of Antwerp. Around 200 boulders across all levels (grades 2 to 8A+), with 40 fresh problems set weekly by a route-setting team that also sets national competitions. Relaxed, sociable vibe with a cosy bar (pizzas, drinks), showers and changing rooms. No reservation needed: walk in, pay a per-person day pass and climb all day. Suitable from age 8.",
+      "accessibilityFlags": [],
+      "themeTags": ["active", "social", "adventurous", "community", "modern", "sporty"],
+      "categories": [
+        { "category": "climbing", "weight": 1.0 },
+        { "category": "bouldering", "weight": 1.0 },
+        { "category": "sports_fitness", "weight": 0.8 },
+        { "category": "adventure", "weight": 0.6 }
+      ]
+    },
+    "imageSourceUrls": [],
+    "funFact": "The Island sets around 40 brand-new boulder problems every single week, so regulars almost never climb the same wall twice; its route-setters also set for national climbing competitions.",
+    "priceBand": "€",
+    "openingHours": {
+      "mon": "11:00-23:00",
+      "tue": "11:00-23:00",
+      "wed": "11:00-23:00",
+      "thu": "14:00-23:00",
+      "fri": "11:00-23:00",
+      "sat": "10:00-22:00",
+      "sun": "10:00-22:00"
+    },
+    "googleRating": { "value": 4.8, "count": 254 },
+    "phobiaAttributes": ["heights"],
+    "groupSize": {
+      "min": 1,
+      "max": 20,
+      "couplesOk": true,
+      "note": "Per-person day pass; walk in as an individual, a pair, or a group. No hard party cap for walk-ins; larger groups (parties/corporate) have dedicated packages."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 0,
+      "shortNoticeOk": true,
+      "note": "No reservation required for a day pass. Walk in during opening hours and pay on arrival."
+    },
+    "availability": {
+      "type": "opening_hours",
+      "openHours": {
+        "mon": "11:00-23:00",
+        "tue": "11:00-23:00",
+        "wed": "11:00-23:00",
+        "thu": "14:00-23:00",
+        "fri": "11:00-23:00",
+        "sat": "10:00-22:00",
+        "sun": "10:00-22:00"
+      },
+      "note": "Bookable any time within opening hours (walk-in). Hours may vary on public holidays."
+    },
+    "notes": "Day pass: €14,50 (25+), €13,50 (18-24), €12,50 (8-17), per person, valid all day; shoe rental +€4,50. No upfront online payment for day passes - pay on arrival (walk_in). A web widget / ticket office is used for special events (e.g. The Island Games), not for regular day-pass entry. Min age 8; under-12s must be supervised (1 adult per 2 children). Facilities: bar with pizzas/drinks, showers, toilets, changing rooms, water, Wi-Fi, training room (all free). Wheelchair accessibility not confirmed on the site - omitted from accessibilityFlags pending verification. Coordinates geocoded via Nominatim to the venue itself (Natiestraat 2). Company legal name: Klim en Boulderzaal The Island B.V. Google rating 4.8 (254 reviews) via Cybo aggregator."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.9,
+      "confidence": 0.95,
+      "rationale": "Bouldering is a high-exertion, athletic activity - climbing walls, physical strength and movement throughout."
+    },
+    "handson_spectator": {
+      "value": -0.95,
+      "confidence": 0.95,
+      "rationale": "Fully participatory - the guest does the climbing themselves; there is nothing to spectate."
+    },
+    "novelty_comfort": {
+      "value": -0.4,
+      "confidence": 0.55,
+      "rationale": "For most people bouldering is a relatively novel, out-of-the-ordinary thing to try; familiar to regular climbers, hence moderate not extreme."
+    },
+    "heady_sensory": {
+      "value": 0.4,
+      "confidence": 0.55,
+      "rationale": "Predominantly physical and sensory (grip, movement, adrenaline), though route problem-solving adds a mild cerebral element."
+    },
+    "lively_intimate": {
+      "value": -0.6,
+      "confidence": 0.75,
+      "rationale": "Spacious, social gym with a community vibe and a busy bar - lively rather than intimate/quiet."
+    }
+  }
+}

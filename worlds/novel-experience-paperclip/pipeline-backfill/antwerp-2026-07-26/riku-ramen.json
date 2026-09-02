@@ -1,0 +1,89 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Riku Ramen",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.rikuramen.be/en",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "wix",
+      "bookingUrl": "https://www.rikuramen.be/en"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Riku Ramen",
+      "phone": "+32 486 72 36 58",
+      "email": "info@rikuramen.com",
+      "website": "https://www.rikuramen.be",
+      "description": "Authentic, artisanal Japanese noodle restaurant in Antwerp's historic centre offering a fresh, creative interpretation of traditional ramen dishes with hours-simmered broths and homemade noodles.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "wix",
+        "bookingUrl": "https://www.rikuramen.be/en"
+      }
+    },
+    "restaurant": {
+      "name": "Riku Ramen",
+      "lat": 51.2205,
+      "lng": 4.3985,
+      "priceTier": 2,
+      "address": "Haarstraat 15, 2000 Antwerp, Belgium",
+      "descriptionEn": "Authentic and artisanal Japanese noodle restaurant in the historic centre of Antwerp, serving a fresh, creative take on traditional ramen with rich, hours-simmered broths and handcrafted noodles. Vegetarian and vegan bowls available alongside meat and seafood options.",
+      "foodTypes": ["japanese", "ramen", "asian", "vegetarian", "vegan"]
+    },
+    "funFact": "Located on the tiny Haarstraat in Antwerp's medieval historic centre.",
+    "priceBand": "€€",
+    "openingHours": {
+      "thu": "12:00-21:30",
+      "fri": "12:00-21:30",
+      "sat": "12:00-21:30",
+      "sun": "12:00-21:00"
+    },
+    "gameMenu": {
+      "starter": [],
+      "main": [
+        { "name": "Tan Tan Ramen" },
+        { "name": "Braised duck stock 'Kamo'" },
+        { "name": "Shiitake ramen", "dietary": ["vegetarian", "vegan"] },
+        { "name": "Mapu Tofu Ramen (spicy)", "dietary": ["vegetarian"] },
+        { "name": "Rich seafood broth 'Ebi'" }
+      ],
+      "dessert": []
+    },
+    "imageSourceUrls": [
+      "https://static.wixstatic.com/media/c143a0_90f7fb81127c408ca74e615d64659592~mv2.jpg"
+    ],
+    "notes": "Booking = Wix Restaurants 'Reserve a table' widget on homepage (party size/date/time/FIND A TABLE); online, no upfront payment/prepayment observed. Walk-ins welcome; standard reservations only up to 6 during peak hours (larger groups = full buyout). Provider inferred as Wix (site is Wix-hosted); no TheFork/Zenchef/Resengo seen. Kitchen open Thu-Sun 12:00-21:30, Sun closes 21:00; Mon-Wed closed. lat/lng are approximate for Haarstraat 15 - verify. Menu online is ramen bowls only (mains ~€19.5-€26, overall range €16-€35); no separate starters/desserts listed online, so gameMenu starter/dessert left empty. Vegetarian and vegan confirmed via per-dish menu icons. accessibilityFlags omitted - not confirmed. No Google rating captured."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.2,
+      "confidence": 0.5,
+      "rationale": "Casual sit-down noodle spot; relaxed but can get busy at peak - mildly toward calm."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Food is prepared and served; diner is a spectator, no participation."
+    },
+    "novelty_comfort": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Ramen is comfort food but 'fresh, creative interpretation' of authentic Japanese leans slightly novel."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Rich, hours-simmered broths and flavour-forward bowls - indulgent, sensory experience."
+    },
+    "lively_intimate": {
+      "value": -0.1,
+      "confidence": 0.4,
+      "rationale": "Small casual venue in historic centre; social ramen-bar vibe, orientation uncertain."
+    }
+  }
+}

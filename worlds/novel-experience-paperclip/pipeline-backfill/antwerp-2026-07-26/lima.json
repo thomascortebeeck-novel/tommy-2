@@ -1,0 +1,69 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Lima",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.limanikkei.be",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": { "bookingUrl": "https://www.limanikkei.be" }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "LIMA Nikkei Izakaya",
+      "phone": "+32460969979",
+      "email": "info@limanikkei.be",
+      "website": "https://www.limanikkei.be",
+      "description": "Intimate Nikkei izakaya in central Antwerp serving Peruvian-Japanese fusion: ceviche, tiradito, nigiri and sushi alongside izakaya small plates. Small, cozy dining room with welcoming service.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": { "bookingUrl": "https://www.limanikkei.be" }
+    },
+    "restaurant": {
+      "name": "LIMA Nikkei Izakaya",
+      "lat": 51.2235,
+      "lng": 4.4008,
+      "priceTier": 3,
+      "address": "Grote Pieter Potstraat 36, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Sfeervolle Nikkei izakaya in het centrum van Antwerpen. LIMA verweeft Peruviaanse en Japanse keukens: ceviche, tiradito, nigiri en sushi naast izakaya-deelgerechten. Klein, gezellig en met hartelijke bediening.",
+      "descriptionEn": "Atmospheric Nikkei izakaya in central Antwerp weaving together Peruvian and Japanese cuisines. Expect ceviche Nikkei, tiradito, nigiri and sushi alongside izakaya sharing plates in a small, cozy room with welcoming service.",
+      "foodTypes": ["japanese", "peruvian", "nikkei", "seafood"],
+      "themeTags": ["cozy", "intimate", "fusion", "date_night"]
+    },
+    "imageSourceUrls": [
+      "https://www-static.limanikkei.be/wp-content/uploads/2022/01/Lima-nikkei-izakaya-Logo-1024x561.webp"
+    ],
+    "funFact": "Nikkei cuisine — the Peruvian-Japanese hybrid LIMA is built around — was born in Lima from Japanese immigrants adapting their cooking to Peruvian ingredients; the restaurant takes its name from that origin city.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "closed",
+      "tue": "closed",
+      "wed": "dinner",
+      "thu": "dinner",
+      "fri": "dinner",
+      "sat": "lunch & dinner",
+      "sun": "lunch & dinner"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Ceviche Nikkei", "description": "Fresh fish marinated in lime with ginger and cilantro" },
+        { "name": "Tiradito Nikkei" }
+      ],
+      "main": [
+        { "name": "Nigiri selection" },
+        { "name": "Gyoza" }
+      ],
+      "dessert": []
+    },
+    "googleRating": { "value": 4.7, "count": 535 },
+    "notes": "Venue = 'LIMA Nikkei Izakaya' (listed simply as 'Lima'). ADDRESS DISCREPANCY: official site + Novacircle + RestaurantGuru place it at Grote Pieter Potstraat 36, 2000 Antwerpen (central); Gault&Millau lists Mechelsesteenweg 76, 2018 Antwerpen (likely stale/old location) — human should confirm and re-geocode. lat/lng are approximate for Grote Pieter Potstraat, not exact-verified. BOOKING: multiple sources say 'book a table via their website' (WordPress site) but the reservation widget/provider (Zenchef/TheFork/Resengo/Formitable) was NOT confirmed — bookingChannel=web_widget and no upfront payment are best-inference; provider + exact bookingUrl unconfirmed; verify no prepayment before publish. openingHours are day-level only (Gault&Millau: Mon/Tue closed, Wed-Fri dinner, Sat-Sun lunch & dinner) — exact clock times NOT confirmed, do not treat labels as times. priceTier/priceBand inferred from ~€44 (2-course) / €55 (3-course) menus. googleRating count from RestaurantGuru aggregate (~535), not a strict Google count. Dietary flags (vegetarian/vegan/halal) and accessibility flags omitted — unconfirmed. Dessert dishes not captured — unconfirmed."
+  },
+  "axisScores": {
+    "active_calm": { "value": 0.3, "confidence": 0.5, "rationale": "Small cozy sit-down dinner restaurant with attentive service; relaxed rather than high-energy, but not fully calm/quiet" },
+    "handson_spectator": { "value": 0.6, "confidence": 0.75, "rationale": "Composed dishes are plated and served; diner is a spectator with no participation" },
+    "novelty_comfort": { "value": -0.5, "confidence": 0.65, "rationale": "Nikkei Peruvian-Japanese fusion (ceviche + sushi) is experimental and unusual for most diners" },
+    "heady_sensory": { "value": 0.5, "confidence": 0.6, "rationale": "Flavour-forward, fresh, indulgent plates; sensory pleasure over cerebral concept" },
+    "lively_intimate": { "value": 0.5, "confidence": 0.6, "rationale": "Repeatedly described as small, cozy and intimate with welcoming service; leans quiet/intimate" }
+  }
+}

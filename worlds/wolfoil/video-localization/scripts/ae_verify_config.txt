@@ -1,0 +1,7 @@
+# Independent re-read targets: comp lines plus the project each belongs to.
+project:CH_Product_Pro_Racing|C:/Users/ThomasCortebeeck/Downloads/CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep
+project:CH_Product_Coolant_Gear|C:/Users/ThomasCortebeeck/Downloads/CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep
+project:CH_Product_Motion_graphics|C:/Users/ThomasCortebeeck/Downloads/CH_AMF_2026_Product Display_Motion graphics auto-save 30.aep
+CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_0
+CH_Product_Coolant_Gear|EN_CH_COOLANT_5-COOLANT
+CH_Product_Motion_graphics|CH_E-PULSE LC COOLANT-REVIEWCOMP

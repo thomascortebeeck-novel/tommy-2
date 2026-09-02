@@ -1,0 +1,220 @@
+PROJECT WL_360Tree_Connect_pillar  lang=FR  layers=156
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1[10] Let's explore how this ser  x1.00  h=392/EN 406  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|8|Let's explore how this service can benefit you. 3|0|0|300.9|276.8|Aucune perte de conversion de la boutique en ligne à cause d’un contenu dépassé.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1[8] Let's explore how this ser  x1.00  h=301/EN 277  lines=0/0  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+      [widen] Let's explore how this s  box 842 -> 1192
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1[9] Let's explore how this ser  x1.00  h=65/EN 187  TitilliumWeb-SemiBold
+OVERFLOW|Button_Main menu_EN|1|Main menu|0|0|60.0|46.0|Menu principal
+  OVER  Button_Main menu_EN[1] Main menu  x1.00  h=60/EN 46  lines=0/0  TitilliumWeb-SemiBold
+OVERFLOW|Button_Main menu_EN_dark|2|Main menu|0|0|60.0|46.0|Menu principal
+  OVER  Button_Main menu_EN_dark[2] Main menu  x1.00  h=60/EN 46  lines=0/0  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|13|Let's explore how this service can benefit you.|0|0|195.3|171.9|Détails sur : données du produit et recommandations de véhicules.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2[13] Let's explore how this ser  x1.00  h=195/EN 172  lines=0/0  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2[11] Let's explore how this ser  x0.96  h=66/EN 64  TitilliumWeb-Regular,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2[7] Let's explore how this ser  x1.00  h=196/EN 190  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[4] Two APIs  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[5] product lookup and vehicle  x1.00  h=100/EN 247  TitilliumWeb-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[28] Let's explore how this ser  x1.00  h=174/EN 190  TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[29] Let's explore how this ser  x1.00  h=65/EN 64  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|22|Recommended|0|0|45.6|41.5|RECOMMANDÉ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[22] Recommended  x0.80  h=46/EN 42  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[23] Alternative 1  x1.00  h=41/EN 42  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[16] Let's explore how this ser  x1.00  h=65/EN 64  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[15] Let's explore how this ser  x1.00  h=282/EN 298  TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[14] Alternative 3  x1.00  h=118/EN 114  TitilliumWeb-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|12|Alternative 4|0|0|45.1|42.5|Fiche technique
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[12] Alternative 4  x0.80  h=45/EN 42  lines=0/0  TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[10] Alternative 5  x1.00  h=45/EN 42  TitilliumWeb-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|8|Alternative 6|0|0|45.1|42.5|Formats disponibles
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3[8] Alternative 6  x0.80  h=45/EN 42  lines=0/0  TitilliumWeb-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|5|Two APIs|0|0|106.4|92.7|ADAPTÉ AUX
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4[5] Two APIs  x0.80  h=106/EN 93  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4[6] product lookup and vehicle  x1.00  h=252/EN 247  TitilliumWeb-Light,TitilliumWeb-SemiBold
+      [widen] Let's explore how this s  box 1219 -> 1627
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4[11] Let's explore how this ser  x1.00  h=173/EN 190  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|8|Let's explore how this service can benefit you. 3|0|0|516.6|279.7|Qu’il recherche un produit sur son mobile, sur son PC ou en magasin, le client obtient la même précision de réponse.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4[8] Let's explore how this ser  x1.00  h=517/EN 280  lines=0/0  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5[4] Benefits   x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+  API Feed_Benefits_EN[6] Keeps customers on your si  x1.00  h=158/EN 154  TitilliumWeb-SemiBold
+OVERFLOW|API Feed_Benefits_EN|10|Removes manual product-data maintenance|0|0|175.5|153.7|Évite la maintenance manuelle des données relatives aux produits
+  OVER  API Feed_Benefits_EN[10] Removes manual product-dat  x1.00  h=176/EN 154  lines=0/0  TitilliumWeb-SemiBold
+  API Feed_Benefits_EN[14] Range reviews backed by pa  x1.00  h=156/EN 169  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold
+OVERFLOW|API Feed_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.|0|0|263.1|171.7|Favorise les commandes en ligne et les conversions sur le webshop
+  OVER  API Feed_Benefits_EN[18] More revenue per customer   x1.00  h=263/EN 172  lines=0/0  TitilliumWeb-SemiBold
+  TecDoc_Benefits-2_EN[22] Boosts e-ordering and webs  x1.00  h=175/EN 172  TitilliumWeb-SemiBold
+  API Feed_Benefits_EN[22] Reduces wrong-oil returns   x1.00  h=158/EN 154  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6[4]  to return to the main men  x1.00  h=250/EN 397  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6[5] tap here  x1.00  h=99/EN 95  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1[9] of the lubricants demand i  x1.00  h=358/EN 492  TitilliumWeb-Light
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|6|representing|0|0|106.4|96.9|REPRÉSENTANT
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1[6] representing  x0.80  h=106/EN 97  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1[4] countries  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1[5] Counter 2  x1.00  h=232/EN 234  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|23|region 2|0|0|106.4|96.9|RÉGION
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[23] region 2  x0.80  h=106/EN 97  lines=0/0  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|20|Total addressable market sizing by|0|0|283.0|246.9|TAILLE DU MARCHÉ POTENTIEL TOTAL PAR
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[20] Total addressable market s  x1.00  h=283/EN 247  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[22] segment  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+      [widen] Demand split  by applica  box 1707 -> 2214
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[4] Demand split  by applicati  x0.92  h=140/EN 247  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[9] engine oil  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[8] transmission fluid  x0.84  h=100/EN 97  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[7] segment 2  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[6] grease  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|5|viscosity grade|0|0|106.4|96.9|GRADE DE VISCOSITÉ
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2[5] viscosity grade  x0.80  h=106/EN 97  lines=0/0  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|20|Lubricants market evolution by|0|0|283.0|247.0|ÉVOLUTION DU MARCHÉ DES LUBRIFIANTS PAR
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3[20] Lubricants market evolutio  x1.00  h=283/EN 247  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3[18] segment  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|17|product category|0|0|106.4|97.0|CATÉGORIE DE PRODUITS
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3[17] product category  x0.80  h=106/EN 97  lines=0/0  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|13|mapped against the addressable market|0|0|281.3|246.9|PAR RAPPORT AU MARCHÉ POTENTIEL
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4[13] mapped against the address  x1.00  h=281/EN 247  lines=0/0  TitilliumWeb-Light
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|12|Your own sales|0|0|399.0|246.9|LA CARTOGRAPHIE DE VOS PROPRES VENTES
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4[12] Your own sales  x1.00  h=399/EN 247  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4[15] Let's explore how this ser  x1.00  h=304/EN 298  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4[4] Country  x1.00  h=518/EN 514  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5[4] Benefits   x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+OVERFLOW|Market analyzer_Benefits_EN|6|Replaces gut-feel planning with data.|0|0|173.1|153.7|Remplacement de la planification instinctive par une planification factuelle
+  OVER  Market analyzer_Benefits_EN[6] Replaces gut-feel planning  x1.00  h=173/EN 154  lines=0/0  TitilliumWeb-SemiBold
+OVERFLOW|Market analyzer_Benefits_EN|10|Sharper annual business reviews, shared fact base.|0|0|193.9|167.5|Évaluations de l’activité annuelle plus précise, base factuelle partagée
+  OVER  Market analyzer_Benefits_EN[10] Sharper annual business re  x1.00  h=194/EN 167  lines=0/0  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+OVERFLOW|Market analyzer_Benefits_EN|14|Surfaces under-served segments and growth headroom.|0|0|267.5|243.7|Mise en évidence des segments mal couverts et de la marge de croissance
+  OVER  Market analyzer_Benefits_EN[14] Surfaces under-served segm  x1.00  h=267/EN 244  lines=0/0  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold
+  Market analyzer_Benefits_EN[18] De-risks investment in dec  x1.00  h=268/EN 262  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+OVERFLOW|Market analyzer_Benefits_EN|22|Faster ramp for new sales managers and country leads.|0|0|263.1|243.7|Familiarisation plus rapide des nouveaux responsables commerciaux et directeurs nationaux
+  OVER  Market analyzer_Benefits_EN[22] Faster ramp for new sales   x1.00  h=263/EN 244  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6[4]  to return to the main men  x1.00  h=250/EN 397  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6[5] tap here  x1.00  h=99/EN 95  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1[10] Let's explore how this ser  x1.00  h=194/EN 190  TitilliumWeb-Regular,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1[9] Let's explore how this ser  x1.00  h=193/EN 190  TitilliumWeb-Regular,TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|8|Let's explore how this service can benefit you. 3|0|0|192.0|171.7|Trouvez les nouveaux véhicules pour lesquels vous devriez faire des stocks de produits en priorité
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1[8] Let's explore how this ser  x1.00  h=192/EN 172  lines=0/0  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[24] Let's explore how this ser  x1.00  h=302/EN 298  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold
+      [widen] Legend bars  box 930 -> 1226
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[32] Legend bars  x1.00  h=83/EN 82  TitilliumWeb-SemiBold
+      [widen] Legend circle  box 1160 -> 1450
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[30] Legend circle  x1.00  h=83/EN 82  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|27|Shows vehicles with high car parc coverage in your country. 2|0|0|302.7|189.9|Indique les véhicules bien représentés dans le parc automobile de votre pays
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[27] Shows vehicles with high c  x1.00  h=303/EN 190  lines=0/0  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|22|Let's explore how this service can benefit you. 2|0|0|281.7|171.7|Identifie les nouveaux véhicules des constructeurs.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[22] Let's explore how this ser  x1.00  h=282/EN 172  lines=0/0  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|16|Let's explore how this service can benefit you. 3|0|0|280.7|189.9|Indique les véhicules anciens ou les écarts.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[16] Let's explore how this ser  x1.00  h=281/EN 190  lines=0/0  TitilliumWeb-SemiBold
+      style ERR Error: After Effects error: Character index range is outside of TextDocument bounds.
+      style ERR Error: After Effects error: Character index range is outside of TextDocument bounds.
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[8] Percentage coverage fitted  x1.00  h=55/EN 56  
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[7] Percentage coverage fitted  x1.00  h=148/EN 160  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[9] Unique links  x1.00  h=73/EN 73  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[5] Average age  x0.80  h=74/EN 71  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|17|Let's explore how this service can benefit you.|0|0|321.7|297.9|Écart et couverture de la gamme par équipementier, segment et marché.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[17] Let's explore how this ser  x1.00  h=322/EN 298  lines=0/0  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[14] ATF  x1.00  h=93/EN 121  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[13] Engine oil  x1.00  h=32/EN 31  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[12] Brake fluid  x0.84  h=32/EN 31  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[10] Antifreeze  x1.00  h=32/EN 31  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[5] Car park  x1.00  h=65/EN 64  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[6] CARPARK Counter  x1.00  h=71/EN 76  TitilliumWeb-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|7|Let's explore how this service can benefit you. 2|0|0|520.2|297.9|Vérifiez avec précision les correspondances entre votre gamme, les véhicules en circulation et le parc automobile émergent.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[7] Let's explore how this ser  x1.00  h=520/EN 298  lines=0/0  TitilliumWeb-SemiBold
+      NOTE keyframed: 1 of 3 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 3 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 3 keys replaced; the rest hold different copy
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[4] Title graphic  x0.96  h=55/EN 54  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4[4] FEWER SKUs,  x1.00  h=99/EN 118  TitilliumWeb-SemiBold
+      [widen] higher coverage   box 1497 -> 1725
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4[5] higher coverage   x0.88  h=102/EN 97  TitilliumWeb-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4[8] Let's explore how this ser  x1.00  h=282/EN 298  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4[11] Title graphic  x1.00  h=46/EN 54  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[5] Let's explore how this ser  x1.00  h=284/EN 280  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[8] Title graphic  x0.80  h=55/EN 55  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[9] ATF  x1.00  h=32/EN 76  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|10|Engine oil|0|0|39.2|31.2|ÉLECTRIQUE
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[10] Engine oil  x0.80  h=39/EN 31  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5[11] Brake fluid  x1.00  h=76/EN 76  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6[4] Benefits   x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+  Range analyzer_Benefits_EN[6] Recovers the sales you're   x1.00  h=173/EN 172  TitilliumWeb-SemiBold
+OVERFLOW|Range analyzer_Benefits_EN|10|Cash back from rationalised stock.|0|0|178.5|153.7|Récupération d’argent grâce au stock rationalisé
+  OVER  Range analyzer_Benefits_EN[10] Cash back from rationalise  x1.00  h=178/EN 154  lines=0/0  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+OVERFLOW|Range analyzer_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.|0|0|264.6|240.8|Augmentation du revenu par client grâce aux ventes supplémentaires et aux ventes croisées
+  OVER  Range analyzer_Benefits_EN[18] More revenue per customer   x1.00  h=265/EN 241  lines=0/0  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold
+  Range analyzer_Benefits_EN[22] Ready for new vehicles bef  x1.00  h=158/EN 172  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7[4]  to return to the main men  x1.00  h=250/EN 397  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7[5] tap here  x1.00  h=99/EN 95  TitilliumWeb-Light,TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|8|Let's explore how this service can benefit you. 3|0|0|194.7|171.7|Conseil plus avisé du personnel au comptoir
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1[8] Let's explore how this ser  x1.00  h=195/EN 172  lines=0/0  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1[10] Let's explore how this ser  x1.00  h=173/EN 172  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1[9] Let's explore how this ser  x1.00  h=176/EN 172  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2[37] Right product  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+      [widen] for any vehicle,  in sec  box 1497 -> 1939
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2[38] for any vehicle,  in secon  x0.84  h=254/EN 247  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|34|manual selection|0|0|106.4|97.0|PAR SÉLECTION MANUELLE
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2[34] manual selection  x0.80  h=106/EN 97  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2[31] Lubricants market evolutio  x1.00  h=249/EN 247  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|35|dropdown menu|0|0|106.4|97.0|PAR MENU DÉROULANT
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2[35] dropdown menu  x0.80  h=106/EN 97  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2[4] Let's explore how this ser  x1.00  h=290/EN 293  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[4] Everything the workshop ne  x1.00  h=249/EN 247  TitilliumWeb-SemiBold
+      [widen] complete the service  box 1919 -> 1920
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[5] complete the service  x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|7|Let's explore how this service can benefit you.|0|0|388.7|189.7|Les recommandations proviennent de la dernière base de données de produits en fonction de différents critères :
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[7] Let's explore how this ser  x1.00  h=389/EN 190  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[15] Let's explore how this ser  x1.00  h=174/EN 169  TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[16] Let's explore how this ser  x1.00  h=87/EN 82  TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[17] Let's explore how this ser  x1.00  h=174/EN 172  TitilliumWeb-Regular
+      [widen] Let's explore how this s  box 486 -> 936
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3[18] Let's explore how this ser  [R4 word 590 > box 486 -> 936, cap x1.00]  x1.00  h=193/EN 190  TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4[4] Benefits   x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+  Reco Tool_Benefits_EN[6] Cuts wrong-oil returns and  x1.00  h=155/EN 172  TitilliumWeb-SemiBold
+  Reco Tool_Benefits_EN[14] Builds counter confidence   x1.00  h=177/EN 172  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+OVERFLOW|Reco Tool_Benefits_EN|18|Frees your technical team from routine queries.|0|0|267.3|171.7|Optimisé pour les mobiles pour les ateliers et les représentants commerciaux en déplacement
+  OVER  Reco Tool_Benefits_EN[18] Frees your technical team   x1.00  h=267/EN 172  lines=0/0  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  Reco Tool_Benefits_EN[21] Mobile-ready for workshops  x1.00  h=177/EN 172  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5[4]  to return to the main men  x1.00  h=250/EN 397  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5[5] tap here  x1.00  h=99/EN 95  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1[5] The Foundation  of Product  x1.00  h=768/EN 765  TitilliumWeb-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1[6] Let's explore how this ser  x1.00  h=519/EN 496  TitilliumWeb-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|5|The highest data quality recognition by TecAlliance|0|0|373.9|343.1|LE LABEL DE QUALITÉ DE DONNÉES SUPÉRIEURE DE TECALLIANCE
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2[5] The highest data quality r  x1.00  h=374/EN 343  lines=0/0  TitilliumWeb-Light,TitilliumWeb-SemiBold,TitilliumWeb-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2[4] Your own sales  x1.00  h=99/EN 247  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2[7] Let's explore how this ser  x1.00  h=408/EN 406  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|6|of building on the same data|0|0|401.4|246.9|D’UNE BASE DE DONNÉES COMMUNE
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3[6] of building on the same da  x1.00  h=401/EN 247  lines=0/0  TitilliumWeb-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3[5] Benefits   x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|14|Let's explore how this service can benefit you. 2|0|0|302.0|279.9|Des informations précises sur les produits facilitent la prise de décision rapide au point de vente.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3[14] Let's explore how this ser  x1.00  h=302/EN 280  lines=0/0  TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|8|Let's explore how this service can benefit you. 3|0|0|303.8|279.7|Des erreurs au niveau des pièces peuvent occasionner des frais de retour inutiles, des échanges, des immobilisations et des plaintes.
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3[8] Let's explore how this ser  x1.00  h=304/EN 280  lines=0/0  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[4] Two consultation modes  x1.00  h=249/EN 247  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|5|for one data source|0|0|105.1|97.0|UNE SOURCE DE DONNÉES
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[5] for one data source  x0.80  h=105/EN 97  lines=0/0  TitilliumWeb-Light
+      [widen] Let's explore how this s  box 1418 -> 1601
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[12] Let's explore how this ser  x1.00  h=68/EN 82  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[16] Let's explore how this ser  x1.00  h=191/EN 190  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[8] Let's explore how this ser  x1.00  h=195/EN 190  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[9] Let's explore how this ser  x1.00  h=303/EN 316  TitilliumWeb-SemiBold
+      [widen] One source, two delivery  box 1572 -> 1743
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[18] One source, two delivery m  x1.00  h=249/EN 397  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4[19] the choice  is yours.  x1.00  h=131/EN 247  TitilliumWeb-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[9] Let's explore how this ser  x1.00  h=303/EN 298  TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular,TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[8] Let's explore how this ser  x1.00  h=410/EN 406  TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[11] One source, two delivery m  x1.00  h=249/EN 247  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[12] the moment it lands in you  x1.00  h=281/EN 397  TitilliumWeb-Light
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6[4] Benefits   x1.00  h=99/EN 97  TitilliumWeb-SemiBold
+  TecDoc_Benefits-2_EN[6] Reduce wrong-oil returns a  x1.00  h=155/EN 172  TitilliumWeb-SemiBold
+  TecDoc_Benefits-2_EN[10] Integration in weeks, not   x1.00  h=177/EN 172  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  TecDoc_Benefits-2_EN[14] Removes manual product-dat  x1.00  h=176/EN 172  TitilliumWeb-SemiBold
+OVERFLOW|TecDoc_Benefits-2_EN|18|One data source under every Wolf service.|0|0|244.7|171.9|Une seule source de données pour tous les entretiens Wolf
+  OVER  TecDoc_Benefits-2_EN[18] One data source under ever  x1.00  h=245/EN 172  lines=0/0  TitilliumWeb-SemiBold,TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7[4]  to return to the main men  x1.00  h=250/EN 397  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7[5] tap here  x1.00  h=99/EN 95  TitilliumWeb-Light,TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1[6] api feed integration  x0.92  h=260/EN 247  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[11] Car park 2  x1.00  h=58/EN 57  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2[13] Percentage  x1.00  h=64/EN 71  TitilliumWeb-Regular
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3[11] MTF  x1.00  h=87/EN 121  TitilliumWeb-SemiBold
+OVERFLOW|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|4|FEWER SKUs,|0|0|283.0|247.0|DONNÉES ACTUALISÉES EN PERMANENCE
+  OVER  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[4] FEWER SKUs,  x1.00  h=283/EN 247  lines=0/0  TitilliumWeb-SemiBold
+  WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5[5] for one data source  x1.00  h=250/EN 247  TitilliumWeb-Light
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\WL_360Tree_Connect_pillar_FR__fit.aep  exists=true
+SUMMARY applied=156 missed=0 shrunk=10 overflow=44 font-substituted=0

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="adventurous vibe">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#312e81"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.25" cy="0.18" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.85" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.5"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <rect width="300" height="400" fill="url(#glowA)"/>
+  <rect width="300" height="400" fill="url(#glowB)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+    <!-- mountain range -->
+    <path d="M28 292 L96 178 L138 238 L186 148 L272 292"/>
+    <path d="M120 262 L150 218 L178 262"/>
+    <!-- summit flag -->
+    <path d="M186 148 v-34"/>
+    <path d="M186 114 l30 10 l-30 10"/>
+    <!-- sun/compass ring -->
+    <circle cx="70" cy="96" r="20"/>
+  </g>
+  <!-- dotted trail -->
+  <g fill="#ffffff" opacity="0.42">
+    <circle cx="70" cy="330" r="4"/><circle cx="104" cy="318" r="4"/><circle cx="138" cy="330" r="4"/>
+    <circle cx="172" cy="318" r="4"/><circle cx="206" cy="330" r="4"/>
+  </g>
+</svg>

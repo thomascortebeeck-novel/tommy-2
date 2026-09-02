@@ -1,0 +1,181 @@
+PROJECT CH_e_pulse  lang=RU  layers=64
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|page 0 list_E-PULSE COOLANT|7|ZF TE-ML 05N (approved) |3|3|134.3|170.8|РАЗРАБОТАНА ДЛЯ НЕПРЯМОГО ОХЛАЖДЕНИЯ АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV)
+  OVER  page 0 list_E-PULSE COOLANT[7] ZF TE-ML 05N (approved)   x0.76  h=134/EN 171  lines=3/3  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,Geogrotesque-SmBd
+OVERFLOW|page 0 list_E-PULSE COOLANT|5| Extreme  wide coverage|0|0|224.2|102.1| / ВСЕСТОРОННЯЯ ЗАЩИТА БЛАГОДАРЯ ТЕХНОЛОГИИ НА ОСНОВЕ ОРГАНИЧЕСКИХ КИСЛОТ /  /  / 
+  OVER  page 0 list_E-PULSE COOLANT[5]  Extreme  wide coverage  x1.00  h=224/EN 102  lines=0/0  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|page 0 list_E-PULSE COOLANT|6| ZF TE-ML 21N (approved) |0|0|97.7|109.9| / НИЗКАЯ ЭЛЕКТРОПРОВОДНОСТЬ (<100 МКСМ/СМ) /  /  / 
+  OVER  page 0 list_E-PULSE COOLANT[6]  ZF TE-ML 21N (approved)   x0.76  h=98/EN 110  lines=0/0  NotoSans-SemiBold,NotoSans-Regular,Geogrotesque-Rg
+      [widen] ONE GEAR OIL FOR LIMITED  box 858 -> 1144
+      [boxfit] shrunk to x0.54 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_0|2|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES |2|2|89.6|136.1|ОХЛАЖДАЮЩАЯ ЖИДКОСТЬ С НИЗКОЙ ЭЛЕКТРОПРОВОДНОСТЬЮ ДЛЯ ЭЛЕКТРОМОБИЛЕЙ / 
+  OVER  EN_CH_E-PULSE LC COOLANT_0[2] ONE GEAR OIL FOR LIMITED-S  [R4 word 1052 > box 858 -> 1144, cap x1.00]  x0.54  h=90/EN 136  lines=2/2  NotoSans-SemiBold,Geogrotesque-Rg
+      [widen] Why does the e-pulse  ra  box 1203 -> 1931
+  EN_CH_E-PULSE LC COOLANT_1-PURPOSE[3] Why does the e-pulse  rang  x1.00  h=599/EN 595  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-SmBdIt
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_2|3|TEXT BLOCK|5|5|591.9|626.8|НОВЫЕ ТИПЫ СИЛОВЫХ УСТАНОВОК ЭЛЕКТРОМОБИЛЕЙ ТРЕБУЮТ ТЕХНИЧЕСКИХ ЖИДКОСТЕЙ С ОСОБЫМИ ХАРАКТЕРИСТИКАМИ. /  / ЛИНЕЙКА E-PULSE РАЗРАБОТАНА СПЕЦИАЛЬНО ДЛЯ АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV).
+  OVER  EN_CH_E-PULSE LC COOLANT_2[3] TEXT BLOCK  x0.84  h=592/EN 627  lines=5/5  NotoSans-SemiBold,NotoSans-Light,Geogrotesque-SmBd,NotoSans-Light,NotoSans-SemiBold,Geogrotesque-Lt
+  EN_CH_E-PULSE LC COOLANT_3[3] BUILT FOR  ELECTRIC    x1.00  h=217/EN 279  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_4|3|TEXT BLOCK|4|4|194.8|186.1|ЖИДКОСТИ ДЛЯ ЭЛЕКТРОМОБИЛЕЙ ДОЛЖНЫ ОТВЕЧАТЬ АКТУАЛЬНЫМ ТРЕБОВАНИЯМ В ТРЁХ КЛЮЧЕВЫХ ОБЛАСТЯХ:
+  OVER  EN_CH_E-PULSE LC COOLANT_4[3] TEXT BLOCK  x0.72  h=195/EN 186  lines=4/4  NotoSans-SemiBold,NotoSans-Light
+      [widen] TEXT BLOCK 2  box 782 -> 1475
+  EN_CH_E-PULSE LC COOLANT_4[2] TEXT BLOCK 2  x1.00  h=207/EN 197  NotoSans-Light
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_6|5|For cooling loops with copper, aluminium, and specialized alloys|4|4|149.7|186.1|В КОНТУРАХ ОХЛАЖДЕНИЯ С МЕДЬЮ, АЛЮМИНИЕМ И СПЕЦИАЛЬНЫМИ СПЛАВАМИ
+  OVER  EN_CH_E-PULSE LC COOLANT_6[5] For cooling loops with cop  x0.76  h=150/EN 186  lines=4/4  NotoSans-SemiBold,NotoSans-Regular
+      [widen] EFFECTIVE THERMAL MANAGE  box 1389 -> 1692
+  EN_CH_E-PULSE LC COOLANT_7[4] EFFECTIVE THERMAL MANAGEME  [R4 word 1784 > box 1389 -> 1692, cap x0.94]  x0.94  h=262/EN 432  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text visible on the EN design's rows
+ROWWARN|EN_CH_E-PULSE LC COOLANT_7|5|3|6|357|258|stable heat transfer keeps batteries and
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_7|5|stable heat transfer keeps batteries and e-motors in their optimal operating window|3|6|356.9|258.1|СТАБИЛЬНЫЙ ТЕПЛООБМЕН ПОДДЕРЖИВАЕТ ОПТИМАЛЬНУЮ РАБОЧУЮ ТЕМПЕРАТУРУ АККУМУЛЯТОРОВ И ЭЛЕКТРОДВИГАТЕЛЕЙ
+  OVER  EN_CH_E-PULSE LC COOLANT_7[5] stable heat transfer keeps  x0.84  h=357/EN 258  lines=3/6  NotoSans-SemiBold,NotoSans-Regular
+  EN_CH_E-PULSE LC COOLANT_8[4] MATERIAL COMPATIBILITY  x1.00  h=278/EN 271  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text visible on the EN design's rows
+ROWWARN|EN_CH_E-PULSE LC COOLANT_8|5|3|5|339|258|safe for new plastics, elastomers, and s
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_8|5|safe for new plastics, elastomers, and seals used inside e-axles and battery packs|3|5|339.5|258.1|БЕЗОПАСНА ДЛЯ СОВРЕМЕННЫХ ПЛАСТИКОВ, ЭЛАСТОМЕРОВ И УПЛОТНЕНИЙ, ПРИМЕНЯЕМЫХ В ЭЛЕКТРООСЯХ И АККУМУЛЯТОРНЫХ БАТАРЕЯХ
+  OVER  EN_CH_E-PULSE LC COOLANT_8[5] safe for new plastics, ela  x0.84  h=339/EN 258  lines=3/5  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [widen] SMOOTH FRICTION PERFORMA  box 1389 -> 2436
+  EN_CH_E-PULSE LC COOLANT_9[4] SMOOTH FRICTION PERFORMANC  x1.00  h=438/EN 432  NotoSans-SemiBoldItalic
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_9|5|reduces noise, vibration and harshness (NVH) inside the vehicle|5|5|339.0|258.1|СНИЖАЕТ ШУМ, ВИБРАЦИЮ И ЖЁСТКОСТЬ РАБОТЫ АВТОМОБИЛЯ (NVH)
+  OVER  EN_CH_E-PULSE LC COOLANT_9[5] reduces noise, vibration a  x1.00  h=339/EN 258  lines=5/5  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,NotoSans-Regular
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS[2] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=316/EN 317  NotoSans-SemiBoldItalic
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_E-PULSE LC COOLANT_11[4] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_11|6|wide coverageSUITABLE FOR MOST BATTERY ELECTRIC VEHICLES (BEVs)|1|1|350.9|194.8|ШИРОКИЙ ОХВАТ / ПОДХОДИТ ДЛЯ БОЛЬШИНСТВА АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV)
+  OVER  EN_CH_E-PULSE LC COOLANT_11[6] wide coverageSUITABLE FOR   x1.00  h=351/EN 195  lines=1/1  NotoSans-SemiBold,NotoSans-Regular
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_E-PULSE LC COOLANT_12[2] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_12|5|BROAD APPLICABILITYthe range covers transmissions, battery cooling, brakes, and wheel hubs|1|1|313.9|330.1|ШИРОКАЯ СФЕРА ПРИМЕНЕНИЯ / ЛИНЕЙКА ОХВАТЫВАЕТ ТРАНСМИССИИ, СИСТЕМЫ ОХЛАЖДЕНИЯ АККУМУЛЯТОРОВ, ТОРМОЗНЫЕ СИСТЕМЫ И СТУПИЦЫ КОЛЁС
+  OVER  EN_CH_E-PULSE LC COOLANT_12[5] BROAD APPLICABILITYthe ran  x0.76  h=314/EN 330  lines=1/1  NotoSans-SemiBold,NotoSans-Regular
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_E-PULSE LC COOLANT_13[3] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_13|5|FUTURE-PROOF designed to evolve with the BEV landscape and the next generation of e-mobility|1|1|339.5|330.1|ГОТОВНОСТЬ К / БУДУЩЕМУ — ПРОДУКТЫ БУДУТ РАЗВИВАТЬСЯ ВМЕСТЕ С РЫНКОМ BEV И НОВЫМ ПОКОЛЕНИЕМ ЭЛЕКТРОТРАНСПОРТА
+  OVER  EN_CH_E-PULSE LC COOLANT_13[5] FUTURE-PROOF designed to e  x0.84  h=339/EN 330  lines=1/1  NotoSans-SemiBold,NotoSans-Regular
+      [widen] product application  box 1021 -> 1138
+  EN_CH_E-PULSE LC COOLANT_14-APPLICATION[4] product application  [R4 word 1115 > box 1021 -> 1138, cap x1.00]  x0.96  h=305/EN 289  NotoSans-SemiBoldItalic
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      NOTE keyframed: 5 of 9 keys replaced; the rest hold different copy
+      [boxfit] shrunk to x0.40 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_15|2|ready to use 2|1|1|285.5|285.5|ГОТОВА К ПРИМЕНЕНИЮ / ЗАЛЕЙТЕ И ИСПОЛЬЗУЙТЕ
+  OVER  EN_CH_E-PULSE LC COOLANT_15[2] ready to use 2  x0.40  h=286/EN 286  lines=1/1  NotoSans-SemiBoldItalic,NotoSans-LightItalic,NotoSans-SemiBoldItalic
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_15|4|plug and play.Pour straight into the battery cooling system WITHOUT dilution.|1|1|416.2|330.1|ЗАЛИВАЙТЕ. / НЕПОСРЕДСТВЕННО В СИСТЕМУ ОХЛАЖДЕНИЯ АККУМУЛЯТОРА, НЕ РАЗБАВЛЯЯ.
+  OVER  EN_CH_E-PULSE LC COOLANT_15[4] plug and play.Pour straigh  x1.00  h=416/EN 330  lines=1/1  NotoSans-SemiBold,NotoSans-Regular
+      [widen] DESIGNED FOR INDIRECT CO  box 1007 -> 1725
+  EN_CH_E-PULSE LC COOLANT_16[3] DESIGNED FOR INDIRECT COOL  [R4 word 1404 > box 1007 -> 1725, cap x1.00]  x0.92  h=577/EN 544  NotoSans-Regular,NotoSans-Regular
+      [widen] LOW ELECTRICAL CONDUCTIV  box 1103 -> 1653
+  EN_CH_E-PULSE LC COOLANT_17[3] LOW ELECTRICAL CONDUCTIVIT  [R4 word 1914 > box 1103 -> 1653, cap x0.86]  x0.86  h=412/EN 608  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [widen] for enhanced electrical   box 700 -> 1232
+  EN_CH_E-PULSE LC COOLANT_17[4] for enhanced electrical sa  [R4 word 735 > box 700 -> 1232, cap x1.00]  x1.00  h=116/EN 114  NotoSans-Regular
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE LC COOLANT_18|6|Meeting the requirements of HYUNDAI and KIA BEV cooling applications.|5|5|292.1|258.1|СООТВЕТСТВУЕТ ТРЕБОВАНИЯМ К СИСТЕМАМ ОХЛАЖДЕНИЯ ЭЛЕКТРОМОБИЛЕЙ HYUNDAI И KIA*.
+  OVER  EN_CH_E-PULSE LC COOLANT_18[6] Meeting the requirements o  x0.88  h=292/EN 258  lines=5/5  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,Geogrotesque-SmBd,NotoSans-Regular,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] EXCELLENTLONG-TERMSTABIL  box 1103 -> 1597
+  EN_CH_E-PULSE LC COOLANT_18[4] EXCELLENTLONG-TERMSTABILIT  [R4 word 1565 > box 1103 -> 1597, cap x1.00]  x1.00  h=387/EN 383  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+  EN_CH_E-PULSE LC COOLANT_18[5] *BATTERY ELECTRIC VEHICLE   x0.80  h=29/EN 29  NotoSans-Regular
+  EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES[1] product TECHNICALITIES  x1.00  h=250/EN 244  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+  EN_CH_E-PULSE LC COOLANT_20[2] *ORGANIC ACID TECHNOLOGY    x0.96  h=30/EN 29  NotoSans-Regular
+      [widen] OAT CORROSION TECHNOLOGY  box 972 -> 1967
+  EN_CH_E-PULSE LC COOLANT_20[3] OAT CORROSION TECHNOLOGY  [R4 word 1300 > box 972 -> 1967, cap x1.00]  x1.00  h=217/EN 215  NotoSans-SemiBoldItalic,Geogrotesque-RgIt
+  EN_CH_E-PULSE LC COOLANT_20[4] organic acids, free of nit  x1.00  h=217/EN 215  NotoSans-SemiBold,NotoSans-Regular
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|page 0 list_E-PULSE MULTI|7|new generation E-motor and transmission fluid|2|2|76.8|102.1|ЖИДКОСТЬ НОВОГО ПОКОЛЕНИЯ ДЛЯ ЭЛЕКТРОДВИГАТЕЛЯ И ТРАНСМИССИИ
+  OVER  page 0 list_E-PULSE MULTI[7] new generation E-motor and  x0.68  h=77/EN 102  lines=2/2  NotoSans-SemiBold,NotoSans-Regular
+OVERFLOW|page 0 list_E-PULSE MULTI|6| for wet motor battery electric vehicles (BEV) |0|0|233.0|110.8| / ДЛЯ АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV) С ЭЛЕКТРОДВИГАТЕЛЕМ, РАБОТАЮЩИМ В МАСЛЕ / 
+  OVER  page 0 list_E-PULSE MULTI[6]  for wet motor battery ele  x1.00  h=233/EN 111  lines=0/0  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+  page 0 list_E-PULSE MULTI[5]  excellent protection  x0.84  h=45/EN 42  NotoSans-Regular,NotoSans-SemiBold
+      [widen] Why does the e-pulse  ra  box 1203 -> 1931
+  EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE[4] Why does the e-pulse  rang  x1.00  h=599/EN 595  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-SmBdIt
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_2|3|TEXT BLOCK|5|5|591.9|626.8|НОВЫЕ ТИПЫ СИЛОВЫХ УСТАНОВОК ЭЛЕКТРОМОБИЛЕЙ ТРЕБУЮТ ТЕХНИЧЕСКИХ ЖИДКОСТЕЙ С ОСОБЫМИ ХАРАКТЕРИСТИКАМИ. /  / ЛИНЕЙКА E-PULSE РАЗРАБОТАНА СПЕЦИАЛЬНО ДЛЯ АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV).
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_2[3] TEXT BLOCK  x0.84  h=592/EN 627  lines=5/5  NotoSans-SemiBold,NotoSans-Light,NotoSans-SemiBold,Geogrotesque-Lt
+  EN_CH_E-PULSE MULTI E-ATF FLUID_3[2] BUILT FOR  ELECTRIC    x1.00  h=217/EN 279  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_4|1|TEXT BLOCK 3|4|4|194.8|186.1|ЖИДКОСТИ ДЛЯ ЭЛЕКТРОМОБИЛЕЙ ДОЛЖНЫ ОТВЕЧАТЬ АКТУАЛЬНЫМ ТРЕБОВАНИЯМ В ТРЁХ КЛЮЧЕВЫХ ОБЛАСТЯХ:
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_4[1] TEXT BLOCK 3  x0.72  h=195/EN 186  lines=4/4  NotoSans-SemiBold,NotoSans-Light
+      [widen] TEXT BLOCK 2  box 782 -> 1475
+  EN_CH_E-PULSE MULTI E-ATF FLUID_4[2] TEXT BLOCK 2  x1.00  h=207/EN 197  NotoSans-Light
+      [widen] EFFECTIVE THERMAL MANAGE  box 1389 -> 1692
+  EN_CH_E-PULSE MULTI E-ATF FLUID_7[4] EFFECTIVE THERMAL MANAGEME  [R4 word 1784 > box 1389 -> 1692, cap x0.94]  x0.94  h=262/EN 432  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_7|5|helps remove heat from the e-motor while lubricating the transmission|6|6|265.7|258.1|ПОМОГАЕТ ОТВОДИТЬ ТЕПЛО ОТ ЭЛЕКТРОДВИГАТЕЛЯ И ОДНОВРЕМЕННО СМАЗЫВАЕТ ТРАНСМИССИЮ
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_7[5] helps remove heat from the  x0.80  h=266/EN 258  lines=6/6  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  EN_CH_E-PULSE MULTI E-ATF FLUID_8[4] MATERIAL COMPATIBILITY  x1.00  h=278/EN 271  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_8|5|safe for new plastics, elastomers, and seals used inside e-axles |4|4|176.9|186.1|БЕЗОПАСНА ДЛЯ СОВРЕМЕННЫХ ПЛАСТИКОВ, ЭЛАСТОМЕРОВ И УПЛОТНЕНИЙ, ПРИМЕНЯЕМЫХ В ЭЛЕКТРООСЯХ
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_8[5] safe for new plastics, ela  x0.68  h=177/EN 186  lines=4/4  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS[6] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=316/EN 317  NotoSans-SemiBoldItalic
+      [widen] key benefits 2  box 1524 -> 2707
+  EN_CH_E-PULSE MULTI E-ATF FLUID_11[5] key benefits 2  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_11|8|wide coveragenext-generation e-motor and transmission fluids for use across Battery Electric Vehicles (BEVs)|1|1|435.5|338.8|ШИРОКИЙ ОХВАТ / ЖИДКОСТИ НОВОГО ПОКОЛЕНИЯ ДЛЯ ЭЛЕКТРОДВИГАТЕЛЕЙ И ТРАНСМИССИЙ АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЕЙ (BEV)
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_11[8] wide coveragenext-generati  x0.88  h=436/EN 339  lines=1/1  NotoSans-SemiBold,NotoSans-Regular
+      [widen] key benefits  box 1524 -> 2707
+  EN_CH_E-PULSE MULTI E-ATF FLUID_12[3] key benefits  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_12|6|WIDE SPECTRUM OF APPLICATIONSthe range covers transmissions, battery cooling, brakes, and wheel hubs|1|1|373.9|263.4|ШИРОКИЙ СПЕКТР ПРИМЕНЕНИЯ / ЛИНЕЙКА ОХВАТЫВАЕТ ТРАНСМИССИИ, СИСТЕМЫ ОХЛАЖДЕНИЯ АККУМУЛЯТОРОВ, ТОРМОЗНЫЕ СИСТЕМЫ И СТУПИЦЫ КОЛЁС
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_12[6] WIDE SPECTRUM OF APPLICATI  x0.88  h=374/EN 263  lines=1/1  NotoSans-SemiBold,NotoSans-Regular
+      [widen] key benefits 2  box 1524 -> 2707
+  EN_CH_E-PULSE MULTI E-ATF FLUID_13[4] key benefits 2  [R4 word 1674 > box 1524 -> 2707, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_13|7|FUTURE-PROOF Engineered to adapt alongside the evolving BEV landscape and the next generation of e-mobility|1|1|339.5|330.1|ГОТОВНОСТЬ К / БУДУЩЕМУ — РАЗРАБОТАНО С УЧЁТОМ ДАЛЬНЕЙШЕГО РАЗВИТИЯ РЫНКА BEV И СЛЕДУЮЩЕГО ПОКОЛЕНИЯ ЭЛЕКТРОТРАНСПОРТА
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_13[7] FUTURE-PROOF Engineered to  x0.84  h=339/EN 330  lines=1/1  NotoSans-SemiBold,NotoSans-Regular
+      [widen] product application  box 1021 -> 1138
+  EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION[5] product application  [R4 word 1115 > box 1021 -> 1138, cap x1.00]  x0.96  h=305/EN 289  NotoSans-SemiBoldItalic
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      NOTE keyframed: 1 of 2 keys replaced; the rest hold different copy
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_15|2|purpose|1|1|133.5|147.2|СПЕЦИАЛЬНО
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_15[2] purpose  x0.72  h=134/EN 147  lines=1/1  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text visible on the EN design's rows
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_15|4|4|5|464|267|BUILT FOR WET E-MOTOR APPLICATIONS in Ba
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_15|4|BUILT FOR WET E-MOTOR APPLICATIONS in Battery Electric Vehicles (BEVs)|4|5|463.8|266.8|РАЗРАБОТАНА ДЛЯ ЭЛЕКТРОДВИГАТЕЛЕЙ С МАСЛЯНЫМ ОХЛАЖДЕНИЕМ В АККУМУЛЯТОРНЫХ ЭЛЕКТРОМОБИЛЯХ (BEV)
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_15[4] BUILT FOR WET E-MOTOR APPL  x0.96  h=464/EN 267  lines=4/5  NotoSans-Regular
+      [widen] OUTSTANDING MATERIAL AND  box 1002 -> 1580
+  EN_CH_E-PULSE MULTI E-ATF FLUID_16[2] OUTSTANDING MATERIAL AND W  [R4 word 1222 > box 1002 -> 1580, cap x1.00]  x1.00  h=839/EN 834  NotoSans-Regular,NotoSans-Regular
+      [widen] ENGINEERED FOR DIRECT HE  box 1090 -> 2029
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_17|2|3|5|465|629|ENGINEERED FOR DIRECT HEAT TRANSFER
+  EN_CH_E-PULSE MULTI E-ATF FLUID_17[2] ENGINEERED FOR DIRECT HEAT  [R4 word 1176 > box 1090 -> 2029, cap x1.00]  x1.00  h=465/EN 629  NotoSans-SemiBoldItalic
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text visible on the EN design's rows
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_17|3|cools e-motors efficiently while lubricating the transmission|6|6|279.0|258.1|ЭФФЕКТИВНО ОХЛАЖДАЕТ ЭЛЕКТРОДВИГАТЕЛЬ И ОДНОВРЕМЕННО СМАЗЫВАЕТ ТРАНСМИССИЮ
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_17[3] cools e-motors efficiently  x0.84  h=279/EN 258  lines=6/6  NotoSans-Regular
+  EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES[2] product TECHNICALITIES  x1.00  h=250/EN 244  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [widen] API GR III base oil  box 888 -> 1270
+  EN_CH_E-PULSE MULTI E-ATF FLUID_19[2] API GR III base oil  x1.00  h=217/EN 213  NotoSans-SemiBoldItalic
+ROWWARN|EN_CH_E-PULSE MULTI E-ATF FLUID_19|3|4|6|457|215|with an additive package designed specif
+OVERFLOW|EN_CH_E-PULSE MULTI E-ATF FLUID_19|3|with an additive package designed specifically for wet-motor BEV transmissions|4|6|456.8|215.0|III И ПАКЕТ ПРИСАДОК, РАЗРАБОТАННЫЙ СПЕЦИАЛЬНО ДЛЯ ТРАНСМИССИЙ ЭЛЕКТРОМОБИЛЕЙ С ЭЛЕКТРОДВИГАТЕЛЕМ, РАБОТАЮЩИМ В МАСЛЕ
+  OVER  EN_CH_E-PULSE MULTI E-ATF FLUID_19[3] with an additive package d  x1.00  h=457/EN 215  lines=4/6  NotoSans-Regular,NotoSans-SemiBold
+  harmonized 5 layer(s) down to their screen cohort's shrink factor
+  cleared 2 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_RU__fit.aep  exists=true
+SUMMARY applied=64 missed=0 shrunk=15 overflow=29 font-substituted=0 row-mismatch=5 row-forced=1 box-clipped=0
+ROWWARN 5 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

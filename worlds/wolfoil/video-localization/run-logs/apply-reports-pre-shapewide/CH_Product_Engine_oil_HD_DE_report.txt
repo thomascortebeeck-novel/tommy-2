@@ -1,0 +1,4 @@
+PROJECT CH_Product_Engine_oil_HD  lang=DE  layers=0
+  cleared 4 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Engine_oil_HD_DE__fit.aep  exists=true
+SUMMARY applied=0 missed=0 shrunk=0 overflow=0 font-substituted=0

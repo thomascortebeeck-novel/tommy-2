@@ -1,0 +1,2221 @@
+{
+ "source_projects": [
+  "CH_e_pulse"
+ ],
+ "languages": [
+  "NL"
+ ],
+ "break_mark": "⏎",
+ "num_units": 83,
+ "units": [
+  {
+   "id": "CH-0001",
+   "brand": "CH",
+   "display": "LOW CONDUCTIVITY COOLANT FOR EV",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 35,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_0::2::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+     "comp": "EN_CH_E-PULSE LC COOLANT_0",
+     "separators": [
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_0"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0002",
+   "brand": "CH",
+   "display": "WHY DOES ⏎ THE E-PULSE ⏎ RANGE EXIST?",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 40,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE::3::Why does the e-pulse  range exist? 2",
+     "comp": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+     "separators": [
+      3,
+      13
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE::4::Why does the e-pulse  range exist?",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+     "separators": [
+      3,
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0003",
+   "brand": "CH",
+   "display": "**ELECTRIC VEHICLES** INTRODUCE NEW POWERING UNITS LEADING TO SPECIFIC FLUID REQUIREMENTS. ⏎ ⏎ THE **E-PULSE RANGE** IS ENGINEERED SPECIFICALLY FOR **BATTERY ELECTRIC VEHICLES** (BEVS).",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 192,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_2::3::TEXT BLOCK",
+     "comp": "EN_CH_E-PULSE LC COOLANT_2",
+     "separators": [
+      13,
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_2"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0004",
+   "brand": "CH",
+   "display": "E-PULSE",
+   "caps": true,
+   "translate": false,
+   "reason": "brand or product name",
+   "max_chars": 9,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_2::5::E-PULSE MULTI E-ATF FLUID 2",
+     "comp": "EN_CH_E-PULSE LC COOLANT_2",
+     "separators": [],
+     "box": false
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_0::3::E-PULSE MULTI E-ATF FLUID 2",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_0",
+     "separators": [],
+     "box": false
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "_E-PULSE::1::e-pulse",
+     "comp": "_E-PULSE",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_0",
+    "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+    "EN_CH_E-PULSE LC COOLANT_2",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_0",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+    "_E-PULSE-MAIN"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0005",
+   "brand": "CH",
+   "display": "BUILT FOR ⏎ ELECTRIC",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 23,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_3::3::BUILT FOR  ELECTRIC  ",
+     "comp": "EN_CH_E-PULSE LC COOLANT_3",
+     "separators": [
+      3
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_3::2::BUILT FOR  ELECTRIC  ",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_3",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_3"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0006",
+   "brand": "CH",
+   "display": "➡ DIELECTRIC PROPERTIES ⏎ ➡ THERMAL PROPERTIES ⏎ ➡ HARDWARE COMPATIBILITY",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 73,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_4::2::TEXT BLOCK 2",
+     "comp": "EN_CH_E-PULSE LC COOLANT_4",
+     "separators": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_4::2::TEXT BLOCK 2",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+     "separators": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_4",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_4"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0007",
+   "brand": "CH",
+   "display": "**EV FLUIDS** NEED TO COMPLY WITH THE LATEST CHALLENGES IN EV'S SUCH AS:",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 69,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_4::3::TEXT BLOCK",
+     "comp": "EN_CH_E-PULSE LC COOLANT_4",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_4::1::TEXT BLOCK 3",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_4",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_4"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0008",
+   "brand": "CH",
+   "display": "**DIELECTRIC PROPERTIES** FOR SAFE OPERATION AROUND **ELECTRICAL COMPONENTS**",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 79,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_5::4::dielectric properties for safe operation around electrical components",
+     "comp": "EN_CH_E-PULSE LC COOLANT_5",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_5"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0009",
+   "brand": "CH",
+   "display": "SUPERIOR CORROSION PROTECTION",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 33,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_6::4::SUPERIOR CORROSION PROTECTION",
+     "comp": "EN_CH_E-PULSE LC COOLANT_6",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_6"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0010",
+   "brand": "CH",
+   "display": "**FOR COOLING LOOPS** WITH COPPER, ALUMINIUM, AND SPECIALIZED ALLOYS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 66,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_6::5::For cooling loops with copper, aluminium, and specialized alloys",
+     "comp": "EN_CH_E-PULSE LC COOLANT_6",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_6"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0011",
+   "brand": "CH",
+   "display": "EFFECTIVE ⏎ THERMAL MANAGEMENT",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 33,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_7::4::EFFECTIVE THERMAL MANAGEMENT",
+     "comp": "EN_CH_E-PULSE LC COOLANT_7",
+     "separators": [
+      3
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_7::4::EFFECTIVE THERMAL MANAGEMENT",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_7",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_7"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0012",
+   "brand": "CH",
+   "display": "**STABLE HEAT TRANSFER** KEEPS BATTERIES AND E-MOTORS IN THEIR OPTIMAL OPERATING WINDOW",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 86,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_7::5::stable heat transfer keeps batteries and e-motors in their optimal operating window",
+     "comp": "EN_CH_E-PULSE LC COOLANT_7",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_7"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0013",
+   "brand": "CH",
+   "display": "MATERIAL COMPATIBILITY",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 25,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_8::4::MATERIAL COMPATIBILITY",
+     "comp": "EN_CH_E-PULSE LC COOLANT_8",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_8::4::MATERIAL COMPATIBILITY",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_8",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_8"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0014",
+   "brand": "CH",
+   "display": "**SAFE** FOR **NEW PLASTICS, ELASTOMERS, AND SEALS** USED INSIDE E-AXLES AND BATTERY PACKS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 94,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_8::5::safe for new plastics, elastomers, and seals used inside e-axles and battery packs",
+     "comp": "EN_CH_E-PULSE LC COOLANT_8",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_8"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0015",
+   "brand": "CH",
+   "display": "SMOOTH ⏎ FRICTION PERFORMANCE",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 32,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_9::4::SMOOTH FRICTION PERFORMANCE",
+     "comp": "EN_CH_E-PULSE LC COOLANT_9",
+     "separators": [
+      3
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_9::4::SMOOTH FRICTION PERFORMANCE",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_9",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_9"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0016",
+   "brand": "CH",
+   "display": "**REDUCES NOISE, VIBRATION** AND **HARSHNESS** (NVH) INSIDE THE VEHICLE",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 72,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_9::5::reduces noise, vibration and harshness (NVH) inside the vehicle",
+     "comp": "EN_CH_E-PULSE LC COOLANT_9",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_9::5::reduces noise, vibration and harshness (NVH) inside the vehicle",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_9",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_9",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_9"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0017",
+   "brand": "CH",
+   "display": "KEY BENEFITS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 16,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS::2::key benefits",
+     "comp": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_11::4::key benefits",
+     "comp": "EN_CH_E-PULSE LC COOLANT_11",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_12::2::key benefits",
+     "comp": "EN_CH_E-PULSE LC COOLANT_12",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_13::3::key benefits",
+     "comp": "EN_CH_E-PULSE LC COOLANT_13",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS::6::key benefits",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_11::5::key benefits 2",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_11::6::key benefits",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_12::3::key benefits",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+     "separators": [],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_13::4::key benefits 2",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+    "EN_CH_E-PULSE LC COOLANT_11",
+    "EN_CH_E-PULSE LC COOLANT_12",
+    "EN_CH_E-PULSE LC COOLANT_13",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_13"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0018",
+   "brand": "CH",
+   "display": "**WIDE COVERAGE** ⏎ SUITABLE FOR MOST BATTERY ELECTRIC VEHICLES (BEVS)",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 65,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_11::6::wide coverageSUITABLE FOR MOST BATTERY ELECTRIC VEHICLES (BEVs)",
+     "comp": "EN_CH_E-PULSE LC COOLANT_11",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_11"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0019",
+   "brand": "CH",
+   "display": "**BROAD APPLICABILITY** ⏎ THE RANGE COVERS TRANSMISSIONS, BATTERY COOLING, BRAKES, AND WHEEL HUBS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 104,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_12::5::BROAD APPLICABILITYthe range covers transmissions, battery cooling, brakes, and wheel hubs",
+     "comp": "EN_CH_E-PULSE LC COOLANT_12",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_12"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0020",
+   "brand": "CH",
+   "display": "**FUTURE-PROOF** ⏎ DESIGNED TO EVOLVE WITH THE BEV LANDSCAPE AND THE NEXT GENERATION OF E-MOBILITY",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 99,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_13::5::FUTURE-PROOF designed to evolve with the BEV landscape and the next generation of e-mobility",
+     "comp": "EN_CH_E-PULSE LC COOLANT_13",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_13"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0021",
+   "brand": "CH",
+   "display": "PRODUCT ⏎ APPLICATION",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 20,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION::4::product application",
+     "comp": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+     "separators": [
+      13
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION::5::product application",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+     "separators": [
+      13
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "_APPLICATION::1::product application ",
+     "comp": "_APPLICATION",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+    "_APPLICATION"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0022",
+   "brand": "CH",
+   "display": "**READY** ⏎ TO **USE**",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 16,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_15::2::ready to use 2",
+     "comp": "EN_CH_E-PULSE LC COOLANT_15",
+     "separators": [
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_15"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0023",
+   "brand": "CH",
+   "display": "**PLUG AND PLAY.** ⏎ POUR STRAIGHT INTO THE BATTERY COOLING SYSTEM WITHOUT DILUTION.",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 79,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_15::4::plug and play.Pour straight into the battery cooling system WITHOUT dilution.",
+     "comp": "EN_CH_E-PULSE LC COOLANT_15",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_15"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0024",
+   "brand": "CH",
+   "display": "DESIGNED FOR INDIRECT COOLING ⏎ OF BATTERY CELLS.",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 50,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_16::3::DESIGNED FOR INDIRECT COOLING of battery cells.",
+     "comp": "EN_CH_E-PULSE LC COOLANT_16",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_16"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0025",
+   "brand": "CH",
+   "display": "LOW ⏎ ELECTRICAL CONDUCTIVITY ⏎ (<100 ΜS/CM)",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 42,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_17::3::LOW ELECTRICAL CONDUCTIVITY (<100 µS/cm)",
+     "comp": "EN_CH_E-PULSE LC COOLANT_17",
+     "separators": [
+      13,
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_17"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0026",
+   "brand": "CH",
+   "display": "FOR ENHANCED ⏎ ELECTRICAL SAFETY",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 35,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_17::4::for enhanced electrical safety",
+     "comp": "EN_CH_E-PULSE LC COOLANT_17",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_17"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0027",
+   "brand": "CH",
+   "display": "EXCELLENT ⏎ LONG-TERM ⏎ STABILITY",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 33,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_18::4::EXCELLENTLONG-TERMSTABILITY",
+     "comp": "EN_CH_E-PULSE LC COOLANT_18",
+     "separators": [
+      3,
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_18"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0028",
+   "brand": "CH",
+   "display": "*BATTERY ELECTRIC VEHICLE",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 33,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_18::5::*BATTERY ELECTRIC VEHICLE ",
+     "comp": "EN_CH_E-PULSE LC COOLANT_18",
+     "separators": [
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_18"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0029",
+   "brand": "CH",
+   "display": "MEETING THE REQUIREMENTS OF **HYUNDAI AND KIA BEV*** COOLING APPLICATIONS.",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 80,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_18::6::Meeting the requirements of HYUNDAI and KIA BEV cooling applications.",
+     "comp": "EN_CH_E-PULSE LC COOLANT_18",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_18"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0030",
+   "brand": "CH",
+   "display": "PRODUCT ⏎ TECHNICALITIES",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 29,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES::1::product TECHNICALITIES",
+     "comp": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+     "separators": [
+      13
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES::2::product TECHNICALITIES",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+     "separators": [
+      13
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "_TECHNICALITIES::1::product technicalities ",
+     "comp": "_TECHNICALITIES",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+    "_TECHNICALITIES"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0031",
+   "brand": "CH",
+   "display": "*ORGANIC ACID TECHNOLOGY",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 32,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_20::2::*ORGANIC ACID TECHNOLOGY  ",
+     "comp": "EN_CH_E-PULSE LC COOLANT_20",
+     "separators": [
+      13,
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_20"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0032",
+   "brand": "CH",
+   "display": "OAT* CORROSION TECHNOLOGY",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 26,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_20::3::OAT CORROSION TECHNOLOGY",
+     "comp": "EN_CH_E-PULSE LC COOLANT_20",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_20"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0033",
+   "brand": "CH",
+   "display": "**ORGANIC ACIDS**, FREE OF NITRITES, AMINES, PHOSPHATES, BORATES AND SILICATES.",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 84,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_20::4::organic acids, free of nitrites, amines, phosphates, borates and silicates.",
+     "comp": "EN_CH_E-PULSE LC COOLANT_20",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_20"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0034",
+   "brand": "CH",
+   "display": "ADVANCED FLUID ⏎ FOR WET E-MOTOR TRANSMISSIONS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 51,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_0::1::ADVANCED FLUID FOR WET E-MOTOR TRANSMISSIONS  ",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_0",
+     "separators": [
+      3,
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_0"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0035",
+   "brand": "CH",
+   "display": "**ELECTRIC VEHICLES** INTRODUCE NEW POWERING UNITS LEADING TO SPECIFIC FLUID REQUIREMENTS. ⏎ ⏎ THE E-PULSE RANGE IS ENGINEERED SPECIFICALLY FOR **BATTERY ELECTRIC VEHICLES** (BEVS).",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 192,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_2::3::TEXT BLOCK",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+     "separators": [
+      13,
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_2"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0036",
+   "brand": "CH",
+   "display": "**EV FLUIDS** NEED TO COMPLY WITH DEDICATED CHARACTERISCTICS, SUCH AS **DIELECTRIC, THERMAL PROPERTIES** AND **HARDWARE COMPATIBILITY** ENCOUNTERED IN EV'S.",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 147,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_4::4::TEXT BLOCK",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_4"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0037",
+   "brand": "CH",
+   "display": "**HIGH ELECTRICAL RESISTIVITY** FOR SAFE OPERATION IN DIRECT CONTACT WITH LIVE E-MOTOR COMPONENTS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 106,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_5::4::high electrical resistivity for safe operation in direct contact with live e-motor components",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_5"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0038",
+   "brand": "CH",
+   "display": "ACROSS COPPER, ALUMINIUM AND MIXED-METAL **E-AXLE ASSEMBLIES**",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 66,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_6::4::across copper, aluminium and mixed-metal e-axle assemblies",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_6"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0039",
+   "brand": "CH",
+   "display": "**HELPS REMOVE HEAT** FROM THE E-MOTOR **WHILE LUBRICATING** THE TRANSMISSION",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 75,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_7::5::helps remove heat from the e-motor while lubricating the transmission",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_7"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0040",
+   "brand": "CH",
+   "display": "**SAFE** FOR **NEW PLASTICS, ELASTOMERS, AND SEALS** USED INSIDE E-AXLES",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 68,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_8::5::safe for new plastics, elastomers, and seals used inside e-axles ",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_8"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0041",
+   "brand": "CH",
+   "display": "**WIDE COVERAGE** ⏎ NEXT-GENERATION E-MOTOR AND TRANSMISSION FLUIDS FOR USE ACROSS BATTERY ELECTRIC VEHICLES (BEVS)",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 116,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_11::8::wide coveragenext-generation e-motor and transmission fluids for use across Battery Electric Vehicles (BEVs)",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_11"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0042",
+   "brand": "CH",
+   "display": "**WIDE SPECTRUM OF APPLICATIONS** ⏎ THE RANGE COVERS TRANSMISSIONS, BATTERY COOLING, BRAKES, AND WHEEL HUBS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 102,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_12::6::WIDE SPECTRUM OF APPLICATIONSthe range covers transmissions, battery cooling, brakes, and wheel hubs",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_12"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0043",
+   "brand": "CH",
+   "display": "**FUTURE-PROOF** ⏎ ENGINEERED TO ADAPT ALONGSIDE THE EVOLVING BEV LANDSCAPE AND THE NEXT GENERATION OF E-MOBILITY",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 117,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_13::7::FUTURE-PROOF Engineered to adapt alongside the evolving BEV landscape and the next generation of e-mobility",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_13"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0044",
+   "brand": "CH",
+   "display": "PURPOSE",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 8,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_15::2::purpose",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_15",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_15"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0045",
+   "brand": "CH",
+   "display": "BUILT FOR WET E-MOTOR APPLICATIONS IN BATTERY ELECTRIC VEHICLES (BEVS)",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 73,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_15::4::BUILT FOR WET E-MOTOR APPLICATIONS in Battery Electric Vehicles (BEVs)",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_15",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_15"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0046",
+   "brand": "CH",
+   "display": "OUTSTANDING MATERIAL AND WEAR PROTECTION ⏎ ACROSS E-AXLE GEARS, BEARINGS, AND ELECTRICAL COMPONENTS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 104,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_16::2::OUTSTANDING MATERIAL AND WEAR PROTECTION across e-axle gears, bearings, and electrical components",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_16",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_16"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0047",
+   "brand": "CH",
+   "display": "ENGINEERED FOR DIRECT HEAT TRANSFER",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 40,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_17::2::ENGINEERED FOR DIRECT HEAT TRANSFER",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_17",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_17"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0048",
+   "brand": "CH",
+   "display": "COOLS E-MOTORS EFFICIENTLY WHILE LUBRICATING THE TRANSMISSION",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 70,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_17::3::cools e-motors efficiently while lubricating the transmission",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_17",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_17"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0049",
+   "brand": "CH",
+   "display": "API GR III ⏎ BASE OIL",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 23,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_19::2::API GR III base oil",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_19",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_19"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0050",
+   "brand": "CH",
+   "display": "WITH AN ADDITIVE PACKAGE DESIGNED SPECIFICALLY FOR **WET-MOTOR BEV TRANSMISSIONS**",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 80,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_19::3::with an additive package designed specifically for wet-motor BEV transmissions",
+     "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_19",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_19"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0051",
+   "brand": "CH",
+   "display": "ACROSS THE FULL OPERATING TEMPERATURE WINDOW",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 50,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "Hexagon twist::2::across the full operating temperature window",
+     "comp": "Hexagon twist",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "Hexagon twist"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0052",
+   "brand": "CH",
+   "display": "DILUTE BEFORE USE",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 19,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "CH_drumL::1::dilute before use 2",
+     "comp": "CH_drumL",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "CH_drumL"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0053",
+   "brand": "CH",
+   "display": "**ANTIFREEZE** ⏎ (CONCENTRATE)",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 27,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "CH_drumL::2::antifreeze (concentrate)",
+     "comp": "CH_drumL",
+     "separators": [
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "CH_drumL"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0054",
+   "brand": "CH",
+   "display": "POUR STRAIGHT IN",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 18,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "CH_drumR::1::pour straight in",
+     "comp": "CH_drumR",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "CH_drumR"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0055",
+   "brand": "CH",
+   "display": "**READY TO USE COOLANT** (DILUTED)",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 33,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "CH_drumR::2::ready to use coolant (diluted)",
+     "comp": "CH_drumR",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "CH_drumR"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0056",
+   "brand": "CH",
+   "display": "**ANTIFREEZE** ⏎ COMPOSITION",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 25,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_AF composition::1::coolants&anti-freeze",
+     "comp": "_AF composition",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "_AF composition-MAIN"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0057",
+   "brand": "CH",
+   "display": "**COOLANTS** ⏎ COMPOSITION",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 23,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_COOLANT composition::1::coolants&anti-freeze",
+     "comp": "_COOLANT composition",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "_COOLANT composition-MAIN"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0058",
+   "brand": "CH",
+   "display": "COOLANTS ⏎ & ANTIFREEZE",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 24,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_COOLANTS & ANTI-FREEZE::1::coolants&anti-freeze",
+     "comp": "_COOLANTS & ANTI-FREEZE",
+     "separators": [
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "_COOLANTS & ANTI-FREEZE-MAIN"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0059",
+   "brand": "CH",
+   "display": "**ANTIFREEZE** ⏎ G12+ LL",
+   "caps": true,
+   "translate": false,
+   "reason": "product / specification code",
+   "max_chars": 21,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "ANTIFREEZE G12+ LL::1::ANTIFREEZE G12+ LL",
+     "comp": "ANTIFREEZE G12+ LL",
+     "separators": [
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "ANTIFREEZE G12+ LL"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0060",
+   "brand": "CH",
+   "display": "**E-PULSE** ⏎ LC COOLANT",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 20,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "E-PULSE LC COOLANT::1::E-PULSE LC COOLANT",
+     "comp": "E-PULSE LC COOLANT",
+     "separators": [
+      13
+     ],
+     "box": true
+    },
+    {
+     "project": "CH_e_pulse",
+     "layer": "E-PULSE LC COOLANT#1::1::E-PULSE LC COOLANT",
+     "comp": "E-PULSE LC COOLANT#1",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "E-PULSE LC COOLANT#1",
+    "EN_CH_E-PULSE LC COOLANT_0",
+    "EN_CH_E-PULSE LC COOLANT_1-PURPOSE",
+    "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS",
+    "EN_CH_E-PULSE LC COOLANT_11",
+    "EN_CH_E-PULSE LC COOLANT_12",
+    "EN_CH_E-PULSE LC COOLANT_13",
+    "EN_CH_E-PULSE LC COOLANT_14-APPLICATION",
+    "EN_CH_E-PULSE LC COOLANT_15",
+    "EN_CH_E-PULSE LC COOLANT_16",
+    "EN_CH_E-PULSE LC COOLANT_17",
+    "EN_CH_E-PULSE LC COOLANT_18",
+    "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES",
+    "EN_CH_E-PULSE LC COOLANT_2",
+    "EN_CH_E-PULSE LC COOLANT_20",
+    "EN_CH_E-PULSE LC COOLANT_3",
+    "EN_CH_E-PULSE LC COOLANT_4",
+    "EN_CH_E-PULSE LC COOLANT_5",
+    "EN_CH_E-PULSE LC COOLANT_6",
+    "EN_CH_E-PULSE LC COOLANT_7",
+    "EN_CH_E-PULSE LC COOLANT_8",
+    "EN_CH_E-PULSE LC COOLANT_9"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0061",
+   "brand": "CH",
+   "display": "**E-PULSE** ⏎ MULTI E-ATF FLUID",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 26,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "E-PULSE MULTI E-ATF FLUID::1::E-PULSE MULTI E-ATF FLUID",
+     "comp": "E-PULSE MULTI E-ATF FLUID",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_0",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_11",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_13",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_15",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_16",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_17",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_19",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_2",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_3",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_4",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_5",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_6",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_7",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_8",
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_9"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0062",
+   "brand": "CH",
+   "display": "GREASES",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 9,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_GREASES::1::greases",
+     "comp": "_GREASES",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "_GREASES-MAIN"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0063",
+   "brand": "CH",
+   "display": "**GREASES** ⏎ COMPOSITION",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 21,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_GREASES composition::1::coolants&anti-freeze",
+     "comp": "_GREASES composition",
+     "separators": [
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "_GREASES composition-MAIN"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0064",
+   "brand": "CH",
+   "display": "**ANH CA** ⏎ GREASE EP 2",
+   "caps": true,
+   "translate": false,
+   "reason": "product / specification code",
+   "max_chars": 18,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "ANH CA GREASE EP 2::1::ANH CA GREASE EP 2",
+     "comp": "ANH CA GREASE EP 2",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "ANH CA GREASE EP 2"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0065",
+   "brand": "CH",
+   "display": "**LITHIUM COMPLEX** ⏎ GREASE EP 2",
+   "caps": true,
+   "translate": false,
+   "reason": "product / specification code",
+   "max_chars": 29,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "LITHIUM COMPLEX GREASE EP 2::1::LITHIUM COMPLEX GREASE EP 2",
+     "comp": "LITHIUM COMPLEX GREASE EP 2",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "LITHIUM COMPLEX GREASE EP 2"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0066",
+   "brand": "CH",
+   "display": "PC HERO’S",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 12,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_PC HERO'S::1::coolants&anti-freeze",
+     "comp": "_PC HERO'S",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "_PC HERO'S-MAIN"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0067",
+   "brand": "CH",
+   "display": "**ECO FLOW** ⏎ CVT-ATF FLUID",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 23,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "ECO FLOW CVT-ATF FLUID::1::OEM SPECIFIC 5W-30 MS-SFE",
+     "comp": "ECO FLOW CVT-ATF FLUID",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "ECO FLOW CVT-ATF FLUID"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0068",
+   "brand": "CH",
+   "display": "**OEM SPECIFIC** ⏎ 5W-30 MS-SFE",
+   "caps": true,
+   "translate": false,
+   "reason": "product / specification code",
+   "max_chars": 26,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "OEM SPECIFIC 5W-30 MS-SFE::1::OEM SPECIFIC 5W-30 MS-SFE",
+     "comp": "OEM SPECIFIC 5W-30 MS-SFE",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "OEM SPECIFIC 5W-30 MS-SFE"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0069",
+   "brand": "CH",
+   "display": "PRO RACING",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 13,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_PRO RACING::1::coolants&anti-freeze",
+     "comp": "_PRO RACING",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "_PRO RACING-MAIN"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0070",
+   "brand": "CH",
+   "display": "**PRO RACING** ⏎ ESTER 0W-40 MS",
+   "caps": true,
+   "translate": false,
+   "reason": "product / specification code",
+   "max_chars": 27,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "PRO RACING ESTER 0W-40 MS::1::PRO RACING ESTER 0W-40 MS",
+     "comp": "PRO RACING ESTER 0W-40 MS",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "PRO RACING ESTER 0W-40 MS"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0071",
+   "brand": "CH",
+   "display": "**PRO RACING** ⏎ ESTER 10W-60 FS",
+   "caps": true,
+   "translate": false,
+   "reason": "product / specification code",
+   "max_chars": 28,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "PRO RACING ESTER 10W-60 FS::1::PRO RACING ESTER 10W-60 FS",
+     "comp": "PRO RACING ESTER 10W-60 FS",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "PRO RACING ESTER 10W-60 FS"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0072",
+   "brand": "CH",
+   "display": "ORGANIC ACID TECHNOLOGY OFFERS **ALL-ROUND PROTECTION**",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 51,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE COOLANT::5:: Extreme  wide coverage",
+     "comp": "page 0 list_E-PULSE COOLANT",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_0"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0073",
+   "brand": "CH",
+   "display": "**LOW ELECTRICAL CONDUCTIVITY** (<100 ΜS/CM)",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 46,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE COOLANT::6:: ZF TE-ML 21N (approved) ",
+     "comp": "page 0 list_E-PULSE COOLANT",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_0"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0074",
+   "brand": "CH",
+   "display": "DESIGNED FOR **INDIRECT COOLING** OF BATTERY ELECTRIC VEHICLES **(BEV)**",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 73,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE COOLANT::7::ZF TE-ML 05N (approved) ",
+     "comp": "page 0 list_E-PULSE COOLANT",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_0"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0075",
+   "brand": "CH",
+   "display": "EXCELLENT **PROTECTION**",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 27,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE MULTI::5:: excellent protection",
+     "comp": "page 0 list_E-PULSE MULTI",
+     "separators": [
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_0"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0076",
+   "brand": "CH",
+   "display": "FOR **WET MOTOR BATTERY ELECTRIC VEHICLES (BEV)**",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 51,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE MULTI::6:: for wet motor battery electric vehicles (BEV) ",
+     "comp": "page 0 list_E-PULSE MULTI",
+     "separators": [
+      13,
+      13
+     ],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_0"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0077",
+   "brand": "CH",
+   "display": "**NEW GENERATION** E-MOTOR AND TRANSMISSION FLUID",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 51,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE MULTI::7::new generation E-motor and transmission fluid",
+     "comp": "page 0 list_E-PULSE MULTI",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE MULTI E-ATF FLUID_0"
+   ],
+   "rigid_breaks": false
+  },
+  {
+   "id": "CH-0078",
+   "brand": "CH",
+   "display": "COMPOSED ⏎ TO BEAT ⏎ THE ODDS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 26,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_COMPOSITION::1::composed to beat the odds",
+     "comp": "_COMPOSITION",
+     "separators": [
+      13,
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "_COMPOSITION"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0079",
+   "brand": "CH",
+   "display": "THE ESSENTIALS ⏎ TO PUSH ⏎ BOUNDARIES",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 34,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_ESSENTIALS::1::THE ESSENTIALS to push boundaries",
+     "comp": "_ESSENTIALS",
+     "separators": [
+      13,
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "_ESSENTIALS"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0080",
+   "brand": "CH",
+   "display": "KEY ⏎ BENEFITS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 12,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_KEY BENEFITS::1::key benefits",
+     "comp": "_KEY BENEFITS",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "_KEY BENEFITS"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0081",
+   "brand": "CH",
+   "display": "WHAT IS THE ⏎ PURPOSE OF ⏎ THIS RANGE?",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 36,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_PURPOSE::1::what is the  purpose of this range?",
+     "comp": "_PURPOSE",
+     "separators": [
+      13,
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "_PURPOSE"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0082",
+   "brand": "CH",
+   "display": "PRODUCT ⏎ SPECIFICATIONS",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 23,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "_SPECIFICATIONS::1::product specifications",
+     "comp": "_SPECIFICATIONS",
+     "separators": [
+      13
+     ],
+     "box": false
+    }
+   ],
+   "videos": [
+    "_SPECIFICATIONS"
+   ],
+   "rigid_breaks": true
+  },
+  {
+   "id": "CH-0083",
+   "brand": "CH",
+   "display": "GREAT",
+   "caps": true,
+   "translate": true,
+   "reason": "",
+   "max_chars": 6,
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "CH_E-PULSE_6_TITLE::3::Great",
+     "comp": "CH_E-PULSE_6_TITLE",
+     "separators": [],
+     "box": true
+    }
+   ],
+   "videos": [
+    "EN_CH_E-PULSE LC COOLANT_6"
+   ],
+   "rigid_breaks": false
+  }
+ ]
+}

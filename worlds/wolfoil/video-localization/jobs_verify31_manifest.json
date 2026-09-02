@@ -1,0 +1,13 @@
+{
+ "CH_Product_Pro_Racing|EN_CH_PRO RACING ESTER 0W-40 MS_0|FR": {
+  "comp": "EN_CH_PRO RACING ESTER 0W-40 MS_0",
+  "lang": "FR",
+  "project": "CH_Product_Pro_Racing",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\EN_CH_PRO RACING ESTER 0W-40 MS_0_FR.mp4",
+  "qc": "reference",
+  "seconds": 216.6,
+  "awake_seconds": 216.6
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "August Antwerp - Spa & Sauna Wellness",
+  "groupSize": {
+    "min": 1,
+    "max": 2,
+    "couplesOk": true,
+    "note": "Private spa is booked for private use; 'Bliss for 2' (2 hrs, EUR225) and spa-day packages priced for 2 people. Wellness has separate entrance, open to non-hotel guests."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": null,
+    "shortNoticeOk": "unknown",
+    "note": "Reservation required via online form. Venue's pages state no lead time; same-day feasibility not confirmed from own pages (form is a JS widget, not inspected)."
+  },
+  "availability": {
+    "type": "opening_hours",
+    "openHours": {
+      "mon": "09:00-22:00",
+      "tue": "09:00-22:00",
+      "wed": "09:00-22:00",
+      "thu": "09:00-22:00",
+      "fri": "09:00-22:00",
+      "sat": "09:00-22:00",
+      "sun": "09:00-22:00"
+    },
+    "note": "Private Spa hours Mon-Sun 09:00-22:00. Treatments Mon-Sun 09:00-19:00. Reservation required."
+  },
+  "upfrontPayment": "unknown",
+  "verdict": "keep",
+  "reason": "Private spa/sauna bookable for a party of 2 (Bliss for 2, EUR225); open to non-hotel guests Mon-Sun 09:00-22:00. Short-notice/same-day and prepayment could NOT be confirmed from venue's own pages (booking form is an external JS widget) - admin should verify before publish."
+}

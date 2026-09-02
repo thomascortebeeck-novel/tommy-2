@@ -1,0 +1,13 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '-f'
+      - '${_SERVICE}/Dockerfile'
+      - '-t'
+      - 'europe-west1-docker.pkg.dev/$PROJECT_ID/cloud-run-source-deploy/kidsnovel-${_SERVICE}:latest'
+      - '.'
+images:
+  - 'europe-west1-docker.pkg.dev/$PROJECT_ID/cloud-run-source-deploy/kidsnovel-${_SERVICE}:latest'
+substitutions:
+  _SERVICE: '01-auth-profile'

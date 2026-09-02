@@ -1,0 +1,12 @@
+# Julissa 14 Aug: corrections to CH product content.  OEM SPECIFIC 5W-30 UHPD
+# EXTRA 65622 -- top-left product name (the old master says "5W-30 HYDRO HD"
+# on a UHPD EXTRA video), DAIMLER TRUCK -> DTFR on _0, DTFR (MB) -> DTFR on
+# _6, and a new "AND MORE" line at the end of _10.  Both PRO RACING products
+# have the top-left name reordered.
+#
+# The source-files share is the SAME folder id + rlkey we pulled on 12 Aug
+# into _refetch-proracing-12aug; Julissa has re-exported into it.  Staged
+# separately so the 12 Aug copy stays intact to diff against -- the product
+# name is artwork and R2 takes it from the master, so we must be able to
+# prove which .aep a name came from.
+dir	_corrections-14aug/source	https://www.dropbox.com/scl/fo/4xy9mn4v622eds4iypqri/AEGfKhoWlyksOTXf2IL8HOQ?rlkey=n18kijl1qvmgew91ppu63j8ps

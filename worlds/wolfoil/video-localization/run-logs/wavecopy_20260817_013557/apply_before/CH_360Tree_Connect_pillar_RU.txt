@@ -1,0 +1,31 @@
+PROJECT|CH_360Tree_Connect_pillar|C:/wolfpkg/CH_360Tree/CH_AMF_2026_360 Tree_Connect pillar.aep|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_360Tree_Connect_pillar_RU.aep
+LANG|RU
+LAYER|CH_Reco Tool_Benefits_EN|6|Recovers the sales you're losing to range gaps
+TEXT|\u0421\u043e\u043a\u0440\u0430\u0449\u0430\u0435\u0442 \u0432\u043e\u0437\u0432\u0440\u0430\u0442\u044b \u0438\u0437-\u0437\u0430 \u043d\u0435\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e \u043f\u043e\u0434\u043e\u0431\u0440\u0430\u043d\u043d\u043e\u0433\u043e \u043c\u0430\u0441\u043b\u0430 \u0438 \u0433\u0430\u0440\u0430\u043d\u0442\u0438\u0439\u043d\u044b\u0435 \u0440\u0438\u0441\u043a\u0438
+SRC|Cuts wrong-oil returns and warranty risk
+RUN|0|75|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#000000|0.00|90.00|NORMAL
+BOX|967.548
+FIT|171.573|0|1.00|1.00|0.62|2.20|860.823
+ENDLAYER
+LAYER|CH_Reco Tool_Benefits_EN|14|Range reviews backed by parc data, not gut feel.
+TEXT|\u041e\u0441\u0432\u043e\u0431\u043e\u0436\u0434\u0430\u0435\u0442 \u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0441\u043f\u0435\u0446\u0438\u0430\u043b\u0438\u0441\u0442\u043e\u0432 \u043e\u0442 \u0442\u0438\u043f\u043e\u0432\u044b\u0445 \u0437\u0430\u043f\u0440\u043e\u0441\u043e\u0432
+SRC|Frees your technical team from routine queries
+RUN|0|11|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#000000|0.00|90.00|NORMAL
+RUN|11|12|90.00|0|Geogrotesque-Rg|#000000|0.00|90.00|NORMAL
+RUN|12|36|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#000000|0.00|90.00|NORMAL
+RUN|36|56|90.00|0|NotoSans-Regular;Noto Sans|#000000|0.00|90.00|NORMAL
+BOX|1022.333
+FIT|172.027|0|1.00|1.00|0.62|2.20|978.420
+ENDLAYER
+LAYER|CH_Reco Tool_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.
+TEXT|\u0410\u0434\u0430\u043f\u0442\u0438\u0440\u043e\u0432\u0430\u043d \u0434\u043b\u044f \u0441\u043c\u0430\u0440\u0442\u0444\u043e\u043d\u043e\u0432 \u0438 \u0443\u0434\u043e\u0431\u0435\u043d \u0441\u043e\u0442\u0440\u0443\u0434\u043d\u0438\u043a\u0430\u043c \u0441\u0435\u0440\u0432\u0438\u0441\u043e\u0432 \u0438 \u0432\u044b\u0435\u0437\u0434\u043d\u044b\u043c \u0442\u043e\u0440\u0433\u043e\u0432\u044b\u043c \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u0442\u0435\u043b\u044f\u043c
+SRC|Mobile-ready for workshops and sales reps on the move
+RUN|0|26|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#000000|0.00|90.00|NORMAL
+RUN|26|29|90.00|0|NotoSans-Regular;Noto Sans|#000000|0.00|90.00|NORMAL
+RUN|29|47|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#000000|0.00|90.00|NORMAL
+RUN|47|57|90.00|0|NotoSans-Regular;Noto Sans|#000000|0.00|90.00|NORMAL
+RUN|57|76|90.00|0|NotoSans-SemiBold;Noto Sans SemiBold;NotoSans-Bold|#000000|0.00|90.00|NORMAL
+RUN|76|91|90.00|0|NotoSans-Regular;Noto Sans|#000000|0.00|90.00|NORMAL
+BOX|1090.667
+FIT|172.208|0|1.00|1.00|0.62|2.20|1062.783
+ENDLAYER

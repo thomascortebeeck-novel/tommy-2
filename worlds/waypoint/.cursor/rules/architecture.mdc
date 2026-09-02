@@ -1,0 +1,64 @@
+---
+description: Waypoint app structure; data, auth, services, state, routing, responsive, integrations.
+globs: lib/**/*.dart
+---
+# Waypoint architecture and project structure
+
+When adding or moving code, follow the structure in **[architecture.md](../../architecture.md)** and the details below. This rule summarizes the full codebase: data, auth, services, state, routing, responsive behavior, and integrations.
+
+## Layers and locations
+
+- **Models** — `lib/models/`. Data shapes (plan_model, user_model, trip_model, route_waypoint, etc.). No UI, no Firebase calls.
+- **Services** — `lib/services/`. All API and Firebase access. Reuse existing services; do not duplicate logic. See "Database and services" below.
+- **Presentation** — `lib/presentation/`. One folder per flow: marketplace, mytrips, builder, profile, adventure, trips, checkout, auth, itinerary, explore, admin, contact. Put screen widgets and tab builders here.
+- **Features** — `lib/features/`. Self-contained features (footprint, map) with their own widgets and logic. Use for multi-file, reusable or clearly separated features.
+- **Components** — `lib/components/`. Shared UI (buttons, cards, dialogs, waypoint_*, inputs). Prefer reusing over new one-off widgets.
+- **Core** — `lib/core/`. Theme (theme/, constants/), extensions, shared utilities. Design tokens and app-wide constants.
+- **Layout** — `lib/layout/`. Responsive helpers (responsive_content_layout, waypoint_breakpoints).
+- **State** — `lib/state/`. Form and UI state (adventure_form_state, version_form_state, day_form_state, etc.). Used with Provider or passed to screens.
+- **Providers** — `lib/providers/`. App-level state (e.g. ThemeProvider for light/dark). Wired in main.dart.
+- **Auth** — `lib/auth/`. Auth interface (auth_manager.dart) and Firebase implementation (firebase_auth_manager.dart). Used by nav and login screen.
+- **Integrations** — `lib/integrations/`. Google (directions, places), offline tiles. Mapbox is **deprecated** (do not add new Mapbox code; see dead-code-and-optimization.mdc). No UI; used by services and map features.
+- **Routing** — `lib/nav.dart` (go_router). All route definitions and redirects. Add new routes here; avoid hardcoding paths in widgets.
+
+## Database and Firestore
+
+Security and collections are defined in **firestore.rules** and **storage.rules**. Do not add collections or subcollections without updating rules and [architecture.md](../../architecture.md).
+
+**Main collections:** users (profile, favorites, purchasedPlans, following, followers, feed, notifications), plans (with subcollections versions/days/waypoints, comments), reviews, config, orders, trips (with packing, days, tracking, selections, expenses, insights, settings). Trip member roles (navigator, quartermaster, treasurer, insider, footprinter) and footprinter_points are used by trip_analytics_service. Helpers in rules: isSignedIn, isOwner, isAdmin, isPlanCreator, hasPurchasedPlan, isTripMember, isTripOwner, hasTripRole.
+
+**Services** (lib/services/) that touch Firestore/Storage include: user_service, plan_service, trip_service, order_service, adventure_save_service, comment_service, review_service, expense_service, shared_packing_service, trip_analytics_service, trip_insight_service, mood_service, waypoint_vote_service, follow_service, favorite_service, invite_service, fcm_service, notification_service, admin_service, migration_service, storage_service, and others. Use these instead of direct Firestore access in UI.
+
+## Auth
+
+- **Implementation:** `lib/auth/firebase_auth_manager.dart` (implements AuthManager). Email/password and Google sign-in. Auth state stream: `authStateChanges`. Current user: `currentFirebaseUser`, `currentUserId`.
+- **UI:** Login/register at `lib/presentation/auth/auth_screen.dart`. Route: `AppRoutes.login` (`/login`).
+- **Routing:** `lib/nav.dart` uses `_AuthRefreshNotifier` (listens to auth state) and a redirect. On **iOS/Android**, unauthenticated users hitting shell routes (marketplace, mytrips, builder, profile) are redirected to `/login`; join route (`/join/:inviteCode`) is allowed when not logged in. Web/desktop do not gate the shell on auth.
+- **Theme:** Light/dark is separate: `ThemeProvider` in `lib/providers/theme_provider.dart`, persisted with SharedPreferences, applied in main.dart. Profile screen has a toggle for theme.
+
+## State management and providers
+
+- **Provider** is used for app-level state. main.dart uses `ChangeNotifierProvider` for ThemeProvider; router uses `_AuthRefreshNotifier` for redirects. Do not introduce another state library without team alignment.
+- **Form/UI state:** Lives in `lib/state/` (adventure_form_state, version_form_state, day_form_state, sub_form_states). Used by builder and adventure screens; not global Provider in main.
+- **Routing:** go_router. Use `context.go()`, `context.push()`, `context.pop()`. For back button: `if (context.canPop()) context.pop(); else context.go('/');` (or a sensible default). Route constants in `AppRoutes` (nav.dart).
+
+## Responsive and devices
+
+- **Two breakpoint sources:** (1) `lib/core/constants/breakpoints.dart` — mobile < 600, tablet < 1024, contentMaxWidth 1200, marginFor(width). (2) `lib/layout/waypoint_breakpoints.dart` — mobile < 600, tablet 1024, contentMaxWidth 1200, contentWidth 800, tabletMaxWidth 720. Marketplace uses layout/waypoint_breakpoints; adventure detail uses core/spacing (WaypointSpacing.contentMaxWidth 900, layoutMaxWidth 1240).
+- **Layout helpers:** `ResponsiveContentLayout` (layout/responsive_content_layout.dart) for centered content + optional sidebar; `WaypointSpacing` (core/theme/spacing.dart) for padding (pagePaddingMobile, contentHPadding, etc.). Use MediaQuery or LayoutBuilder with these constants so screens work on mobile, tablet, and desktop.
+- **Platform:** kIsWeb, defaultTargetPlatform. Auth gating differs by platform (see Auth above). Map engines: Google Maps (web), flutter_map and existing adaptive map; Mapbox is deprecated (legacy only).
+
+## Integrations (no UI in lib/integrations)
+
+- **Mapbox (deprecated):** mapbox_service, mapbox_config exist but are **legacy**; do not add new Mapbox code. Prefer Google Maps and existing map paths. See dead-code-and-optimization.mdc.
+- **Google:** google_directions_service, google_places_service. Used for directions and place search.
+- **Offline:** offline_manager, offline_tile_provider, offline_backend. Used for map tiles and offline support.
+- **Other:** Stripe (order/checkout), FCM (notifications). Use existing services (order_service, fcm_service, etc.) rather than calling external APIs directly from UI.
+
+## Conventions
+
+- **New screens/tabs:** Same responsive pattern as existing screens (centered content, max-width, padding by breakpoint). See [page-layout.mdc](page-layout.mdc) and [waypoint-branding.mdc](waypoint-branding.mdc). Reference: marketplace for home-style layout, adventure_detail_screen for plan/trip detail and tabs.
+- **Firebase:** Use existing services and firestore.rules / storage.rules. Do not add collections or rules without updating the rules files and architecture.md.
+- **Back navigation:** Support both stack and direct navigation; use canPop() then pop() or go() to a default route.
+
+For full tech stack, map architecture, and migration notes, read **[architecture.md](../../architecture.md)**.

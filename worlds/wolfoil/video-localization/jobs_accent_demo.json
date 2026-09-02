@@ -1,0 +1,91 @@
+{
+ "languages": [
+  "DE",
+  "ES",
+  "FR",
+  "IT",
+  "NL",
+  "RU"
+ ],
+ "num_jobs": 6,
+ "jobs": [
+  {
+   "project": "CH_Product_Pro_Racing",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE",
+   "lang": "ES",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Engine_oil_HD",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE",
+   "lang": "RU",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Pro_Racing",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep",
+   "comp": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES",
+   "lang": "FR",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_Coolant_Gear",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+   "comp": "EN_CH_COOLANT_8",
+   "lang": "DE",
+   "width": 1920,
+   "height": 1707,
+   "duration": 10.56,
+   "fps": 25,
+   "frames": 264,
+   "est_seconds": 119.4,
+   "state": "pending"
+  },
+  {
+   "project": "CH_e_pulse",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_LINKED.aep",
+   "comp": "EN_CH_E-PULSE LC COOLANT_13",
+   "lang": "IT",
+   "width": 1920,
+   "height": 1707,
+   "duration": 18.32,
+   "fps": 25,
+   "frames": 458,
+   "est_seconds": 207.1,
+   "state": "pending"
+  },
+  {
+   "project": "CH_Product_OEM_Specific",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep",
+   "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE",
+   "lang": "NL",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  }
+ ]
+}

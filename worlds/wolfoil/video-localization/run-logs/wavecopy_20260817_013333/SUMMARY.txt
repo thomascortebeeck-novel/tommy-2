@@ -1,0 +1,71 @@
+﻿[08-17 01:33:33] === wave_copyfix starting: NL FR ES IT DE RU (deck re-import, item-aligned) ===
+[08-17 01:33:34] TOTAL                                    872    10
+[08-17 01:33:35] apply exit=1
+[08-17 01:33:36]     project                      lg   applied  overflow
+[08-17 01:33:36]     
+[08-17 01:33:36]     problem lines (1):
+[08-17 01:33:36]         5 PROBLEM(S) -- do not render until these are answered:
+[08-17 01:33:38]       CH_360Tree_Connect_pillar      DE    0 comp(s) changed
+[08-17 01:33:38]       CH_360Tree_Connect_pillar      ES    0 comp(s) changed
+[08-17 01:33:38]       CH_360Tree_Connect_pillar      FR    0 comp(s) changed
+[08-17 01:33:38]       CH_360Tree_Connect_pillar      IT    0 comp(s) changed
+[08-17 01:33:38]       CH_360Tree_Connect_pillar      NL    0 comp(s) changed
+[08-17 01:33:38]       CH_360Tree_Connect_pillar      RU    0 comp(s) changed
+[08-17 01:33:38]       CH_Product_Coolant_Gear        DE    0 comp(s) changed
+[08-17 01:33:38]       CH_Product_Coolant_Gear        ES    0 comp(s) changed
+[08-17 01:33:38] CH_Product_Engine_oil_HD NL FR ES IT DE RU : NO APPLY PROJECT
+[08-17 01:33:38] CH_Product_OEM_Specific NL FR ES IT DE RU : NO APPLY PROJECT
+[08-17 01:33:38] CH_Product_Pro_Racing NL FR ES IT DE RU : NO APPLY PROJECT
+[08-17 01:33:38] CH_Product_Coolant_Gear NL FR ES IT DE RU : NO APPLY PROJECT
+[08-17 01:33:38] CH_e_pulse NL FR ES IT DE RU : NO APPLY PROJECT
+[08-17 01:33:39]     python.exe :   R9.3 CLIP page 0 list_UHPD (NL) -> EN_CH_OEM SPECIFIC 5W-30 UHPD_0  [held per-language at the jobs step]
+[08-17 01:33:39]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_copyfix.ps1:127 char:10
+[08-17 01:33:40]     +   $inc = & python scripts\build_render_scope.py $dir $proj 2>"$dir\sc ...
+[08-17 01:33:40]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 01:33:40]         + CategoryInfo          : NotSpecified: (  R9.3 CLIP pag... the jobs step]:String) [], RemoteException
+[08-17 01:33:40]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 01:33:40]      
+[08-17 01:33:40]     CH_Product_Engine_oil_HD: 0 changed, 13 refit, 0 rebuilt, 0 missing -> 13 comp(s)
+[08-17 01:33:41] CH_Product_Engine_oil_HD : 13 job(s) queued across NL FR ES IT DE RU
+[08-17 01:33:47] CH_Product_Engine_oil_HD render pass 1 exit=0
+[08-17 01:33:47] TOTAL                                    872    10
+[08-17 01:33:48]     python.exe :   R9.3 CLIP page 0 list_0W30 (DE,ES,IT,NL) -> EN_CH_OEM SPECIFIC 0W-30_0  [held per-language at the jobs 
+[08-17 01:33:48]     step]
+[08-17 01:33:48]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_copyfix.ps1:127 char:10
+[08-17 01:33:48]     +   $inc = & python scripts\build_render_scope.py $dir $proj 2>"$dir\sc ...
+[08-17 01:33:48]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 01:33:48]         + CategoryInfo          : NotSpecified: (  R9.3 CLIP pag... the jobs step]:String) [], RemoteException
+[08-17 01:33:49]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 01:33:49]      
+[08-17 01:33:49]     CH_Product_OEM_Specific: 0 changed, 13 refit, 0 rebuilt, 0 missing -> 13 comp(s)
+[08-17 01:33:50] CH_Product_OEM_Specific : 13 job(s) queued across NL FR ES IT DE RU
+[08-17 01:33:53] CH_Product_OEM_Specific render pass 1 exit=0
+[08-17 01:33:53] TOTAL                                    872    10
+[08-17 01:33:54]     python.exe : CH_Product_Pro_Racing: 0 changed, 18 refit, 0 rebuilt, 2 missing -> 20 comp(s)
+[08-17 01:33:54]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_copyfix.ps1:127 char:10
+[08-17 01:33:54]     +   $inc = & python scripts\build_render_scope.py $dir $proj 2>"$dir\sc ...
+[08-17 01:33:54]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 01:33:55]         + CategoryInfo          : NotSpecified: (CH_Product_Pro_...g -> 20 comp(s):String) [], RemoteException
+[08-17 01:33:55]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 01:33:55]      
+[08-17 01:33:56] CH_Product_Pro_Racing : 20 job(s) queued across NL FR ES IT DE RU
+[08-17 01:34:01] CH_Product_Pro_Racing render pass 1 exit=0
+[08-17 01:34:01] TOTAL                                    872    10
+[08-17 01:34:01]     python.exe : CH_Product_Coolant_Gear: 0 changed, 25 refit, 0 rebuilt, 0 missing -> 25 comp(s)
+[08-17 01:34:01]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_copyfix.ps1:127 char:10
+[08-17 01:34:01]     +   $inc = & python scripts\build_render_scope.py $dir $proj 2>"$dir\sc ...
+[08-17 01:34:01]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 01:34:01]         + CategoryInfo          : NotSpecified: (CH_Product_Cool...g -> 25 comp(s):String) [], RemoteException
+[08-17 01:34:01]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 01:34:02]      
+[08-17 01:34:02] CH_Product_Coolant_Gear : 25 job(s) queued across NL FR ES IT DE RU
+[08-17 01:34:06] CH_Product_Coolant_Gear render pass 1 exit=0
+[08-17 01:34:06] TOTAL                                    872    10
+[08-17 01:34:06]     python.exe : CH_e_pulse: 0 changed, 29 refit, 0 rebuilt, 0 missing -> 29 comp(s)
+[08-17 01:34:06]     At C:\Users\ThomasCortebeeck\wolfoil\video-localization\scripts\wave_copyfix.ps1:127 char:10
+[08-17 01:34:06]     +   $inc = & python scripts\build_render_scope.py $dir $proj 2>"$dir\sc ...
+[08-17 01:34:06]     +          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[08-17 01:34:07]         + CategoryInfo          : NotSpecified: (CH_e_pulse: 0 c...g -> 29 comp(s):String) [], RemoteException
+[08-17 01:34:07]         + FullyQualifiedErrorId : NativeCommandError
+[08-17 01:34:07]      
+[08-17 01:34:08] CH_e_pulse : 29 job(s) queued across NL FR ES IT DE RU

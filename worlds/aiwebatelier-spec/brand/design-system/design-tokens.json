@@ -1,0 +1,58 @@
+{
+  "$meta": {
+    "name": "AI Web Atelier — Studio Human",
+    "direction": "03",
+    "note": "Machine-readable mirror of design-tokens.css. Feed into Tailwind theme / build tooling. Hex + type + motion are the source of truth; see DESIGN-SYSTEM.md for usage rules and a11y constraints."
+  },
+  "color": {
+    "cream":       { "value": "#FAF7EF", "role": "ground / page background" },
+    "paper":       { "value": "#EBE3D2", "role": "cards" },
+    "paper-hi":    { "value": "#FDFBF6", "role": "elevated — inputs, inner cards" },
+    "forest":      { "value": "#2F3B30", "role": "primary text + logo strokes" },
+    "forest-soft": { "value": "#5C685A", "role": "secondary text, captions" },
+    "sage":        { "value": "#8AA08C", "role": "labels, mid-tones" },
+    "sage-tint":   { "value": "#E5EBE2", "role": "soft fills, pills" },
+    "accent":      { "value": "#C97B4A", "role": "terracotta — accent, metrics, one CTA, logo node" },
+    "peach":       { "value": "#E6C7B2", "role": "photo backers, highlights" },
+    "line":        { "value": "#D9D2C0", "role": "hairline borders" }
+  },
+  "a11y": {
+    "body-text": "forest on cream (~9.8:1)",
+    "secondary-text": "forest-soft on cream (~5.3:1, passes AA)",
+    "accent-restriction": "accent on cream ~2.6:1 — display/numbers/icons/borders only, never body or small text"
+  },
+  "font": {
+    "display": "\"Bricolage Grotesque\", system-ui, sans-serif",
+    "body": "\"Hanken Grotesk\", system-ui, sans-serif",
+    "google-link": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..600&family=Hanken+Grotesk:wght@300..600&display=swap"
+  },
+  "type": {
+    "display": { "family": "display", "weight": 430, "tracking": "-0.025em", "size": "clamp(42px, 6.6vw, 82px)", "leading": 1.02 },
+    "h2":      { "family": "display", "weight": 440, "tracking": "-0.02em",  "size": "clamp(30px, 4.4vw, 50px)", "leading": 1.06 },
+    "h3":      { "family": "body",    "weight": 600, "tracking": "-0.005em", "size": "22px", "leading": 1.3 },
+    "lead":    { "family": "body",    "weight": 400, "size": "clamp(16px, 1.8vw, 20px)", "leading": 1.6 },
+    "body":    { "family": "body",    "weight": 400, "size": "17px", "leading": 1.65 },
+    "read":    { "family": "body",    "weight": 400, "size": "18px", "leading": 1.75, "maxWidth": "70ch" },
+    "label":   { "family": "body",    "weight": 500, "size": "12.5px", "tracking": "0.16em", "transform": "uppercase", "color": "sage" }
+  },
+  "radius": { "default": "22px", "sm": "16px", "pill": "100px" },
+  "layout": { "maxWidth": "1180px", "readingColumn": "70ch", "sectionY": "118px" },
+  "motion": {
+    "ease": "cubic-bezier(.33, 1, .45, 1)",
+    "durAmbient": "1000ms",
+    "durHover": "500ms",
+    "reducedMotion": "always honoured — calm by default"
+  },
+  "shadow": {
+    "card":  "0 22px 42px -26px rgba(47, 59, 48, .32)",
+    "float": "0 24px 50px -28px rgba(47, 59, 48, .40)"
+  },
+  "logos": {
+    "dir": "logos/",
+    "wordmark": "atelier-wordmark-clear.svg",
+    "wordmark-on-cream": "atelier-wordmark-on-cream.svg",
+    "mark": "atelier-mark-clear.svg",
+    "mark-on-cream": "atelier-mark-on-cream.svg",
+    "note": "These SVGs are canonical. The leaf/node mark inside studio-human-brand-kit.html is a superseded exploration."
+  }
+}

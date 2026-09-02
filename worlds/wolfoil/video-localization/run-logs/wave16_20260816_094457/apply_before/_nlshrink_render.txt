@@ -1,0 +1,9 @@
+project|/c/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_NLshrink.aep
+comp|EN_CH_E-PULSE MULTI E-ATF FLUID_12
+seq|/c/Users/ThomasCortebeeck/wolfoil/video-localization/renders/nlshrink_seq/f
+.mode|full
+proxy|BR-tire/CH_icon-ev.ai=/c/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/tire.png
+proxy|BR-movement/CH_icon-ev.ai=/c/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/movement.png
+proxy|BR-brake/CH_icon-ev.ai=/c/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/blank.png
+proxy|BR-brake ALPHA/CH_icon-ev.ai=/c/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/blank.png
+mode|verify

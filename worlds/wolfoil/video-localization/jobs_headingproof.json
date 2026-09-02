@@ -1,0 +1,26 @@
+{
+ "languages": [
+  "DE",
+  "ES",
+  "FR",
+  "IT",
+  "NL",
+  "RU"
+ ],
+ "num_jobs": 98,
+ "jobs": [
+  {
+   "project": "CH_e_pulse",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_e_pulse_IT.aep",
+   "comp": "EN_CH_E-PULSE LC COOLANT_6",
+   "lang": "IT",
+   "width": 1920,
+   "height": 1707,
+   "duration": 20,
+   "fps": 25,
+   "frames": 500,
+   "est_seconds": 226.1,
+   "state": "pending"
+  }
+ ]
+}

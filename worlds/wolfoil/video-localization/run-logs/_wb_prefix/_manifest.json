@@ -1,0 +1,5808 @@
+{
+ "source_projects": [
+  "CH_360Tree_Connect_pillar",
+  "CH_Product_Coolant_Gear",
+  "CH_Product_Engine_oil_HD",
+  "CH_Product_OEM_Specific",
+  "CH_Product_Pro_Racing",
+  "CH_e_pulse",
+  "WL_360Tree_Connect_pillar"
+ ],
+ "units": [
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1::6::api feed integration",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1::6::api feed integration",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1::10::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1::10::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1::8::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1::8::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1::9::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1::9::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Button_Main menu_EN::1::Main menu",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Button_Main menu_EN::1::Main menu",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::4::One API key,",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::4::One API key,",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::5::higher coverage ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::5::higher coverage ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::13::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::13::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::11::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::11::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::7::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2::7::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::4::Two APIs",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::4::Two APIs",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::5::product lookup and vehicle matching",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::5::product lookup and vehicle matching",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::28::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::28::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::29::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::29::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::22::Recommended",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::22::Recommended",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::23::Alternative 1",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::23::Alternative 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::16::Let's explore how this service can benefit you. 4",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::16::Let's explore how this service can benefit you. 4",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::15::Let's explore how this service can benefit you. 5",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::15::Let's explore how this service can benefit you. 5",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::14::Alternative 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::14::Alternative 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::12::Alternative 4",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::12::Alternative 4",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::10::Alternative 5",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::10::Alternative 5",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::8::Alternative 6",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3::8::Alternative 6",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4::5::Two APIs",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4::5::Two APIs",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4::6::product lookup and vehicle matching",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4::6::product lookup and vehicle matching",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4::11::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4::11::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4::8::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4::8::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5::4::Benefits ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5::4::Benefits ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "API Feed_Benefits_EN::6::Keeps customers on your site.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "API Feed_Benefits_EN::6::Keeps customers on your site.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "API Feed_Benefits_EN::10::Removes manual product-data maintenance",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "API Feed_Benefits_EN::10::Removes manual product-data maintenance",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "API Feed_Benefits_EN::14::Range reviews backed by parc data, not gut feel.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "API Feed_Benefits_EN::14::Range reviews backed by parc data, not gut feel.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "API Feed_Benefits_EN::18::More revenue per customer through up-sell and cross-sell.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "API Feed_Benefits_EN::18::More revenue per customer through up-sell and cross-sell.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "API Feed_Benefits_EN::22::Reduces wrong-oil returns and claims",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "API Feed_Benefits_EN::22::Reduces wrong-oil returns and claims",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6::4:: to return to the main menu",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6::4:: to return to the main menu",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6::5::tap here",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6::5::tap here",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1::9::of the lubricants demand in the world",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1::9::of the lubricants demand in the world",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1::6::representing",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1::6::representing",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1::4::countries",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1::4::countries",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1::5::Counter 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1::5::Counter 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::23::region 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::23::region 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::20::Total addressable market sizing by",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::20::Total addressable market sizing by",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::22::segment",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::22::segment",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::4::Demand split  by application ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::4::Demand split  by application ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::9::engine oil",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::9::engine oil",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::8::transmission fluid",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::8::transmission fluid",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::7::segment 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::7::segment 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::6::grease",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::6::grease",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::5::viscosity grade",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2::5::viscosity grade",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3::20::Lubricants market evolution by",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3::20::Lubricants market evolution by",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3::18::segment",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3::18::segment",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3::17::product category",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3::17::product category",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3::4::Country",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3::4::Country",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4::13::mapped against the addressable market",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4::13::mapped against the addressable market",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4::12::Your own sales",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4::12::Your own sales",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4::15::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4::15::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4::4::Country",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4::4::Country",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5::4::Benefits ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5::4::Benefits ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Market analyzer_Benefits_EN::6::Replaces gut-feel planning with data.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Market analyzer_Benefits_EN::6::Replaces gut-feel planning with data.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Market analyzer_Benefits_EN::10::Sharper annual business reviews, shared fact base.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Market analyzer_Benefits_EN::10::Sharper annual business reviews, shared fact base.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Market analyzer_Benefits_EN::14::Surfaces under-served segments and growth headroom.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Market analyzer_Benefits_EN::14::Surfaces under-served segments and growth headroom.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Market analyzer_Benefits_EN::18::De-risks investment in declining or saturated categories.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Market analyzer_Benefits_EN::18::De-risks investment in declining or saturated categories.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Market analyzer_Benefits_EN::22::Faster ramp for new sales managers and country leads.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Market analyzer_Benefits_EN::22::Faster ramp for new sales managers and country leads.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6::4:: to return to the main menu",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6::4:: to return to the main menu",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6::5::tap here",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6::5::tap here",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1::10::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1::10::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1::9::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1::9::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1::8::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1::8::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::24::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::24::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::32::Legend bars",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::32::Legend bars",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::30::Legend circle",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::30::Legend circle",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::27::Shows vehicles with high car parc coverage in your country. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::27::Shows vehicles with high car parc coverage in your country. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::22::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::22::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::11::Car park 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::11::Car park 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::18::Car park",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::18::Car park",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::16::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::16::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::13::Percentage",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::13::Percentage",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::8::Percentage coverage fitted coutner",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::8::Percentage coverage fitted coutner",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::7::Percentage coverage fitted",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::7::Percentage coverage fitted",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::9::Unique links",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::9::Unique links",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::5::Average age",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2::5::Average age",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::17::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::17::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::5::Car park",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::5::Car park",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::14::ATF",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::14::ATF",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::13::Engine oil",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::13::Engine oil",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::12::Brake fluid",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::12::Brake fluid",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::10::Antifreeze",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::10::Antifreeze",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::6::CARPARK Counter",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::6::CARPARK Counter",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::7::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::7::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::4::Title graphic",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::4::Title graphic",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::4::FEWER SKUs,",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::4::FEWER SKUs,",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::5::higher coverage ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::5::higher coverage ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::8::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::8::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::11::Title graphic",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::11::Title graphic",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::7::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4::7::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::4::Be ready before competitors catch up",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::4::Be ready before competitors catch up",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::5::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::5::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::8::Title graphic",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::8::Title graphic",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::9::ATF",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::9::ATF",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::10::Engine oil",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::10::Engine oil",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::11::Brake fluid",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5::11::Brake fluid",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6::4::Benefits ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6::4::Benefits ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Range analyzer_Benefits_EN::6::Recovers the sales you're losing to range gaps.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Range analyzer_Benefits_EN::6::Recovers the sales you're losing to range gaps.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Range analyzer_Benefits_EN::10::Cash back from rationalised stock.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Range analyzer_Benefits_EN::10::Cash back from rationalised stock.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Range analyzer_Benefits_EN::14::Range reviews backed by parc data, not gut feel.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Range analyzer_Benefits_EN::14::Range reviews backed by parc data, not gut feel.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Range analyzer_Benefits_EN::18::More revenue per customer through up-sell and cross-sell.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Range analyzer_Benefits_EN::18::More revenue per customer through up-sell and cross-sell.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Range analyzer_Benefits_EN::22::Ready for new vehicles before competitors are.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "Range analyzer_Benefits_EN::22::Ready for new vehicles before competitors are.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7::4:: to return to the main menu",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7::4:: to return to the main menu",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7::5::tap here",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7::5::tap here",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::6::Right product, right vehicle,",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::6::Right product, right vehicle,",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::5::and where it doesn't.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::5::and where it doesn't.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::8::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::8::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::10::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::10::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::9::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1::9::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::37::Right product",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::37::Right product",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::38::for any vehicle,  in seconds ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::38::for any vehicle,  in seconds ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::34::manual selection",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::34::manual selection",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::31::Lubricants market evolution by",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::31::Lubricants market evolution by",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::35::dropdown menu",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::35::dropdown menu",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::15::covers all",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::15::covers all",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::13::segments",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::13::segments",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::4::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2::4::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::4::Everything the workshop needs to",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::4::Everything the workshop needs to",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::5::complete the service",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::5::complete the service",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::7::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::7::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::15::Let's explore how this service can benefit you. 5",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::15::Let's explore how this service can benefit you. 5",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::16::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::16::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::17::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::17::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::18::Let's explore how this service can benefit you. 4",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3::18::Let's explore how this service can benefit you. 4",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4::4::Benefits ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4::4::Benefits ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Reco Tool_Benefits_EN::6::Recovers the sales you're losing to range gaps",
+   "targets": [
+    {
+     "project": "CH_360Tree_Connect_pillar",
+     "layer": "CH_Reco Tool_Benefits_EN::6::Recovers the sales you're losing to range gaps",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Reco Tool_Benefits_EN::14::Range reviews backed by parc data, not gut feel.",
+   "targets": [
+    {
+     "project": "CH_360Tree_Connect_pillar",
+     "layer": "CH_Reco Tool_Benefits_EN::14::Range reviews backed by parc data, not gut feel.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Reco Tool_Benefits_EN::18::More revenue per customer through up-sell and cross-sell.",
+   "targets": [
+    {
+     "project": "CH_360Tree_Connect_pillar",
+     "layer": "CH_Reco Tool_Benefits_EN::18::More revenue per customer through up-sell and cross-sell.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5::4:: to return to the main menu",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5::4:: to return to the main menu",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5::5::tap here",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5::5::tap here",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1::5::The Foundation  of Product Cataloguing Data that powers everything else.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1::5::The Foundation  of Product Cataloguing Data that powers everything else.",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1::6::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1::6::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2::5::The highest data quality recognition by TecAlliance",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2::5::The highest data quality recognition by TecAlliance",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2::4::Your own sales",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2::4::Your own sales",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2::7::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2::7::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3::6::of building on the same data",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3::6::of building on the same data",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3::5::Benefits ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3::5::Benefits ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3::14::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3::14::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3::8::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3::8::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::4::Two consultation modes",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::4::Two consultation modes",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::5::for one data source",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::5::for one data source",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::12::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::12::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::16::Let's explore how this service can benefit you. 3",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::16::Let's explore how this service can benefit you. 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::8::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::8::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::9::Let's explore how this service can benefit you. 4",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::9::Let's explore how this service can benefit you. 4",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::18::One source, two delivery mode,",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::18::One source, two delivery mode,",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::19::the choice  is yours.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4::19::the choice  is yours.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::4::FEWER SKUs,",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::4::FEWER SKUs,",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::5::for one data source",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::5::for one data source",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::9::Let's explore how this service can benefit you.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::9::Let's explore how this service can benefit you.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::8::Let's explore how this service can benefit you. 2",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::8::Let's explore how this service can benefit you. 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::11::One source, two delivery mode,",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::11::One source, two delivery mode,",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::12::the moment it lands in your system.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5::12::the moment it lands in your system.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6::4::Benefits ",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6::4::Benefits ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TecDoc_Benefits-2_EN::6::Reduce wrong-oil returns and warranty risk.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "TecDoc_Benefits-2_EN::6::Reduce wrong-oil returns and warranty risk.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TecDoc_Benefits-2_EN::10::Integration in weeks, not quarters.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "TecDoc_Benefits-2_EN::10::Integration in weeks, not quarters.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TecDoc_Benefits-2_EN::14::Removes manual product-data work.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "TecDoc_Benefits-2_EN::14::Removes manual product-data work.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TecDoc_Benefits-2_EN::18::One data source under every Wolf service.",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "TecDoc_Benefits-2_EN::18::One data source under every Wolf service.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7::4:: to return to the main menu",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7::4:: to return to the main menu",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7::5::tap here",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7::5::tap here",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_0::2::ONE COOLANT FOR MAXIMUM VEHICLE COVERAGE",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_0::2::ONE COOLANT FOR MAXIMUM VEHICLE COVERAGE",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0_coolant::5::Extreme wide coverage",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "page 0_coolant::5::Extreme wide coverage",
+     "separators": [
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0_coolant::7::ZF TE-ML 05N (approved) ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "page 0_coolant::7::ZF TE-ML 05N (approved) ",
+     "separators": [
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0_coolant::6::Multi-segment",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "page 0_coolant::6::Multi-segment",
+     "separators": [
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_1-PURPOSE::6::WHAT MAKES OUR COOLANT RANGE  STAND OUT?",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_1-PURPOSE::6::WHAT MAKES OUR COOLANT RANGE  STAND OUT?",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_2::9::TEXT BLOCK",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_2::9::TEXT BLOCK",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_2::4::Our range is engineered to do both, longer",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_2::4::Our range is engineered to do both, longer",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_MAIN_LANGUAGE::10::Text 1",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "CH_MAIN_LANGUAGE::10::Text 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_3-COMPOSITION::17::ENGINEERED to OUTPERFORM",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_3-COMPOSITION::17::ENGINEERED to OUTPERFORM",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_3-COMPOSITION::4::two formats one purpose",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_3-COMPOSITION::4::two formats one purpose",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_3-COMPOSITION::7::Additives",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_3-COMPOSITION::7::Additives",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_3-COMPOSITION::11::Glycol",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_3-COMPOSITION::11::Glycol",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_3-COMPOSITION::9::Water",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_3-COMPOSITION::9::Water",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_4::12::Inside every bottle a precise blend of ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_4::12::Inside every bottle a precise blend of ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_4::9::WATER",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_4::9::WATER",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_4::7::GLYCOL",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_4::7::GLYCOL",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_4::5::ADDITIVES",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_4::5::ADDITIVES",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Coolant Technology_Infographic_::6::OAT 2",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "CH_Coolant Technology_Infographic_::6::OAT 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Coolant Technology_Infographic_::3::*ORGANIC ACID TECHNOLOGY",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "CH_Coolant Technology_Infographic_::3::*ORGANIC ACID TECHNOLOGY",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Coolant Technology_Infographic_01::1::*ORGANIC ACID TECHNOLOGY",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "CH_Coolant Technology_Infographic_01::1::*ORGANIC ACID TECHNOLOGY",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Coolant Technology_Infographic_03::1::PSi-OAT**",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "CH_Coolant Technology_Infographic_03::1::PSi-OAT**",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Coolant Technology_Infographic_02::1::OAT*",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "CH_Coolant Technology_Infographic_02::1::OAT*",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CH_Coolant Technology_Infographic_::8::Traditional coolant technology",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "CH_Coolant Technology_Infographic_::8::Traditional coolant technology",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_6-ESSENTIALS::4::the essentials to push BOUNDARIES ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_6-ESSENTIALS::4::the essentials to push BOUNDARIES ",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_7::4::Gxx codes",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_7::4::Gxx codes",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_7::7::reflect VAG Group  OEM specifications  \u2014 the de-facto market reference for coolant performancE",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_7::7::reflect VAG Group  OEM specifications  \u2014 the de-facto market reference for coolant performancE",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_8::6::borates above 0.3%  and 2-EHA (2-ethylhexanoic acid) compounds are no longer permitted in europe",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_8::6::borates above 0.3%  and 2-EHA (2-ethylhexanoic acid) compounds are no longer permitted in europe",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_8::7::Our entire range  is fully compliant",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_8::7::Our entire range  is fully compliant",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_8::4::EU 2024 LEGISLATION",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_8::4::EU 2024 LEGISLATION",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_9::6::HOW TO REPLENISH",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_9::6::HOW TO REPLENISH",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_9::2::miscibility 2",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_9::2::miscibility 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_9::8::first fill",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_9::8::first fill",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_9::4::miscible, but decreased corrosion protection",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_9::4::miscible, but decreased corrosion protection",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_9::5::miscible in any ratio",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_9::5::miscible in any ratio",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_9::3::not miscible",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_9::3::not miscible",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_10-KEYBENEFITS::5::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_10-KEYBENEFITS::5::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_11::6::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_11::6::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_11::9::Efficient HEAT TRANSFER AND corrosion protection across the full operating temperature window",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_11::9::Efficient HEAT TRANSFER AND corrosion protection across the full operating temperature window",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_12::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_12::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_12::5::Dependable cold-weather performance through reliable starts and strong protection down  to extremely low temperatures ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_12::5::Dependable cold-weather performance through reliable starts and strong protection down  to extremely low temperatures ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_13::6::OUTSTANDING MATERIAL PROTECTION ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_13::6::OUTSTANDING MATERIAL PROTECTION ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_13::3::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_13::3::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_13::2::safeguards aluminium, alloys, and modern engine components.",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_13::2::safeguards aluminium, alloys, and modern engine components.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_14::4::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_14::4::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_14::7::FULLY COMPLIANT WITH EU 2024 LEGISLATION \u2014 borate and  2-EHA free",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_14::7::FULLY COMPLIANT WITH EU 2024 LEGISLATION \u2014 borate and  2-EHA free",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_15-APPLICATION::5::product application",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_15-APPLICATION::5::product application",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_16::3::ready to use 2",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_16::3::ready to use 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_16::6::No dilution required: ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_16::6::No dilution required: ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_16::5::pour straight into the cooling system for instant, optimal engine protection",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_16::5::pour straight into the cooling system for instant, optimal engine protection",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_17::8::A premium, cross-segment PSi-OAT solution which is broadly compatible across passenger car and heavy-duty applications",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_17::8::A premium, cross-segment PSi-OAT solution which is broadly compatible across passenger car and heavy-duty applications",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_18::4::VW GROUP G12 EVO \u2014 the latest specification, replacing G13 and G12++",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_18::4::VW GROUP G12 EVO \u2014 the latest specification, replacing G13 and G12++",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_18::6::Covers more than  188 million vehicles worldwide",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_18::6::Covers more than  188 million vehicles worldwide",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_19::4::BROAD COMPATIBILITY",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_19::4::BROAD COMPATIBILITY",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_19::6::usable in applications requiring G12+, G12, and G11, in addition to G13 and G12++",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_19::6::usable in applications requiring G12+, G12, and G11, in addition to G13 and G12++",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_19::7::Streamlines coolant  selection and inventory",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_19::7::Streamlines coolant  selection and inventory",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_20-TECHNICALITIES::3::product TECHNICALITIES",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_20-TECHNICALITIES::3::product TECHNICALITIES",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_21::5::PSi-OAT corrosion protection",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_21::5::PSi-OAT corrosion protection",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_COOLANT_21::8::Borate and 2-EHA free, fully in line with EU legislation",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_COOLANT_21::8::Borate and 2-EHA free, fully in line with EU legislation",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_E-PULSE COOLANT::7::ZF TE-ML 05N (approved) ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE COOLANT::7::ZF TE-ML 05N (approved) ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_E-PULSE COOLANT::5:: Extreme  wide coverage",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE COOLANT::5:: Extreme  wide coverage",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_E-PULSE COOLANT::6:: ZF TE-ML 21N (approved) ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE COOLANT::6:: ZF TE-ML 21N (approved) ",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_0::2::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_0::2::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE::3::Why does the e-pulse  range exist? 2",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_1-PURPOSE::3::Why does the e-pulse  range exist? 2",
+     "separators": [
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_2::3::TEXT BLOCK",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_2::3::TEXT BLOCK",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_3::3::BUILT FOR  ELECTRIC  ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_3::3::BUILT FOR  ELECTRIC  ",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_4::3::TEXT BLOCK",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_4::3::TEXT BLOCK",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_4::2::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_4::2::TEXT BLOCK 2",
+     "separators": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_5::4::dielectric properties for safe operation around electrical components",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_5::4::dielectric properties for safe operation around electrical components",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_6::5::For cooling loops with copper, aluminium, and specialized alloys",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_6::5::For cooling loops with copper, aluminium, and specialized alloys",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_6::4::SUPERIOR CORROSION PROTECTION",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_6::4::SUPERIOR CORROSION PROTECTION",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_7::5::stable heat transfer keeps batteries and e-motors in their optimal operating window",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_7::5::stable heat transfer keeps batteries and e-motors in their optimal operating window",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_7::4::EFFECTIVE THERMAL MANAGEMENT",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_7::4::EFFECTIVE THERMAL MANAGEMENT",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_8::4::MATERIAL COMPATIBILITY",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_8::4::MATERIAL COMPATIBILITY",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_8::5::safe for new plastics, elastomers, and seals used inside e-axles and battery packs",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_8::5::safe for new plastics, elastomers, and seals used inside e-axles and battery packs",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_9::5::reduces noise, vibration and harshness (NVH) inside the vehicle",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_9::5::reduces noise, vibration and harshness (NVH) inside the vehicle",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_9::4::SMOOTH FRICTION PERFORMANCE",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_9::4::SMOOTH FRICTION PERFORMANCE",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_11::4::key benefits",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_11::4::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_11::6::wide coverageSUITABLE FOR MOST BATTERY ELECTRIC VEHICLES (BEVs)",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_11::6::wide coverageSUITABLE FOR MOST BATTERY ELECTRIC VEHICLES (BEVs)",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_12::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_12::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_12::5::BROAD APPLICABILITYthe range covers transmissions, battery cooling, brakes, and wheel hubs",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_12::5::BROAD APPLICABILITYthe range covers transmissions, battery cooling, brakes, and wheel hubs",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_13::3::key benefits",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_13::3::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_13::5::FUTURE-PROOF designed to evolve with the BEV landscape and the next generation of e-mobility",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_13::5::FUTURE-PROOF designed to evolve with the BEV landscape and the next generation of e-mobility",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION::4::product application",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_14-APPLICATION::4::product application",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_15::4::plug and play.Pour straight into the battery cooling system WITHOUT dilution.",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_15::4::plug and play.Pour straight into the battery cooling system WITHOUT dilution.",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_15::2::ready to use 2",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_15::2::ready to use 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_16::3::DESIGNED FOR INDIRECT COOLING of battery cells.",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_16::3::DESIGNED FOR INDIRECT COOLING of battery cells.",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_17::3::LOW ELECTRICAL CONDUCTIVITY (<100 \u00b5S/cm)",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_17::3::LOW ELECTRICAL CONDUCTIVITY (<100 \u00b5S/cm)",
+     "separators": [
+      13,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_17::4::for enhanced electrical safety",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_17::4::for enhanced electrical safety",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_18::6::Meeting the requirements of HYUNDAI and KIA BEV cooling applications.",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_18::6::Meeting the requirements of HYUNDAI and KIA BEV cooling applications.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_18::4::EXCELLENTLONG-TERMSTABILITY",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_18::4::EXCELLENTLONG-TERMSTABILITY",
+     "separators": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_18::5::*BATTERY ELECTRIC VEHICLE ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_18::5::*BATTERY ELECTRIC VEHICLE ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES::1::product TECHNICALITIES",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_19-TECHNICALITIES::1::product TECHNICALITIES",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_20::2::*ORGANIC ACID TECHNOLOGY  ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_20::2::*ORGANIC ACID TECHNOLOGY  ",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_20::3::OAT CORROSION TECHNOLOGY",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_20::3::OAT CORROSION TECHNOLOGY",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE LC COOLANT_20::4::organic acids, free of nitrites, amines, phosphates, borates and silicates.",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE LC COOLANT_20::4::organic acids, free of nitrites, amines, phosphates, borates and silicates.",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_E-PULSE MULTI::7::new generation E-motor and transmission fluid",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE MULTI::7::new generation E-motor and transmission fluid",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_E-PULSE MULTI::6:: for wet motor battery electric vehicles (BEV) ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE MULTI::6:: for wet motor battery electric vehicles (BEV) ",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_E-PULSE MULTI::5:: excellent protection",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "page 0 list_E-PULSE MULTI::5:: excellent protection",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_0::1::ADVANCED FLUID FOR WET E-MOTOR TRANSMISSIONS  ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_0::1::ADVANCED FLUID FOR WET E-MOTOR TRANSMISSIONS  ",
+     "separators": [
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE::4::Why does the e-pulse  range exist?",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_1-PURPOSE::4::Why does the e-pulse  range exist?",
+     "separators": [
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_2::3::TEXT BLOCK",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_2::3::TEXT BLOCK",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_3::2::BUILT FOR  ELECTRIC  ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_3::2::BUILT FOR  ELECTRIC  ",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_4::1::TEXT BLOCK 3",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_4::1::TEXT BLOCK 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_4::2::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_4::2::TEXT BLOCK 2",
+     "separators": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_5::4::high electrical resistivity for safe operation in direct contact with live e-motor components",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_5::4::high electrical resistivity for safe operation in direct contact with live e-motor components",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_6::4::across copper, aluminium and mixed-metal e-axle assemblies",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_6::4::across copper, aluminium and mixed-metal e-axle assemblies",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_7::5::helps remove heat from the e-motor while lubricating the transmission",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_7::5::helps remove heat from the e-motor while lubricating the transmission",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_7::4::EFFECTIVE THERMAL MANAGEMENT",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_7::4::EFFECTIVE THERMAL MANAGEMENT",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_8::4::MATERIAL COMPATIBILITY",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_8::4::MATERIAL COMPATIBILITY",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_8::5::safe for new plastics, elastomers, and seals used inside e-axles ",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_8::5::safe for new plastics, elastomers, and seals used inside e-axles ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_9::5::reduces noise, vibration and harshness (NVH) inside the vehicle",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_9::5::reduces noise, vibration and harshness (NVH) inside the vehicle",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS::6::key benefits",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_10-KEYBENEFITS::6::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_11::8::wide coveragenext-generation e-motor and transmission fluids for use across Battery Electric Vehicles (BEVs)",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_11::8::wide coveragenext-generation e-motor and transmission fluids for use across Battery Electric Vehicles (BEVs)",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_11::5::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_11::5::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_12::3::key benefits",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_12::3::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_12::6::WIDE SPECTRUM OF APPLICATIONSthe range covers transmissions, battery cooling, brakes, and wheel hubs",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_12::6::WIDE SPECTRUM OF APPLICATIONSthe range covers transmissions, battery cooling, brakes, and wheel hubs",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_13::4::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_13::4::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_13::7::FUTURE-PROOF Engineered to adapt alongside the evolving BEV landscape and the next generation of e-mobility",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_13::7::FUTURE-PROOF Engineered to adapt alongside the evolving BEV landscape and the next generation of e-mobility",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION::5::product application",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_14-APPLICATION::5::product application",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_15::2::purpose",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_15::2::purpose",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_15::4::BUILT FOR WET E-MOTOR APPLICATIONS in Battery Electric Vehicles (BEVs)",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_15::4::BUILT FOR WET E-MOTOR APPLICATIONS in Battery Electric Vehicles (BEVs)",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_16::2::OUTSTANDING MATERIAL AND WEAR PROTECTION across e-axle gears, bearings, and electrical components",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_16::2::OUTSTANDING MATERIAL AND WEAR PROTECTION across e-axle gears, bearings, and electrical components",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_17::2::ENGINEERED FOR DIRECT HEAT TRANSFER",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_17::2::ENGINEERED FOR DIRECT HEAT TRANSFER",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_17::3::cools e-motors efficiently while lubricating the transmission",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_17::3::cools e-motors efficiently while lubricating the transmission",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES::2::product TECHNICALITIES",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_18-TECHNICALITIES::2::product TECHNICALITIES",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_19::2::API GR III base oil",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_19::2::API GR III base oil",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_E-PULSE MULTI E-ATF FLUID_19::3::with an additive package designed specifically for wet-motor BEV transmissions",
+   "targets": [
+    {
+     "project": "CH_e_pulse",
+     "layer": "EN_CH_E-PULSE MULTI E-ATF FLUID_19::3::with an additive package designed specifically for wet-motor BEV transmissions",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list _ 10W-60::7::ZF TE-ML 05N (approved) 2",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "page 0 list _ 10W-60::7::ZF TE-ML 05N (approved) 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list _ 10W-60::6:: Low carbon footprint without compromising performance ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "page 0 list _ 10W-60::6:: Low carbon footprint without compromising performance ",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list _ 10W-60::5:: Extreme  wide coverage 2",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "page 0 list _ 10W-60::5:: Extreme  wide coverage 2",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_0::2::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_0::2::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE::3::what isthe pro racing range built for?",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE::3::what isthe pro racing range built for?",
+     "separators": [
+      3,
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_2::3::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_2::3::TEXT BLOCK 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_2::4::TEXT BLOCK",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_2::4::TEXT BLOCK",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_3::2::THE ESSENTIALS TO PUSH BOUNDARIES",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_3::2::THE ESSENTIALS TO PUSH BOUNDARIES",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_4::5::TEXT BLOCK",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_4::5::TEXT BLOCK",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_5::5::Formulated with re-refined base oils (RRBO) for measurable CO\u2082 reduction ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_5::5::Formulated with re-refined base oils (RRBO) for measurable CO\u2082 reduction ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_5::3::without compromising on peak performance.",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_5::3::without compromising on peak performance.",
+     "separators": [
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_5::4::and a lower product carbon footprint ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_5::4::and a lower product carbon footprint ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_6::3::race-grade protection that translates back to the open road",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_6::3::race-grade protection that translates back to the open road",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_6::4::Validated on track via WOC's racing sponsorships ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_6::4::Validated on track via WOC's racing sponsorships ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_8::6::PROVEN PERFORMANCEunder genuine motorsport racing conditions \u2014 the toughest races, rally & road environments",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_8::6::PROVEN PERFORMANCEunder genuine motorsport racing conditions \u2014 the toughest races, rally & road environments",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_8::4::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_8::4::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_9::5::SUSTAINABILITY AND DURABILITYRRBO + PAO + ESTER chemistry combines lower carbon footprint with extreme thermal resistance",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_9::5::SUSTAINABILITY AND DURABILITYRRBO + PAO + ESTER chemistry combines lower carbon footprint with extreme thermal resistance",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION::2::product application",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION::2::product application",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_11::2::  race-bred  performance with road-going reliability",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_11::2::  race-bred  performance with road-going reliability",
+     "separators": [
+      13,
+      13,
+      3,
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_11::3::ENGINEERED FOR TRACK CONDITIONS",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_11::3::ENGINEERED FOR TRACK CONDITIONS",
+     "separators": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_12::2::  and outstanding shear stability under sustained high-rpm load",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_12::2::  and outstanding shear stability under sustained high-rpm load",
+     "separators": [
+      13,
+      13,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_12::3::EXCELLENT FRICTION REDUCTION",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_12::3::EXCELLENT FRICTION REDUCTION",
+     "separators": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_13::3::ROBUST ADDITIVE PACKAGE",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_13::3::ROBUST ADDITIVE PACKAGE",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_13::2::  \u27a1 resistant to high thermal stress \u27a1 prevents oil breakdown \u27a1 decreases engine wear",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_13::2::  \u27a1 resistant to high thermal stress \u27a1 prevents oil breakdown \u27a1 decreases engine wear",
+     "separators": [
+      13,
+      13,
+      3,
+      13,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES::2::product TECHNICALITIES",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES::2::product TECHNICALITIES",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_15::2::Composed of ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_15::2::Composed of ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_15::3::\u27a1 PAO synthetic base oil  \u27a1 Fortified with ESTER \u27a1 re-refined base oil (RRBO)",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_15::3::\u27a1 PAO synthetic base oil  \u27a1 Fortified with ESTER \u27a1 re-refined base oil (RRBO)",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_16::2::Colour:",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_16::2::Colour:",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 10W-60 FS_16::3::Dark Green ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 10W-60 FS_16::3::Dark Green ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list _ 0W-40::7::ZF TE-ML 05N (approved) 2",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "page 0 list _ 0W-40::7::ZF TE-ML 05N (approved) 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list _ 0W-40::6:: Low carbon footprint without compromising performance ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "page 0 list _ 0W-40::6:: Low carbon footprint without compromising performance ",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list _ 0W-40::5:: Extreme  wide coverage 2",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "page 0 list _ 0W-40::5:: Extreme  wide coverage 2",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_0::2::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_0::2::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE::3::what isthe pro racing range built for?",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE::3::what isthe pro racing range built for?",
+     "separators": [
+      3,
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_2::2::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_2::2::TEXT BLOCK 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_2::3::TEXT BLOCK",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_2::3::TEXT BLOCK",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_3::3::THE ESSENTIALS TO PUSH BOUNDARIES",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_3::3::THE ESSENTIALS TO PUSH BOUNDARIES",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_4::4::TEXT BLOCK",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_4::4::TEXT BLOCK",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_5::4::maximum protection and peak performance",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_5::4::maximum protection and peak performance",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_5::5::Formulated with re-refined base oils (RRBO) for measurable CO\u2082 reduction ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_5::5::Formulated with re-refined base oils (RRBO) for measurable CO\u2082 reduction ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_5::3::without compromising on peak performance.",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_5::3::without compromising on peak performance.",
+     "separators": [
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_6::3::tested and proven to perform at the racing track",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_6::3::tested and proven to perform at the racing track",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_6::4::Validated on track via WOC's racing sponsorships ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_6::4::Validated on track via WOC's racing sponsorships ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_8::4::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_8::4::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_8::6::INCREASED ENGINE PERFORMANCEand decreased engine wear, even under sustained thermal stress",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_8::6::INCREASED ENGINE PERFORMANCEand decreased engine wear, even under sustained thermal stress",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_9::5::SUSTAINABILITY AND PROTECTION re-refined base oil chemistry with motorsport-grade durability",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_9::5::SUSTAINABILITY AND PROTECTION re-refined base oil chemistry with motorsport-grade durability",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_9::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_9::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION::2::product application",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION::2::product application",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_11::3::ENGINEERED FOR TRACK CONDITIONS",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_11::3::ENGINEERED FOR TRACK CONDITIONS",
+     "separators": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_11::2::  race-bred performance with road-going reliability and e-fuel compatible",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_11::2::  race-bred performance with road-going reliability and e-fuel compatible",
+     "separators": [
+      13,
+      13,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_12::3::OPTIMAL FLUIDITY ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_12::3::OPTIMAL FLUIDITY ",
+     "separators": [
+      13,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_13::3::EXCELLENT WEAR PROTECTION ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_13::3::EXCELLENT WEAR PROTECTION ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_13::2::  proven performance under the most severe operating conditions",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_13::2::  proven performance under the most severe operating conditions",
+     "separators": [
+      13,
+      13,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES::2::product TECHNICALITIES",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES::2::product TECHNICALITIES",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_15::2::Composed of ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_15::2::Composed of ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_15::3::\u27a1 PAO synthetic base oil  \u27a1 Fortified with ESTER \u27a1 re-refined base oil (RRBO)",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_15::3::\u27a1 PAO synthetic base oil  \u27a1 Fortified with ESTER \u27a1 re-refined base oil (RRBO)",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_16::2::Colour:",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_16::2::Colour:",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO RACING ESTER 0W-40 MS_16::3::Dark Green ",
+   "targets": [
+    {
+     "project": "CH_Product_Pro_Racing",
+     "layer": "EN_CH_PRO RACING ESTER 0W-40 MS_16::3::Dark Green ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0_80W-90::7::ZF TE-ML 05N (approved) ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "page 0_80W-90::7::ZF TE-ML 05N (approved) ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_0::3::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_0::3::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0_80W-90::5::Officially approved ZF TE-ML 05N / 21N",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "page 0_80W-90::5::Officially approved ZF TE-ML 05N / 21N",
+     "separators": [
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0_80W-90::6::Limited slip (LS) properties",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "page 0_80W-90::6::Limited slip (LS) properties",
+     "separators": [
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_1-PURPOSE::1::ONE GEAR OIL.  ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_1-PURPOSE::1::ONE GEAR OIL.  ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_1-PURPOSE::3::    wide AXLE AND HYPOID GEAR COVERAGE.",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_1-PURPOSE::3::    wide AXLE AND HYPOID GEAR COVERAGE.",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_2::4::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_2::4::TEXT BLOCK 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_2::5::a single all-rounder for a wide range of axles and hypoid gears",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_2::5::a single all-rounder for a wide range of axles and hypoid gears",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_3-ESSENTIALS::4::EXTREME-PRESSURE RESISTANCE",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_3-ESSENTIALS::4::EXTREME-PRESSURE RESISTANCE",
+     "separators": [
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_4-KEYBENEFITS::4::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_4-KEYBENEFITS::4::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_5::4::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_5::4::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_5::6::FEWER SKUs, LOWER INVENTORY COST: ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_5::6::FEWER SKUs, LOWER INVENTORY COST: ",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_6::8::    Gears and differentials stay in service longer, fewer replacements, and unplanned downtime.",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_6::8::    Gears and differentials stay in service longer, fewer replacements, and unplanned downtime.",
+     "separators": [
+      3,
+      13,
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_6::7:: 2000 ppm phosphorus delivers extreme-pressure resistance under heavy shock load. ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_6::7:: 2000 ppm phosphorus delivers extreme-pressure resistance under heavy shock load. ",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_6::6::LONGER COMPONENT LIFE: ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_6::6::LONGER COMPONENT LIFE: ",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_6::5::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_6::5::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_7::8::LESS UNPLANNED DOWNTIME:",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_7::8::LESS UNPLANNED DOWNTIME:",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_7::4::ONE OIL, EVERY AXLE",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_7::4::ONE OIL, EVERY AXLE",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_7::7::component-cleaning chemistry protects clutch plates and gears by minimising deposits and reducing wear. ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_7::7::component-cleaning chemistry protects clutch plates and gears by minimising deposits and reducing wear. ",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_7::3::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_7::3::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_8-SPECS::4::Specs & Approvals",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_8-SPECS::4::Specs & Approvals",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_PRO MTF 80W90_9::7:: broad ZF coverage means one approved fluid satisfies multiple OEM requirements.",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "EN_CH_PRO MTF 80W90_9::7:: broad ZF coverage means one approved fluid satisfies multiple OEM requirements.",
+     "separators": [
+      13,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check approved::5::ZF TE-ML 05N (approved) ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "check approved::5::ZF TE-ML 05N (approved) ",
+     "separators": [
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check approved::4:: ZF TE-ML 21N (approved) ",
+   "targets": [
+    {
+     "project": "CH_Product_Coolant_Gear",
+     "layer": "check approved::4:: ZF TE-ML 21N (approved) ",
+     "separators": [
+      13,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_5W30::8::Suitable for a wide range of European vehicles ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "page 0 list_5W30::8::Suitable for a wide range of European vehicles ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_5W30::7::Protects modern after-treatment systems ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "page 0 list_5W30::7::Protects modern after-treatment systems ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_5W30::6::Officially approved BMW LL-04  ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "page 0 list_5W30::6::Officially approved BMW LL-04  ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_5W30::9::Meets the latest API SQ ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "page 0 list_5W30::9::Meets the latest API SQ ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_0::2::C2/C3 ENGINE OIL WITH WIDE COVERAGE   ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_0::2::C2/C3 ENGINE OIL WITH WIDE COVERAGE   ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE::3::why  OEM-SPECIFIC ENGINE OILS? ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE::3::why  OEM-SPECIFIC ENGINE OILS? ",
+     "separators": [
+      13,
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_2::2::TEXT BLOCK 3",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_2::2::TEXT BLOCK 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_2::4::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_2::4::TEXT BLOCK 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS::2::ENGINEERED TO SPECIFIC OEM REQUIREMENTS ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS::2::ENGINEERED TO SPECIFIC OEM REQUIREMENTS ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS::4::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_4-KEYBENEFITS::4::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5::4::Formulated to meet the latest API SQ service standard for catalyst-compatible engine oils",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5::4::Formulated to meet the latest API SQ service standard for catalyst-compatible engine oils",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5::6:: reduced-ash chemistry protects exhaust after-treatment devices",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5::6:: reduced-ash chemistry protects exhaust after-treatment devices",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5::5:: Combines fuel economy with extended service life; ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5::5:: Combines fuel economy with extended service life; ",
+     "separators": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_6::7::recommended when",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_6::7::recommended when",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_6::8:: Dexos\u2122 2 specification is required",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_6::8:: Dexos\u2122 2 specification is required",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_6::6::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_6::6::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_7::2::ONE OIL,  ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_7::2::ONE OIL,  ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_7::4:: MULTIPLE OEMs",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_7::4:: MULTIPLE OEMs",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_8::5::Suitable for ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_8::5::Suitable for ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_8::6:: a wide variety of German and French OEMs",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_8::6:: a wide variety of German and French OEMs",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_8::4::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_8::4::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS::4::Specs & Approvals",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS::4::Specs & Approvals",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_0W30::6:: Low carbon footprint without compromising performance ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "page 0 list_0W30::6:: Low carbon footprint without compromising performance ",
+     "separators": [
+      13,
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_0::1::ENGINE OIL FOR STELLANTIS LIGHT COMMERCIAL VEHICLES  ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_0::1::ENGINE OIL FOR STELLANTIS LIGHT COMMERCIAL VEHICLES  ",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_0W30::5:: Extreme  wide coverage 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "page 0 list_0W30::5:: Extreme  wide coverage 2",
+     "separators": [
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_0W30::7::ZF TE-ML 05N (approved) 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "page 0 list_0W30::7::ZF TE-ML 05N (approved) 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_2::3::Text 1",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_2::3::Text 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS::4::Text 1",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS::4::Text 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_2::3::Text 1",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_2::3::Text 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS::4::Text 1",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS::4::Text 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W30  C2/C3_7::3::Text 1",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 5W30  C2/C3_7::3::Text 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE::1::why  OEM-SPECIFIC ENGINE OILS? ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE::1::why  OEM-SPECIFIC ENGINE OILS? ",
+     "separators": [
+      13,
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_2::4::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_2::4::TEXT BLOCK 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_2::2::TEXT BLOCK 3",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_2::2::TEXT BLOCK 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS::2::ENGINEERED TO EXACT OEM REQUIREMENTS ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS::2::ENGINEERED TO EXACT OEM REQUIREMENTS ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS::4::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_4-KEYBENEFITS::4::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_5::5::Meets the requirements of the Stellantis FPW9.55535-DH1 specification",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_5::5::Meets the requirements of the Stellantis FPW9.55535-DH1 specification",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_5::6:: the most recent oil in the portfolio for 2.2L BlueHDi diesel engines",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_5::6:: the most recent oil in the portfolio for 2.2L BlueHDi diesel engines",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_5::3::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_5::3::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_6::6::Highly advanced base oil",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_6::6::Highly advanced base oil",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_6::7:: delivers exceptional turbocharger cleanliness and low-wear performance under high thermal load",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_6::7:: delivers exceptional turbocharger cleanliness and low-wear performance under high thermal load",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_6::5::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_6::5::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_7::7:: \u2014 predominantly light commercial vehicles",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_7::7:: \u2014 predominantly light commercial vehicles",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_7::5::Suitable for ",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_7::5::Suitable for ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_7::6:: 2.2L BlueHDi Stellantis diesel engines 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_7::6:: 2.2L BlueHDi Stellantis diesel engines 2",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_7::4::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_7::4::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_8-SPECS::4::Specs & Approvals",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_8-SPECS::4::Specs & Approvals",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 0W-30_9::2::StellantisFPW9.55535/DH1",
+   "targets": [
+    {
+     "project": "CH_Product_OEM_Specific",
+     "layer": "EN_CH_OEM SPECIFIC 0W-30_9::2::StellantisFPW9.55535/DH1",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_UHPD::7::Simplifies inventory management for mixed fleets ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "page 0 list_UHPD::7::Simplifies inventory management for mixed fleets ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_UHPD::5:: Officially approved Volvo, Scania, MAN, Renault, Daimler Truck, and more ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "page 0 list_UHPD::5:: Officially approved Volvo, Scania, MAN, Renault, Daimler Truck, and more ",
+     "separators": [
+      13,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_UHPD::6:: Extended drain intervals up to 200,000 km",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "page 0 list_UHPD::6:: Extended drain intervals up to 200,000 km",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_0::2::A SMART CHOICE FOR MIXED HD FLEETS  ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_0::2::A SMART CHOICE FOR MIXED HD FLEETS  ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE::2::why  OEMSPECIFIC HD ENGINE OILS? ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE::2::why  OEMSPECIFIC HD ENGINE OILS? ",
+     "separators": [
+      13,
+      3,
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_2::4::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_2::4::TEXT BLOCK 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_2::3::TEXT BLOCK 3",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_2::3::TEXT BLOCK 3",
+     "separators": [
+      13,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_2::2::TEXT BLOCK 4",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_2::2::TEXT BLOCK 4",
+     "separators": [
+      13,
+      3,
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS::2::BUILT FORTHE LONG HAUL ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS::2::BUILT FORTHE LONG HAUL ",
+     "separators": [
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS::3::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS::3::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::4::LOWER COST PER KILOMETRE:",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::4::LOWER COST PER KILOMETRE:",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::7::\u27a1 drain intervals \u27a1 cutting oil drain interval frequency\u27a1 labour hours  \u27a1 waste-oil disposal cost across the fleet",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::7::\u27a1 drain intervals \u27a1 cutting oil drain interval frequency\u27a1 labour hours  \u27a1 waste-oil disposal cost across the fleet",
+     "separators": [
+      3,
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::5::broadly applicable engine oil  for on- and off-road heavy-duty service",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::5::broadly applicable engine oil  for on- and off-road heavy-duty service",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::6::High shear resistance extends",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::6::High shear resistance extends",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS::4::Text 1",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS::4::Text 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_7::3::Text 1",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_7::3::Text 1",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_5::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_6::5::licensed to API CK-4 and approved for DEUTZ, DTFR (MB), MACK, MAN, RENAULT, SCANIA and VOLVO",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_6::5::licensed to API CK-4 and approved for DEUTZ, DTFR (MB), MACK, MAN, RENAULT, SCANIA and VOLVO",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_6::4::recommended when",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_6::4::recommended when",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_6::3::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_6::3::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_7::2::ONE OIL,  ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_7::2::ONE OIL,  ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_7::4:: MULTIPLE OEMs",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_7::4:: MULTIPLE OEMs",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8::5:: \u27a1 Stretches service intervals \u27a1 maximises asset uptime \u27a1 pushes more revenue-earning kilometres     between drain intervals",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8::5:: \u27a1 Stretches service intervals \u27a1 maximises asset uptime \u27a1 pushes more revenue-earning kilometres     between drain intervals",
+     "separators": [
+      13,
+      13,
+      13,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8::3::FEWER WORKSHOP VISITS PER VEHICLE:",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8::3::FEWER WORKSHOP VISITS PER VEHICLE:",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8::4:: extended drain interval of up to 200,000 km 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8::4:: extended drain interval of up to 200,000 km 2",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8::2::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_8::2::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS::3::Specs & Approvals",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS::3::Specs & Approvals",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_HYDRO::6:: Low carbon footprint without compromising performance ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "page 0 list_HYDRO::6:: Low carbon footprint without compromising performance ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0::1::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0::1::ONE GEAR OIL FOR LIMITED-SLIP HD AXLES ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_HYDRO::7::ZF TE-ML 05N (approved) 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "page 0 list_HYDRO::7::ZF TE-ML 05N (approved) 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page 0 list_HYDRO::5:: Extreme  wide coverage 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "page 0 list_HYDRO::5:: Extreme  wide coverage 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE::1::why  OEM-SPECIFIC HD ENGINE OILS? ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE::1::why  OEM-SPECIFIC HD ENGINE OILS? ",
+     "separators": [
+      13,
+      3,
+      3,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2::4::TEXT BLOCK 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2::4::TEXT BLOCK 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2::3::TEXT BLOCK 3",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2::3::TEXT BLOCK 3",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2::2::TEXT BLOCK 4",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2::2::TEXT BLOCK 4",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS::2::BUILT FOR THE NEXT GENERATION OF TRUCKS",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS::2::BUILT FOR THE NEXT GENERATION OF TRUCKS",
+     "separators": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS::3::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS::3::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5::6::Keeps fleets ahead of tightening emissions rules and decarbonisation goals",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5::6::Keeps fleets ahead of tightening emissions rules and decarbonisation goals",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5::4::Meets the requirements of the Stellantis FPW9.55535-DH1 specification",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5::4::Meets the requirements of the Stellantis FPW9.55535-DH1 specification",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5::2::key benefits",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5::2::key benefits",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6::4::Highly advanced base oil",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6::4::Highly advanced base oil",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6::5::  \u27a1 hydrogen combustion challenges  \u27a1 including pre-ignition  \u27a1 oxidation  \u27a1 moisture-protecting high-value H\u2082-ICE engines",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6::5::  \u27a1 hydrogen combustion challenges  \u27a1 including pre-ignition  \u27a1 oxidation  \u27a1 moisture-protecting high-value H\u2082-ICE engines",
+     "separators": [
+      3,
+      13,
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6::3::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6::3::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7::3::Suitable for ",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7::3::Suitable for ",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7::5::no last-minute sourcing",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7::5::no last-minute sourcing",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7::4:: Engineered for hydrogen-fuelled HD engines, giving fleets a qualified lubricant from day one",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7::4:: Engineered for hydrogen-fuelled HD engines, giving fleets a qualified lubricant from day one",
+     "separators": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7::2::key benefits 2",
+   "targets": [
+    {
+     "project": "CH_Product_Engine_oil_HD",
+     "layer": "EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7::2::key benefits 2",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::11::MTF",
+   "targets": [
+    {
+     "project": "WL_360Tree_Connect_pillar",
+     "layer": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3::11::MTF",
+     "separators": [
+      13
+     ]
+    }
+   ]
+  }
+ ]
+}

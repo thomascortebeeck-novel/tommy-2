@@ -1,0 +1,233 @@
+PROJECT CH_Product_Coolant_Gear  lang=DE  layers=80
+CHAPTER|EN_CH_COOLANT_6-ESSENTIALS|4|125|the essentials to push BOUNDARIES 
+  [chapter] EN_CH_COOLANT_6-ESSENTIALS[4] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_COOLANT_20-TECHNICALITIES|3|125|product TECHNICALITIES
+  [chapter] EN_CH_COOLANT_20-TECHNICALITIES[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO MTF 80W90_1-PURPOSE|1|125|ONE GEAR OIL.  
+  [chapter] EN_CH_PRO MTF 80W90_1-PURPOSE[1] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO MTF 80W90_3-ESSENTIALS|4|125|EXTREME-PRESSURE RESISTANCE
+  [chapter] EN_CH_PRO MTF 80W90_3-ESSENTIALS[4] all runs -> 125 pt (R9.2 one size per section card)
+      [accent-leading] ONE COOLANT FOR MAXIMUM   1 row(s) opened, block +15 pt at x1.00
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_0|2|ONE COOLANT FOR MAXIMUM VEHICLE COVERAGE|2|2|153.0|136.1|EIN KÜHLMITTEL FÜR MAXIMALE FAHRZEUGABDECKUNG.
+  OVER  EN_CH_COOLANT_0[2] ONE COOLANT FOR MAXIMUM VE  x0.92  h=153/EN 136  lines=2/2  Geogrotesque-SmBd
+  page 0_coolant[5] Extreme wide coverage  x0.92  h=39/EN 42  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0_coolant[7] ZF TE-ML 05N (approved)   x1.00  h=42/EN 42  Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0_coolant[6] Multi-segment  x1.00  h=42/EN 42  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] WHAT MAKES OUR COOLANT R  1 row(s) opened, block +24 pt at x1.00
+      [widen] WHAT MAKES OUR COOLANT R  box 1021 -> 1361
+  EN_CH_COOLANT_1-PURPOSE[6] WHAT MAKES OUR COOLANT RAN  [R4 word 1327 > box 1021 -> 1361, cap x1.00]  x1.00  h=486/EN 595  Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_2|9|TEXT BLOCK|4|4|495.0|474.1|JEDES FAHRZEUG UND JEDE MASCHINE, OB IN BEWEGUNG ODER IM STILLSTAND, IST AUF KÜHLMITTEL ANGEWIESEN, UM DIE WÄRME ZU REGULIEREN UND WICHTIGE KOMPONENTEN VOR KORROSION ZU SCHÜTZEN
+  OVER  EN_CH_COOLANT_2[9] TEXT BLOCK  x0.92  h=495/EN 474  lines=4/4  Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd
+      [accent-leading] Our range is engineered   1 row(s) opened, block +19 pt at x1.00
+      [boxfit] shrunk to x0.44 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_2|4|Our range is engineered to do both, longer|1|1|60.6|127.0|UNSER SORTIMENT WURDE ENTWICKELT, UM BEIDES ZU LEISTEN / UND DAS ÜBER EINEN LÄNGEREN ZEITRAUM
+  OVER  EN_CH_COOLANT_2[4] Our range is engineered to  x0.44  h=61/EN 127  lines=1/1  Geogrotesque-Lt,Geogrotesque-SmBd
+      [accent-leading] ENGINEERED to OUTPERFORM  1 row(s) opened, block +24 pt at x1.00
+      [widen] ENGINEERED to OUTPERFORM  box 1620 -> 1683
+  EN_CH_COOLANT_3-COMPOSITION[17] ENGINEERED to OUTPERFORM  x1.00  h=282/EN 258  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+  EN_CH_COOLANT_3-COMPOSITION[4] two formats one purpose  x1.00  h=212/EN 213  Geogrotesque-SmBdIt
+  EN_CH_COOLANT_3-COMPOSITION[7] Additives  x1.00  h=41/EN 42  Geogrotesque-SmBd
+  EN_CH_COOLANT_3-COMPOSITION[11] Glycol  x1.00  h=42/EN 42  Geogrotesque-SmBd
+  EN_CH_COOLANT_3-COMPOSITION[9] Water  x0.84  h=35/EN 41  Geogrotesque-SmBd
+      [accent-leading] Inside every bottle a pr  1 row(s) opened, block +24 pt at x1.00
+      [widen] Inside every bottle a pr  box 1391 -> 1573
+  EN_CH_COOLANT_4[12] Inside every bottle a prec  x1.00  h=236/EN 213  Geogrotesque-RgIt,Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [accent-leading] WATER  1 row(s) opened, block +12 pt at x1.00
+      [boxfit] shrunk to x0.68 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_4|9|WATER|1|1|86.6|127.3|WASSER / FÜR DIE WÄRMEÜBERTRAGUNG
+  OVER  EN_CH_COOLANT_4[9] WATER  x0.68  h=87/EN 127  lines=1/1  Geogrotesque-SmBd,Geogrotesque-Lt
+      [accent-leading] GLYCOL  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_4|7|GLYCOL|1|1|106.6|127.9|GLYKOL / ZUM SCHUTZ VOR EISBILDUNG UND ÜBERKOCHEN / 
+  OVER  EN_CH_COOLANT_4[7] GLYCOL  x0.84  h=107/EN 128  lines=1/1  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+  EN_CH_COOLANT_4[5] ADDITIVES  x1.00  h=127/EN 128  Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Coolant Technology_Infographic_|6|OAT 2|3|3|71.9|85.5|DAS BESTE AUS BEIDEN TECHNOLOGIEN IN KOMBINATION
+  OVER  CH_Coolant Technology_Infographic_[6] OAT 2  x0.84  h=72/EN 86  lines=3/3  Geogrotesque-SmBd
+  CH_Coolant Technology_Infographic_[3] *ORGANIC ACID TECHNOLOGY  x1.00  h=51/EN 51  Geogrotesque-Rg
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Coolant Technology_Infographic_01|1|*ORGANIC ACID TECHNOLOGY|1|1|47.1|49.1|HERKÖMMLICHES KÜHLMITTEL
+  OVER  CH_Coolant Technology_Infographic_01[1] *ORGANIC ACID TECHNOLOGY  x0.76  h=47/EN 49  lines=1/1  Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_03[1] PSi-OAT**  x1.00  h=51/EN 51  Geogrotesque-Rg
+  CH_Coolant Technology_Infographic_02[1] OAT*  x1.00  h=51/EN 51  Geogrotesque-Rg
+      [accent-leading] Traditional coolant tech  2 row(s) opened, block +17 pt at x1.00
+  CH_Coolant Technology_Infographic_[8] Traditional coolant techno  x0.92  h=86/EN 86  Geogrotesque-SmBd
+      [accent-leading] the essentials to push B  3 row(s) opened, block +51 pt at x1.00
+      [widen] the essentials to push B  box 1021 -> 1240
+  EN_CH_COOLANT_6-ESSENTIALS[4] the essentials to push BOU  x1.00  h=375/EN 338  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [widen] Gxx codes  box 1021 -> 1055
+  EN_CH_COOLANT_7[4] Gxx codes  x1.00  h=112/EN 112  Geogrotesque-RgIt,Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [accent-leading] reflect VAG Group  OEM s  1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_7|7|reflect VAG Group  OEM specifications  — the de-facto market reference for coolant performancE|1|1|209.0|330.1|ENTSPRECHEN DEN OEM-SPEZIFIKATIONEN / DES VW-KONZERNS / — DEM DE-FACTO-MASSSTAB FÜR DIE LEISTUNG VON KÜHLMITTELN AUF DEM MARKT
+  OVER  EN_CH_COOLANT_7[7] reflect VAG Group  OEM spe  x0.64  h=209/EN 330  lines=1/1  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] borates above 0.3%  and   2 row(s) opened, block +20 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_8|6|borates above 0.3%  and 2-EHA (2-ethylhexanoic acid) compounds are no longer permitted in europe|1|1|279.8|330.1|BORATE ÜBER / 0,3 % UND 2-EHA-VERBINDUNGEN (2-ETHYLHEXANSÄURE) / SIND IN EUROPA NICHT MEHR ZULÄSSIG
+  OVER  EN_CH_COOLANT_8[6] borates above 0.3%  and 2-  x0.84  h=280/EN 330  lines=1/1  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-Rg,Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading] Our entire range  is ful  1 row(s) opened, block +14 pt at x1.00
+      [boxfit] shrunk to x0.44 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_8|7|Our entire range  is fully compliant|1|1|62.3|127.6|UNSER GESAMTES SORTIMENT / ENTSPRICHT DIESEN VORGABEN VOLLSTÄNDIG
+  OVER  EN_CH_COOLANT_8[7] Our entire range  is fully  x0.44  h=62/EN 128  lines=1/1  Geogrotesque-Lt,Geogrotesque-SmBd
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_8|4|EU 2024 LEGISLATION|1|1|165.3|229.6|EU-VERORDNUNG / 2024
+  OVER  EN_CH_COOLANT_8[4] EU 2024 LEGISLATION  x0.72  h=165/EN 230  lines=1/1  Geogrotesque-SmBdIt
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|6|HOW TO REPLENISH|1|1|57.0|56.1|NACHFÜLLEN
+  OVER  EN_CH_COOLANT_9[6] HOW TO REPLENISH  x0.80  h=57/EN 56  lines=1/1  Geogrotesque-SmBd
+  EN_CH_COOLANT_9[2] miscibility 2  x0.80  h=90/EN 112  Geogrotesque-SmBdIt
+      [boxfit] shrunk to x0.60 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|8|first fill|1|1|42.7|56.1|ERSTBEFÜLLUNG
+  OVER  EN_CH_COOLANT_9[8] first fill  x0.60  h=43/EN 56  lines=1/1  Geogrotesque-SmBd
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|4|miscible, but decreased corrosion protection|1|1|30.7|42.6|MISCHBAR, ABER / VERMINDERTER KORROSIONSSCHUTZ
+  OVER  EN_CH_COOLANT_9[4] miscible, but decreased co  x0.72  h=31/EN 43  lines=1/1  Geogrotesque-SmBd
+      [accent-leading] miscible in any ratio  1 row(s) opened, block +5 pt at x1.00
+      [boxfit] shrunk to x0.56 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|5|miscible in any ratio|1|1|26.4|42.6|IN JEDEM / VERHÄLTNIS MISCHBAR
+  OVER  EN_CH_COOLANT_9[5] miscible in any ratio  x0.56  h=26/EN 43  lines=1/1  Geogrotesque-SmBd
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_9|3|not miscible|1|1|37.5|42.6|NICHT / MISCHBAR
+  OVER  EN_CH_COOLANT_9[3] not miscible  x0.88  h=37/EN 43  lines=1/1  Geogrotesque-SmBd
+      [widen] key benefits  box 1021 -> 1675
+  EN_CH_COOLANT_10-KEYBENEFITS[5] key benefits  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [widen] key benefits  box 1524 -> 2094
+  EN_CH_COOLANT_11[6] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [accent-leading] Efficient HEAT TRANSFER   1 row(s) opened, block +11 pt at x1.00
+      [widen] Efficient HEAT TRANSFER   box 758 -> 1534
+ROWWARN|EN_CH_COOLANT_11|9|4|6|196|258|Efficient HEAT TRANSFER AND corrosion pr
+  EN_CH_COOLANT_11[9] Efficient HEAT TRANSFER AN  [R4 word 785 > box 758 -> 1534, cap x1.00]  x1.00  h=196/EN 258  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1524 -> 2094
+  EN_CH_COOLANT_12[2] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [accent-leading] Dependable cold-weather   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_COOLANT_12|5|6|8|325|330|Dependable cold-weather performance thro
+OVERFLOW|EN_CH_COOLANT_12|5|Dependable cold-weather performance through reliable starts and strong protection down  to extremely low temperatures |6|8|325.0|330.1|ZUVERLÄSSIGE LEISTUNG BEI KALTEM WETTER DURCH ZUVERLÄSSIGES ANLASSEN UND STARKEN SCHUTZ BIS HINUNTER ZU EXTREM NIEDRIGEN TEMPERATUREN / 
+  OVER  EN_CH_COOLANT_12[5] Dependable cold-weather pe  x0.96  h=325/EN 330  lines=6/8  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_COOLANT_13[6] OUTSTANDING MATERIAL PROTE  x1.00  h=114/EN 114  Geogrotesque-SmBd
+      [widen] key benefits  box 1524 -> 2094
+  EN_CH_COOLANT_13[3] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [accent-leading] safeguards aluminium, al  1 row(s) opened, block +11 pt at x1.00
+  EN_CH_COOLANT_13[2] safeguards aluminium, allo  x1.00  h=195/EN 186  Geogrotesque-Rg
+      [widen] key benefits  box 1524 -> 2094
+  EN_CH_COOLANT_14[4] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [accent-leading] FULLY COMPLIANT WITH EU   1 row(s) opened, block +11 pt at x1.00
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_14|7|FULLY COMPLIANT WITH EU 2024 LEGISLATION — borate and  2-EHA free|5|6|312.1|329.6|VOLLSTÄNDIG KONFORM MIT DER EU-VERORDNUNG 2024 — FREI VON BORATEN / UND 2-EHA
+  OVER  EN_CH_COOLANT_14[7] FULLY COMPLIANT WITH EU 20  x0.92  h=312/EN 330  lines=5/6  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] product application  box 1021 -> 1536
+ROWWARN|EN_CH_COOLANT_15-APPLICATION|5|1|1|106|289|product application
+  EN_CH_COOLANT_15-APPLICATION[5] product application  [R4 word 1637 > box 1021 -> 1536, cap x0.93]  x0.89  h=106/EN 289  Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [accent-leading] No dilution required:   1 row(s) opened, block +1 pt at x1.00
+  EN_CH_COOLANT_16[6] No dilution required:   x1.00  h=53/EN 53  Geogrotesque-SmBd
+      [accent-leading] pour straight into the c  1 row(s) opened, block +11 pt at x1.00
+  EN_CH_COOLANT_16[5] pour straight into the coo  x1.00  h=255/EN 258  Geogrotesque-Rg
+      [accent-leading] A premium, cross-segment  1 row(s) opened, block +16 pt at x1.00
+      [widen] A premium, cross-segment  box 908 -> 1556
+ROWWARN|EN_CH_COOLANT_17|8|1|1|228|698|A premium, cross-segment PSi-OAT solutio
+  EN_CH_COOLANT_17[8] A premium, cross-segment P  [R4 word 987 > box 908 -> 1556, cap x1.00]  x0.76  h=228/EN 698  Geogrotesque-Rg
+      [widen] VW GROUP G12 EVO — the l  box 1186 -> 1735
+  EN_CH_COOLANT_18[4] VW GROUP G12 EVO — the lat  x1.00  h=263/EN 263  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading] Covers more than  188 mi  1 row(s) opened, block +11 pt at x1.00
+  EN_CH_COOLANT_18[6] Covers more than  188 mill  x1.00  h=197/EN 186  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] BROAD COMPATIBILITY  1 row(s) opened, block +24 pt at x1.00
+      [widen] BROAD COMPATIBILITY  box 1103 -> 1295
+  EN_CH_COOLANT_19[4] BROAD COMPATIBILITY  x1.00  h=235/EN 244  Geogrotesque-SmBdIt
+      [accent-leading] usable in applications r  1 row(s) opened, block +6 pt at x1.00
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_COOLANT_19|6|6|5|282|258|usable in applications requiring G12+, G
+OVERFLOW|EN_CH_COOLANT_19|6|usable in applications requiring G12+, G12, and G11, in addition to G13 and G12++|6|5|282.0|258.1|EINSETZBAR IN ANWENDUNGEN, DIE G12+, G12 UND G11 ERFORDERN, ZUSÄTZLICH ZU G13 UND G12++
+  OVER  EN_CH_COOLANT_19[6] usable in applications req  x0.92  h=282/EN 258  lines=6/5  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading] Streamlines coolant  sel  1 row(s) opened, block +13 pt at x1.00
+      [boxfit] shrunk to x0.84 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_19|7|Streamlines coolant  selection and inventory|2|2|239.1|259.1|VEREINFACHT DIE AUSWAHL / UND LAGERHALTUNG VON KÜHLMITTELN
+  OVER  EN_CH_COOLANT_19[7] Streamlines coolant  selec  x0.84  h=239/EN 259  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] product TECHNICALITIES  box 1203 -> 1413
+  EN_CH_COOLANT_20-TECHNICALITIES[3] product TECHNICALITIES  [R4 word 1385 > box 1203 -> 1413, cap x1.00]  x1.00  h=213/EN 213  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [widen] PSi-OAT corrosion protec  box 888 -> 1513
+ROWWARN|EN_CH_COOLANT_21|5|1|4|82|339|PSi-OAT corrosion protection
+  EN_CH_COOLANT_21[5] PSi-OAT corrosion protecti  [R4 word 1612 > box 888 -> 1513, cap x0.93]  x0.93  h=82/EN 339  Geogrotesque-SmBdIt
+      [accent-leading] Borate and 2-EHA free, f  1 row(s) opened, block +13 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_COOLANT_21|8|Borate and 2-EHA free, fully in line with EU legislation|2|2|100.2|119.1|FREI VON BORATEN UND 2-EHA, ENTSPRICHT VOLLSTÄNDIG DEN EU-VORSCHRIFTEN
+  OVER  EN_CH_COOLANT_21[8] Borate and 2-EHA free, ful  x0.76  h=100/EN 119  lines=2/2  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0_80W-90|7|ZF TE-ML 05N (approved) |3|3|129.6|162.1|NUTZFAHRZEUGE BREITE ABDECKUNG VON ACHSEN UND HYPOIDGETRIEBEN, WODURCH LAGERKOSTEN GESENKT
+  OVER  page 0_80W-90[7] ZF TE-ML 05N (approved)   x0.80  h=130/EN 162  lines=3/3  Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +15 pt at x1.00
+      [boxfit] shrunk to x0.56 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_0|3|ONE GEAR OIL FOR LIMITED-SLIP HD AXLES |2|2|93.1|136.1|EIN EINZIGES GETRIEBEÖL FÜR SPERRDIFFERENTIAL-ACHSEN SCHWERER / 
+  OVER  EN_CH_PRO MTF 80W90_0[3] ONE GEAR OIL FOR LIMITED-S  x0.56  h=93/EN 136  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg
+  page 0_80W-90[5] Officially approved ZF TE-  x1.00  h=102/EN 111  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] Limited slip (LS) proper  box 687 -> 1177
+  page 0_80W-90[6] Limited slip (LS) properti  [R4 word 775 > box 687 -> 1177, cap x1.00]  x1.00  h=102/EN 107  Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_PRO MTF 80W90_1-PURPOSE[1] ONE GEAR OIL.    x1.00  h=88/EN 88  Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [accent-leading]     wide AXLE AND HYPOID  1 row(s) opened, block +24 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_1-PURPOSE|3|    wide AXLE AND HYPOID GEAR COVERAGE.|0|0|359.3|336.6| /  / GETRIEBEÖL BREITE ABDECKUNG VON ACHSEN UND HYPOIDGETRIEBEN.
+  OVER  EN_CH_PRO MTF 80W90_1-PURPOSE[3]     wide AXLE AND HYPOID G  x0.88  h=359/EN 337  lines=0/0  Geogrotesque-RgIt,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +24 pt at x1.00
+      [widen] TEXT BLOCK 2  box 759 -> 1671
+ROWWARN|EN_CH_PRO MTF 80W90_2|4|2|10|278|440|TEXT BLOCK 2
+  EN_CH_PRO MTF 80W90_2[4] TEXT BLOCK 2  [R4 word 1124 > box 759 -> 1671, cap x1.00]  x1.00  h=278/EN 440  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd,Geogrotesque-Lt
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_2|5|a single all-rounder for a wide range of axles and hypoid gears|1|1|120.4|114.1|ALLROUNDER FÜR EINE BREITE PALETTE / VON ACHSEN UND HYPOIDGETRIEBEN
+  OVER  EN_CH_PRO MTF 80W90_2[5] a single all-rounder for a  x0.96  h=120/EN 114  lines=1/1  Geogrotesque-SmBd,Geogrotesque-Lt,Geogrotesque-SmBd
+  EN_CH_PRO MTF 80W90_3-ESSENTIALS[4] EXTREME-PRESSURE RESISTANC  x1.00  h=409/EN 409  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [widen] key benefits  box 1021 -> 1541
+  EN_CH_PRO MTF 80W90_4-KEYBENEFITS[4] key benefits  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [widen] key benefits  box 1524 -> 2094
+  EN_CH_PRO MTF 80W90_5[4] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [widen] FEWER SKUs, LOWER INVENT  box 838 -> 1122
+  EN_CH_PRO MTF 80W90_5[6] FEWER SKUs, LOWER INVENTOR  x1.00  h=37/EN 37  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]     Gears and differenti  1 row(s) opened, block +8 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_6|8|    Gears and differentials stay in service longer, fewer replacements, and unplanned downtime.|0|0|131.6|142.6| /  /  /  / BLEIBEN LÄNGER IM EINSATZ, ES SIND WENIGER AUSTAUSCHE ERFORDERLICH UND ES KOMMT ZU WENIGER UNGEPLANTEN STILLSTÄNDEN.
+  OVER  EN_CH_PRO MTF 80W90_6[8]     Gears and differential  x0.88  h=132/EN 143  lines=0/0  Geogrotesque-Rg
+ROWWARN|EN_CH_PRO MTF 80W90_6|7|0|0|32|143| 2000 ppm phosphorus delivers extreme-pr
+  EN_CH_PRO MTF 80W90_6[7]  2000 ppm phosphorus deliv  x1.00  h=32/EN 143  Geogrotesque-Rg
+  EN_CH_PRO MTF 80W90_6[6] LONGER COMPONENT LIFE:   x1.00  h=32/EN 32  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] key benefits 2  1 row(s) opened, block +41 pt at x1.00
+      [widen] key benefits 2  box 1524 -> 2611
+      [boxfit] shrunk to x0.38 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_6|5|key benefits 2|1|1|339.1|157.0|WICHTIGSTE VORTEILE LÄNGERE LEBENSDAUER DER KOMPONENTEN: 2000 PPM PHOSPHOR SORGEN FÜR EXTREMDRUCKBESTÄNDIGKEIT UNTER STARKEN STOSSBELASTUNGEN
+  OVER  EN_CH_PRO MTF 80W90_6[5] key benefits 2  [R4 word 2838 > box 1524 -> 2402, cap x0.92]  x0.38  h=339/EN 157  lines=1/1  Geogrotesque-LtIt
+      [accent-leading] LESS UNPLANNED DOWNTIME:  1 row(s) opened, block +9 pt at x1.00
+      [widen] LESS UNPLANNED DOWNTIME:  box 1006 -> 1314
+      [boxfit] shrunk to x0.56 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_7|8|LESS UNPLANNED DOWNTIME:|1|1|22.9|32.2|WENIGER GARANTIEFÄLLE WENIGER PANNEN AUF DER STRASSE MEHR UMSATZBRINGENDE BETRIEBSSTUNDEN:
+  OVER  EN_CH_PRO MTF 80W90_7[8] LESS UNPLANNED DOWNTIME:  x0.56  h=23/EN 32  lines=1/1  Geogrotesque-SmBd
+  EN_CH_PRO MTF 80W90_7[4] ONE OIL, EVERY AXLE  x1.00  h=63/EN 73  Geogrotesque-SmBd
+ROWWARN|EN_CH_PRO MTF 80W90_7|7|0|0|32|143|component-cleaning chemistry protects cl
+  EN_CH_PRO MTF 80W90_7[7] component-cleaning chemist  x1.00  h=32/EN 143  Geogrotesque-Rg
+  NOTE unlocked EN_CH_PRO MTF 80W90_7[3] key benefits
+      [accent-leading] key benefits  1 row(s) opened, block +58 pt at x1.00
+      [widen] key benefits  box 1524 -> 2402
+      [boxfit] shrunk to x0.38 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_7|3|key benefits|1|1|359.3|157.0|WICHTIGSTE VORTEILE WENIGER UNGEPLANTE STILLSTÄNDE: DIE REINIGENDEN CHEMISCHEN EIGENSCHAFTEN DES ÖLS SCHÜTZEN KUPPLUNGSSCHEIBEN UND ZAHNRÄDER, INDEM SIE ABLAGERUNGEN MINIMIEREN UND DEN VERSCHLEISS REDUZIEREN
+  OVER  EN_CH_PRO MTF 80W90_7[3] key benefits  [R4 word 2051 > box 1524 -> 2402, cap x1.00]  x0.38  h=359/EN 157  lines=1/1  Geogrotesque-LtIt
+      [widen] Specs & Approvals  box 1021 -> 2247
+  EN_CH_PRO MTF 80W90_8-SPECS[4] Specs & Approvals  [R4 word 1265 > box 1021 -> 2247, cap x1.00]  x1.00  h=289/EN 289  Geogrotesque-SmBdIt
+      [accent-leading]  broad ZF coverage means  1 row(s) opened, block +14 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_PRO MTF 80W90_9|7| broad ZF coverage means one approved fluid satisfies multiple OEM requirements.|0|0|232.3|268.3| /  /  / (FREIGEGEBEN) DANK DER BREITEN ZF-ABDECKUNG ERFÜLLT EIN EINZIGES FREIGEGEBENES ÖL MEHRERE OEM-ANFORDERUNGEN.
+  OVER  EN_CH_PRO MTF 80W90_9[7]  broad ZF coverage means o  x0.88  h=232/EN 268  lines=0/0  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  check approved[5] ZF TE-ML 05N (approved)   x0.92  h=51/EN 56  Geogrotesque-Rg
+  check approved[4]  ZF TE-ML 21N (approved)   x1.00  h=42/EN 56  Geogrotesque-Rg
+  [chapter] EN_CH_COOLANT_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_COOLANT_6-ESSENTIALS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_COOLANT_10-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_COOLANT_15-APPLICATION  one size x0.89 across 1 part(s)
+  [chapter] EN_CH_COOLANT_20-TECHNICALITIES  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO MTF 80W90_1-PURPOSE  one size x0.88 across 2 part(s)
+  [chapter] EN_CH_PRO MTF 80W90_3-ESSENTIALS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO MTF 80W90_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO MTF 80W90_8-SPECS  one size x1.00 across 1 part(s)
+  harmonized 17 layer(s) down to their screen cohort's shrink factor
+  cleared 3 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Coolant_Gear_DE__fit.aep  exists=true
+SUMMARY applied=80 missed=0 shrunk=8 overflow=30 font-substituted=0 row-mismatch=9 row-forced=3 box-clipped=0 shape-wide=0 frame-clipped=0 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=4 frame-deep-shrunk=0 accent-leading=38 row-gap=0
+ROWWARN 9 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

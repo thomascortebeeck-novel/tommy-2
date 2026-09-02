@@ -1,0 +1,97 @@
+885 files to scan
+  ...25/885
+  ...50/885
+  ...75/885
+  ...100/885
+  ...125/885
+  ...150/885
+  ...175/885
+  ...200/885
+  ...225/885
+  ...250/885
+  ...275/885
+  ...300/885
+  ...325/885
+  ...350/885
+  ...375/885
+  ...400/885
+  ...425/885
+  ...450/885
+  ...475/885
+  ...500/885
+    rate-limited, sleeping 1s
+  ...525/885
+  ...550/885
+  ...575/885
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 2s
+    rate-limited, sleeping 4s
+    rate-limited, sleeping 1s
+  ...600/885
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 1s
+  ...625/885
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 2s
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 2s
+  ...650/885
+    rate-limited, sleeping 1s
+  ...675/885
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 2s
+  ...700/885
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 2s
+    rate-limited, sleeping 1s
+  ...725/885
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 2s
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 1s
+    rate-limited, sleeping 2s
+    rate-limited, sleeping 1s
+  ...750/885
+Traceback (most recent call last):
+  File "C:\Users\ThomasCortebeeck\wolf-video\01_work\frameio\fio.py", line 65, in api
+    resp = urllib.request.urlopen(req, timeout=60)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ThomasCortebeeck\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ThomasCortebeeck\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ThomasCortebeeck\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ThomasCortebeeck\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ThomasCortebeeck\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\ThomasCortebeeck\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ThomasCortebeeck\wolf-video\01_work\frameio\comments.py", line 160, in <module>
+    main()
+  File "C:\Users\ThomasCortebeeck\wolf-video\01_work\frameio\comments.py", line 116, in main
+    cs = comments(f["id"])
+         ^^^^^^^^^^^^^^^^^
+  File "C:\Users\ThomasCortebeeck\wolf-video\01_work\frameio\comments.py", line 64, in comments
+    r = api(p)
+        ^^^^^^
+  File "C:\Users\ThomasCortebeeck\wolf-video\01_work\frameio\comments.py", line 35, in api
+    return fio.api(path)
+           ^^^^^^^^^^^^^
+  File "C:\Users\ThomasCortebeeck\wolf-video\01_work\frameio\fio.py", line 70, in api
+    raise RuntimeError(f"HTTP {e.code} {method} {url}\n{eb}")
+RuntimeError: HTTP 404 GET https://api.frame.io/v4/accounts/33fb2977-cb03-4a39-a683-9696792fe87f/files/f9cd6080-fb8b-4957-8ee3-5cf76e633ff8/comments?page_size=100
+{"errors":[{"title":"Not Found","detail":"Asset with ID f9cd6080-fb8b-4957-8ee3-5cf76e633ff8 not found."}]}

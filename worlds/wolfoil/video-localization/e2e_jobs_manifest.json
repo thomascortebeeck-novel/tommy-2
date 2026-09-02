@@ -1,0 +1,22 @@
+{
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_12|NL": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+  "lang": "NL",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\EN_CH_E-PULSE MULTI E-ATF FLUID_12_NL.mp4",
+  "qc": "reference",
+  "seconds": 167.9
+ },
+ "CH_e_pulse|EN_CH_E-PULSE MULTI E-ATF FLUID_12|ES": {
+  "comp": "EN_CH_E-PULSE MULTI E-ATF FLUID_12",
+  "lang": "ES",
+  "project": "CH_e_pulse",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\EN_CH_E-PULSE MULTI E-ATF FLUID_12_ES.mp4",
+  "qc": "PASS",
+  "seconds": 257.1
+ }
+}

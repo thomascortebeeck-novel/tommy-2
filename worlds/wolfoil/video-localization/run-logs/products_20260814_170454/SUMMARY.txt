@@ -1,0 +1,6 @@
+[17:04:56] start: CH_e_pulse CH_Product_Engine_oil_HD CH_360Tree_Connect_pillar CH_Product_Motion_graphics (langs NL,FR,ES,IT,DE,RU)
+[17:04:56] === CH_e_pulse : apply ===
+[17:23:58] CH_e_pulse apply rc=1  overflow rows
+12 PROBLEM(S) -- do not render until these are answered:
+[17:23:59] CH_e_pulse jobs rc=0
+[17:24:01] === CH_e_pulse : render ===

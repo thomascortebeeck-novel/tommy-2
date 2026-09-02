@@ -1,0 +1,92 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Péti'do",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.petido.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://www.petido.be/book/petido"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Péti'do",
+      "email": "info@petido.be",
+      "website": "https://www.petido.be/",
+      "description": "Cosy pizza-sharing bar at Zuidpark (Vlaamsekaai) in Antwerp. Serves mini pizzas meant to be shared, 2-3 per person, with a rotating monthly selection plus small starters and Tout Bien beer on tap.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://www.petido.be/book/petido"
+      }
+    },
+    "restaurant": {
+      "name": "Péti'do",
+      "lat": 51.2109,
+      "lng": 4.3878,
+      "priceTier": 2,
+      "address": "Vlaamsekaai 72, 2000 Antwerpen, Belgium",
+      "descriptionEn": "A cosy pizza-sharing bar where food, friends and good vibes come together. Mini pizzas (approx. 2-3 per person) are the star, alongside starters like oven-baked camembert, manchego and focaccia. One of the only bars in Antwerp with Tout Bien beer on tap.",
+      "descriptionNl": "Een gezellige pizza-sharing bar aan het Zuidpark. Mini-pizza's om te delen, twee à drie per persoon, met een maandelijks wisselend aanbod. Kleine voorgerechten (camembert uit de oven, manchego, focaccia) en Tout Bien van het vat.",
+      "foodTypes": ["italian", "pizza", "vegetarian"],
+      "themeTags": ["cozy", "sharing", "southern"]
+    },
+    "imageSourceUrls": [
+      "https://www.petido.be/web/image/2702-8253185a/image1.webp"
+    ],
+    "funFact": "The name Péti'do fuses 'petit' (small) and 'dough' — mini pizzas built for sharing. It opened in 2026 at Vlaamsekaai 72 by the Zuidpark, and is one of the only bars in Antwerp pouring Tout Bien (Average Rob's beer brand) on tap.",
+    "priceBand": "€€",
+    "openingHours": {
+      "wed": "16:00-23:00",
+      "thu": "16:00-23:00",
+      "fri": "12:00-23:00",
+      "sat": "12:00-23:00",
+      "sun": "12:00-23:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Camembert uit de oven" },
+        { "name": "Manchego" },
+        { "name": "Focaccia" }
+      ],
+      "main": [
+        { "name": "Mini-pizza Margherita", "dietary": ["vegetarian"] },
+        { "name": "Mini-pizza Mango Chicken" },
+        { "name": "Mini-pizza Mortadella & Burrata" }
+      ]
+    },
+    "notes": "Address confirmed from official site + P-magazine: Vlaamsekaai 72, 2000 Antwerpen (Zuidpark). A separate Goudengids listing shows Letterkundestraat 118 (Wilrijk) — treat as stale/incorrect; official site says Vlaamsekaai 72. lat/lng are approximate (geocoded from address, not verified). Opening hours from site: 'Woe & Do vanaf 16h; Vrij & weekend vanaf 12h' — start times confirmed, 23:00 close inferred from a press source (unverified); Mon/Tue appear closed but not explicitly stated. Booking is an online Odoo Appointments widget on the venue's own domain (BOOK A TABLE -> /book/petido -> /appointment/dinner-peti-do-1), date/time + party selection with NO upfront payment, so bookingChannel=web_widget, provider=direct (self-hosted Odoo, not a third-party SaaS like Zenchef/TheFork). Phone not published. foodTypes 'italian'/'pizza' are new cuisine tokens (not in canonical vocab) — flag for human; 'vegetarian' capability confirmed (Margherita/Funghi are meat-free). accessibility_flags omitted (unconfirmed). Dessert menu not published online. Pizza prices range approx. €6.80-€9.90; ~2-3 pizzas per person => roughly €20-30 pp, hence priceTier 2 / €€. Google rating not retrieved."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Social sharing bar with beer on tap and lively southern vibe leans slightly active, but it is still a seated dine-in setting."
+    },
+    "handson_spectator": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Food is prepared and served; guests share and eat but do not participate in preparation."
+    },
+    "novelty_comfort": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Mini-pizza sharing format is a novel twist, though pizza itself is familiar comfort food."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, indulgent shared pizzas and beer — a sensory, food-led experience, not cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Buzzy, social sharing bar with beer on tap leans lively, tempered by a small, cosy space."
+    }
+  }
+}

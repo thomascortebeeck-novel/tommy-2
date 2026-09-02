@@ -1,0 +1,86 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Fong Mei",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://fongmei-antwerpen.be/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone"
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Fong Mei 風味軒 Chinese Restaurant",
+      "phone": "+3232250654",
+      "email": "hongying3268@gmail.com",
+      "website": "https://fongmei-antwerpen.be/",
+      "description": "Traditional Cantonese restaurant in Antwerp's Chinatown, known for freshly made dim sum and Guangdong-style dishes (BBQ pork, roast duck, ha kau, siu mai).",
+      "bookingChannel": "phone"
+    },
+    "restaurant": {
+      "name": "Fong Mei",
+      "lat": 51.2210022,
+      "lng": 4.4197703,
+      "priceTier": 2,
+      "address": "Van Arteveldestraat 65-67, 2060 Antwerpen, Belgium",
+      "descriptionNl": "Traditioneel Kantonees restaurant in de Chinatown van Antwerpen, bekend om vers bereide dim sum en gerechten uit Guangdong zoals gebraden eend en char siu.",
+      "descriptionEn": "Traditional Cantonese restaurant in Antwerp's Chinatown, celebrated for its fresh dim sum and Guangdong-style dishes such as roast duck and char siu barbecue pork.",
+      "foodTypes": ["chinese", "asian"],
+      "themeTags": ["authentic", "family_style", "casual"]
+    },
+    "funFact": "Fong Mei was named Asian Restaurant of the Year 2013 and holds 13/20 in Gault&Millau; it sits on Van Arteveldestraat, the heart of Antwerp's compact Chinatown near Central Station.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "12:00-22:30",
+      "tue": "12:00-22:30",
+      "wed": "12:00-22:30",
+      "thu": "closed",
+      "fri": "12:00-22:30",
+      "sat": "12:00-22:30",
+      "sun": "12:00-22:30"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Ha kau (steamed shrimp dumplings)" },
+        { "name": "Siu mai with mushrooms" }
+      ],
+      "main": [
+        { "name": "Cantonese roast duck with pancakes and hoisin" },
+        { "name": "Char siu barbecue pork" }
+      ],
+      "dessert": [
+        { "name": "Egg tarts" }
+      ]
+    },
+    "googleRating": { "value": 4.0, "count": null },
+    "notes": "No online reservation channel found: official site, resto.be listing and Gault&Millau all show phone-only booking (tel +32 3 225 06 54); email hongying3268@gmail.com also present, so email booking may be possible but unconfirmed. bookableOnline=false. 'chinese' is a new cuisine token (not in existing vocabulary belgian/french/japanese/ramen/vietnamese/asian/spanish/tapas/seafood/fine_dining) added per skill's allowance for new cuisines; 'asian' reused. Accessibility flags omitted — wheelchair access unconfirmed. Google rating value approximate (~4.0, reviews mixed on service); exact count not verified. Note: an affiliated 'Funfun Chinese bar' operates nearby at Van Arteveldestraat 2. Coordinates from resto.be map link."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.2,
+      "confidence": 0.5,
+      "rationale": "Casual sit-down dim sum restaurant; relaxed family dining but can get busy at peak."
+    },
+    "handson_spectator": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Food is served; mild interaction from shared dim sum plates on a lazy Susan, otherwise spectator."
+    },
+    "novelty_comfort": {
+      "value": -0.1,
+      "confidence": 0.4,
+      "rationale": "Chinese cuisine is a familiar category, but authentic Cantonese offal/duck-feet dim sum leans slightly novel for a Belgian audience."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, indulgent dim sum and roasted meats; sensory-driven experience."
+    },
+    "lively_intimate": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Bustling casual room with lanterns and paper tablecloths; social rather than intimate, though not a loud bar."
+    }
+  }
+}

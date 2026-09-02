@@ -1,0 +1,10285 @@
+{
+ "_doc": "Per-unit translation overrides. Key: '{section}|{ownerComp}|L{idx}' (+'|K{n}' for keyframes, or '|T:{norm40}' to match any keyframe by text). Value: {LANG: payload} or {all: payload}. Payload: 'KEEP' | plain string | {text: ...} | {seg: [[styleLetter, chunk], ...]} where A/B/C… = distinct EN styles (font+size+leading+color) of that layer in order of first appearance.",
+ "_fit": {
+  "EN_CH_COOLANT_1-PURPOSE|L6": {
+   "boxWidthFactor": 1.5
+  },
+  "EN_CH_COOLANT_21|L8": {
+   "allowGrowDown": 8,
+   "recenterY": true
+  },
+  "EN_CH_COOLANT_21|L7": {
+   "allowGrowDown": 12
+  },
+  "EN_CH_COOLANT_2|L4": {
+   "allowGrowDown": 20,
+   "minFontScale": 0.6,
+   "maxWidthPx": 690,
+   "recenterY": true
+  },
+  "EN_CH_COOLANT_2|L9": {
+   "allowGrowDown": 55
+  },
+  "EN_CH_COOLANT_8|L7": {
+   "allowGrowDown": 20,
+   "minFontScale": 0.6,
+   "maxWidthPx": 1000,
+   "recenterY": true
+  },
+  "EN_CH_COOLANT_7|L4": {
+   "allowGrowDown": 8
+  },
+  "EN_CH_COOLANT_4|L9": {
+   "maxWidthPx": 700,
+   "minFontScale": 0.85
+  },
+  "EN_CH_COOLANT_4|L7": {
+   "maxWidthPx": 700,
+   "minFontScale": 0.85
+  },
+  "EN_CH_COOLANT_4|L5": {
+   "maxWidthPx": 700,
+   "minFontScale": 0.85
+  },
+  "CH_Coolant Technology_Infographic_01|L1": {
+   "maxWidthPx": 195,
+   "minFontScale": 0.6
+  },
+  "EN_CH_COOLANT_19|L7": {
+   "boxWidthFactor": 1.6,
+   "allowGrowDown": 90,
+   "minFontScale": 0.78
+  },
+  "EN_CH_E-PULSE LC COOLANT_1-PURPOSE|L3": {
+   "boxWidthFactor": 1.5
+  },
+  "EN_CH_E-PULSE LC COOLANT_15|L4": {
+   "allowGrowDown": 40
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|L28": {
+   "boxWidthFactor": 1.2,
+   "allowGrowDown": 0
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|L29": {
+   "boxWidthFactor": 1.2,
+   "allowGrowDown": 0
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|L8": {
+   "allowGrowDown": 0
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L31": {
+   "allowGrowDown": 0,
+   "minFontScale": 0.7
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|L7": {
+   "allowGrowDown": 0,
+   "minFontScale": 0.7
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|L5": {
+   "maxWidthFactor": 1.08,
+   "minFontScale": 0.6
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|L8": {
+   "maxWidthFactor": 1.08,
+   "minFontScale": 0.6
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|L16": {
+   "maxWidthFactor": 1.08,
+   "minFontScale": 0.6
+  },
+  "API Feed_Benefits_EN|L6": {
+   "group": "bene_api",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "API Feed_Benefits_EN|L10": {
+   "group": "bene_api",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "API Feed_Benefits_EN|L14": {
+   "group": "bene_api",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "API Feed_Benefits_EN|L18": {
+   "group": "bene_api",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "API Feed_Benefits_EN|L22": {
+   "group": "bene_api",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Market analyzer_Benefits_EN|L6": {
+   "group": "bene_market",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Market analyzer_Benefits_EN|L10": {
+   "group": "bene_market",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Market analyzer_Benefits_EN|L14": {
+   "group": "bene_market",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Market analyzer_Benefits_EN|L18": {
+   "group": "bene_market",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Market analyzer_Benefits_EN|L22": {
+   "group": "bene_market",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Range analyzer_Benefits_EN|L6": {
+   "group": "bene_range",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Range analyzer_Benefits_EN|L10": {
+   "group": "bene_range",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Range analyzer_Benefits_EN|L14": {
+   "group": "bene_range",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Range analyzer_Benefits_EN|L18": {
+   "group": "bene_range",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Range analyzer_Benefits_EN|L22": {
+   "group": "bene_range",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Reco Tool_Benefits_EN|L6": {
+   "group": "bene_reco",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Reco Tool_Benefits_EN|L10": {
+   "group": "bene_reco",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Reco Tool_Benefits_EN|L14": {
+   "group": "bene_reco",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Reco Tool_Benefits_EN|L18": {
+   "group": "bene_reco",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "TecDoc_Benefits-2_EN|L6": {
+   "group": "bene_tecdoc",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "TecDoc_Benefits-2_EN|L10": {
+   "group": "bene_tecdoc",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "TecDoc_Benefits-2_EN|L14": {
+   "group": "bene_tecdoc",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "TecDoc_Benefits-2_EN|L18": {
+   "group": "bene_tecdoc",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "TecDoc_Benefits-2_EN|L22": {
+   "group": "bene_tecdoc",
+   "allowGrowDown": 28,
+   "boxWidthFactor": 1.03,
+   "minFontScale": 0.64
+  },
+  "Button_Main menu_EN|L1": {
+   "_note": "the button is fixed-size art with an icon at the left; ES 'Menu principal' overlapped BOTH the icon and the right border. Cap the text at the EN width so the original margins are preserved.",
+   "maxWidthFactor": 1.0,
+   "minFontScale": 0.6
+  },
+  "Button_Main menu_EN_dark|L2": {
+   "maxWidthFactor": 1.0,
+   "minFontScale": 0.6
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|L8": {
+   "group": "af1_bullets",
+   "allowGrowDown": 0,
+   "minFontScale": 0.6,
+   "_note": "Thomas 2026-08-18: ES bullets nearly touched. allowGrowDown 0 keeps each block inside its EN envelope so the designed spacing survives; the group makes all three one size."
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|L9": {
+   "group": "af1_bullets",
+   "allowGrowDown": 0,
+   "minFontScale": 0.6
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|L10": {
+   "group": "af1_bullets",
+   "allowGrowDown": 0,
+   "minFontScale": 0.6
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|L7": {
+   "group": "af2_cards",
+   "allowGrowDown": 70,
+   "recenterY": true,
+   "minFontScale": 0.7,
+   "_note": "Thomas 2026-08-18: card text must FIT the card and sit centred in it. allowGrowDown 70 = the card's real capacity (~1 extra line vs the EN text) so the text stays close to EN size; recenterY = equal space above/below; group = one size per frame. allowGrowDown 0 was too strict here - it forced 0.65 because 'Provided in JSON-format.' is one EN line while the ES needs two, and that card comfortably holds two."
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|L11": {
+   "group": "af2_cards",
+   "allowGrowDown": 70,
+   "recenterY": true,
+   "minFontScale": 0.7
+  },
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|L13": {
+   "group": "af2_cards",
+   "allowGrowDown": 70,
+   "recenterY": true,
+   "minFontScale": 0.7
+  }
+ },
+ "_enable": {
+  "_note": "Button_Main menu_EN (L8) ships DISABLED in all 5 outros, but only TWO of the delivered EN reference videos actually show it. Verified by counting bright pixels in the button strip of each EN _Export outro: Market Analyzer_6 and Range Analyzer_7 = present; API Feed_6, Reco Tool_5, TecDoc_7 = absent (0 px at every sample time). Do NOT blanket-enable all five - that adds a button the EN does not have.",
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|L8": true,
+  "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|L8": true
+ },
+ "_anim": {
+  "EN_CH_COOLANT_5-COOLANT|L5": {
+   "tailChars": 9
+  }
+ },
+ "_reflow": [
+  {
+   "comp": "EN_CH_COOLANT_0",
+   "anchor": 2,
+   "dependents": [
+    "page 0_coolant"
+   ]
+  },
+  {
+   "comp": "EN_CH_COOLANT_18",
+   "anchor": 4,
+   "dependentIndices": [
+    6
+   ]
+  },
+  {
+   "comp": "EN_CH_E-PULSE LC COOLANT_0",
+   "anchor": 2,
+   "dependents": [
+    "page 0 list_E-PULSE COOLANT"
+   ]
+  },
+  {
+   "_note": "hero headline is 2 layers (bright L6 + dim tail L5); ES L6 takes a 4th line and lands on top of L5",
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1",
+   "anchor": 6,
+   "dependentIndices": [
+    5
+   ]
+  },
+  {
+   "_note": "allowUp REMOVED 2026-08-18: moving this layer up by the shortfall (-163px on TecDoc_5) pushed its first line 'FORMA CONTINUA' out of the matte-revealed area and it vanished from the render. The oversized gap when the ES first clause is shorter is cosmetic; losing a line is not. See the CLAUDE.md rule: matte-revealed layers must NOT be moved.",
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4",
+   "anchor": 4,
+   "dependentIndices": [
+    5
+   ]
+  },
+  {
+   "_note": "allowUp REMOVED 2026-08-18: moving this layer up by the shortfall (-163px on TecDoc_5) pushed its first line 'FORMA CONTINUA' out of the matte-revealed area and it vanished from the render. The oversized gap when the ES first clause is shorter is cosmetic; losing a line is not. See the CLAUDE.md rule: matte-revealed layers must NOT be moved.",
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5",
+   "anchor": 4,
+   "dependentIndices": [
+    5
+   ]
+  },
+  {
+   "_note": "same split-headline construction as Range Analyzer_1: white L6 grows to 3 ES lines and lands on the blue kicker L5",
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1",
+   "anchor": 6,
+   "dependentIndices": [
+    5
+   ]
+  },
+  {
+   "_note": "stat cells: label above, counter below at a fixed Y. 'Total Parc:' is 1 EN line but 2 ES lines, so the counter lands on the label. Pairs that do not grow are skipped (delta<=8), so all four are listed as insurance for DE/FR/RU.",
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2",
+   "anchor": 11,
+   "dependentIndices": [
+    12,
+    13
+   ]
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2",
+   "anchor": 18,
+   "dependentIndices": [
+    19
+   ]
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2",
+   "anchor": 5,
+   "dependentIndices": [
+    6
+   ]
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2",
+   "anchor": 7,
+   "dependentIndices": [
+    8
+   ]
+  },
+  {
+   "comp": "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2",
+   "anchor": 9,
+   "dependentIndices": [
+    10
+   ]
+  }
+ ],
+ "_chip": {
+  "EN_CH_COOLANT_4|L9": {
+   "chipLayer": 10
+  },
+  "EN_CH_COOLANT_4|L7": {
+   "chipLayer": 8
+  },
+  "EN_CH_COOLANT_4|L5": {
+   "chipLayer": 6
+  }
+ },
+ "EN_CH_COOLANT_5-COOLANT|CH_Coolant Technology_Infographic_01|L1": {
+  "ES": "REFRIGERANTE TRADICIONAL"
+ },
+ "EN_CH_COOLANT_0|page 0_coolant|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Una "
+    ],
+    [
+     "B",
+     "cobertura excepcionalmente amplia"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_0|page 0_coolant|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Multisegmento"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_0|page 0_coolant|L7": {
+  "ES": {
+   "seg": [
+    [
+     "B",
+     "Tecnología "
+    ],
+    [
+     "A",
+     "G12 EVO PSi-OAT"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_1-PURPOSE|EN_CH_COOLANT_1-PURPOSE|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "¿POR QUÉ DESTACA\n"
+    ],
+    [
+     "B",
+     "NUESTRA GAMA\n"
+    ],
+    [
+     "A",
+     "DE REFRIGERANTES?"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_2|EN_CH_COOLANT_2|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Nuestra gama "
+    ],
+    [
+     "B",
+     "está diseñada\npara cumplir ambas funciones,\ndurante más tiempo"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_2|EN_CH_COOLANT_2|L9": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Todos los "
+    ],
+    [
+     "B",
+     "vehículos y máquinas"
+    ],
+    [
+     "A",
+     ", tanto móviles como estacionarios, dependen de un "
+    ],
+    [
+     "B",
+     "refrigerante"
+    ],
+    [
+     "A",
+     " para "
+    ],
+    [
+     "B",
+     "controlar el calor"
+    ],
+    [
+     "A",
+     " y proteger sus "
+    ],
+    [
+     "B",
+     "componentes contra la corrosión."
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_3-COMPOSITION|CH_drumR|L2": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "REFRIGERANTE LISTO\nPARA USAR "
+    ],
+    [
+     "B",
+     "(DILUIDO)"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_4|EN_CH_COOLANT_4|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     " ADITIVOS\n"
+    ],
+    [
+     "B",
+     "PARA "
+    ],
+    [
+     "C",
+     "PROTEGER CONTRA LA CORROSIÓN"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_4|EN_CH_COOLANT_4|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     " GLICOL\n"
+    ],
+    [
+     "B",
+     "PARA "
+    ],
+    [
+     "C",
+     "PROTEGER FRENTE A LA CONGELACIÓN Y LA EBULLICIÓN"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_4|EN_CH_COOLANT_4|L9": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     " AGUA\n"
+    ],
+    [
+     "B",
+     "PARA "
+    ],
+    [
+     "C",
+     "LA TRANSFERENCIA DEL CALOR"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_4|EN_CH_COOLANT_4|L12": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Cada "
+    ],
+    [
+     "B",
+     "envase"
+    ],
+    [
+     "A",
+     " contiene\nuna "
+    ],
+    [
+     "B",
+     "mezcla precisa"
+    ],
+    [
+     "A",
+     " de"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_5-COOLANT|EN_CH_COOLANT_5-COOLANT|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "TECNOLOGÍAS DE REFRIGERANTES\nTRADICIONALES "
+    ],
+    [
+     "B",
+     "frente a "
+    ],
+    [
+     "A",
+     "OAT*\n"
+    ],
+    [
+     "B",
+     "y el siguiente nivel:\n"
+    ],
+    [
+     "A",
+     "PSi-OAT**"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_5-COOLANT|EN_CH_COOLANT_5-COOLANT|L4": {
+  "ES": "* tecnología de ácidos orgánicos\n** tecnología OAT con fósforo y silicio"
+ },
+ "EN_CH_COOLANT_5-COOLANT|CH_Coolant Technology_Infographic_02|L3": {
+  "ES": "PROTECCIÓN ÚNICAMENTE\nEN LAS ZONAS CRÍTICAS"
+ },
+ "EN_CH_COOLANT_7|EN_CH_COOLANT_7|L4": {
+  "ES": {
+   "seg": [
+    [
+     "B",
+     "Los códigos "
+    ],
+    [
+     "A",
+     "Gxx"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_7|EN_CH_COOLANT_7|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "corresponden a las "
+    ],
+    [
+     "B",
+     "especificaciones OEM del Grupo VW"
+    ],
+    [
+     "A",
+     ", consideradas la referencia de facto del mercado en materia de rendimiento de refrigerantes"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_8|EN_CH_COOLANT_8|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "los boratos en concentraciones superiores al 0,3 %"
+    ],
+    [
+     "B",
+     " y los compuestos de "
+    ],
+    [
+     "A",
+     "2-EHA"
+    ],
+    [
+     "B",
+     " "
+    ],
+    [
+     "D",
+     "(ácido 2-etilhexanoico)"
+    ],
+    [
+     "B",
+     " "
+    ],
+    [
+     "A",
+     "ya no están permitidos en Europa"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_8|EN_CH_COOLANT_8|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Toda nuestra gama\n"
+    ],
+    [
+     "B",
+     "cumple íntegramente\ncon esta normativa"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_10-KEYBENEFITS|EN_CH_COOLANT_10-KEYBENEFITS|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "VENTAJAS\n"
+    ],
+    [
+     "B",
+     "CLAVE"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_11|EN_CH_COOLANT_11|L9": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "TRANSFERENCIA EFICIENTE DEL CALOR Y PROTECCIÓN CONTRA LA CORROSIÓN\n"
+    ],
+    [
+     "B",
+     "en todo el rango de temperaturas de funcionamiento."
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_12|EN_CH_COOLANT_12|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "RENDIMIENTO FIABLE EN CLIMAS FRÍOS\n"
+    ],
+    [
+     "B",
+     "que garantiza un arranque seguro y una sólida protección incluso a temperaturas extremadamente bajas."
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_14|EN_CH_COOLANT_14|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "PLENO CUMPLIMIENTO DE LA LEGISLACIÓN EUROPEA DE 2024\n"
+    ],
+    [
+     "B",
+     "sin boratos ni 2-EHA."
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_16|EN_CH_COOLANT_16|L3|T:ready to use": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "listo\n"
+    ],
+    [
+     "B",
+     "para "
+    ],
+    [
+     "C",
+     "usar"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_16|EN_CH_COOLANT_16|L3|T:plug and play": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "abrir\n"
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "C",
+     "echar"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_18|EN_CH_COOLANT_18|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "G12 EVO DEL GRUPO VW —\n"
+    ],
+    [
+     "B",
+     "la especificación más reciente, que sustituye a las "
+    ],
+    [
+     "A",
+     "G13 y G12++"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_18|EN_CH_COOLANT_18|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Compatible con más de\n"
+    ],
+    [
+     "B",
+     "188 millones"
+    ],
+    [
+     "A",
+     " de vehículos\nen todo el mundo"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_19|EN_CH_COOLANT_19|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "AMPLIA\n"
+    ],
+    [
+     "B",
+     "COMPATIBILIDAD"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_19|EN_CH_COOLANT_19|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Puede utilizarse en aplicaciones que requieran las especificaciones "
+    ],
+    [
+     "B",
+     "G12+, G12 y G11"
+    ],
+    [
+     "A",
+     ", además de las "
+    ],
+    [
+     "B",
+     "G13 y G12++"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_19|EN_CH_COOLANT_19|L7": {
+  "ES": {
+   "seg": [
+    [
+     "B",
+     "Así "
+    ],
+    [
+     "A",
+     "simplificas"
+    ],
+    [
+     "B",
+     "\nla selección de refrigerantes\ny optimizas la gestión\ndel inventario"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_21|EN_CH_COOLANT_21|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "TECNOLOGÍA DE ÁCIDOS ORGÁNICOS\n+ INHIBIDORES MINERALES\nDE FÓSFORO Y SILICIO\n\n"
+    ],
+    [
+     "B",
+     "➡ "
+    ],
+    [
+     "C",
+     "proporciona la máxima protección\ncontra la corrosión"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_0|page 0 list_E-PULSE COOLANT|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "La tecnología de ácidos orgánicos (OAT) ofrece "
+    ],
+    [
+     "B",
+     "una protección total"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_0|page 0 list_E-PULSE COOLANT|L6": {
+  "ES": {
+   "seg": [
+    [
+     "B",
+     "Baja conductividad eléctrica "
+    ],
+    [
+     "C",
+     "(<100 µS/cm)"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_0|page 0 list_E-PULSE COOLANT|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Diseñado para la "
+    ],
+    [
+     "B",
+     "refrigeración indirecta"
+    ],
+    [
+     "A",
+     " de vehículos eléctricos de batería"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_1-PURPOSE|EN_CH_E-PULSE LC COOLANT_1-PURPOSE|L3": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "¿POR QUÉ NACE\n"
+    ],
+    [
+     "B",
+     "LA GAMA\nE-PULSE?"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_2|EN_CH_E-PULSE LC COOLANT_2|L3": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Los vehículos eléctricos "
+    ],
+    [
+     "B",
+     "incorporan nuevos sistemas de propulsión que requieren líquidos con prestaciones específicas.\n\n"
+    ],
+    [
+     "A",
+     "La gama E-PULSE "
+    ],
+    [
+     "B",
+     "se ha desarrollado específicamente para "
+    ],
+    [
+     "A",
+     "vehículos eléctricos de batería"
+    ],
+    [
+     "B",
+     "."
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_3|EN_CH_E-PULSE LC COOLANT_3|L3": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "DISEÑADA PARA LOS\n"
+    ],
+    [
+     "B",
+     "VEHÍCULOS\nELÉCTRICOS"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_4|EN_CH_E-PULSE LC COOLANT_4|L3": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Los líquidos para vehículos eléctricos "
+    ],
+    [
+     "B",
+     "deben responder a los nuevos desafíos de estos vehículos, como:"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_4|EN_CH_E-PULSE LC COOLANT_4|L2": {
+  "ES": {
+   "seg": [
+    [
+     "C",
+     "➡ "
+    ],
+    [
+     "B",
+     "PROPIEDADES DIELÉCTRICAS \n"
+    ],
+    [
+     "C",
+     "➡ "
+    ],
+    [
+     "B",
+     "PROPIEDADES TÉRMICAS \n"
+    ],
+    [
+     "C",
+     "➡ "
+    ],
+    [
+     "B",
+     "COMPATIBILIDAD CON LOS COMPONENTES DEL VEHÍCULO"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_5|EN_CH_E-PULSE LC COOLANT_5|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Propiedades dieléctricas "
+    ],
+    [
+     "B",
+     "para un funcionamiento seguro alrededor de los "
+    ],
+    [
+     "A",
+     "componentes eléctricos"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_6|EN_CH_E-PULSE LC COOLANT_6|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Para circuitos de refrigeración "
+    ],
+    [
+     "B",
+     "con cobre, aluminio y aleaciones especiales"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_7|EN_CH_E-PULSE LC COOLANT_7|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Una transferencia de calor estable "
+    ],
+    [
+     "B",
+     "mantiene las baterías y los motores eléctricos en su rango óptimo de funcionamiento"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_8|EN_CH_E-PULSE LC COOLANT_8|L5": {
+  "ES": {
+   "seg": [
+    [
+     "B",
+     "Se puede utilizar con los "
+    ],
+    [
+     "A",
+     "nuevos plásticos, elastómeros y juntas"
+    ],
+    [
+     "B",
+     " empleados en las baterías y ejes eléctricos"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_9|EN_CH_E-PULSE LC COOLANT_9|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Reduce el ruido, las vibraciones\ny las asperezas "
+    ],
+    [
+     "B",
+     "en el interior del vehículo"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|EN_CH_E-PULSE LC COOLANT_10-KEYBENEFITS|L2": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "VENTAJAS\n"
+    ],
+    [
+     "B",
+     "CLAVE"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_15|EN_CH_E-PULSE LC COOLANT_15|L2|T:ready to use": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "listo\n"
+    ],
+    [
+     "B",
+     "para "
+    ],
+    [
+     "C",
+     "usar"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_15|EN_CH_E-PULSE LC COOLANT_15|L2|T:plug and play": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "abrir\n"
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "C",
+     "echar"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_15|EN_CH_E-PULSE LC COOLANT_15|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Abrir y echar.\n"
+    ],
+    [
+     "B",
+     "Viértelo directamente en el sistema de refrigeración de la batería, SIN necesidad de diluirlo."
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_16|EN_CH_E-PULSE LC COOLANT_16|L3": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "DISEÑADO PARA LA\nREFRIGERACIÓN INDIRECTA\n"
+    ],
+    [
+     "C",
+     "de las celdas de la batería."
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_17|EN_CH_E-PULSE LC COOLANT_17|L3": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "BAJA\nCONDUCTIVIDAD\nELÉCTRICA\n"
+    ],
+    [
+     "B",
+     "(<100 µS/cm)"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_17|EN_CH_E-PULSE LC COOLANT_17|L4": {
+  "ES": "para una mayor\nseguridad eléctrica"
+ },
+ "EN_CH_E-PULSE LC COOLANT_18|EN_CH_E-PULSE LC COOLANT_18|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "EXCELENTE\n"
+    ],
+    [
+     "B",
+     "ESTABILIDAD\n"
+    ],
+    [
+     "A",
+     "A LARGO PLAZO"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_18|EN_CH_E-PULSE LC COOLANT_18|L5": {
+  "ES": "*VEHÍCULO ELÉCTRICO DE BATERÍA"
+ },
+ "EN_CH_E-PULSE LC COOLANT_18|EN_CH_E-PULSE LC COOLANT_18|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Cumple los requisitos de las aplicaciones de refrigeración "
+    ],
+    [
+     "B",
+     "BEV* de HYUNDAI y KIA"
+    ],
+    [
+     "A",
+     "."
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_20|EN_CH_E-PULSE LC COOLANT_20|L3": {
+  "ES": "TECNOLOGÍA\nANTICORROSIÓN OAT*"
+ },
+ "EN_CH_E-PULSE LC COOLANT_20|EN_CH_E-PULSE LC COOLANT_20|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Ácidos orgánicos"
+    ],
+    [
+     "B",
+     ", sin nitritos, aminas, fosfatos, boratos ni silicatos"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_21|EN_CH_COOLANT_21|L8": {
+  "ES": {
+   "seg": [
+    [
+     "B",
+     "No contiene "
+    ],
+    [
+     "A",
+     "boratos"
+    ],
+    [
+     "B",
+     " ni "
+    ],
+    [
+     "A",
+     "2-EHA"
+    ],
+    [
+     "B",
+     ", plenamente conforme con la "
+    ],
+    [
+     "A",
+     "legislación europea"
+    ],
+    [
+     "B",
+     "."
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_3-COMPOSITION|EN_CH_COOLANT_3-COMPOSITION|L17": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "DISEÑADA PARA\n"
+    ],
+    [
+     "B",
+     "SUPERAR\n"
+    ],
+    [
+     "A",
+     "LAS EXPECTATIVAS"
+    ]
+   ]
+  }
+ },
+ "EN_CH_COOLANT_6-ESSENTIALS|EN_CH_COOLANT_6-ESSENTIALS|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "LA CLAVE\nPARA LLEGAR\n"
+    ],
+    [
+     "B",
+     "MÁS LEJOS"
+    ]
+   ]
+  }
+ },
+ "EN_CH_E-PULSE LC COOLANT_20|EN_CH_E-PULSE LC COOLANT_20|L2": {
+  "ES": "*Organic Acid Technology"
+ },
+ "_banner": {
+  "EN_CH_COOLANT_19|L7": {
+   "bannerLayer": 8,
+   "rectGroup": "Rectangle 1",
+   "padX": 42,
+   "maxRightPx": 1130,
+   "edgeRefX": 855,
+   "edgeRefY": 1245,
+   "edgeSlope": 0.49,
+   "edgeTopY": 1245
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|HEADER_API Feed_Light_EN|L1": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "Integración\nmediante API"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "Intégration\ndu flux d’API"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "API-feed-\nintegratie"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "Feed API\nintegrazione"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "API Feed\nIntegration"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "Интеграция\nчерез API"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|L8": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Evita perder ventas"
+    ],
+    [
+     "B",
+     " debido a una información desactualizada."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Aucune perte de conversion de la boutique en ligne"
+    ],
+    [
+     "B",
+     " à cause d’un contenu dépassé."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Geen verlies aan webshopconversies"
+    ],
+    [
+     "B",
+     " door achterhaalde gegevens."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Nessuna perdita di conversioni nell'e-commerce"
+    ],
+    [
+     "B",
+     " dovuta a contenuti datati."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Keine E-Commerce-Konversionsverluste"
+    ],
+    [
+     "B",
+     " durch veraltete Inhalte."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Исключает потери онлайн-продаж"
+    ],
+    [
+     "B",
+     " из-за устаревшей информации."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|L9": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Mantiene a "
+    ],
+    [
+     "B",
+     "los clientes \n"
+    ],
+    [
+     "A",
+     "en todo momento en "
+    ],
+    [
+     "B",
+     "tu página web."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Garde "
+    ],
+    [
+     "B",
+     "les clients \n"
+    ],
+    [
+     "A",
+     "sur "
+    ],
+    [
+     "B",
+     "votre site."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Houdt "
+    ],
+    [
+     "B",
+     "de klanten \n"
+    ],
+    [
+     "A",
+     "op "
+    ],
+    [
+     "B",
+     "je site."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Fai restare "
+    ],
+    [
+     "B",
+     "i clienti \n"
+    ],
+    [
+     "A",
+     "sul "
+    ],
+    [
+     "B",
+     "tuo sito."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Hält "
+    ],
+    [
+     "B",
+     "Kunden \n"
+    ],
+    [
+     "A",
+     "auf "
+    ],
+    [
+     "B",
+     "Ihrer Website."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Удерживает "
+    ],
+    [
+     "B",
+     "клиентов \n"
+    ],
+    [
+     "A",
+     "на "
+    ],
+    [
+     "B",
+     "вашем сайте."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1|L10": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Los datos de productos y de compatibilidad con los vehículos "
+    ],
+    [
+     "B",
+     "se integran directamente "
+    ],
+    [
+     "A",
+     "en tu ERP o tienda web."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Données correspondant au produit et/ou au véhicule "
+    ],
+    [
+     "B",
+     "intégrées directement "
+    ],
+    [
+     "A",
+     "dans votre ERP et/ou webshop."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Gegevens over producten en/of voertuigcompatibiliteit "
+    ],
+    [
+     "B",
+     "stromen direct "
+    ],
+    [
+     "A",
+     "naar je ERP en/of webshop."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "I dati relativi ai prodotti e/o alla compatibilità con i veicoli "
+    ],
+    [
+     "B",
+     "vengono trasferiti direttamente "
+    ],
+    [
+     "A",
+     "nel tuo sistema ERP e/o nel tuo negozio online."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Produkt- und/oder Fahrzeugkompatibilitätsdaten "
+    ],
+    [
+     "B",
+     "werden direkt "
+    ],
+    [
+     "A",
+     "in Ihr ERP-System und/oder Ihren Webshop übertragen."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Данные о продуктах и их совместимости с автомобилями "
+    ],
+    [
+     "B",
+     "поступают напрямую "
+    ],
+    [
+     "A",
+     "в вашу ERP-систему и/или интернет-магазин."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|HEADER_API Feed_Dark_EN|L1": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "integración\nmediante API"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "intégration\ndu flux d’API"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "api-feed-\nintegratie"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "feed api\nintegrazione"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "api feed\nintegration"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Connect\n"
+    ],
+    [
+     "B",
+     "интеграция\nчерез API"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Puede "
+    ],
+    [
+     "B",
+     "integrarse"
+    ],
+    [
+     "A",
+     " tanto en el "
+    ],
+    [
+     "B",
+     "back-end como en el front-end."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Possibilité d’"
+    ],
+    [
+     "B",
+     "intégration"
+    ],
+    [
+     "A",
+     " pour un usage "
+    ],
+    [
+     "B",
+     "back-end et front-end."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Kan worden "
+    ],
+    [
+     "B",
+     "geïntegreerd"
+    ],
+    [
+     "A",
+     " voor gebruik in "
+    ],
+    [
+     "B",
+     "back-end en front-end."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "B",
+     "Integrabili"
+    ],
+    [
+     "A",
+     " per l'utilizzo sia nel "
+    ],
+    [
+     "B",
+     "back-end che nel front-end."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Kann für "
+    ],
+    [
+     "B",
+     "Backend- und Frontend-Anwendungen integriert"
+    ],
+    [
+     "A",
+     " werden."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Подходит для "
+    ],
+    [
+     "B",
+     "интеграции"
+    ],
+    [
+     "A",
+     " как во "
+    ],
+    [
+     "B",
+     "внутренние системы, так и в пользовательские интерфейсы."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|L10": {
+  "all": {
+   "text": "const vehicleData = {\n  brand: \"TOYOTA\",\n  model: \"Hilux MK VII 2.5 75kW RWD (KUN15)\",\n  buildYear: \"2005-2016\",\n\n  engine: {\n    code: \"2KD-FTV\",\n    capacity: 6.9\n  },\n\n  recommendations: [\n    {\n      id: 262382,\n      product: \"WOLF OFFICIALTECH C3 5W30\",\n      viscosity: \"5W30\"\n    },\n    {\n      id: 393278,\n      product: \"WOLF OFFICIALTECH 5W-30 MS-GD\",\n      viscosity: \"5W30\"\n    }\n  ]\n};\n\nconsole.log(vehicleData);\n",
+   "runs": [
+    {
+     "s": 0,
+     "e": 6,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 6,
+     "e": 31,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 31,
+     "e": 39,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 39,
+     "e": 50,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 50,
+     "e": 85,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 85,
+     "e": 100,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 100,
+     "e": 111,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 111,
+     "e": 136,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 136,
+     "e": 145,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 145,
+     "e": 161,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 161,
+     "e": 165,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 165,
+     "e": 208,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 208,
+     "e": 214,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 214,
+     "e": 231,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 231,
+     "e": 258,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 258,
+     "e": 277,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 277,
+     "e": 284,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 284,
+     "e": 307,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 307,
+     "e": 313,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 313,
+     "e": 330,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 330,
+     "e": 361,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 361,
+     "e": 380,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 380,
+     "e": 387,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 387,
+     "e": 409,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "s": 409,
+     "e": 412,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      0,
+      0.616,
+      0.878
+     ]
+    },
+    {
+     "s": 412,
+     "e": 427,
+     "font": "AndaleMono",
+     "size": 40,
+     "leading": "auto",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "_note": "JSON code panel. Kept as an explicit override so the EN code sample is preserved verbatim. Font restored to AndaleMono 2026-08-18 after it was installed machine-wide (C:\\Windows\\Fonts + HKLM); it had been on a Consolas fallback because AE ignores per-user font installs on Windows."
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|L11": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Información proporcionada en "
+    ],
+    [
+     "B",
+     "formato JSON."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Format "
+    ],
+    [
+     "B",
+     "JSON."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Aangeleverd in"
+    ],
+    [
+     "B",
+     " JSON-formaat."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Forniti in "
+    ],
+    [
+     "B",
+     "formato JSON."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Bereitgestellt im "
+    ],
+    [
+     "B",
+     "JSON-Format."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Предоставляется в "
+    ],
+    [
+     "B",
+     "формате JSON."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_2|L13": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Accede a: "
+    ],
+    [
+     "B",
+     "Datos de productos y recomendaciones por vehículo."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Détails sur : "
+    ],
+    [
+     "B",
+     "données du produit et recommandations de véhicules."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Informatie over: "
+    ],
+    [
+     "B",
+     "productgegevens en aanbevelingen voor voertuigen."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Dettagli su: "
+    ],
+    [
+     "B",
+     "Dati sui prodotti e consigli sui veicoli."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Details zu: "
+    ],
+    [
+     "B",
+     "Produktdaten und Fahrzeugempfehlungen."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Подробная информация: "
+    ],
+    [
+     "B",
+     "данные о продуктах и рекомендации по подбору для автомобилей."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Integrada "
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Adapté "
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Geïntegreerd "
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Integrato "
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Integriert "
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Интеграция "
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "en los puntos donde "
+    ],
+    [
+     "B",
+     "compran tus clientes"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "aux habitudes d’achat "
+    ],
+    [
+     "B",
+     "de vos clients"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "waar je "
+    ],
+    [
+     "B",
+     "klanten kopen"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "dove "
+    ],
+    [
+     "B",
+     "i tuoi clienti effettuano i loro acquisti"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "dort, wo "
+    ],
+    [
+     "B",
+     "Ihre Kunden kaufen"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "с вашими "
+    ],
+    [
+     "B",
+     "каналами продаж"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|L8": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Ya sea desde un dispositivo móvil, un ordenador o en el punto de venta físico, tus clientes recibirán siempre "
+    ],
+    [
+     "B",
+     "la misma información precisa."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Qu’il recherche un produit sur son mobile, sur son PC ou en magasin, le client obtient "
+    ],
+    [
+     "B",
+     "la même précision de réponse."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Mobiel toestel, desktop of in de winkel: altijd en overal "
+    ],
+    [
+     "B",
+     "hetzelfde nauwkeurige antwoord "
+    ],
+    [
+     "A",
+     "voor je klant."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Da dispositivo mobile, da computer o in negozio: "
+    ],
+    [
+     "B",
+     "la stessa risposta precisa "
+    ],
+    [
+     "A",
+     "ovunque il cliente la richieda."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Ob mobil, am Desktop oder im Laden – überall "
+    ],
+    [
+     "B",
+     "die gleiche präzise Antwort, "
+    ],
+    [
+     "A",
+     "wo immer der Kunde fragt."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "На смартфоне, компьютере или в магазине клиент всегда получает "
+    ],
+    [
+     "B",
+     "одинаково точный ответ."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_4|L11": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Integra la API en tu "
+    ],
+    [
+     "B",
+     "tienda web, \n"
+    ],
+    [
+     "A",
+     "en la "
+    ],
+    [
+     "B",
+     "tablet TPV "
+    ],
+    [
+     "A",
+     "de tu establecimiento o en ambos."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Activation sur votre "
+    ],
+    [
+     "B",
+     "webshop, \n"
+    ],
+    [
+     "A",
+     "la "
+    ],
+    [
+     "B",
+     "tablette POS "
+    ],
+    [
+     "A",
+     "de votre commerce ou les deux."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Plug in op je "
+    ],
+    [
+     "B",
+     "webshop, \n"
+    ],
+    [
+     "A",
+     "je "
+    ],
+    [
+     "B",
+     "winkeltablet "
+    ],
+    [
+     "A",
+     "of beide."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Collegalo al tuo "
+    ],
+    [
+     "B",
+     "negozio online, \n"
+    ],
+    [
+     "A",
+     "al "
+    ],
+    [
+     "B",
+     "tablet del punto vendita "
+    ],
+    [
+     "A",
+     "o a entrambi."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Integrieren Sie die Lösung in Ihren "
+    ],
+    [
+     "B",
+     "Webshop, \n"
+    ],
+    [
+     "A",
+     "Ihr "
+    ],
+    [
+     "B",
+     "Einzelhandel-POS-Tablet "
+    ],
+    [
+     "A",
+     "oder beides."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Подключите сервис к "
+    ],
+    [
+     "B",
+     "интернет-магазину, \n"
+    ],
+    [
+     "A",
+     "к "
+    ],
+    [
+     "B",
+     "планшету в торговой точке "
+    ],
+    [
+     "A",
+     "или сразу к обоим каналам."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|API Feed_Benefits_EN|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Datos en tiempo real, "
+    ],
+    [
+     "B",
+     "sin información desactualizada"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Données en ligne, "
+    ],
+    [
+     "B",
+     "pas d’informations dépassées"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Actuele gegevens, "
+    ],
+    [
+     "B",
+     "geen verouderde informatie"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Dati in tempo reale, "
+    ],
+    [
+     "B",
+     "nessuna informazione datata"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Echtzeitdaten, "
+    ],
+    [
+     "B",
+     "keine veralteten Informationen"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Актуальные данные "
+    ],
+    [
+     "B",
+     "без устаревшей информации"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|API Feed_Benefits_EN|L10": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Elimina la gestión manual"
+    ],
+    [
+     "B",
+     " de los datos de los productos"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Évite la maintenance manuelle"
+    ],
+    [
+     "B",
+     " des données relatives aux produits"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Maakt handmatig bijwerken"
+    ],
+    [
+     "B",
+     " van productgegevens overbodig"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Rende superfluo l'aggiornamento manuale"
+    ],
+    [
+     "B",
+     " dei dati dei prodotti"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Macht die manuelle Pflege"
+    ],
+    [
+     "B",
+     " von Produktdaten überflüssig"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Не требует ручного обновления"
+    ],
+    [
+     "B",
+     " данных о продуктах"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|API Feed_Benefits_EN|L14": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Mantiene a "
+    ],
+    [
+     "B",
+     "tus clientes "
+    ],
+    [
+     "A",
+     "en todo momento en "
+    ],
+    [
+     "B",
+     "tu página web"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Garde "
+    ],
+    [
+     "B",
+     "les clients "
+    ],
+    [
+     "A",
+     "sur "
+    ],
+    [
+     "B",
+     "votre site"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Houdt "
+    ],
+    [
+     "B",
+     "de klanten "
+    ],
+    [
+     "A",
+     "op "
+    ],
+    [
+     "B",
+     "je site"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Fai restare "
+    ],
+    [
+     "B",
+     "i clienti "
+    ],
+    [
+     "A",
+     "sul "
+    ],
+    [
+     "B",
+     "tuo sito"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Hält "
+    ],
+    [
+     "B",
+     "Kunden "
+    ],
+    [
+     "A",
+     "auf "
+    ],
+    [
+     "B",
+     "Ihrer Website"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Удерживает "
+    ],
+    [
+     "B",
+     "клиентов "
+    ],
+    [
+     "A",
+     "на "
+    ],
+    [
+     "B",
+     "вашем сайте"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|API Feed_Benefits_EN|L18": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Impulsa los pedidos en tu tienda web "
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "A",
+     "convierte más visitas en ventas"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Favorise les commandes en ligne "
+    ],
+    [
+     "B",
+     "et "
+    ],
+    [
+     "A",
+     "les conversions sur le webshop"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Verhoogt het aantal online bestellingen "
+    ],
+    [
+     "B",
+     "en "
+    ],
+    [
+     "A",
+     "de webshopconversie"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Aumenta gli ordini "
+    ],
+    [
+     "B",
+     "e "
+    ],
+    [
+     "A",
+     "le conversioni del negozio online"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Steigert Online-Bestellungen "
+    ],
+    [
+     "B",
+     "und "
+    ],
+    [
+     "A",
+     "die Konversionsrate im Webshop"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Повышает число онлайн-заказов "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "конверсию интернет-магазина"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_5|API Feed_Benefits_EN|L22": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Reduce "
+    ],
+    [
+     "B",
+     "las reclamaciones y las devoluciones por elegir el aceite incorrecto"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Réduit "
+    ],
+    [
+     "B",
+     "les retours dus à des erreurs de commande et les réclamations"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Vermindert "
+    ],
+    [
+     "B",
+     "het aantal retours en klachten"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Riduce "
+    ],
+    [
+     "B",
+     "i resi per acquisti di olio errato e i reclami"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Reduziert "
+    ],
+    [
+     "B",
+     "Rücksendungen und Reklamationen wegen falscher Ölprodukte"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Сокращает "
+    ],
+    [
+     "B",
+     "возвраты и претензии из-за неправильно подобранного масла"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|HEADER_Market analyzer_Light_EN|L1": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|L7": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|L12": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Una visión cuantificada de"
+    ],
+    [
+     "B",
+     " "
+    ],
+    [
+     "A",
+     "más del"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Un aperçu quantifié couvrant"
+    ],
+    [
+     "B",
+     " "
+    ],
+    [
+     "A",
+     "plus de"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Een becijferd overzicht van"
+    ],
+    [
+     "B",
+     " "
+    ],
+    [
+     "A",
+     "ruim"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Una panoramica quantificata che copre"
+    ],
+    [
+     "B",
+     " "
+    ],
+    [
+     "A",
+     "oltre il"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Eine quantifizierte Übersicht über"
+    ],
+    [
+     "B",
+     " "
+    ],
+    [
+     "A",
+     "mehr als"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Количественная оценка"
+    ],
+    [
+     "B",
+     " "
+    ],
+    [
+     "A",
+     "более"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|HEADER_Market analyzer_Dark_EN|L1": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_2|L24": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "país"
+    ]
+   ]
+  },
+  "FR": "pays",
+  "NL": "land",
+  "IT": "paese",
+  "DE": "Land",
+  "RU": "СТРАНАМ"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Descubre hacia dónde "
+    ],
+    [
+     "B",
+     "evoluciona el mercado, "
+    ],
+    [
+     "A",
+     "en qué segmentos tu oferta tiene una "
+    ],
+    [
+     "B",
+     "presencia excesiva \no insuficiente"
+    ],
+    [
+     "A",
+     " y dónde "
+    ],
+    [
+     "B",
+     "están modificando la demanda las tendencias de crecimiento o descenso."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Repérez l’"
+    ],
+    [
+     "B",
+     "évolution du marché, "
+    ],
+    [
+     "A",
+     "les points à "
+    ],
+    [
+     "B",
+     "corriger dans votre offre"
+    ],
+    [
+     "A",
+     " et les "
+    ],
+    [
+     "B",
+     "tendances haussières et baissières de la demande."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Ontdek waar de "
+    ],
+    [
+     "B",
+     "markt verschuift, "
+    ],
+    [
+     "A",
+     "waar je "
+    ],
+    [
+     "B",
+     "over- of \nondervertegenwoordigd bent,"
+    ],
+    [
+     "A",
+     " en waar "
+    ],
+    [
+     "B",
+     "stijgende en dalende trends de vraag beïnvloeden."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Scopri in quali settori "
+    ],
+    [
+     "B",
+     "il mercato sta cambiando, "
+    ],
+    [
+     "A",
+     "dove sei "
+    ],
+    [
+     "B",
+     "sovrarappresentato \no sottorappresentato"
+    ],
+    [
+     "A",
+     " e dove le "
+    ],
+    [
+     "B",
+     "tendenze di crescita e di calo stanno orientando la domanda."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Erkennen Sie, "
+    ],
+    [
+     "B",
+     "wohin sich der Markt verschiebt, "
+    ],
+    [
+     "A",
+     "wo Sie "
+    ],
+    [
+     "B",
+     "über- oder \nunterrepräsentiert sind"
+    ],
+    [
+     "A",
+     " und wohin die "
+    ],
+    [
+     "B",
+     "Wachstums- und Rückgangstrends die Nachfrage lenken."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Узнайте, "
+    ],
+    [
+     "B",
+     "как меняется рынок, "
+    ],
+    [
+     "A",
+     "в каких категориях ваш ассортимент "
+    ],
+    [
+     "B",
+     "избыточен \nили недостаточен"
+    ],
+    [
+     "A",
+     " и как "
+    ],
+    [
+     "B",
+     "тенденции роста и спада влияют на спрос."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Disponible a través de un "
+    ],
+    [
+     "B",
+     "panel interactivo"
+    ],
+    [
+     "A",
+     " y "
+    ],
+    [
+     "B",
+     "revisiones comerciales conjuntas,"
+    ],
+    [
+     "A",
+     " con "
+    ],
+    [
+     "B",
+     "informes personalizados por país"
+    ],
+    [
+     "A",
+     " sobre los mercados prioritarios."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Résultats fournis sur un "
+    ],
+    [
+     "B",
+     "tableau de bord interactif"
+    ],
+    [
+     "A",
+     " et des "
+    ],
+    [
+     "B",
+     "évaluations commerciales communes,"
+    ],
+    [
+     "A",
+     " avec des "
+    ],
+    [
+     "B",
+     "rapports nationaux personnalisés"
+    ],
+    [
+     "A",
+     " sur les marchés prioritaires."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Aangeboden via een "
+    ],
+    [
+     "B",
+     "interactief dashboard"
+    ],
+    [
+     "A",
+     " en "
+    ],
+    [
+     "B",
+     "gezamenlijke commerciële beoordelingen,"
+    ],
+    [
+     "A",
+     " met "
+    ],
+    [
+     "B",
+     "op maat opgestelde landrapporten"
+    ],
+    [
+     "A",
+     " over prioritaire markten."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Il tutto presentato tramite una "
+    ],
+    [
+     "B",
+     "dashboard interattiva"
+    ],
+    [
+     "A",
+     " e "
+    ],
+    [
+     "B",
+     "analisi commerciali congiunte,"
+    ],
+    [
+     "A",
+     " con "
+    ],
+    [
+     "B",
+     "report personalizzati per Paese"
+    ],
+    [
+     "A",
+     " sui mercati prioritari."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Bereitgestellt über ein "
+    ],
+    [
+     "B",
+     "interaktives Dashboard"
+    ],
+    [
+     "A",
+     " und "
+    ],
+    [
+     "B",
+     "gemeinsame Geschäftsbesprechungen,"
+    ],
+    [
+     "A",
+     " mit "
+    ],
+    [
+     "B",
+     "maßgeschneiderten Länderberichten"
+    ],
+    [
+     "A",
+     " zu Prioritätsmärkten."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Данные представлены в "
+    ],
+    [
+     "B",
+     "интерактивной аналитической панели"
+    ],
+    [
+     "A",
+     " и используются в "
+    ],
+    [
+     "B",
+     "совместных коммерческих обзорах."
+    ],
+    [
+     "A",
+     " Для приоритетных рынков также предоставляются "
+    ],
+    [
+     "B",
+     "индивидуальные страновые отчёты."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|L15": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Identifica huecos de cuota de mercado "
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "A",
+     "oportunidades de crecimiento "
+    ],
+    [
+     "B",
+     "por segmento."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Mise en évidence des écarts de parts de marché "
+    ],
+    [
+     "B",
+     "et de la "
+    ],
+    [
+     "A",
+     "marge de croissance "
+    ],
+    [
+     "B",
+     "par segment."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Toont hiaten in je marktaandeel "
+    ],
+    [
+     "B",
+     "en het "
+    ],
+    [
+     "A",
+     "groeipotentieel "
+    ],
+    [
+     "B",
+     "per segment."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Individuazione delle lacune in termini di quota di mercato "
+    ],
+    [
+     "B",
+     "e del "
+    ],
+    [
+     "A",
+     "potenziale di crescita "
+    ],
+    [
+     "B",
+     "per segmento."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Aufdeckung von Marktanteilslücken "
+    ],
+    [
+     "B",
+     "und "
+    ],
+    [
+     "A",
+     "Wachstumspotenzialen "
+    ],
+    [
+     "B",
+     "nach Segmenten."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Позволяет выявить сегменты с недостаточной долей "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "потенциалом роста."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|Market analyzer_Benefits_EN|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Pasa de planificación por intuición "
+    ],
+    [
+     "B",
+     "a planificación fundamentada en "
+    ],
+    [
+     "A",
+     "datos"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Remplacement de la planification instinctive "
+    ],
+    [
+     "B",
+     "par "
+    ],
+    [
+     "A",
+     "une planification factuelle"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Vervangt intuïtieve planning "
+    ],
+    [
+     "B",
+     "door "
+    ],
+    [
+     "A",
+     "gegevens"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Sostituisce la pianificazione basata sull’intuito "
+    ],
+    [
+     "B",
+     "con "
+    ],
+    [
+     "A",
+     "i dati"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Ersetzt die Planung nach Bauchgefühl "
+    ],
+    [
+     "B",
+     "durch "
+    ],
+    [
+     "A",
+     "Daten"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Планирование на основе данных, "
+    ],
+    [
+     "B",
+     "а не "
+    ],
+    [
+     "A",
+     "интуиции"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|Market analyzer_Benefits_EN|L10": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Revisiones anuales del negocio más precisas, "
+    ],
+    [
+     "B",
+     "apoyadas en una base de información común"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Évaluations de l’activité annuelle plus précise, "
+    ],
+    [
+     "B",
+     "base factuelle partagée"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Scherpere jaarlijkse bedrijfsbeoordelingen, "
+    ],
+    [
+     "B",
+     "gedeelde feitenbase"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Analisi annuali dell’attività più accurate, "
+    ],
+    [
+     "B",
+     "base di dati condivisa"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Präzisere jährliche Geschäftsbesprechungen, "
+    ],
+    [
+     "B",
+     "gemeinsame Faktengrundlage"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Более точные ежегодные бизнес-обзоры "
+    ],
+    [
+     "B",
+     "и единая фактическая база"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|Market analyzer_Benefits_EN|L14": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Identifica "
+    ],
+    [
+     "B",
+     "segmentos poco atendidos "
+    ],
+    [
+     "A",
+     "y "
+    ],
+    [
+     "B",
+     "oportunidades de crecimiento"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Mise en évidence des "
+    ],
+    [
+     "B",
+     "segments mal couverts "
+    ],
+    [
+     "A",
+     "et de la "
+    ],
+    [
+     "B",
+     "marge de croissance"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Legt "
+    ],
+    [
+     "B",
+     "segmenten met een onderaanbod "
+    ],
+    [
+     "A",
+     "en "
+    ],
+    [
+     "B",
+     "groeipotentieel bloot"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Mette in luce "
+    ],
+    [
+     "B",
+     "i segmenti poco rappresentati "
+    ],
+    [
+     "A",
+     "e il "
+    ],
+    [
+     "B",
+     "potenziale di crescita"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Deckt "
+    ],
+    [
+     "B",
+     "unterversorgte Segmente "
+    ],
+    [
+     "A",
+     "und "
+    ],
+    [
+     "B",
+     "Wachstumspotenziale auf"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Выявление "
+    ],
+    [
+     "B",
+     "недостаточно охваченных сегментов "
+    ],
+    [
+     "A",
+     "и "
+    ],
+    [
+     "B",
+     "потенциала роста"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|Market analyzer_Benefits_EN|L18": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Reduce el riesgo de invertir"
+    ],
+    [
+     "B",
+     " en categorías "
+    ],
+    [
+     "A",
+     "en declive "
+    ],
+    [
+     "B",
+     "o "
+    ],
+    [
+     "A",
+     "saturadas"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Atténuation du risque d’investissement"
+    ],
+    [
+     "B",
+     " dans les "
+    ],
+    [
+     "A",
+     "catégories en recul "
+    ],
+    [
+     "B",
+     "ou "
+    ],
+    [
+     "A",
+     "saturées"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Vermindert de risico’s van investeringen"
+    ],
+    [
+     "B",
+     " in "
+    ],
+    [
+     "A",
+     "krimpende "
+    ],
+    [
+     "B",
+     "of "
+    ],
+    [
+     "A",
+     "verzadigde segmenten"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Riduce i rischi degli investimenti"
+    ],
+    [
+     "B",
+     " in "
+    ],
+    [
+     "A",
+     "categorie in declino "
+    ],
+    [
+     "B",
+     "o "
+    ],
+    [
+     "A",
+     "ormai sature"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Reduziert das Risiko von Investitionen"
+    ],
+    [
+     "B",
+     " in "
+    ],
+    [
+     "A",
+     "rückläufige "
+    ],
+    [
+     "B",
+     "oder "
+    ],
+    [
+     "A",
+     "gesättigte Kategorien"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Снижение рисков инвестиций"
+    ],
+    [
+     "B",
+     " в "
+    ],
+    [
+     "A",
+     "сокращающиеся "
+    ],
+    [
+     "B",
+     "или "
+    ],
+    [
+     "A",
+     "насыщенные категории"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_5|Market analyzer_Benefits_EN|L22": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Acelera la incorporación "
+    ],
+    [
+     "B",
+     "de los "
+    ],
+    [
+     "A",
+     "nuevos responsables de ventas "
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "A",
+     "directores de país"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Familiarisation plus rapide "
+    ],
+    [
+     "B",
+     "des "
+    ],
+    [
+     "A",
+     "nouveaux responsables commerciaux "
+    ],
+    [
+     "B",
+     "et "
+    ],
+    [
+     "A",
+     "directeurs nationaux"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Nieuwe verkoopmanagers "
+    ],
+    [
+     "B",
+     "en "
+    ],
+    [
+     "A",
+     "landverantwoordelijken "
+    ],
+    [
+     "B",
+     "zijn sneller ingewerkt"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Inserimento più rapido "
+    ],
+    [
+     "B",
+     "dei "
+    ],
+    [
+     "A",
+     "nuovi responsabili commerciali "
+    ],
+    [
+     "B",
+     "e dei "
+    ],
+    [
+     "A",
+     "country manager"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Schnellerer Einstieg "
+    ],
+    [
+     "B",
+     "für "
+    ],
+    [
+     "A",
+     "neue Vertriebsleiter "
+    ],
+    [
+     "B",
+     "und "
+    ],
+    [
+     "A",
+     "Länderverantwortliche"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Быстрая адаптация "
+    ],
+    [
+     "B",
+     "новых "
+    ],
+    [
+     "A",
+     "руководителей отделов продаж "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "региональных менеджеров"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|HEADER_Range analyzer_Light_EN|L1": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "y dónde no"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "et là où ce n’est pas le cas"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "en waar niet"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "e dove no"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "und wo nicht"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "а какую — нет"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Descubre dónde \nencaja tu gama \nen el parque \nde vehículos…"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Vérifiez \nsi votre gamme \ncorrespond au parc \nautomobile…"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Bekijk waar \njouw aanbod bij \nhet wagenpark past"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Scopri dove \nla tua gamma \nsi adatta \nal parco auto"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Sehen Sie, wo \nIhr Sortiment zum \nFahrzeugbestand passt"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Узнайте, \nкакую часть автопарка \nпокрывает ваш ассортимент"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|L8": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Descubre los "
+    ],
+    [
+     "B",
+     "vehículos nuevos "
+    ],
+    [
+     "A",
+     "para los que deberías "
+    ],
+    [
+     "B",
+     "incorporar existencias"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Trouvez les "
+    ],
+    [
+     "B",
+     "nouveaux véhicules "
+    ],
+    [
+     "A",
+     "pour lesquels vous devriez "
+    ],
+    [
+     "B",
+     "faire des stocks de produits en priorité"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Vind de "
+    ],
+    [
+     "B",
+     "nieuwe voertuigen "
+    ],
+    [
+     "A",
+     "waarvoor je eerst "
+    ],
+    [
+     "B",
+     "voorraad moet nemen"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Individua i "
+    ],
+    [
+     "B",
+     "nuovi veicoli "
+    ],
+    [
+     "A",
+     "da tenere in magazzino "
+    ],
+    [
+     "B",
+     "in via prioritaria"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Finden Sie die "
+    ],
+    [
+     "B",
+     "neuen Fahrzeuge, "
+    ],
+    [
+     "A",
+     "für die Sie als Erstes "
+    ],
+    [
+     "B",
+     "lagern sollten"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Определите "
+    ],
+    [
+     "B",
+     "новые модели автомобилей, "
+    ],
+    [
+     "A",
+     "продукты для которых нужно "
+    ],
+    [
+     "B",
+     "ввести в ассортимент в первую очередь"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|L9": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Detecta los "
+    ],
+    [
+     "B",
+     "productos de baja rotación que están inmovilizando tu capital"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Identifiez les "
+    ],
+    [
+     "B",
+     "produits qui s’éternisent dans votre stock et immobilisent votre argent"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Vind "
+    ],
+    [
+     "B",
+     "voorraden die blijven liggen en kapitaal blokkeren"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Individua i "
+    ],
+    [
+     "B",
+     "prodotti venduti a rilento che immobilizzano la liquidità"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Finden Sie die "
+    ],
+    [
+     "B",
+     "Ladenhüter, die Kapital binden"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Выявите "
+    ],
+    [
+     "B",
+     "медленно продающиеся товары, замораживающие оборотные средства"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_1|L10": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Identifica las "
+    ],
+    [
+     "B",
+     "carencias que te están haciendo perder ventas"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Repérez les "
+    ],
+    [
+     "B",
+     "écarts qui vous coûtent des ventes"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Ontdek welke "
+    ],
+    [
+     "B",
+     "hiaten je omzet kosten"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Individua le "
+    ],
+    [
+     "B",
+     "lacune che ti fanno perdere vendite"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Finden Sie die "
+    ],
+    [
+     "B",
+     "Lücken, die Ihnen Umsatz kosten"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Найдите "
+    ],
+    [
+     "B",
+     "пробелы в ассортименте, из-за которых вы теряете продажи"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|HEADER_Range analyzer_Dark_EN|L1": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|L16": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Indica los vehículos antiguos "
+    ],
+    [
+     "B",
+     "o "
+    ],
+    [
+     "A",
+     "dónde falta cobertura."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Indique les véhicules anciens "
+    ],
+    [
+     "B",
+     "ou "
+    ],
+    [
+     "A",
+     "les écarts."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Wijst op oude voertuigen "
+    ],
+    [
+     "B",
+     "of "
+    ],
+    [
+     "A",
+     "hiaten."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Indica veicoli vecchi "
+    ],
+    [
+     "B",
+     "o "
+    ],
+    [
+     "A",
+     "lacune."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Zeigt alte Fahrzeuge "
+    ],
+    [
+     "B",
+     "oder "
+    ],
+    [
+     "A",
+     "Lücken an."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Указывает на старые автомобили "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "пробелы в ассортименте."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|L22": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Identifica los nuevos vehículos "
+    ],
+    [
+     "B",
+     "de los "
+    ],
+    [
+     "A",
+     "fabricantes."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Identifie les nouveaux véhicules "
+    ],
+    [
+     "B",
+     "des "
+    ],
+    [
+     "A",
+     "constructeurs."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Brengt nieuwe voertuigen "
+    ],
+    [
+     "B",
+     "van de "
+    ],
+    [
+     "A",
+     "fabrikanten in kaart."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Identifica i nuovi veicoli "
+    ],
+    [
+     "B",
+     "dei "
+    ],
+    [
+     "A",
+     "costruttori."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Identifiziert neue Fahrzeuge "
+    ],
+    [
+     "B",
+     "der "
+    ],
+    [
+     "A",
+     "Hersteller."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Выявляет новые модели автопроизводителей."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_2|L24": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Indica "
+    ],
+    [
+     "B",
+     "cómo encaja "
+    ],
+    [
+     "A",
+     "cada "
+    ],
+    [
+     "B",
+     "lubricante "
+    ],
+    [
+     "A",
+     "dentro del "
+    ],
+    [
+     "B",
+     "parque automovilístico."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "L’application indique "
+    ],
+    [
+     "B",
+     "où "
+    ],
+    [
+     "A",
+     "le "
+    ],
+    [
+     "B",
+     "lubrifiant se situe "
+    ],
+    [
+     "A",
+     "dans le "
+    ],
+    [
+     "B",
+     "parc automobile circulant."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Ontdek "
+    ],
+    [
+     "B",
+     "waar "
+    ],
+    [
+     "A",
+     "het "
+    ],
+    [
+     "B",
+     "smeermiddel "
+    ],
+    [
+     "A",
+     "in het "
+    ],
+    [
+     "B",
+     "circulerende wagenpark past."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Mostra "
+    ],
+    [
+     "B",
+     "dove "
+    ],
+    [
+     "A",
+     "si colloca il "
+    ],
+    [
+     "B",
+     "lubrificante "
+    ],
+    [
+     "A",
+     "nel "
+    ],
+    [
+     "B",
+     "parco auto circolante."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Es zeigt, "
+    ],
+    [
+     "B",
+     "wo "
+    ],
+    [
+     "A",
+     "das "
+    ],
+    [
+     "B",
+     "Schmierstoffprodukt "
+    ],
+    [
+     "A",
+     "im "
+    ],
+    [
+     "B",
+     "aktuellen Fahrzeugbestand passt."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Показывает, "
+    ],
+    [
+     "B",
+     "для какой части "
+    ],
+    [
+     "A",
+     "эксплуатируемого "
+    ],
+    [
+     "B",
+     "автопарка "
+    ],
+    [
+     "A",
+     "подходит "
+    ],
+    [
+     "B",
+     "смазочный материал."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Comprueba con precisión "
+    ],
+    [
+     "B",
+     "los "
+    ],
+    [
+     "A",
+     "vehículos en circulación"
+    ],
+    [
+     "B",
+     " y del "
+    ],
+    [
+     "A",
+     "parque automovilístico emergente"
+    ],
+    [
+     "B",
+     " con los que es compatible tu gama de productos."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Vérifiez avec précision "
+    ],
+    [
+     "B",
+     "les correspondances entre votre gamme, "
+    ],
+    [
+     "A",
+     "les véhicules en circulation"
+    ],
+    [
+     "B",
+     " et le "
+    ],
+    [
+     "A",
+     "parc automobile émergent."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Ga precies na waar "
+    ],
+    [
+     "B",
+     "je aanbod past bij de "
+    ],
+    [
+     "A",
+     "voertuigen op de weg"
+    ],
+    [
+     "B",
+     " en in het "
+    ],
+    [
+     "A",
+     "opkomende wagenpark."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Verifica con precisione "
+    ],
+    [
+     "B",
+     "in che misura la tua gamma si adatta ai "
+    ],
+    [
+     "A",
+     "veicoli già in circolazione"
+    ],
+    [
+     "B",
+     " e al "
+    ],
+    [
+     "A",
+     "parco auto in espansione."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Prüfen Sie genau, wo "
+    ],
+    [
+     "B",
+     "Ihr Sortiment zu den "
+    ],
+    [
+     "A",
+     "Fahrzeugen auf den Straßen"
+    ],
+    [
+     "B",
+     " und im "
+    ],
+    [
+     "A",
+     "aufstrebenden Fahrzeugbestand passt."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Точно определите, "
+    ],
+    [
+     "B",
+     "для каких "
+    ],
+    [
+     "A",
+     "автомобилей на дорогах"
+    ],
+    [
+     "B",
+     " и для каких "
+    ],
+    [
+     "A",
+     "новых моделей подходит ваш ассортимент."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_3|L17": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Informe de cobertura "
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "A",
+     "carencias "
+    ],
+    [
+     "B",
+     "por OEM, segmento y mercado."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Écart "
+    ],
+    [
+     "B",
+     "et "
+    ],
+    [
+     "A",
+     "couverture de la gamme "
+    ],
+    [
+     "B",
+     "par équipementier, segment et marché."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Rapportage over hiaten in het aanbod "
+    ],
+    [
+     "B",
+     "en de "
+    ],
+    [
+     "A",
+     "dekking "
+    ],
+    [
+     "B",
+     "per OEM, segment en markt."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Analisi delle lacune di gamma "
+    ],
+    [
+     "B",
+     "e della "
+    ],
+    [
+     "A",
+     "copertura "
+    ],
+    [
+     "B",
+     "per OEM, segmento e mercato."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Berichterstattung zu Produktlücken "
+    ],
+    [
+     "B",
+     "und "
+    ],
+    [
+     "A",
+     "Abdeckung "
+    ],
+    [
+     "B",
+     "nach Hersteller, Segment und Markt."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Отчёты о покрытии "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "пробелах в ассортименте "
+    ],
+    [
+     "B",
+     "по автопроизводителям, сегментам и рынкам."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Menos referencias,"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Moins de SKU,"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Minder SKU’s,"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Meno codici articolo,"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Weniger Bestandseinheiten,"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Меньше артикулов —"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "más cobertura "
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "meilleure couverture "
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "hogere dekking "
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "maggiore copertura "
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "höhere Abdeckung "
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "большее покрытие "
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Menos referencias, mayor cobertura: "
+    ],
+    [
+     "B",
+     "un inventario \nmás inteligente en el punto de venta."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Moins de SKU, couverture améliorée - "
+    ],
+    [
+     "B",
+     "rationalisation \ndu stock dans le point de vente."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Minder SKU’s, hogere dekking - "
+    ],
+    [
+     "B",
+     "slimmer \nvoorraadbeheer in het verkooppunt."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Meno SKU, maggiore copertura: "
+    ],
+    [
+     "B",
+     "una gestione più \nefficiente delle scorte nei punti vendita."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Weniger Bestandseinheiten, höhere Abdeckung – "
+    ],
+    [
+     "B",
+     "intelligentere \nBestandsführung am Verkaufsort."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Меньше артикулов, большее покрытие — "
+    ],
+    [
+     "B",
+     "эффективнее \nуправление запасами в торговой точке."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_4|L8": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Identifica los productos "
+    ],
+    [
+     "B",
+     "que inmovilizan tu "
+    ],
+    [
+     "A",
+     "capital "
+    ],
+    [
+     "B",
+     "y las "
+    ],
+    [
+     "A",
+     "referencias de mayor demanda "
+    ],
+    [
+     "B",
+     "que necesitan una mayor disponibilidad."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Identifie les produits "
+    ],
+    [
+     "B",
+     "qui immobilisent "
+    ],
+    [
+     "A",
+     "l’argent "
+    ],
+    [
+     "B",
+     "et les "
+    ],
+    [
+     "A",
+     "SKU très demandés "
+    ],
+    [
+     "B",
+     "dont la disponibilité doit être améliorée."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Vind producten "
+    ],
+    [
+     "B",
+     "die "
+    ],
+    [
+     "A",
+     "kapitaal vastzetten "
+    ],
+    [
+     "B",
+     "en "
+    ],
+    [
+     "A",
+     "populaire SKU’s "
+    ],
+    [
+     "B",
+     "die beter beschikbaar moeten zijn."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Individua i prodotti "
+    ],
+    [
+     "B",
+     "che immobilizzano "
+    ],
+    [
+     "A",
+     "liquidità "
+    ],
+    [
+     "B",
+     "e gli "
+    ],
+    [
+     "A",
+     "SKU più richiesti "
+    ],
+    [
+     "B",
+     "che necessitano di una maggiore disponibilità."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Identifizieren Sie Produkte, "
+    ],
+    [
+     "B",
+     "die "
+    ],
+    [
+     "A",
+     "Kapital binden, "
+    ],
+    [
+     "B",
+     "sowie "
+    ],
+    [
+     "A",
+     "stark nachgefragte Bestandseinheiten, "
+    ],
+    [
+     "B",
+     "die eine bessere Verfügbarkeit erfordern."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Выявляйте продукты, "
+    ],
+    [
+     "B",
+     "которые "
+    ],
+    [
+     "A",
+     "замораживают оборотные средства, "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "востребованные позиции, "
+    ],
+    [
+     "B",
+     "доступность которых необходимо повысить."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Adelántate a la \n"
+    ],
+    [
+     "B",
+     "competencia"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Devancez vos \n"
+    ],
+    [
+     "B",
+     "concurrents"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Blijf je concurrenten \n"
+    ],
+    [
+     "B",
+     "een stap voor"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Fatti trovare pronto \n"
+    ],
+    [
+     "B",
+     "dai competitor"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Seien Sie der Konkurrenz einen \n"
+    ],
+    [
+     "B",
+     "Schritt voraus"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Будьте готовы раньше \n"
+    ],
+    [
+     "B",
+     "конкурентов"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_5|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Haz un seguimiento de los nuevos vehículos "
+    ],
+    [
+     "B",
+     "que se incorporan al parque automovilístico "
+    ],
+    [
+     "A",
+     "y de los lubricantes que necesitas"
+    ],
+    [
+     "B",
+     " para atenderlos."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Repérez les nouveaux véhicules "
+    ],
+    [
+     "B",
+     "en circulation "
+    ],
+    [
+     "A",
+     "et les lubrifiants nécessaires"
+    ],
+    [
+     "B",
+     " à leur entretien."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Volg welke nieuwe voertuigen "
+    ],
+    [
+     "B",
+     "erbij komen "
+    ],
+    [
+     "A",
+     "en welke smeermiddelen"
+    ],
+    [
+     "B",
+     " ze nodig hebben."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Monitora i nuovi veicoli "
+    ],
+    [
+     "B",
+     "che entrano nel parco auto "
+    ],
+    [
+     "A",
+     "e i lubrificanti necessari"
+    ],
+    [
+     "B",
+     " per la loro manutenzione."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Verfolgen Sie neue Fahrzeuge, "
+    ],
+    [
+     "B",
+     "die in den Bestand aufgenommen werden, "
+    ],
+    [
+     "A",
+     "sowie die für deren Wartung "
+    ],
+    [
+     "B",
+     "benötigten Schmierstoffe."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Отслеживайте новые автомобили, "
+    ],
+    [
+     "B",
+     "поступающие в эксплуатацию, "
+    ],
+    [
+     "A",
+     "и смазочные материалы,"
+    ],
+    [
+     "B",
+     " необходимые для их обслуживания."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6|Range analyzer_Benefits_EN|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Recupera las ventas "
+    ],
+    [
+     "B",
+     "que estás "
+    ],
+    [
+     "A",
+     "perdiendo "
+    ],
+    [
+     "B",
+     "por "
+    ],
+    [
+     "A",
+     "carencias de tu oferta"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Suppression des ventes perdues "
+    ],
+    [
+     "B",
+     "en raison de "
+    ],
+    [
+     "A",
+     "produits manquants "
+    ],
+    [
+     "B",
+     "dans "
+    ],
+    [
+     "A",
+     "l’assortiment"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Recupereert de omzet "
+    ],
+    [
+     "B",
+     "die je "
+    ],
+    [
+     "A",
+     "verliest "
+    ],
+    [
+     "B",
+     "wegens "
+    ],
+    [
+     "A",
+     "hiaten in het aanbod"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Recupera le vendite "
+    ],
+    [
+     "B",
+     "che stai "
+    ],
+    [
+     "A",
+     "perdendo "
+    ],
+    [
+     "B",
+     "a causa delle "
+    ],
+    [
+     "A",
+     "lacune nell'assortimento"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Gewinnen Sie Umsätze zurück, "
+    ],
+    [
+     "B",
+     "die Ihnen "
+    ],
+    [
+     "A",
+     "aufgrund "
+    ],
+    [
+     "B",
+     "von "
+    ],
+    [
+     "A",
+     "Lücken im Sortiment entgehen"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Возвращает продажи, "
+    ],
+    [
+     "B",
+     "потерянные "
+    ],
+    [
+     "A",
+     "из-за "
+    ],
+    [
+     "B",
+     "пробелов в ассортименте"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6|Range analyzer_Benefits_EN|L10": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Libera capital "
+    ],
+    [
+     "B",
+     "gracias a un inventario optimizado"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Récupération d’argent "
+    ],
+    [
+     "B",
+     "grâce au stock rationalisé"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Vrijgemaakt kapitaal "
+    ],
+    [
+     "B",
+     "door slimmer voorraadbeheer"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Rimborso in contanti "
+    ],
+    [
+     "B",
+     "grazie alla razionalizzazione delle scorte"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Cashback "
+    ],
+    [
+     "B",
+     "durch optimierten Lagerbestand"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Высвобождает средства "
+    ],
+    [
+     "B",
+     "за счёт оптимизации складских запасов"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6|Range analyzer_Benefits_EN|L14": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Revisa tu oferta "
+    ],
+    [
+     "B",
+     "apoyándote en los datos del parque automovilístico"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Évaluations de la gamme \n"
+    ],
+    [
+     "B",
+     "soutenues par les données du parc"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Beoordelingen van het assortiment \n"
+    ],
+    [
+     "B",
+     "onderbouwd met wagenparkgegevens"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Revisioni dell'assortimento \n"
+    ],
+    [
+     "B",
+     "basate sui dati del parco veicoli"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Sortimentsüberprüfungen \n"
+    ],
+    [
+     "B",
+     "gestützt auf Bestandsdaten"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Позволяет проводить ассортиментные \n"
+    ],
+    [
+     "B",
+     "обзоры на основе данных об автопарке"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6|Range analyzer_Benefits_EN|L18": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Incrementa los ingresos por cliente mediante "
+    ],
+    [
+     "B",
+     "mejora de la compra "
+    ],
+    [
+     "A",
+     "y "
+    ],
+    [
+     "B",
+     "venta cruzada"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Augmentation du revenu par client grâce aux "
+    ],
+    [
+     "B",
+     "ventes supplémentaires "
+    ],
+    [
+     "A",
+     "et aux "
+    ],
+    [
+     "B",
+     "ventes croisées"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Meer omzet per klant door "
+    ],
+    [
+     "B",
+     "upselling "
+    ],
+    [
+     "A",
+     "en "
+    ],
+    [
+     "B",
+     "cross-selling"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Maggiori ricavi per cliente grazie all'"
+    ],
+    [
+     "B",
+     "up-selling "
+    ],
+    [
+     "A",
+     "e al "
+    ],
+    [
+     "B",
+     "cross-selling"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Mehr Umsatz pro Kunde durch "
+    ],
+    [
+     "B",
+     "Up- "
+    ],
+    [
+     "A",
+     "und "
+    ],
+    [
+     "B",
+     "Cross-Selling"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Увеличивает выручку с одного клиента благодаря "
+    ],
+    [
+     "B",
+     "дополнительным "
+    ],
+    [
+     "A",
+     "и "
+    ],
+    [
+     "B",
+     "перекрёстным продажам"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_6|Range analyzer_Benefits_EN|L22": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Prepárate para los nuevos vehículos "
+    ],
+    [
+     "B",
+     "antes que la competencia"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Offre adaptée aux nouveaux véhicules "
+    ],
+    [
+     "B",
+     "avant la concurrence"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Klaar voor nieuwe voertuigen "
+    ],
+    [
+     "B",
+     "vóór je concurrenten"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Pronto per i nuovi veicoli "
+    ],
+    [
+     "B",
+     "prima dei competitor"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Seien Sie auf neue Fahrzeuge vorbereitet, "
+    ],
+    [
+     "B",
+     "bevor die Konkurrenz es ist"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Помогает подготовиться к появлению новых автомобилей "
+    ],
+    [
+     "B",
+     "раньше конкурентов"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|HEADER_Reco Tool_Light_EN|L1": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "siempre."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "à tout moment."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "elke keer opnieuw."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "sempre."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "immer."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Каждый раз."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "El producto adecuado para cada vehículo,"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Bon produit, bon véhicule,"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Juist product, juist voertuig,"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Il prodotto giusto, il veicolo giusto,"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Das richtige Produkt für das richtige Fahrzeug,"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Нужный продукт для нужного автомобиля."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|L8": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Permite al "
+    ],
+    [
+     "B",
+     "personal de tienda "
+    ],
+    [
+     "A",
+     "asesorar a los clientes con "
+    ],
+    [
+     "B",
+     "confianza"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Conseil plus avisé "
+    ],
+    [
+     "B",
+     "du personnel au comptoir"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Je "
+    ],
+    [
+     "B",
+     "baliepersoneel "
+    ],
+    [
+     "A",
+     "kan met "
+    ],
+    [
+     "B",
+     "vertrouwen adviseren"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Consente agli "
+    ],
+    [
+     "B",
+     "addetti "
+    ],
+    [
+     "A",
+     "di fornire "
+    ],
+    [
+     "B",
+     "consigli con sicurezza"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Ermöglicht es dem "
+    ],
+    [
+     "B",
+     "Personal an der Theke"
+    ],
+    [
+     "A",
+     ", "
+    ],
+    [
+     "B",
+     "sicher zu beraten"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Позволяет "
+    ],
+    [
+     "B",
+     "сотрудникам за прилавком "
+    ],
+    [
+     "A",
+     "уверенно "
+    ],
+    [
+     "B",
+     "консультировать клиентов."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|L9": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Reduce"
+    ],
+    [
+     "B",
+     " las devoluciones por elegir un aceite incorrecto"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Réduit"
+    ],
+    [
+     "B",
+     " les retours dus à des erreurs de commande"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Vermindert"
+    ],
+    [
+     "B",
+     " retours van verkeerde olie"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Riduce"
+    ],
+    [
+     "B",
+     " i resi dovuti all'uso di olio non idoneo"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Reduziert"
+    ],
+    [
+     "B",
+     " Rückgaben aufgrund falscher Ölauswahl"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Сокращает"
+    ],
+    [
+     "B",
+     " возвраты из-за неправильно подобранного масла."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_1|L10": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Disponible"
+    ],
+    [
+     "B",
+     " en nuestra página web"
+    ],
+    [
+     "A",
+     " las 24 horas del día, los 7 días de la semana"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Disponible 24/7"
+    ],
+    [
+     "B",
+     " sur notre site web"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "24/7 beschikbaar"
+    ],
+    [
+     "B",
+     " op onze website"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Disponibile 24 ore su 24, 7 giorni su 7"
+    ],
+    [
+     "B",
+     " sul nostro sito web"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Rund um die Uhr"
+    ],
+    [
+     "B",
+     " auf unserer Website verfügbar"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Сервис подбора доступен"
+    ],
+    [
+     "B",
+     " на нашем сайте круглосуточно."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|HEADER_Reco Tool_Dark_EN|L1": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L13": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "segmentos"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "segmenten"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "segmenti"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Segmente ab"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "все сегменты"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L15": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "cubre todos los"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "couvre tous les"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "dekt alle"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "copre tutti i"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "deckt alle"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "охватывает"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L26": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L28": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L32": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "matrícula"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "plaque d’immatriculation"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "nummerplaat"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "targa"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Kennzeichen"
+    ]
+   ]
+  },
+  "RU": "по госномеру"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L33": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "número de bastidor"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "numéro VIN"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "chassisnummer"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "numero di telaio"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Fahrzeug-Identifikationsnummer"
+    ]
+   ]
+  },
+  "RU": "по VIN-коду"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|L4": {
+  "_note": "seam fix. The ES block rebalances the line break ('PREMIER DATA SUPPLIER: EL / MAXIMO ...'), so the raw line slice ended with a dangling 'EL' that L5's override then repeated. L4 is the award name, kept EN as the translator did.",
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Premier Data Supplier"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|L19": {
+  "_note": "seam fix. ES block breaks mid-phrase ('...DOS MODOS / DE CONSULTA: TU ELIGES.') while L18 is authored on the clause boundary, so 'de consulta' rendered twice. EN here is 'the choice / is yours.'",
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Tú eliges."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Aan jou de keuze."
+    ]
+   ]
+  },
+  "IT": "A te la scelta.",
+  "RU": "Выбор за вами."
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|L12": {
+  "_note": "seam fix. ES block breaks as 'COMPLETOS, ACTUALIZADOS Y LISTOS / PARA USARSE DESDE EL PRIMER MOMENTO' while L11 is authored to the clause boundary, so 'para usarse' rendered twice. EN here is 'the moment it lands in your system'.",
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "desde el primer momento"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "zodra het in je systeem zit"
+    ]
+   ]
+  },
+  "IT": "non appena viene caricato nel tuo sistema"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L34": {
+  "_note": "pill label. xlsx gives the prepositional phrase 'mediante selección manual'; EN uses bare noun labels ('manual selection') and the pill is fixed-size art, so the preposition is dropped to match L32/L33 and fit.",
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "selección manual"
+    ]
+   ]
+  },
+  "IT": "selezione manuale",
+  "RU": "вручную"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L35": {
+  "_note": "pill label. xlsx gives 'a través del menú desplegable' (and alignment dropped the leading 'a'); EN label is 'dropdown menu' -> bare noun, fits the pill.",
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "menú desplegable"
+    ]
+   ]
+  },
+  "IT": "menù a tendina",
+  "RU": "из раскрывающегося списка"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L37": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "El producto adecuado"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Le bon produit"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Het juiste product"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Il prodotto giusto"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Das richtige Produkt"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Подходящий продукт"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_2|L38": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "para cada vehículo, \n"
+    ],
+    [
+     "B",
+     "en cuestión de segundos "
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "pour chaque véhicule, \n"
+    ],
+    [
+     "B",
+     "en quelques secondes "
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "voor elk voertuig, \n"
+    ],
+    [
+     "B",
+     "in enkele seconden "
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "per ogni veicolo, \n"
+    ],
+    [
+     "B",
+     "in pochi secondi "
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "für jedes Fahrzeug – \n"
+    ],
+    [
+     "B",
+     "in Sekunden "
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "для любого автомобиля \n"
+    ],
+    [
+     "B",
+     "за считаные секунды "
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Todo lo que el taller necesita para"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Tout ce dont l’atelier a besoin pour"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Alles wat de werkplaats nodig heeft"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Tutto ciò di cui l'officina ha bisogno per"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Alles, was die Werkstatt zur"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Всё необходимое сервису для"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_3|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "realizar el servicio"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "effectuer l’entretien"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "voor het onderhoud"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "completare l'intervento"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Durchführung des Service benötigt"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "полного технического обслуживания"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4|Reco Tool_Benefits_EN|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Reduce las devoluciones por elegir un aceite incorrecto "
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "A",
+     "el riesgo de reclamaciones en garantía"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Limite les retours pour erreur de commande "
+    ],
+    [
+     "B",
+     "et "
+    ],
+    [
+     "A",
+     "le risque de garantie"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Beperkt retours van verkeerde olie "
+    ],
+    [
+     "B",
+     "en "
+    ],
+    [
+     "A",
+     "garantierisico’s"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Riduce i resi dovuti all'uso di olio non idoneo "
+    ],
+    [
+     "B",
+     "e "
+    ],
+    [
+     "A",
+     "i rischi legati alla garanzia"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Reduziert Rückgaben aufgrund falscher Ölauswahl "
+    ],
+    [
+     "B",
+     "und "
+    ],
+    [
+     "A",
+     "das Garantierisiko"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Сокращает возвраты из-за неправильно подобранного масла "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "гарантийные риски"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4|Reco Tool_Benefits_EN|L10": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Refuerza la "
+    ],
+    [
+     "B",
+     "confianza"
+    ],
+    [
+     "A",
+     " del personal de tienda"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Donne de l’"
+    ],
+    [
+     "B",
+     "assurance"
+    ],
+    [
+     "A",
+     " au personnel du comptoir"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Versterkt het "
+    ],
+    [
+     "B",
+     "vertrouwen"
+    ],
+    [
+     "A",
+     " aan de balie"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Aumenta la "
+    ],
+    [
+     "B",
+     "fiducia"
+    ],
+    [
+     "A",
+     " dei clienti"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Stärkt das "
+    ],
+    [
+     "B",
+     "Vertrauen"
+    ],
+    [
+     "A",
+     " der Kunden"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Повышает "
+    ],
+    [
+     "B",
+     "уверенность"
+    ],
+    [
+     "A",
+     " сотрудников при консультировании клиентов"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4|Reco Tool_Benefits_EN|L14": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Libera"
+    ],
+    [
+     "B",
+     " al"
+    ],
+    [
+     "A",
+     " equipo técnico"
+    ],
+    [
+     "B",
+     " de las consultas rutinarias"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Soulage "
+    ],
+    [
+     "B",
+     "votre"
+    ],
+    [
+     "A",
+     " équipe technique"
+    ],
+    [
+     "B",
+     " des questions routinières"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Ontlast "
+    ],
+    [
+     "B",
+     "je"
+    ],
+    [
+     "A",
+     " technische team"
+    ],
+    [
+     "B",
+     " van routinevragen"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Libera "
+    ],
+    [
+     "B",
+     "il tuo"
+    ],
+    [
+     "A",
+     " team tecnico"
+    ],
+    [
+     "B",
+     " dalle richieste ordinarie"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Entlastet "
+    ],
+    [
+     "B",
+     "Ihr"
+    ],
+    [
+     "A",
+     " technisches Team"
+    ],
+    [
+     "B",
+     " von Routineanfragen"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Освобождает "
+    ],
+    [
+     "B",
+     "технических специалистов "
+    ],
+    [
+     "A",
+     "от "
+    ],
+    [
+     "B",
+     "типовых запросов"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_4|Reco Tool_Benefits_EN|L18": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Preparado para dispositivos móviles, "
+    ],
+    [
+     "B",
+     "ideal para "
+    ],
+    [
+     "A",
+     "talleres "
+    ],
+    [
+     "B",
+     "y para "
+    ],
+    [
+     "A",
+     "equipos comerciales "
+    ],
+    [
+     "B",
+     "durante las visitas a clientes"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Optimisé pour les mobiles "
+    ],
+    [
+     "B",
+     "pour les "
+    ],
+    [
+     "A",
+     "ateliers "
+    ],
+    [
+     "B",
+     "et les "
+    ],
+    [
+     "A",
+     "représentants commerciaux "
+    ],
+    [
+     "B",
+     "en déplacement"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Klaar voor mobiel gebruik "
+    ],
+    [
+     "B",
+     "voor "
+    ],
+    [
+     "A",
+     "werkplaatsen "
+    ],
+    [
+     "B",
+     "en "
+    ],
+    [
+     "A",
+     "vertegenwoordigers "
+    ],
+    [
+     "B",
+     "op de baan"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Ottimizzato per dispositivi mobili, "
+    ],
+    [
+     "B",
+     "ideale per i "
+    ],
+    [
+     "A",
+     "corsi di formazione "
+    ],
+    [
+     "B",
+     "e i "
+    ],
+    [
+     "A",
+     "rappresentanti commerciali "
+    ],
+    [
+     "B",
+     "sempre in movimento"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Mobil einsetzbar "
+    ],
+    [
+     "B",
+     "für "
+    ],
+    [
+     "A",
+     "Werkstätten "
+    ],
+    [
+     "B",
+     "und "
+    ],
+    [
+     "A",
+     "Außendienstmitarbeiter "
+    ],
+    [
+     "B",
+     "unterwegs"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Адаптирован для смартфонов "
+    ],
+    [
+     "B",
+     "и удобен "
+    ],
+    [
+     "A",
+     "сотрудникам сервисов "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "выездным торговым представителям"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|HEADER_TecDoc_Light_EN|L1": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Los datos de base \nde catalogación de productos \n"
+    ],
+    [
+     "B",
+     "que hacen posible todo lo demás"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Les bases du catalogage \nde produits \n"
+    ],
+    [
+     "B",
+     "Des données qui alimentent tout le reste"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "De basis van de \ncatalogisering \n"
+    ],
+    [
+     "B",
+     "van productdata die al de rest aanstuurt"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "I dati di catalogazione \ndei prodotti \n"
+    ],
+    [
+     "B",
+     "alla base di tutto il resto"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Die Grundlage der \nProduktkatalogisierung\n"
+    ],
+    [
+     "B",
+     "Daten, die alles andere antreiben"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Основа каталогизации \nпродуктов\n"
+    ],
+    [
+     "B",
+     "Данные, на основе которых работают все остальные сервисы"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_1|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Los datos de TecDoc, disponibles mediante un paquete de datos bajo contrato con TecAlliance, "
+    ],
+    [
+     "B",
+     "pueden integrarse en tu ERP, \ntu tienda web o cualquier otro sistema conectado."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Les données TecDoc, fournies via Data Package si le contrat d’assistance technique le prévoit, "
+    ],
+    [
+     "B",
+     "peuvent être utilisées pour votre ERP, \nvotre webshop ou tout autre système en aval."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "TecDoc-data, die in het kader van een TA-contract via een gegevenspakket worden geleverd, "
+    ],
+    [
+     "B",
+     "zijn bruikbaar voor je ERP-systeem, \nje webshop of elk ander downstream-systeem."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "I dati TecDoc, che vengono forniti tramite pacchetto dati nell’ambito di un contratto TA, "
+    ],
+    [
+     "B",
+     "possono essere utilizzati per il tuo ERP, \nnegozio online o qualsiasi altro sistema a valle."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "TecDoc-Daten, die im Rahmen eines TA-Vertrags als Datenpaket bereitgestellt werden, "
+    ],
+    [
+     "B",
+     "können für Ihr ERP-System, \nIhren Webshop oder jedes andere nachgelagerte System verwendet werden."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Данные TecDoc могут предоставляться в виде пакета данных при наличии договора с TecAlliance "
+    ],
+    [
+     "B",
+     "и использоваться в вашей ERP-системе, \nинтернет-магазине или любых других подключённых системах."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|HEADER_TecDoc_Dark_EN|L1": {
+  "all": "KEEP"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "El "
+    ],
+    [
+     "B",
+     "máximo reconocimiento a la calidad de los datos"
+    ],
+    [
+     "A",
+     " otorgado por TecAlliance"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Le "
+    ],
+    [
+     "B",
+     "label de qualité de données supérieure"
+    ],
+    [
+     "A",
+     " de TecAlliance"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "De "
+    ],
+    [
+     "B",
+     "hoogste erkenning voor gegevenskwaliteit"
+    ],
+    [
+     "A",
+     " bij TecAlliance"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "B",
+     "Riconoscimento di massima qualità dei dati"
+    ],
+    [
+     "A",
+     " da parte di TecAlliance"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "B",
+     "Anerkennung für höchste Datenqualität"
+    ],
+    [
+     "A",
+     " durch TecAlliance"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "B",
+     "Высшая оценка качества данных"
+    ],
+    [
+     "A",
+     " от TecAlliance"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_2|L7": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Premier Data Supplier de TecAlliance: "
+    ],
+    [
+     "B",
+     "el máximo nivel de reconocimiento del sector, ganado registro a registro por la calidad, precisión y exhaustividad de los datos."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Premier Data Supplier avec TecAlliance — "
+    ],
+    [
+     "B",
+     "la plus haute distinction du secteur décernée pour l’exhaustivité, la précision et la qualité de chaque enregistrement de données."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Premier Data Supplier bij TecAlliance — "
+    ],
+    [
+     "B",
+     "de hoogste onderscheiding in de sector, voor elk afzonderlijk record behaald voor volledigheid, nauwkeurigheid en kwaliteit."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Fornitore di dati di punta con TecAlliance — "
+    ],
+    [
+     "B",
+     "il massimo riconoscimento del settore, ottenuto dato per dato in termini di completezza, accuratezza e qualità."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Premier Data Supplier bei TecAlliance – "
+    ],
+    [
+     "B",
+     "die höchste Stufe der Branchenanerkennung, die sich Datensatz für Datensatz durch Vollständigkeit, Genauigkeit und Qualität verdient wurde."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Статус Premier Data Supplier от TecAlliance — "
+    ],
+    [
+     "B",
+     "высший уровень отраслевого признания, который присваивается по результатам построчной оценки полноты, точности и качества данных."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|L8": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Elegir un producto incorrecto"
+    ],
+    [
+     "B",
+     " puede ocasionar devoluciones, sustituciones, tiempos de inactividad y reclamaciones, con el consiguiente aumento de los costes."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Des erreurs au niveau des pièces"
+    ],
+    [
+     "B",
+     " peuvent occasionner des frais de retour inutiles, des échanges, des immobilisations et des plaintes."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Verkeerde onderdelen"
+    ],
+    [
+     "B",
+     " kunnen leiden tot onnodige kosten voor retours, vervanging, stilstand en schadeclaims."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "L'utilizzo di componenti errati"
+    ],
+    [
+     "B",
+     " può comportare costi superflui legati a resi, sostituzioni, tempi di inattività e reclami."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Falsche Teile"
+    ],
+    [
+     "B",
+     " können unnötige Kosten durch Rücksendungen, Austausch, Ausfallzeiten und Reklamationen verursachen."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Неверно подобранные детали"
+    ],
+    [
+     "B",
+     " приводят к лишним расходам на возврат, замену, простой и рассмотрение претензий."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|L14": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Una información precisa sobre los productos facilita "
+    ],
+    [
+     "B",
+     "una toma de decisiones más rápida "
+    ],
+    [
+     "A",
+     "en el "
+    ],
+    [
+     "B",
+     "punto de venta."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Des informations précises sur les produits facilitent"
+    ],
+    [
+     "B",
+     " la prise de décision rapide "
+    ],
+    [
+     "A",
+     "au "
+    ],
+    [
+     "B",
+     "point de vente."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Nauwkeurige productinformatie vergemakkelijkt"
+    ],
+    [
+     "B",
+     " de besluitvorming "
+    ],
+    [
+     "A",
+     "op het "
+    ],
+    [
+     "B",
+     "verkooppunt."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Informazioni accurate sui prodotti consentono di "
+    ],
+    [
+     "B",
+     "prendere decisioni più rapide "
+    ],
+    [
+     "A",
+     "nel "
+    ],
+    [
+     "B",
+     "punto vendita."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Genaue Produktinformationen ermöglichen "
+    ],
+    [
+     "B",
+     "eine schnellere Entscheidungsfindung "
+    ],
+    [
+     "A",
+     "am "
+    ],
+    [
+     "B",
+     "Verkaufsort."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Точная информация о продуктах помогает "
+    ],
+    [
+     "B",
+     "быстрее принимать решения "
+    ],
+    [
+     "A",
+     "в "
+    ],
+    [
+     "B",
+     "торговой точке."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|L18": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "La digitalización acelera los procesos: "
+    ],
+    [
+     "B",
+     "los datos cambian constantemente y se intercambian entre numerosos sistemas y organizaciones diferentes. \n"
+    ],
+    [
+     "A",
+     "La coherencia de los estándares \nes más importante que nunca."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "La digitalisation accélère les processus : "
+    ],
+    [
+     "B",
+     "les données évoluent constamment et s’échangent sans interruption entre de nombreux systèmes et sociétés différents. \n"
+    ],
+    [
+     "A",
+     "La cohérence des normes \nest plus importante que jamais."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Digitalisering versnelt de processen: "
+    ],
+    [
+     "B",
+     "gegevens veranderen voortdurend en worden uitgewisseld tussen veel verschillende systemen en organisaties. \n"
+    ],
+    [
+     "A",
+     "Consistente normen \nzijn belangrijker dan ooit."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "La digitalizzazione accelera i processi: "
+    ],
+    [
+     "B",
+     "i dati cambiano continuamente e vengono scambiati tra numerosi sistemi e organizzazioni diversi. \n"
+    ],
+    [
+     "A",
+     "La coerenza degli standard \nè più importante che mai."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Die Digitalisierung beschleunigt Prozesse: "
+    ],
+    [
+     "B",
+     "Daten ändern sich ständig und werden zwischen vielen verschiedenen Systemen und Organisationen ausgetauscht. \n"
+    ],
+    [
+     "A",
+     "Einheitliche Standards \nsind wichtiger denn je."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Цифровизация ускоряет процессы: "
+    ],
+    [
+     "B",
+     "данные постоянно меняются и передаются между множеством систем и организаций. \n"
+    ],
+    [
+     "A",
+     "Единые стандарты \nважны как никогда."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Dos modos de consulta"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Deux modes de consultation"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Twee opzoekopties"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Due modalità di consultazione"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Zwei Abfragemodi"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Два способа работы"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "para una misma fuente de datos"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "pour une source de données"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "voor één gegevensbron"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "per un'unica fonte di dati"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "für eine Datenquelle"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "с единым источником данных"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|L9": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Firma un contrato con TecAlliance"
+    ],
+    [
+     "B",
+     " para acceder al paquete de datos con número de DS"
+    ],
+    [
+     "A",
+     " e importar esa información a tu ERP o tienda web."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Signez un contrat avec TecAlliance"
+    ],
+    [
+     "B",
+     " pour accéder au pack de données numéroté DS et"
+    ],
+    [
+     "A",
+     " importer ces données dans votre ERP et/ou webshop."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Sluit een contract met TecAlliance"
+    ],
+    [
+     "B",
+     " om toegang te krijgen tot het gegevenspakket met DS-nummers en"
+    ],
+    [
+     "A",
+     " importeer deze gegevens in je ERP-systeem en/of webshop."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Sottoscrivi un contratto con TecAlliance"
+    ],
+    [
+     "B",
+     " per ottenere l'accesso al pacchetto di dati con codice DS e"
+    ],
+    [
+     "A",
+     " importare questi dati nel tuo ERP e/o nel tuo negozio online."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Schließen Sie einen Vertrag mit TecAlliance ab, "
+    ],
+    [
+     "B",
+     "um Zugriff auf das DS-nummerierte Datenpaket zu erhalten, und"
+    ],
+    [
+     "A",
+     " importieren Sie diese Daten in Ihr ERP-System und/oder Ihren Webshop."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Заключите договор с TecAlliance, "
+    ],
+    [
+     "B",
+     "получите доступ к пакету данных с номером DS и"
+    ],
+    [
+     "A",
+     " импортируйте его в ERP-систему и/или интернет-магазин."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_4|L18": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Una misma fuente de datos, \n"
+    ],
+    [
+     "B",
+     "dos modos de consulta"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Une source, \n"
+    ],
+    [
+     "B",
+     "deux modes de consultation"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Één bron, \n"
+    ],
+    [
+     "B",
+     "twee opzoekopties"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Un'unica fonte, \n"
+    ],
+    [
+     "B",
+     "due modalità di consultazione"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Eine Quelle, \n"
+    ],
+    [
+     "B",
+     "zwei Abfragemodi"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Один источник — \n"
+    ],
+    [
+     "B",
+     "два способа работы"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|L8": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Además, "
+    ],
+    [
+     "B",
+     "las fichas técnicas, las fichas de datos de seguridad y los documentos de homologación de los OEM "
+    ],
+    [
+     "A",
+     "se vinculan automáticamente a los productos, con imágenes del envase disponibles \npor "
+    ],
+    [
+     "B",
+     "número de referencia."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Les "
+    ],
+    [
+     "B",
+     "fiches techniques, les FDS et les homologations des équipementiers "
+    ],
+    [
+     "A",
+     "sont également reliées aux produits lorsque des packshots sont disponibles \npour des "
+    ],
+    [
+     "B",
+     "références."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Ook "
+    ],
+    [
+     "B",
+     "TDS, MSDS en OEM-goedkeuringen "
+    ],
+    [
+     "A",
+     "zijn aan de producten gekoppeld, met productfoto’s \nbij de "
+    ],
+    [
+     "B",
+     "onderdeelnummers."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Inoltre, i documenti "
+    ],
+    [
+     "B",
+     "TDS, MSDS e di approvazione OEM "
+    ],
+    [
+     "A",
+     "sono collegati ai prodotti, mentre le immagini dei prodotti sono disponibili \nin base ai "
+    ],
+    [
+     "B",
+     "codici articolo."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Zudem sind "
+    ],
+    [
+     "B",
+     "TDS, MSDS und OEM-Freigabedokumente "
+    ],
+    [
+     "A",
+     "mit den Produkten verknüpft, und zu den "
+    ],
+    [
+     "B",
+     "Teilenummern "
+    ],
+    [
+     "A",
+     "sind Produktbilder verfügbar."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "К продуктам также привязаны "
+    ],
+    [
+     "B",
+     "технические паспорта, паспорта безопасности и документы о допусках автопроизводителей. "
+    ],
+    [
+     "A",
+     "Изображения упаковки доступны \nна уровне отдельных "
+    ],
+    [
+     "B",
+     "артикулов."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|L9": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "La tecnología IDP"
+    ],
+    [
+     "B",
+     " (Instant Data Processing) permite "
+    ],
+    [
+     "A",
+     "actualizar continuamente "
+    ],
+    [
+     "B",
+     "las especificaciones de los productos y las correspondencias con los vehículos."
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "L’IDP"
+    ],
+    [
+     "B",
+     " (Instant Data Processing)"
+    ],
+    [
+     "A",
+     " "
+    ],
+    [
+     "B",
+     "permet de "
+    ],
+    [
+     "A",
+     "mettre à jour en continu "
+    ],
+    [
+     "B",
+     "les spécifications des produits et les compatibilités avec les véhicules."
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "IDP"
+    ],
+    [
+     "B",
+     " (Instant Data Processing)"
+    ],
+    [
+     "A",
+     " "
+    ],
+    [
+     "B",
+     "maakt "
+    ],
+    [
+     "A",
+     "voortdurende updates "
+    ],
+    [
+     "B",
+     "van productspecificaties en voertuigkoppelingen mogelijk."
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "L'IDP"
+    ],
+    [
+     "B",
+     " (Instant Data Processing)"
+    ],
+    [
+     "A",
+     " "
+    ],
+    [
+     "B",
+     "consente "
+    ],
+    [
+     "A",
+     "aggiornamenti continui "
+    ],
+    [
+     "B",
+     "delle specifiche dei prodotti e dei collegamenti con i veicoli."
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "IDP"
+    ],
+    [
+     "B",
+     " (Instant Data Processing)"
+    ],
+    [
+     "A",
+     " "
+    ],
+    [
+     "B",
+     "ermöglicht "
+    ],
+    [
+     "A",
+     "kontinuierliche Aktualisierungen "
+    ],
+    [
+     "B",
+     "von Produktspezifikationen und Fahrzeugzuordnungen."
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "IDP"
+    ],
+    [
+     "B",
+     " — Instant Data Processing, или мгновенная обработка данных, —"
+    ],
+    [
+     "A",
+     " "
+    ],
+    [
+     "B",
+     "обеспечивает "
+    ],
+    [
+     "A",
+     "непрерывное обновление "
+    ],
+    [
+     "B",
+     "спецификаций продуктов и их привязки к автомобилям."
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_5|L11": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Completos, actualizados y"
+    ],
+    [
+     "B",
+     " listos para usarse"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Complet, actuel et"
+    ],
+    [
+     "B",
+     " prêt à l’emploi"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Compleet, actueel"
+    ],
+    [
+     "B",
+     " en gebruiksklaar"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Completo, aggiornato e"
+    ],
+    [
+     "B",
+     " pronto all'uso"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Vollständig, aktuell und"
+    ],
+    [
+     "B",
+     " einsatzbereit"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Полные, актуальные и"
+    ],
+    [
+     "B",
+     " готовые к работе"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6|TecDoc_Benefits-2_EN|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Reduce las devoluciones por elegir un aceite incorrecto "
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "A",
+     "el riesgo de reclamaciones en garantía"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Limite les retours pour erreur de commande "
+    ],
+    [
+     "B",
+     "et "
+    ],
+    [
+     "A",
+     "le risque de garantie"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Minder retours van verkeerde olie "
+    ],
+    [
+     "B",
+     "en "
+    ],
+    [
+     "A",
+     "garantierisico’s"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Riduce i resi dovuti all’uso di olio non idoneo "
+    ],
+    [
+     "B",
+     "e "
+    ],
+    [
+     "A",
+     "i rischi legati alla garanzia"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Reduzierung von Rücksendungen aufgrund falscher Öle "
+    ],
+    [
+     "B",
+     "und "
+    ],
+    [
+     "A",
+     "des Garantierisikos"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Сокращает возвраты из-за неправильно подобранного масла "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "гарантийные риски"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6|TecDoc_Benefits-2_EN|L10": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Integra la información en semanas, "
+    ],
+    [
+     "B",
+     "no en trimestres"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Intégration en semaines, "
+    ],
+    [
+     "B",
+     "pas en trimestres"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Integratie in weken, "
+    ],
+    [
+     "B",
+     "niet in kwartalen"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Integrazione in poche settimane, "
+    ],
+    [
+     "B",
+     "non in trimestri"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Integration innerhalb von Wochen "
+    ],
+    [
+     "B",
+     "statt Quartalen"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Интеграция занимает недели, "
+    ],
+    [
+     "B",
+     "а не месяцы"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6|TecDoc_Benefits-2_EN|L14": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Elimina la gestión manual"
+    ],
+    [
+     "B",
+     " de los datos "
+    ],
+    [
+     "A",
+     "de los productos"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Évite le traitement manuel"
+    ],
+    [
+     "B",
+     " des données "
+    ],
+    [
+     "A",
+     "des produits"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Geen handmatige bewerking"
+    ],
+    [
+     "B",
+     " van productgegevens "
+    ],
+    [
+     "A",
+     "meer"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Elimina il lavoro manuale"
+    ],
+    [
+     "B",
+     " relativo ai dati "
+    ],
+    [
+     "A",
+     "dei prodotti"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Macht die manuelle Bearbeitung"
+    ],
+    [
+     "B",
+     " von Produktdaten "
+    ],
+    [
+     "A",
+     "überflüssig"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Избавляет от ручной работы"
+    ],
+    [
+     "B",
+     " с данными "
+    ],
+    [
+     "A",
+     "о продуктах"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6|TecDoc_Benefits-2_EN|L18": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Una única fuente de datos "
+    ],
+    [
+     "B",
+     "para todos los servicios de Wolf"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Une seule source de données "
+    ],
+    [
+     "B",
+     "pour tous les entretiens Wolf"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Eén gegevensbron "
+    ],
+    [
+     "B",
+     "voor elke Wolf-service"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Un'unica fonte di dati "
+    ],
+    [
+     "B",
+     "per ogni manutenzione con Wolf"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Eine einzige Datenquelle "
+    ],
+    [
+     "B",
+     "für alle Wolf-Dienstleistungen"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Единый источник данных "
+    ],
+    [
+     "B",
+     "для всех сервисов Wolf"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_6|TecDoc_Benefits-2_EN|L22": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "Impulsa los pedidos en tu tienda web "
+    ],
+    [
+     "B",
+     "y "
+    ],
+    [
+     "A",
+     "convierte más visitas en ventas"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "Favorise les commandes en ligne "
+    ],
+    [
+     "B",
+     "et "
+    ],
+    [
+     "A",
+     "les conversions sur le webshop"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "Meer online bestellingen "
+    ],
+    [
+     "B",
+     "en "
+    ],
+    [
+     "A",
+     "webshopconversie"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Aumenta le conversioni degli ordini online "
+    ],
+    [
+     "B",
+     "e "
+    ],
+    [
+     "A",
+     "del negozio online"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "Steigert Online-Bestellungen "
+    ],
+    [
+     "B",
+     "und "
+    ],
+    [
+     "A",
+     "die Konversionsrate im Webshop"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "Повышает число онлайн-заказов "
+    ],
+    [
+     "B",
+     "и "
+    ],
+    [
+     "A",
+     "конверсию интернет-магазина"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     " para volver al "
+    ],
+    [
+     "B",
+     "menú principal"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     " pour revenir "
+    ],
+    [
+     "B",
+     "au menu principal"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     " om naar het "
+    ],
+    [
+     "B",
+     "hoofdmenu"
+    ],
+    [
+     "A",
+     " terug te keren"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     " per tornare al "
+    ],
+    [
+     "B",
+     "menù principale"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     " um zum "
+    ],
+    [
+     "B",
+     "Hauptmenü"
+    ],
+    [
+     "A",
+     " zurückzukehren"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     " чтобы вернуться в "
+    ],
+    [
+     "B",
+     "главное меню"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_6|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "toca "
+    ],
+    [
+     "B",
+     "aquí"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "appuyez "
+    ],
+    [
+     "B",
+     "ici"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "tik "
+    ],
+    [
+     "B",
+     "hier"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "tocca "
+    ],
+    [
+     "B",
+     "qui"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "tippen Sie "
+    ],
+    [
+     "B",
+     "hier,"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "нажмите "
+    ],
+    [
+     "B",
+     "здесь,"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     " para volver al "
+    ],
+    [
+     "B",
+     "menú principal"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     " pour revenir "
+    ],
+    [
+     "B",
+     "au menu principal"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     " om naar het "
+    ],
+    [
+     "B",
+     "hoofdmenu"
+    ],
+    [
+     "A",
+     " terug te keren"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     " per tornare al "
+    ],
+    [
+     "B",
+     "menù principale"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     " um zum "
+    ],
+    [
+     "B",
+     "Hauptmenü"
+    ],
+    [
+     "A",
+     " zurückzukehren"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     " чтобы вернуться в "
+    ],
+    [
+     "B",
+     "главное меню"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_6|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "toca "
+    ],
+    [
+     "B",
+     "aquí"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "appuyez "
+    ],
+    [
+     "B",
+     "ici"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "tik "
+    ],
+    [
+     "B",
+     "hier"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "tocca "
+    ],
+    [
+     "B",
+     "qui"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "tippen Sie "
+    ],
+    [
+     "B",
+     "hier,"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "нажмите "
+    ],
+    [
+     "B",
+     "здесь,"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     " para volver al "
+    ],
+    [
+     "B",
+     "menú principal"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     " pour revenir "
+    ],
+    [
+     "B",
+     "au menu principal"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     " om naar het "
+    ],
+    [
+     "B",
+     "hoofdmenu"
+    ],
+    [
+     "A",
+     " terug te keren"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     " per tornare al "
+    ],
+    [
+     "B",
+     "menù principale"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     " um zum "
+    ],
+    [
+     "B",
+     "Hauptmenü"
+    ],
+    [
+     "A",
+     " zurückzukehren"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     " чтобы вернуться в "
+    ],
+    [
+     "B",
+     "главное меню"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Range Analyzer_7|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "toca "
+    ],
+    [
+     "B",
+     "aquí"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "appuyez "
+    ],
+    [
+     "B",
+     "ici"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "tik "
+    ],
+    [
+     "B",
+     "hier"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "tocca "
+    ],
+    [
+     "B",
+     "qui"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "tippen Sie "
+    ],
+    [
+     "B",
+     "hier,"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "нажмите "
+    ],
+    [
+     "B",
+     "здесь,"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     " para volver al "
+    ],
+    [
+     "B",
+     "menú principal"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     " pour revenir "
+    ],
+    [
+     "B",
+     "au menu principal"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     " om naar het "
+    ],
+    [
+     "B",
+     "hoofdmenu"
+    ],
+    [
+     "A",
+     " terug te keren"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     " per tornare al "
+    ],
+    [
+     "B",
+     "menù principale"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     " um zum "
+    ],
+    [
+     "B",
+     "Hauptmenü"
+    ],
+    [
+     "A",
+     " zurückzukehren"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     " чтобы вернуться в "
+    ],
+    [
+     "B",
+     "главное меню"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Reco Tool_5|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "toca "
+    ],
+    [
+     "B",
+     "aquí"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "appuyez "
+    ],
+    [
+     "B",
+     "ici"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "tik "
+    ],
+    [
+     "B",
+     "hier"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "tocca "
+    ],
+    [
+     "B",
+     "qui"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "tippen Sie "
+    ],
+    [
+     "B",
+     "hier,"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "нажмите "
+    ],
+    [
+     "B",
+     "здесь,"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     " para volver al "
+    ],
+    [
+     "B",
+     "menú principal"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     " pour revenir "
+    ],
+    [
+     "B",
+     "au menu principal"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     " om naar het "
+    ],
+    [
+     "B",
+     "hoofdmenu"
+    ],
+    [
+     "A",
+     " terug te keren"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     " per tornare al "
+    ],
+    [
+     "B",
+     "menù principale"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     " um zum "
+    ],
+    [
+     "B",
+     "Hauptmenü"
+    ],
+    [
+     "A",
+     " zurückzukehren"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     " чтобы вернуться в "
+    ],
+    [
+     "B",
+     "главное меню"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_7|L5": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "toca "
+    ],
+    [
+     "B",
+     "aquí"
+    ]
+   ]
+  },
+  "FR": {
+   "seg": [
+    [
+     "A",
+     "appuyez "
+    ],
+    [
+     "B",
+     "ici"
+    ]
+   ]
+  },
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "tik "
+    ],
+    [
+     "B",
+     "hier"
+    ]
+   ]
+  },
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "tocca "
+    ],
+    [
+     "B",
+     "qui"
+    ]
+   ]
+  },
+  "DE": {
+   "seg": [
+    [
+     "A",
+     "tippen Sie "
+    ],
+    [
+     "B",
+     "hier,"
+    ]
+   ]
+  },
+  "RU": {
+   "seg": [
+    [
+     "A",
+     "нажмите "
+    ],
+    [
+     "B",
+     "здесь,"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|L4": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "países"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|L6": {
+  "ES": {
+   "seg": [
+    [
+     "A",
+     "con cobertura de"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_1|L9": {
+  "FR": "DE LA DEMANDE DE LUBRIFIANTS DANS LE MONDE",
+  "RU": "МИРОВОГО СПРОСА НА СМАЗОЧНЫЕ МАТЕРИАЛЫ"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|L17": {
+  "FR": "CATÉGORIE DE PRODUITS",
+  "IT": "CATEGORIA DI PRODOTTO",
+  "DE": "PRODUKTKATEGORIE"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_3|L20": {
+  "FR": "ÉVOLUTION DU MARCHÉ DES LUBRIFIANTS PAR",
+  "IT": "EVOLUZIONE DEL MERCATO DEI LUBRIFICANTI PER",
+  "DE": "ENTWICKLUNG DES SCHMIERSTOFFMARKTES NACH"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|L12": {
+  "FR": "La cartographie de vos propres ventes",
+  "NL": "Je eigen verkoop",
+  "IT": "Le tue vendite",
+  "DE": "Ihre eigenen Umsätze"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_Market Analyzer_4|L13": {
+  "FR": "par rapport au marché potentiel",
+  "NL": "vergeleken met de bereikbare markt",
+  "IT": "mappate rispetto al mercato potenziale",
+  "DE": "im Vergleich zum adressierbaren Markt"
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_TecDoc_3|L6": {
+  "NL": {
+   "seg": [
+    [
+     "A",
+     "van het voortbouwen op dezelfde gegevens"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|L4": {
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "Due"
+    ]
+   ]
+  }
+ },
+ "WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_3|L5": {
+  "IT": {
+   "seg": [
+    [
+     "A",
+     "funzionalità API disponibili"
+    ]
+   ]
+  }
+ }
+}

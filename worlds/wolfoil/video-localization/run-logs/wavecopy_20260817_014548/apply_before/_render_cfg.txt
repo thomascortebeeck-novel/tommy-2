@@ -1,0 +1,30 @@
+project|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/CH_Product_Engine_oil_HD_FR.aep
+comp|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS
+seq|C:/Users/ThomasCortebeeck/wolfoil/video-localization/renders/EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSE_FR_seq/f
+mode|full
+proxy|Champion toled left.png=C:/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/blank.png
+proxy|Champion toled right.png=C:/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/blank.png
+proxy|champion toled controllers.png=C:/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/blank.png
+proxy|BR-tire/CH_icon-ev.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/tire.png
+proxy|BR-movement/CH_icon-ev.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/movement.png
+proxy|BR-brake/CH_icon-ev.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/blank.png
+proxy|BR-brake ALPHA/CH_icon-ev.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/assets-proxy/blank.png
+proxy|shutterstock_1024287376.jpg=C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/Assets/Textures/shutterstock_1024287376.jpg
+proxy|shutterstock_1057759516.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/shutterstock/shutterstock_1057759516.mov
+proxy|FP-cog/CH_icon-ev.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-ev.ai
+proxy|FP-wires/CH_icon-ev.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-ev.ai
+proxy|CH_icon-cold.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-cold.ai
+proxy|CH_icon-anti-wear protection.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-anti-wear protection.ai
+proxy|CH_icon-EU 2024 LEgislation.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-EU 2024 LEgislation.ai
+proxy|EV-electric/CH_icon-ev.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-ev.ai
+proxy|EV-car/CH_icon-ev.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-ev.ai
+proxy|shutterstock_3469755991.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/E-Pulse/shutterstock_3469755991.mov
+proxy|shutterstock_3525274533.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/E-Pulse/shutterstock_3525274533.mov
+proxy|shutterstock_3522270555.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/shutterstock/shutterstock_3522270555.mov
+proxy|shutterstock_3987323923.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/shutterstock/shutterstock_3987323923.mov
+proxy|shutterstock_3944263585.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/shutterstock/shutterstock_3944263585.mov
+proxy|shutterstock_3567495659.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/shutterstock/shutterstock_3567495659.mov
+proxy|shutterstock_1026990365.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/shutterstock/shutterstock_1026990365.mov
+proxy|shutterstock_3856889447.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/shutterstock/shutterstock_3856889447.mov
+proxy|shutterstock_4018718181.mov=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/shutterstock/shutterstock_4018718181.mov
+proxy|ICON_temp.ai=C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/Video footage/E-Pulse/ICON_temp.ai

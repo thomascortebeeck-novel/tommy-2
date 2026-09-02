@@ -1,0 +1,122 @@
+[
+  {
+    "kind": "activity",
+    "name": "Boulderzaal The Island",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://boulderzaaltheisland.be/en/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "toplogger",
+      "bookingUrl": "https://boulderzaaltheisland.be/en/first-time/"
+    },
+    "discoveryNotes": "One of Belgium's newest and largest bouldering gyms, creative relaxed vibe, great playful couples/friends activity. No special gear needed: you can walk in and start straight away, routes tracked in TopLogger. Reserve/register online (or just walk in) and pay the day pass at the desk, no upfront online payment."
+  },
+  {
+    "kind": "activity",
+    "name": "Beest Boulders Antwerpen",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://beestboulders.com/vestigingen/beest-boulders-antwerpen/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "beest-reservation",
+      "bookingUrl": "https://beestboulders.com/vestigingen/beest-boulders-antwerpen/reserveren-bij-beest-boulders-antwerpen/"
+    },
+    "discoveryNotes": "Modern bouldering hall on Rijnkaai 2 (Eilandje/docks), day entry from EUR 12.50. Interesting: dockside location fits an active waterfront outing. Booking: pick a product/timeslot online via the reserveren page; day-pass entry paid at the counter, no prepaid ticket required."
+  },
+  {
+    "kind": "activity",
+    "name": "Klimzaal Wallstreet (Klimclub KAJOE)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://www.klimzaalwallstreet.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-contact-form",
+      "bookingUrl": "https://www.klimzaalwallstreet.be/"
+    },
+    "discoveryNotes": "Established Antwerp climbing/bouldering hall and club. Experienced climbers just come climb without reservation; beginners book a monitor or beginner course. Interesting for playful group/date climbing. Group bookings, birthdays and monitor sessions arranged online via the contact/booking form (request/email), paid on site, no upfront payment."
+  },
+  {
+    "kind": "activity",
+    "name": "Bowling Planet Ekeren (Glowgolf & Bowling)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://bowling-planet.be/black-light-minigolf/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-form",
+      "bookingUrl": "https://bowling-planet.be/black-light-minigolf/"
+    },
+    "discoveryNotes": "Blacklight glow mini-golf plus bowling, padel, squash and resto under one roof, north Antwerp. Playful all-weather group activity. Booking: reserve an arrangement online through their own form (or by email info.flash.smash@gmail.com); scorecard handed at the counter and paid on site, no prepaid ticket."
+  },
+  {
+    "kind": "activity",
+    "name": "City Golf Tours Antwerpen",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.city-golf.be/teambuilding-antwerpen.html",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-request-form",
+      "bookingUrl": "https://www.city-golf.be/"
+    },
+    "discoveryNotes": "Guided city-golf walking game (6 or 9 holes, ~2-3h) around 't Eilandje, Zuid, Center or Linkeroever, ~EUR 22 pp. Playful outdoor city game with a personal guide, ideal for couples/friends. Booked 'op aanvraag' (on request) via info@city-golf.be / website form, private groups, paid after, no upfront online payment."
+  },
+  {
+    "kind": "activity",
+    "name": "Keys & Clues (Axe Throwing & Escape Room)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://keysandclues.be/en/axe-throwing/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-booking",
+      "bookingUrl": "https://keysandclues.be/en/"
+    },
+    "discoveryNotes": "Axe throwing plus two escape rooms and a new Werewolf game at Sint-Jacobsmarkt 36, central. Interesting: combine axe throwing with an escape room for an active competitive date/friends night. Reserve a slot online ('Reserveer nu') or by phone 03 296 75 30; pay on site, no prepaid ticket needed."
+  },
+  {
+    "kind": "activity",
+    "name": "Antwerp by Bike (Guided City Bike Tours)",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.antwerpbybike.be/en/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site",
+      "bookingUrl": "https://www.antwerpbybike.be/en/"
+    },
+    "discoveryNotes": "Locally guided cycling tours (Highlights, Port, Beer culture, Zuid & Zurenborg, Parks), 2h from ~EUR 33 pp, 4.9/5 rated. Active outdoor way to see the city with a guide. Public tours on set days plus private/tailor-made; booked via the site and info@antwerpbybike.be as a request, no upfront online payment."
+  },
+  {
+    "kind": "activity",
+    "name": "Dobber SUP & Kajak",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://tripnatuur.be/suppen_antwerpen/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "dobber",
+      "bookingUrl": "https://www.dobber.life/"
+    },
+    "discoveryNotes": "SUP and kayak rental (from ~EUR 15) at Antwerp-area waterfronts, open daily, self-service friendly. On-theme active/outdoor water activity. Model: reserve online or just start on site, custom group/teambuilding formulas via contact; you can turn up and pay on site rather than prepaying a ticket."
+  }
+]

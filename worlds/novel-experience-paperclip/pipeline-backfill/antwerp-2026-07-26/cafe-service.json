@@ -1,0 +1,83 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Cafe Service",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.cafe-service.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "restotiger",
+      "bookingUrl": "https://www.cafe-service.be/reservation"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Café Service",
+      "phone": "+32 470 06 38 78",
+      "email": "info@cafe-service.be",
+      "website": "https://www.cafe-service.be",
+      "description": "Neighbourhood bistro near Antwerp Berchem station serving an ever-changing à la carte menu of shared small plates — a fresh take on bistro classics on seasonal, local produce, with living/natural wines, beers and low/no-alcohol drinks.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "restotiger",
+        "bookingUrl": "https://www.cafe-service.be/reservation"
+      }
+    },
+    "restaurant": {
+      "name": "Café Service",
+      "lat": 51.2029521,
+      "lng": 4.4283009,
+      "priceTier": 3,
+      "address": "Stanleystraat 1, 2018 Antwerp, Belgium",
+      "descriptionNl": "Café Service is een buurtbistro vlak bij station Antwerpen-Berchem met een steeds wisselende à-la-cartekaart van deelgerechten — een frisse kijk op bistroklassiekers met seizoensgebonden, lokale producten, begeleid door levende natuurwijnen, bieren en alcoholarme dranken.",
+      "descriptionEn": "Café Service is a neighbourhood bistro near Antwerp Berchem station serving an ever-changing à la carte menu of shared small plates — a fresh take on bistro classics built on seasonal, local produce, paired with living/natural wines, beers and low/no-alcohol drinks.",
+      "foodTypes": ["french", "seafood"],
+      "accessibilityFlags": ["wheelchair"],
+      "themeTags": ["bistro", "natural_wine", "shared_plates", "cozy", "neighbourhood"]
+    },
+    "imageSourceUrls": [
+      "https://images.squarespace-cdn.com/content/v1/66255c6e44836e21f3707641/b6e4253c-87df-4dc4-8f1d-076110bfd9c3/about.png"
+    ],
+    "funFact": "Café Service was opened by an Antwerp hospitality crew with pedigree — the room was reworked by Tessa Kersten (ex-Nage) and Daan Gooiker (ex-Café Commercial), with the kitchen run by Lauren Vergeyle (ex-Nage) and Robin Gielens (ex-Veranda).",
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "closed",
+      "tue": "closed",
+      "wed": "17:30-24:00",
+      "thu": "17:30-24:00",
+      "fri": "12:00-15:00,17:30-24:00",
+      "sat": "12:00-15:00,17:30-24:00",
+      "sun": "closed"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Creuse Oyster (De Oesterij) & Shallot Mignonette" },
+        { "name": "Beef Tartare, Capers & Arugula" },
+        { "name": "Panisse, Parmesan & Lemon Mayo", "dietary": ["vegetarian"] },
+        { "name": "Smoked Trout, Fennel & Bois Boudran" }
+      ],
+      "main": [
+        { "name": "Farfalle Broad Bean", "dietary": ["vegetarian"] },
+        { "name": "Conchiglie Palourdes & Bottarga" },
+        { "name": "Deep-fried Red Mullet" }
+      ],
+      "dessert": [
+        { "name": "Baba Au Rhum, Nectarine & Mascarpone" },
+        { "name": "Tonic Ice Cream & Gin" },
+        { "name": "Cheese - Comté" }
+      ]
+    },
+    "googleRating": { "value": 4.6, "count": 143 },
+    "notes": "Bookable online via an embedded RestoTiger widget (tbls.app, widget-id 3da4cb9e-5b92-4d75-9dc0-96f8df0c5b33) on the /reservation page; no upfront payment/prepayment mentioned — dinner & lunch by reservation, bar & terrace walk-in only. Cuisine is a modern European/Belgian bistro ('fresh take on bistro classics', seasonal local produce, shared small plates) with strong seafood presence (oysters, trout, clams, red mullet); tagged french+seafood as closest existing vocab — 'belgian' also defensible. Dietary: kitchen accommodates allergies/dietary wishes and has clear vegetarian dishes, but the site explicitly states they are 'unable to attend to veganism' — so NO vegan; vegetarian offered informally, left off foodTypes pending confirmation. Wheelchair-accessible per RestaurantGuru listing (also: outdoor seating/terrace, Wi-Fi, cards accepted, no delivery/takeaway). Price: lunch two-course €37; dinner ~€50–100/pp (RestaurantGuru range €40–80) → priceTier 3 / €€€. googleRating is the RestaurantGuru aggregate (~4.6, ~143 reviews) — verify against live Google. lat/lng from RestaurantGuru maps pin. Real venue photos live on Instagram @cafeservice.antwerp; site hero images are mostly graphic/logo assets. capacityMax unknown (omitted)."
+  },
+  "axisScores": {
+    "active_calm": { "value": -0.1, "confidence": 0.5, "rationale": "Relaxed seated bistro dining but with a buzzy, social walk-in bar/terrace vibe; near neutral, slightly active." },
+    "handson_spectator": { "value": 0.7, "confidence": 0.8, "rationale": "Fully served small-plates dining, no guest participation." },
+    "novelty_comfort": { "value": -0.1, "confidence": 0.5, "rationale": "'Fresh take on bistro classics' with creative twists — mild novelty grounded in familiar, comforting bistro food." },
+    "heady_sensory": { "value": 0.6, "confidence": 0.7, "rationale": "Flavour-forward, seasonal produce and natural wine; indulgent shared plates lean sensory over cerebral." },
+    "lively_intimate": { "value": -0.3, "confidence": 0.5, "rationale": "Small 'hip' neighbourhood spot but buzzy, social sharing-plate format with a lively bar — leans lively." }
+  }
+}

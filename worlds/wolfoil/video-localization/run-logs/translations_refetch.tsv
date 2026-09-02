@@ -1,0 +1,9 @@
+# The client's current translation decks (16 Aug link).
+#
+# Thomas says these are up to date and that DE is still missing, arriving end
+# of day.  Fetched to a SEPARATE folder and diffed against what is ingested
+# before anything is re-imported: a re-import forces a re-apply, and a re-apply
+# regenerates ae-work/<project>_<LANG>.aep from the master, discarding every
+# outline-heading rebuild done today.  So this only becomes work if the words
+# actually changed.
+dir	incoming_16aug	https://www.dropbox.com/scl/fo/kdntkhz93j2xhactroyac/AC8Vo_CzREle3NP9O2QLBXE?rlkey=er8c9t3fk0f9aplhhoiz27ui9&dl=1

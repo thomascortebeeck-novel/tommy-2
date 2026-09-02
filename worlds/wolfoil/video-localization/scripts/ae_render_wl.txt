@@ -1,0 +1,4 @@
+project|/c/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/WL_Connect_pillar_NL.aep
+comp|WL_AMF26_360Tree_HOME-CONNECT-CAT+DATA_API Feed_1
+seq|/c/Users/ThomasCortebeeck/wolfoil/video-localization/renders/WL_NL_seq/WL_NL
+mode|full

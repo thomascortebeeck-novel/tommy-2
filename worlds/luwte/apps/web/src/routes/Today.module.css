@@ -1,0 +1,22 @@
+.prompt {
+  font-size: var(--text-xl);
+  line-height: var(--leading-xl);
+  color: var(--text);
+  margin: 0;
+}
+
+.line {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+/* A refused dose tick or dose note. Quiet, not --amber — this is the app
+   talking, not another person. */
+.note {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  margin: 0;
+}

@@ -1,0 +1,224 @@
+.intro {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+.note {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+.sectionTitle {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: 500;
+  color: var(--text);
+}
+
+.week,
+.items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.items {
+  gap: var(--space-1);
+}
+
+/*
+ * Seven days stacked, at every width, and that is a measured decision rather
+ * than a mobile-first default.
+ *
+ * Seven columns is the calendar idiom and it was tried: `Screen` caps at
+ * 640px for reading comfort, so the columns come out at 83px each and
+ * "Zwemmen met Sam" wraps to three lines or truncates to "Zwemmen met…".
+ * Widening past the reading measure to fit a grid would trade the thing that
+ * makes every other screen legible for a layout borrowed from a desktop app
+ * this is not. A day people can read beats a week shaped like a calendar.
+ */
+.week {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.views,
+.navigate {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.heading,
+.headingToday {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* Today in the person's own colour, in the heading only — the same restraint
+   as the week: one day shouted at reads as more important than the one you
+   are actually having. */
+.headingToday {
+  color: var(--self-text);
+}
+
+.agendaItem {
+  display: flex;
+  gap: var(--space-2);
+  align-items: baseline;
+}
+
+.agendaText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/*
+ * A whole day is one target, because the week exists to find a day rather
+ * than to act on one. Left-aligned and unfilled: a grid of buttons that look
+ * like buttons turns a quiet overview into a control panel.
+ */
+.dayCell,
+.dayCellToday {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  align-items: flex-start;
+  width: 100%;
+  min-height: var(--tap-min);
+  padding: var(--space-1);
+  font: inherit;
+  font-family: var(--font-ui);
+  text-align: left;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid transparent;
+  border-bottom-color: var(--edge);
+  border-radius: var(--radius-input);
+  cursor: pointer;
+}
+
+.dayCellToday {
+  border-color: var(--self);
+}
+
+.dayCellToday .dayLabel {
+  color: var(--self-text);
+}
+
+.chip {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text);
+}
+
+.dayLabel {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  font-variant-numeric: tabular-nums;
+}
+
+.item,
+.suggestion {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: flex-start;
+}
+
+.suggestion {
+  gap: var(--space-1);
+}
+
+.time {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+  font-variant-numeric: tabular-nums;
+}
+
+.title {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text);
+}
+
+.quiet {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-quiet);
+}
+
+/*
+ * The question above its scale.
+ *
+ * `ScaleInput` carries the wording as an aria-label only, which is right on
+ * the check-in where one question fills a screen. Anywhere two scales sit
+ * together it is not enough on its own: seven identical dots under "weinig /
+ * veel", twice, is a screen a sighted person cannot answer.
+ */
+.question {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text);
+  margin: 0;
+}
+
+.decide {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.repeats {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.repeat {
+  min-height: var(--tap-min);
+  padding: 0 var(--space-2);
+  font: inherit;
+  font-family: var(--font-ui);
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-input);
+  cursor: pointer;
+}
+
+.repeat[aria-checked='true'] {
+  border-color: var(--self);
+}
+
+/*
+ * Appears after something is ticked off, and is always dismissible. Framed
+ * with a hairline rather than a card or an overlay: it is an offer to say
+ * something, not a step in a flow that has to be completed.
+ */
+.rating {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--line);
+}
+
+/* What the person expected, stated and left alone. `--self`, because it is
+   their own earlier answer and not somewhere another human has been. */
+.expectedLine {
+  display: block;
+  color: var(--self-text);
+}

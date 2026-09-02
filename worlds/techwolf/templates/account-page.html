@@ -1,0 +1,40 @@
+<!--
+TEMPLATE for asset-account -> output/<slug>/account-page.html
+The PERSONALISED, TECHWOLF-BRANDED landing page body (Activation surface).
+The interface (/account/<slug>) serves this inside the branded shell and ADDS the tracked
+"Let's talk" CTA — do NOT add the button here. Three layers, in order, real numbers.
+Work Intelligence figures are Index output (cite). Market gaps are directional.
+Use the brand classes below; the stylesheet styles them from the /brand/design-system/ tokens
+(ink navy #0A0E17, mint accent #16D8B0, periwinkle eyebrows, General Sans). Do not add inline
+colours or styles — the classes carry the brand. Pair this look with brand/voice.md for the copy.
+-->
+<section class="account-hero">
+  <p class="eyebrow">YOUR WORK INTELLIGENCE READ</p>
+  <h1><!-- Company name --></h1>
+  <p class="lead"><!-- One sentence: the AI-transformation-readiness framing for this account. --></p>
+</section>
+
+<section class="layer-cards">
+  <article class="layer-card market">
+    <p class="eyebrow">MARKET</p>
+    <h2>Where the market is moving</h2>
+    <p><!-- MARKET layer: the directional hook, e.g. the JPM comparison. Label directional. --></p>
+  </article>
+
+  <article class="layer-card work">
+    <p class="eyebrow">AI-IMPACT</p>
+    <h2>What AI does to your work</h2>
+    <ul class="stat-row">
+      <li><span class="stat-num"><!-- % --></span><span class="stat-label">Human</span></li>
+      <li><span class="stat-num"><!-- % --></span><span class="stat-label">Augmentable</span></li>
+      <li><span class="stat-num"><!-- % --></span><span class="stat-label">Automatable</span></li>
+    </ul>
+    <p class="source">Source: TechWolf Work Intelligence Index (Stanford Human Agency Scale).</p>
+  </article>
+
+  <article class="layer-card skills">
+    <p class="eyebrow">SKILLS GAP</p>
+    <h2>The one thing public data can't show</h2>
+    <p><!-- SKILLS layer: what the workforce actually has vs needs — invisible from public data. The reason to talk. --></p>
+  </article>
+</section>

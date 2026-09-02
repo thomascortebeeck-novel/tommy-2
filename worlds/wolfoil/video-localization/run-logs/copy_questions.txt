@@ -1,0 +1,31 @@
+COPY QUESTIONS FOR WOLF / TONI -- Champion, 16 Aug decks
+
+1. SLIPPED COLUMN (8) -- a blank cell inside a filled block, so the
+   rows around it carry their neighbour's words. Fix in the deck.
+
+   EN_CH_COOLANT_3-COMPOSITION                  COOLANT (DILUTED)                  NL,RU
+   EN_CH_COOLANT_3-COMPOSITION                  DILUTE BEFORE USE                  NL,RU
+   EN_CH_COOLANT_5-COOLANT                      ** OAT + PHOSPHORUS AND SILICIUM   FR
+   EN_CH_E-PULSE LC COOLANT_15                  PLUG AND PLAY                      DE
+   EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5          latest technology developed for co DE,ES,FR,IT,NL,RU
+   EN_CH_PRO MTF 80W90_7                        - fewer roadside failures          DE,ES,FR,NL,RU
+   EN_CH_PRO MTF 80W90_7                        - more revenue-earning hours.      IT
+   EN_CH_PRO RACING ESTER 0W-40 MS_12           OW-40 VISCOSITY STAYS EFFECTIVE FR DE,ES,FR,IT,NL,RU
+
+2. ONE LINE IN THE ARTWORK, TWO IN THE DECK -- please give the
+   combined string; word order differs by language so we will not
+   assemble it ourselves.
+
+   EN_CH_COOLANT_3-COMPOSITION                  'ready to use coolant (diluted)'  (deck has 'READY TO USE' + 'COOLANT (DILUTED)')
+
+3. NO SUCH TEXT IN THE ARTWORK (8) -- the deck line matches nothing
+   in the .aep, in any language. Deck drift, or a missing layer.
+
+   EN_CH_COOLANT_16                             READY TO USE                                   all 6
+   EN_CH_COOLANT_21                             Deliver maximum defence against corrosion.     all 6
+   EN_CH_COOLANT_21                             organic acid technology + phosphorus & silicum all 6
+   EN_CH_COOLANT_5-COOLANT                      PROTECTION OF CRITITAL AREAS ONLY              all 6
+   EN_CH_COOLANT_7                              G11, G12, G12+, G12++, G13, G12 EVO            all 6
+   EN_CH_OEM SPECIFIC 5W-30 UHPD_10             API CK‑4 · DEUTZ DQC‑IV‑18 LA · DTFR‑15C110 /  all 6
+   EN_CH_PRO MTF 80W90_7                        - fewer warranty disputes                      all 6
+   EN_CH_PRO MTF 80W90_7                        - more revenue-earning hours.                  DE,ES,FR,NL,RU

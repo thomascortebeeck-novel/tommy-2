@@ -1,0 +1,27 @@
+{
+  "name": "kidsnovel-07-storage",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@kidsnovel/shared": "file:../shared",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.3.2",
+    "firebase-admin": "^12.7.0",
+    "helmet": "^8.0.0",
+    "pg": "^8.13.0",
+    "@google-cloud/storage": "^7.14.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

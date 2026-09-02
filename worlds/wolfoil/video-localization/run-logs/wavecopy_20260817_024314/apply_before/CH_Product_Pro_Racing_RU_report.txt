@@ -1,0 +1,175 @@
+PROJECT CH_Product_Pro_Racing  lang=RU  layers=60
+CHAPTER|EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE|3|125|what isthe pro racing range built for?
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 10W-60 FS_3|2|125|THE ESSENTIALS TO PUSH BOUNDARIES
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_3[2] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES|2|125|product TECHNICALITIES
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES[2] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE|3|125|what isthe pro racing range built for?
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 0W-40 MS_3|3|125|THE ESSENTIALS TO PUSH BOUNDARIES
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_3[3] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES|2|125|product TECHNICALITIES
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES[2] all runs -> 125 pt (R9.2 one size per section card)
+  page 0 list _ 10W-60[7] ZF TE-ML 05N (approved) 2  x1.00  h=111/EN 109  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading]  Low carbon footprint wi  1 row(s) opened, block +21 pt at x1.00
+  page 0 list _ 10W-60[6]  Low carbon footprint with  x0.68  h=99/EN 162  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading]  Extreme  wide coverage   1 row(s) opened, block +11 pt at x1.00
+  page 0 list _ 10W-60[5]  Extreme  wide coverage 2  x0.76  h=87/EN 102  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +9 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_0[2] ONE GEAR OIL FOR LIMITED-S  x0.68  h=101/EN 136  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] what isthe pro racing ra  3 row(s) opened, block +72 pt at x1.00
+      [widen] what isthe pro racing ra  box 1203 -> 1522
+  EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE[3] what isthe pro racing rang  x1.00  h=521/EN 463  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +9 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_2[3] TEXT BLOCK 2  x0.96  h=241/EN 258  NotoSans-SemiBold,NotoSans-Light
+      [accent-leading] TEXT BLOCK  2 row(s) opened, block +25 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_2[4] TEXT BLOCK  x0.80  h=273/EN 258  NotoSans-Light,NotoSans-SemiBold
+      [accent-leading] THE ESSENTIALS TO PUSH B  2 row(s) opened, block +61 pt at x1.00
+      [widen] THE ESSENTIALS TO PUSH B  box 1203 -> 1621
+  EN_CH_PRO RACING ESTER 10W-60 FS_3[2] THE ESSENTIALS TO PUSH BOU  x0.72  h=200/EN 213  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [widen] TEXT BLOCK  box 782 -> 1066
+  EN_CH_PRO RACING ESTER 10W-60 FS_4[5] TEXT BLOCK  x1.00  h=44/EN 42  NotoSans-SemiBold
+ROWWARN|EN_CH_PRO RACING ESTER 10W-60 FS_5|5|2|3|71|195|Formulated with re-refined base oils (RR
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_5|5|Formulated with re-refined base oils (RRBO) for measurable CO₂ reduction |2|3|71.3|194.6|СОЗДАНО НА ОСНОВЕ ПОВТОРНО ОЧИЩЕННЫХ БАЗОВЫХ МАСЕЛ (RRBO)
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_5[5] Formulated with re-refined  x0.57  h=71/EN 195  lines=2/3  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] without compromising on   1 row(s) opened, block +19 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_5[3] without compromising on pe  x0.76  h=102/EN 114  NotoSans-Regular
+      [accent-leading] and a lower product carb  1 row(s) opened, block +20 pt at x1.00
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_5|4|and a lower product carbon footprint |3|3|120.7|114.1|ЧТО ПОЗВОЛЯЕТ ИЗМЕРИМО СОКРАТИТЬ ВЫБРОСЫ CO₂ И СНИЗИТЬ УГЛЕРОДНЫЙ СЛЕД ПРОДУКТА
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_5[4] and a lower product carbon  x0.57  h=121/EN 114  lines=3/3  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold
+      [accent-leading] race-grade protection th  1 row(s) opened, block +9 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_6[3] race-grade protection that  x0.80  h=153/EN 186  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] Validated on track via W  1 row(s) opened, block +11 pt at x1.00
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_6|4|Validated on track via WOC's racing sponsorships |2|3|65.9|114.1|ПРОВЕРЕНО НА ТРАССЕ В РАМКАХ АВТОСПОРТИВНЫХ ПАРТНЁРСТВ WOC
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_6[4] Validated on track via WOC  x0.57  h=66/EN 114  lines=2/3  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS[2] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+      [accent-leading] PROVEN PERFORMANCEunder   2 row(s) opened, block +3 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_8[6] PROVEN PERFORMANCEunder ge  x0.92  h=276/EN 258  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_PRO RACING ESTER 10W-60 FS_8[4] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] SUSTAINABILITY AND DURAB  2 row(s) opened, block +28 pt at x1.00
+OVERFLOW|EN_CH_PRO RACING ESTER 10W-60 FS_9|5|SUSTAINABILITY AND DURABILITYRRBO + PAO + ESTER chemistry combines lower carbon footprint with extreme thermal resistance|1|1|161.2|330.1|ЭКОЛОГИЧНОСТЬ И ДОЛГОВЕЧНОСТЬ ФОРМУЛА / RRBO + PAO + СЛОЖНЫЕ ЭФИРЫ СОЧЕТАЕТ СНИЖЕННЫЙ УГЛЕРОДНЫЙ СЛЕД С ЭКСТРЕМАЛЬНОЙ ТЕРМОСТОЙКОСТЬЮ
+  OVER  EN_CH_PRO RACING ESTER 10W-60 FS_9[5] SUSTAINABILITY AND DURABIL  x0.57  h=161/EN 330  lines=1/1  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] product application  1 row(s) opened, block +25 pt at x1.00
+      [widen] product application  box 1021 -> 1138
+  EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION[2] product application  [R4 word 1115 > box 1021 -> 1138, cap x1.00]  x0.96  h=329/EN 289  NotoSans-SemiBoldItalic
+      [accent-leading]   race-bred  performance  1 row(s) opened, block +20 pt at x1.00
+      [widen]   race-bred  performance  box 751 -> 1398
+  EN_CH_PRO RACING ESTER 10W-60 FS_11[2]   race-bred  performance w  x1.00  h=212/EN 186  NotoSans-Regular
+      [accent-leading] ENGINEERED FOR TRACK CON  2 row(s) opened, block +48 pt at x1.00
+      [widen] ENGINEERED FOR TRACK CON  box 751 -> 1161
+  EN_CH_PRO RACING ESTER 10W-60 FS_11[3] ENGINEERED FOR TRACK CONDI  x0.96  h=328/EN 270  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading]   and outstanding shear   1 row(s) opened, block +20 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_12[2]   and outstanding shear st  x0.76  h=275/EN 258  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [widen] EXCELLENT FRICTION REDUC  box 586 -> 1187
+  EN_CH_PRO RACING ESTER 10W-60 FS_12[3] EXCELLENT FRICTION REDUCTI  [R4 word 706 > box 586 -> 1187, cap x1.00]  x1.00  h=274/EN 270  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] ROBUST ADDITIVE PACKAGE  1 row(s) opened, block +35 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_13[3] ROBUST ADDITIVE PACKAGE  x0.84  h=203/EN 170  NotoSans-SemiBold
+      [accent-leading]   ➡ resistant to high th  3 row(s) opened, block +12 pt at x1.00
+      [widen]   ➡ resistant to high th  box 776 -> 1140
+  EN_CH_PRO RACING ESTER 10W-60 FS_13[2]   ➡ resistant to high ther  x1.00  h=146/EN 151  NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular+EmojiOneColor+NotoSans-Regular
+  EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES[2] product TECHNICALITIES  x0.80  h=174/EN 213  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+  EN_CH_PRO RACING ESTER 10W-60 FS_15[2] Composed of   x1.00  h=110/EN 105  NotoSans-SemiBoldItalic
+      [widen] ➡ PAO synthetic base oil  box 804 -> 1445
+  EN_CH_PRO RACING ESTER 10W-60 FS_15[3] ➡ PAO synthetic base oil    x1.00  h=182/EN 178  EmojiOneColor+EmojiOneColor,NotoSans-SemiBold,EmojiOneColor+EmojiOneColor+EmojiOneColor,NotoSans-SemiBold,EmojiOneColor+EmojiOneColor+EmojiOneColor,NotoSans-SemiBold
+      [accent-leading] Colour:  1 row(s) opened, block +20 pt at x1.00
+  EN_CH_PRO RACING ESTER 10W-60 FS_16[2] Colour:  x1.00  h=131/EN 105  NotoSans-SemiBoldItalic
+      [accent-leading] Dark Green   1 row(s) opened, block +11 pt at x1.00
+      [widen] Dark Green   box 379 -> 477
+  EN_CH_PRO RACING ESTER 10W-60 FS_16[3] Dark Green   [R4 word 467 > box 379 -> 477, cap x1.00]  x1.00  h=50/EN 38  NotoSans-SemiBold
+  page 0 list _ 0W-40[7] ZF TE-ML 05N (approved) 2  x1.00  h=111/EN 109  NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading]  Low carbon footprint wi  1 row(s) opened, block +21 pt at x1.00
+  page 0 list _ 0W-40[6]  Low carbon footprint with  x0.80  h=181/EN 162  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading]  Extreme  wide coverage   1 row(s) opened, block +11 pt at x1.00
+  page 0 list _ 0W-40[5]  Extreme  wide coverage 2  x0.72  h=83/EN 102  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] ONE GEAR OIL FOR LIMITED  1 row(s) opened, block +9 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_0[2] ONE GEAR OIL FOR LIMITED-S  x0.68  h=101/EN 136  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] what isthe pro racing ra  3 row(s) opened, block +72 pt at x1.00
+      [widen] what isthe pro racing ra  box 1203 -> 1522
+  EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE[3] what isthe pro racing rang  x1.00  h=521/EN 463  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic,Geogrotesque-SmBdIt
+      [accent-leading] TEXT BLOCK 2  1 row(s) opened, block +9 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_2[2] TEXT BLOCK 2  x0.96  h=241/EN 258  NotoSans-SemiBold,NotoSans-Light
+      [accent-leading] TEXT BLOCK  2 row(s) opened, block +25 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_2[3] TEXT BLOCK  x0.80  h=273/EN 258  NotoSans-Light,NotoSans-SemiBold
+      [accent-leading] THE ESSENTIALS TO PUSH B  2 row(s) opened, block +61 pt at x1.00
+      [widen] THE ESSENTIALS TO PUSH B  box 1203 -> 1621
+  EN_CH_PRO RACING ESTER 0W-40 MS_3[3] THE ESSENTIALS TO PUSH BOU  x0.72  h=200/EN 213  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+      [widen] TEXT BLOCK  box 782 -> 1066
+  EN_CH_PRO RACING ESTER 0W-40 MS_4[4] TEXT BLOCK  x1.00  h=44/EN 42  NotoSans-SemiBold
+      [accent-leading] maximum protection and p  1 row(s) opened, block +9 pt at x1.00
+SHAPEWIDE|EN_CH_PRO RACING ESTER 0W-40 MS_5|4|761|687|0.57|maximum protection and peak performance
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_5|4|maximum protection and peak performance|2|3|69.6|114.1|БАЗОВЫМ МАСЛОМ (RRBO) МАКСИМАЛЬНАЯ ЗАЩИТА И
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_5[4] maximum protection and pea  x0.57  h=70/EN 114  lines=2/3  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_5|5|Formulated with re-refined base oils (RRBO) for measurable CO₂ reduction |4|3|112.3|194.8|ГОНОЧНОЕ МАСЛО НА ОСНОВЕ PAO И СЛОЖНЫХ ЭФИРОВ УСИЛЕНО ПОВТОРНО ОЧИЩЕННЫМ
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_5[5] Formulated with re-refined  x0.57  h=112/EN 195  lines=4/3  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold
+      [accent-leading] without compromising on   1 row(s) opened, block +19 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_5[3] without compromising on pe  x0.64  h=130/EN 114  NotoSans-Regular
+      [accent-leading] tested and proven to per  1 row(s) opened, block +20 pt at x1.00
+ROWWARN|EN_CH_PRO RACING ESTER 0W-40 MS_6|3|3|4|124|186|tested and proven to perform at the raci
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_6|3|tested and proven to perform at the racing track|3|4|123.7|186.1|НА ГОНОЧНОЙ ТРАССЕ И ДОКАЗАЛО СВОЮ ЭФФЕКТИВНОСТЬ
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_6[3] tested and proven to perfo  x0.57  h=124/EN 186  lines=3/4  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] Validated on track via W  1 row(s) opened, block +11 pt at x1.00
+OVERFLOW|EN_CH_PRO RACING ESTER 0W-40 MS_6|4|Validated on track via WOC's racing sponsorships |2|3|65.9|114.1|ПРОВЕРЕНО В РАМКАХ АВТОСПОРТИВНЫХ ПАРТНЁРСТВ WOC ИСПЫТАНО
+  OVER  EN_CH_PRO RACING ESTER 0W-40 MS_6[4] Validated on track via WOC  x0.57  h=66/EN 114  lines=2/3  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +25 pt at x1.00
+      [widen] key benefits  box 1021 -> 2247
+  EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS[2] key benefits  [R4 word 1346 > box 1021 -> 2247, cap x1.00]  x1.00  h=341/EN 317  NotoSans-SemiBoldItalic
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_PRO RACING ESTER 0W-40 MS_8[4] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] INCREASED ENGINE PERFORM  2 row(s) opened, block +3 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_8[6] INCREASED ENGINE PERFORMAN  x0.72  h=165/EN 186  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] SUSTAINABILITY AND PROTE  2 row(s) opened, block +18 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_9[5] SUSTAINABILITY AND PROTECT  x0.88  h=221/EN 258  NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] key benefits  1 row(s) opened, block +32 pt at x1.00
+      [widen] key benefits  box 1524 -> 2707
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_PRO RACING ESTER 0W-40 MS_9[2] key benefits  [R4 word 1674 > box 1524 -> 2491, cap x1.00]  x0.84  h=165/EN 157  NotoSans-LightItalic
+      [accent-leading] product application  1 row(s) opened, block +25 pt at x1.00
+      [widen] product application  box 1021 -> 1138
+  EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION[2] product application  [R4 word 1115 > box 1021 -> 1138, cap x1.00]  x0.96  h=329/EN 289  NotoSans-SemiBoldItalic
+      [accent-leading] ENGINEERED FOR TRACK CON  2 row(s) opened, block +48 pt at x1.00
+      [widen] ENGINEERED FOR TRACK CON  box 751 -> 1161
+  EN_CH_PRO RACING ESTER 0W-40 MS_11[3] ENGINEERED FOR TRACK CONDI  x0.96  h=328/EN 270  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading]   race-bred performance   1 row(s) opened, block +20 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_11[2]   race-bred performance wi  x0.80  h=170/EN 186  NotoSans-Regular,NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,NotoSans-Regular
+      [widen] OPTIMAL FLUIDITY   box 586 -> 1290
+  EN_CH_PRO RACING ESTER 0W-40 MS_12[3] OPTIMAL FLUIDITY   [R4 word 777 > box 586 -> 1290, cap x1.00]  x1.00  h=174/EN 170  NotoSans-SemiBold,Geogrotesque-Rg
+      [accent-leading] EXCELLENT WEAR PROTECTIO  1 row(s) opened, block +15 pt at x1.00
+      [widen] EXCELLENT WEAR PROTECTIO  box 774 -> 1228
+      [boxfit] shrunk to x0.92 -- whole text inside the EN design's space
+  EN_CH_PRO RACING ESTER 0W-40 MS_13[3] EXCELLENT WEAR PROTECTION   [R4 word 804 > box 774 -> 1130, cap x1.00]  x0.92  h=187/EN 170  NotoSans-SemiBold
+      [accent-leading]   proven performance und  1 row(s) opened, block +7 pt at x1.00
+      [widen]   proven performance und  box 776 -> 1329
+  EN_CH_PRO RACING ESTER 0W-40 MS_13[2]   proven performance under  x1.00  h=91/EN 86  NotoSans-Regular,NotoSans-SemiBold
+  EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES[2] product TECHNICALITIES  x0.80  h=174/EN 213  NotoSans-SemiBoldItalic,NotoSans-SemiBoldItalic
+  EN_CH_PRO RACING ESTER 0W-40 MS_15[2] Composed of   x1.00  h=110/EN 105  NotoSans-SemiBoldItalic
+      [widen] ➡ PAO synthetic base oil  box 804 -> 1223
+  EN_CH_PRO RACING ESTER 0W-40 MS_15[3] ➡ PAO synthetic base oil    x0.84  h=153/EN 178  EmojiOneColor+EmojiOneColor,NotoSans-SemiBold,EmojiOneColor+EmojiOneColor+EmojiOneColor,NotoSans-SemiBold,EmojiOneColor+EmojiOneColor+EmojiOneColor,NotoSans-SemiBold
+      [accent-leading] Colour:  1 row(s) opened, block +20 pt at x1.00
+  EN_CH_PRO RACING ESTER 0W-40 MS_16[2] Colour:  x1.00  h=131/EN 105  NotoSans-SemiBoldItalic
+      [accent-leading] Dark Green   1 row(s) opened, block +11 pt at x1.00
+      [widen] Dark Green   box 379 -> 477
+  EN_CH_PRO RACING ESTER 0W-40 MS_16[3] Dark Green   [R4 word 467 > box 379 -> 477, cap x1.00]  x1.00  h=50/EN 38  NotoSans-SemiBold
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_3  one size x0.72 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_7-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_10-APPLICATION  one size x0.96 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 10W-60 FS_14-TECHNICALITIES  one size x0.80 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_3  one size x0.72 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_7-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_10-APPLICATION  one size x0.96 across 1 part(s)
+  [chapter] EN_CH_PRO RACING ESTER 0W-40 MS_14-TECHNICALITIES  one size x0.80 across 1 part(s)
+  harmonized 9 layer(s) down to their screen cohort's shrink factor
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Pro_Racing_RU__fit.aep  exists=true
+SUMMARY applied=60 missed=0 shrunk=32 overflow=8 font-substituted=0 row-mismatch=2 row-forced=0 box-clipped=0 shape-wide=1 frame-clipped=0 word-broken=0 paint-failed=2 paint-swapped=0 chapter-uniform=6 frame-deep-shrunk=0 accent-leading=62 row-gap=0
+SHAPEWARN 1 single-line box layer(s) still wider than the EN span after the rescue -- text can overrun backing artwork.  See SHAPEWIDE| lines above.  Do not ship this output.
+ROWWARN 2 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

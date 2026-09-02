@@ -1,0 +1,58 @@
+# Interim stand-ins for artwork the client has not sent yet.
+# Format: <footage item name>=<file>.  Applied in-session at render time,
+# because item.replace() does not persist for AI-layer items.
+# Delete a line as soon as the real asset arrives.
+
+# RULE (Thomas, 11 Aug): the "toled" display-unit graphics are PERMANENTLY
+# ignored -- the event agency composites them onto the physical display
+# afterwards, so they must not appear in the delivered videos.  These three
+# lines are the rule's implementation (transparent stand-in) and stay for
+# the life of the project.  Never re-ask the client for these files.
+Champion toled left.png=assets-proxy/blank.png
+Champion toled right.png=assets-proxy/blank.png
+champion toled controllers.png=assets-proxy/blank.png
+BR-tire/CH_icon-ev.ai=assets-proxy/tire.png
+BR-movement/CH_icon-ev.ai=assets-proxy/movement.png
+BR-brake/CH_icon-ev.ai=assets-proxy/blank.png
+BR-brake ALPHA/CH_icon-ev.ai=assets-proxy/blank.png
+
+# Below the line: NOT stand-ins.  These are the client's own files, already on
+# this machine, that the project cannot reach because it stores a path relative
+# to where the designer kept it.  Same mechanism, opposite meaning -- the render
+# gets the real asset, so these lines stay when the artwork ask is answered.
+# Each one was matched on the exact file name AE asks for, never a lookalike.
+shutterstock_1024287376.jpg=ae-work/Assets/Textures/shutterstock_1024287376.jpg
+shutterstock_1057759516.mov=packages/Motion/Assets/Video footage/shutterstock/shutterstock_1057759516.mov
+FP-cog/CH_icon-ev.ai=packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-ev.ai
+FP-wires/CH_icon-ev.ai=packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-ev.ai
+
+# 13 Aug, refetch-proracing-12aug adoption: the re-sent package's product
+# projects reference these five items, all sitting in the client's own
+# 11-Aug drop.  Item names verified against the package missing-scan
+# (probe over the five top-level aeps; see run-logs/adoption_report.json).
+CH_icon-cold.ai=packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-cold.ai
+CH_icon-anti-wear protection.ai=packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-anti-wear protection.ai
+CH_icon-EU 2024 LEgislation.ai=packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-EU 2024 LEgislation.ai
+EV-electric/CH_icon-ev.ai=packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-ev.ai
+EV-car/CH_icon-ev.ai=packages/_Motion/Assets/_from-client-2026-08-11/CH_icon-ev.ai
+
+# 13 Aug, E-PULSE unblock (96 deliverables).  CH_e_pulse renders from
+# ae-work/, but the aep stores the designer's own macOS paths
+# (/Users/anna/.../Motion/Assets/Video footage/...), so AE cannot reach these
+# ten.  All ten are the client's REAL files, already on this machine; each
+# path below was verified unique under packages/Motion/Assets/Video footage/
+# before being written here.  Not stand-ins -- the render gets the real asset.
+shutterstock_3469755991.mov=packages/Motion/Assets/Video footage/E-Pulse/shutterstock_3469755991.mov
+shutterstock_3525274533.mov=packages/Motion/Assets/Video footage/E-Pulse/shutterstock_3525274533.mov
+shutterstock_3522270555.mov=packages/Motion/Assets/Video footage/shutterstock/shutterstock_3522270555.mov
+shutterstock_3987323923.mov=packages/Motion/Assets/Video footage/shutterstock/shutterstock_3987323923.mov
+shutterstock_3944263585.mov=packages/Motion/Assets/Video footage/shutterstock/shutterstock_3944263585.mov
+shutterstock_3567495659.mov=packages/Motion/Assets/Video footage/shutterstock/shutterstock_3567495659.mov
+shutterstock_1026990365.mov=packages/Motion/Assets/Video footage/shutterstock/shutterstock_1026990365.mov
+shutterstock_3856889447.mov=packages/Motion/Assets/Video footage/shutterstock/shutterstock_3856889447.mov
+shutterstock_4018718181.mov=packages/Motion/Assets/Video footage/shutterstock/shutterstock_4018718181.mov
+# ICON_temp.ai exists TWICE on disk with DIFFERENT content (md5 038a4321 vs
+# 762f70b5).  The relink script matches on basename and drops ambiguous names
+# silently, so it would never fix this one.  Only EN_CH_E-PULSE LC COOLANT_7
+# asks for it, and it is the E-Pulse copy that belongs there.
+ICON_temp.ai=packages/Motion/Assets/Video footage/E-Pulse/ICON_temp.ai

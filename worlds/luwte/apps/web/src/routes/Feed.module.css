@@ -1,0 +1,87 @@
+.empty {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text-quiet);
+  margin: 0;
+}
+
+.posts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.post {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  align-items: flex-start;
+}
+
+.title {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  color: var(--text);
+}
+
+.reactions {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+/*
+ * BRAND 3.4 — --amber is where another human has been, and a reaction is
+ * nothing but that. It is never used for the person's own data and never for
+ * a system message.
+ *
+ * Warm only: there is no cold variant of this button because there is no
+ * cold reaction. Nothing here is red and nothing signals disapproval.
+ */
+/*
+ * An icon and, when there is one, a count. Kept at the full tap target and a
+ * minimum width so a drawing is no harder to hit than a word was.
+ */
+.reaction {
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  padding: 0 var(--space-2);
+  font: inherit;
+  font-family: var(--font-ui);
+  color: var(--text-quiet);
+  background: transparent;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-action);
+  cursor: pointer;
+}
+
+/*
+ * Chosen, marked by the amber *border* rather than amber text.
+ *
+ * BRAND-QA logged this before the feed existed: `--amber-l` on `--diep-l` is
+ * 3.82:1, which clears the 3:1 floor for a border and fails the 4.5:1 floor
+ * for text. So the label stays `--text` and the warmth is carried by the
+ * outline, which is what the amber was for anyway.
+ */
+.reaction[aria-pressed='true'] {
+  color: var(--text);
+  border-color: var(--human);
+}
+
+.count {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Someone else's words about your day. Amber, and in the serif via HumanText. */
+.comment {
+  margin: 0;
+  padding-left: var(--space-2);
+  border-left: 2px solid var(--human);
+}

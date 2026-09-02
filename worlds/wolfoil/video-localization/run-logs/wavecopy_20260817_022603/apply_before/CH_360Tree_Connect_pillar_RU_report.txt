@@ -1,0 +1,17 @@
+PROJECT CH_360Tree_Connect_pillar  lang=RU  layers=3
+      [accent-leading] Recovers the sales you'r  1 row(s) opened, block +1 pt at x1.00
+      [boxfit] shrunk to x0.48 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Reco Tool_Benefits_EN|6|Recovers the sales you're losing to range gaps|2|2|85.3|171.6|Сокращает возвраты из-за неправильно подобранного масла и гарантийные риски
+  OVER  CH_Reco Tool_Benefits_EN[6] Recovers the sales you're   x0.48  h=85/EN 172  lines=2/2  NotoSans-SemiBold
+      [accent-leading] Range reviews backed by   1 row(s) opened, block +1 pt at x1.00
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Reco Tool_Benefits_EN|14|Range reviews backed by parc data, not gut feel.|2|2|116.2|172.0|Освобождает технических специалистов от типовых запросов
+  OVER  CH_Reco Tool_Benefits_EN[14] Range reviews backed by pa  x0.64  h=116/EN 172  lines=2/2  NotoSans-SemiBold,Geogrotesque-Rg,NotoSans-SemiBold,NotoSans-Regular
+      [accent-leading] More revenue per custome  1 row(s) opened, block +1 pt at x1.00
+      [boxfit] shrunk to x0.44 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|CH_Reco Tool_Benefits_EN|18|More revenue per customer through up-sell and cross-sell.|2|2|79.9|172.2|Адаптирован для смартфонов и удобен сотрудникам сервисов и выездным торговым представителям
+  OVER  CH_Reco Tool_Benefits_EN[18] More revenue per customer   x0.44  h=80/EN 172  lines=2/2  NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular,NotoSans-SemiBold,NotoSans-Regular
+  harmonized 2 layer(s) down to their screen cohort's shrink factor
+  cleared 1 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_360Tree_Connect_pillar_RU__fit.aep  exists=true
+SUMMARY applied=3 missed=0 shrunk=0 overflow=3 font-substituted=0 row-mismatch=0 row-forced=0 box-clipped=0 shape-wide=0 frame-clipped=0 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=0 frame-deep-shrunk=0 accent-leading=3 row-gap=0

@@ -1,0 +1,12 @@
+# Re-fetch the client's EN export set.  Thomas confirmed 16 Aug that this
+# folder holds the POST-correction versions.
+#
+# The masters on disk were all pulled 12 Aug, two days before Julissa's
+# corrections, so EN_CH_OEM SPECIFIC 5W-30 UHPD_0.mp4 still reads
+# "5W-30 HYDRO HD / MIXED HD FLEETS / DAIMLER TRUCK" while our render correctly
+# reads "5W-30 UHPD / GEMISCHTE FLEETS / DTFR".  QC compares render against
+# master, so those 264 UHPD + Pro Racing videos cannot pass against the old set.
+#
+# Fetched to a SEPARATE root, not over packages/EN-masters -- the new set gets
+# diffed against the old one before anything is replaced.
+dir	CH_product_display	https://www.dropbox.com/scl/fo/ylpwk6jw6w4zge3m7arx7/ANTXYVTPfu_1kA8Mp8ohVx8/00_Export/EN_CH_AMF%202026_Product%20display?rlkey=9be44j8872zkomiwhk3up6816&dl=1

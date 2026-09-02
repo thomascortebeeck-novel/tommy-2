@@ -1,0 +1,112 @@
+{
+ "CH_Product_Coolant_Gear|CH_MAIN_IDLE|NL": {
+  "comp": "CH_MAIN_IDLE",
+  "lang": "NL",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\CH_MAIN_IDLE_NL.mp4",
+  "qc": "reference",
+  "seconds": 401.1,
+  "awake_seconds": 401.5
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_IDLE|FR": {
+  "comp": "CH_MAIN_IDLE",
+  "lang": "FR",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\CH_MAIN_IDLE_FR.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 331.8,
+  "awake_seconds": 331.8
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_IDLE|ES": {
+  "comp": "CH_MAIN_IDLE",
+  "lang": "ES",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\CH_MAIN_IDLE_ES.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 289.0,
+  "awake_seconds": 289.0
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_IDLE|IT": {
+  "comp": "CH_MAIN_IDLE",
+  "lang": "IT",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\CH_MAIN_IDLE_IT.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 197.1,
+  "awake_seconds": 197.1
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_IDLE|DE": {
+  "comp": "CH_MAIN_IDLE",
+  "lang": "DE",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\DE\\CH_MAIN_IDLE_DE.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 206.5,
+  "awake_seconds": 206.5
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_IDLE|RU": {
+  "comp": "CH_MAIN_IDLE",
+  "lang": "RU",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\CH_MAIN_IDLE_RU.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 240.8,
+  "awake_seconds": 240.8
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_LANGUAGE|NL": {
+  "comp": "CH_MAIN_LANGUAGE",
+  "lang": "NL",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\NL\\CH_MAIN_LANGUAGE_NL.mp4",
+  "qc": "reference",
+  "seconds": 293.2,
+  "awake_seconds": 293.2
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_LANGUAGE|FR": {
+  "comp": "CH_MAIN_LANGUAGE",
+  "lang": "FR",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\FR\\CH_MAIN_LANGUAGE_FR.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 322.4,
+  "awake_seconds": 322.4
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_LANGUAGE|ES": {
+  "comp": "CH_MAIN_LANGUAGE",
+  "lang": "ES",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\ES\\CH_MAIN_LANGUAGE_ES.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 327.9,
+  "awake_seconds": 327.9
+ },
+ "CH_Product_Coolant_Gear|CH_MAIN_LANGUAGE|IT": {
+  "comp": "CH_MAIN_LANGUAGE",
+  "lang": "IT",
+  "project": "CH_Product_Coolant_Gear",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\IT\\CH_MAIN_LANGUAGE_IT.mp4",
+  "qc": "NO CHANGE DETECTED",
+  "seconds": 396.7,
+  "awake_seconds": 396.7
+ }
+}

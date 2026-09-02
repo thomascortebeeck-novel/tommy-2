@@ -1,0 +1,66 @@
+/* AI Web Atelier — Design tokens — Direction 03 "Studio Human" */
+/* Source of truth. Paste this :root block into apps/agency-site/app/globals.css. */
+/* Fonts (add to <head>):
+   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..600&family=Hanken+Grotesk:wght@300..600&display=swap" rel="stylesheet"> */
+
+:root {
+  /* ── Colour ─────────────────────────────────────────── */
+  --color-cream:       #FAF7EF; /* ground — light warm white */
+  --color-paper:       #EBE3D2; /* cards — a step darker, they lift */
+  --color-paper-hi:    #FDFBF6; /* elevated — inputs, inner cards, float */
+  --color-forest:      #2F3B30; /* primary text + logo strokes (not black) */
+  --color-forest-soft: #5C685A; /* secondary text, captions */
+  --color-sage:        #8AA08C; /* labels, mid-tones, calm accents */
+  --color-sage-tint:   #E5EBE2; /* soft fills, pills, section blocks */
+  --color-accent:      #C97B4A; /* terracotta — accent, metrics, one CTA, logo node */
+  --color-peach:       #E6C7B2; /* photo backers, warm highlights */
+  --color-line:        #D9D2C0; /* hairline borders, dividers */
+
+  /* a11y note: --color-accent on --color-cream ≈ 2.6:1 — NOT for body text.
+     Body text = --color-forest on --color-cream (≈ 9.8:1). */
+
+  /* ── Type ───────────────────────────────────────────── */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body:    "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 430;
+  --display-track:  -0.025em;
+
+  /* fluid type scale */
+  --text-display: clamp(42px, 6.6vw, 82px); /* h1 / hero  — line 1.02 */
+  --text-h2:      clamp(30px, 4.4vw, 50px); /* section h2 — line 1.06 */
+  --text-lead:    clamp(16px, 1.8vw, 20px); /* sub / lead — line 1.6  */
+  --text-h3:      22px;                      /* subhead    — line 1.3  */
+  --text-body:    17px;                      /* body       — line 1.65 */
+  --text-read:    18px;                      /* long-form blog prose   */
+  --text-label:   12.5px;                    /* uppercase eyebrow      */
+
+  --leading-body: 1.65;
+  --leading-read: 1.75;
+  --tracking-label: 0.16em;
+
+  /* ── Shape ──────────────────────────────────────────── */
+  --radius:     22px;   /* default — cards, blocks */
+  --radius-sm:  16px;   /* inputs, inner cards */
+  --radius-pill: 100px; /* buttons, pills, tags */
+
+  /* ── Layout ─────────────────────────────────────────── */
+  --maxw:       1180px;
+  --reading:    70ch;
+  --section-y:  118px;
+
+  /* ── Motion (softer + slower than a typical SaaS site) ─ */
+  --ease: cubic-bezier(.33, 1, .45, 1);
+  --dur:  1000ms; /* ambient */
+  --dur-hover: 500ms;
+
+  /* ── Elevation (warm, never hard grey) ──────────────── */
+  --shadow-card:  0 22px 42px -26px rgba(47, 59, 48, .32);
+  --shadow-float: 0 24px 50px -28px rgba(47, 59, 48, .40);
+}
+
+/* Calm by default — always honour reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after { animation: none !important; transition-duration: .001ms !important; }
+}

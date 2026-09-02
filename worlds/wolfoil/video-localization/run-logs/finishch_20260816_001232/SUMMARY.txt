@@ -1,0 +1,5 @@
+﻿[08-16 00:12:32] === finish_champion starting ===
+[08-16 00:12:32] TOTAL                                    852    30
+[08-16 00:12:33] paint-fails now: CH_e_pulse = 42
+[08-16 00:12:33] paint-fails now: CH_Product_Pro_Racing = 18
+[08-16 00:12:33] phase 0: waiting for the running Pro Racing render (pid 18896)

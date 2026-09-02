@@ -1,0 +1,134 @@
+PROJECT CH_Product_Engine_oil_HD  lang=IT  layers=43
+CHAPTER|EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE|2|125|why  OEMSPECIFIC HD ENGINE OILS? 
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE[2] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS|2|140|BUILT FORTHE LONG HAUL 
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS[2] all runs -> 140 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE|1|125|why  OEM-SPECIFIC HD ENGINE OILS? 
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE[1] all runs -> 125 pt (R9.2 one size per section card)
+CHAPTER|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS|2|125|BUILT FOR THE NEXT GENERATION OF TRUCKS
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS[2] all runs -> 125 pt (R9.2 one size per section card)
+  page 0 list_UHPD[7] Simplifies inventory manag  x1.00  h=162/EN 162  Geogrotesque-SmBd
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_UHPD|6| Extended drain intervals up to 200,000 km|0|0|93.9|107.4| / FLOTTE MISTE INTERVALLI DI CAMBIO OLIO PROLUNGATI FINO
+  OVER  page 0 list_UHPD[6]  Extended drain intervals   x0.92  h=94/EN 107  lines=0/0  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_0|2|A SMART CHOICE FOR MIXED HD FLEETS  |2|2|130.6|136.1|UNA SCELTA INTELLIGENTE PER FLOTTE MISTE DI / 
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_0[2] A SMART CHOICE FOR MIXED H  x0.96  h=131/EN 136  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] why  OEMSPECIFIC HD ENGI  1 row(s) opened, block +24 pt at x1.00
+      [widen] why  OEMSPECIFIC HD ENGI  box 1095 -> 1400
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE[2] why  OEMSPECIFIC HD ENGINE  x1.00  h=487/EN 462  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_2|4|TEXT BLOCK 2|4|4|166.4|189.1|LE FLOTTE DI VEICOLI PESANTI NECESSITANO DI OLI MOTORE PROGETTATI PER LE CONDIZIONI
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_2[4] TEXT BLOCK 2  x0.88  h=166/EN 189  lines=4/4  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading] TEXT BLOCK 3  1 row(s) opened, block +13 pt at x1.00
+      [boxfit] shrunk to x0.92 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_2|3|TEXT BLOCK 3|2|2|134.1|119.1|DI ESERCIZIO PIÙ ESTREME LA GAMMA OEM SPECIFIC HD È: /  / 
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_2[3] TEXT BLOCK 3  x0.92  h=134/EN 119  lines=2/2  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] TEXT BLOCK 4  box 954 -> 1387
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_2[2] TEXT BLOCK 4  x1.00  h=202/EN 192  Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg
+      [widen] BUILT FORTHE LONG HAUL   box 997 -> 1269
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS[2] BUILT FORTHE LONG HAUL   x1.00  h=303/EN 303  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [widen] key benefits  box 1021 -> 1498
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS[3] key benefits  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [widen] LOWER COST PER KILOMETRE  box 723 -> 962
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[4] LOWER COST PER KILOMETRE:  x1.00  h=32/EN 32  Geogrotesque-SmBd
+      [widen] ➡ drain intervals ➡ cutt  box 959 -> 1189
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[7] ➡ drain intervals ➡ cuttin  x0.92  h=190/EN 205  EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg
+      [accent-leading] broadly applicable engin  2 row(s) opened, block +17 pt at x1.00
+      [boxfit] shrunk to x0.80 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_5|5|broadly applicable engine oil  for on- and off-road heavy-duty service|1|1|120.4|142.6|AD AMPIA APPLICABILITÀ PER VEICOLI PESANTI SU / STRADA E FUORISTRADA L'ELEVATA STABILITÀ AL TAGLIO CONSENTE
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[5] broadly applicable engine   x0.80  h=120/EN 143  lines=1/1  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[6] High shear resistance exte  x0.84  h=27/EN 32  Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen] key benefits  box 1524 -> 2005
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_5[2] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_6[4] recommended when  x1.00  h=143/EN 143  Geogrotesque-SmBd
+      [widen] key benefits 2  box 1524 -> 2005
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_6[3] key benefits 2  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_7[2] ONE OIL,    x0.92  h=112/EN 122  Geogrotesque-SmBd,Geogrotesque-Rg
+      [accent-leading]  MULTIPLE OEMs  1 row(s) opened, block +16 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_7|4| MULTIPLE OEMs|0|0|239.0|253.9| / OLIO, TANTI OEM
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_7[4]  MULTIPLE OEMs  x0.88  h=239/EN 254  lines=0/0  Geogrotesque-SmBd
+      [widen]  ➡ Stretches service int  box 1088 -> 1426
+      [boxfit] shrunk to x0.80 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_8[5]  ➡ Stretches service inter  x0.80  h=222/EN 217  Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 UHPD_8|3|FEWER WORKSHOP VISITS PER VEHICLE:|3|3|125.5|142.6|MINOR NUMERO DI INTERVENTI IN OFFICINA PER VEICOLO::
+  OVER  EN_CH_OEM SPECIFIC 5W-30 UHPD_8[3] FEWER WORKSHOP VISITS PER   x0.88  h=125/EN 143  lines=3/3  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [widen]  extended drain interval  box 1007 -> 1247
+      [boxfit] shrunk to x0.84 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_8[4]  extended drain interval o  x0.84  h=26/EN 36  Geogrotesque-Rg
+      [widen] key benefits 2  box 1524 -> 2005
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_8[2] key benefits 2  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [widen] Specs & Approvals  box 1021 -> 1105
+  EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS[3] Specs & Approvals  [R4 word 1083 > box 1021 -> 1105, cap x1.00]  x1.00  h=119/EN 119  Geogrotesque-SmBdIt
+      [boxfit] shrunk to x0.96 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_HYDRO|6| Low carbon footprint without compromising performance |0|0|155.6|162.1| / STRADA FORMULATO PER MOTORI A COMBUSTIONE INTERNA HD ALIMENTATI A IDROGENO
+  OVER  page 0 list_HYDRO[6]  Low carbon footprint with  x0.96  h=156/EN 162  lines=0/0  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_0[1] ONE GEAR OIL FOR LIMITED-S  x1.00  h=216/EN 216  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_HYDRO|7|ZF TE-ML 05N (approved) 2|2|2|89.8|102.1|OLIO MOTORE PER VEICOLI PESANTI SU
+  OVER  page 0 list_HYDRO[7] ZF TE-ML 05N (approved) 2  x0.88  h=90/EN 102  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|page 0 list_HYDRO|5| Extreme  wide coverage 2|0|0|77.6|102.1| / IL NOSTRO IMPEGNO PER LA DECARBONIZZAZIONE DELLE FLOTTE
+  OVER  page 0 list_HYDRO[5]  Extreme  wide coverage 2  x0.76  h=78/EN 102  lines=0/0  Geogrotesque-Rg,Geogrotesque-SmBd
+      [accent-leading] why  OEM-SPECIFIC HD ENG  1 row(s) opened, block +24 pt at x1.00
+      [widen] why  OEM-SPECIFIC HD ENG  box 1095 -> 1400
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE[1] why  OEM-SPECIFIC HD ENGIN  x1.00  h=487/EN 462  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-SmBdIt,Geogrotesque-RgIt
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|4|TEXT BLOCK 2|4|4|121.0|189.1|LE FLOTTE DI VEICOLI PESANTI NECESSITANO DI OLI MOTORE PROGETTATI PER LE CONDIZIONI DI ESERCIZIO
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2[4] TEXT BLOCK 2  x0.64  h=121/EN 189  lines=4/4  Geogrotesque-SmBd
+      [accent-leading] TEXT BLOCK 3  1 row(s) opened, block +13 pt at x1.00
+      [boxfit] shrunk to x0.76 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|3|TEXT BLOCK 3|3|3|181.7|189.1|PIÙ ESTREME OGGI E PER LA PROSSIMA GENERAZIONE DI PROPULSORI A IDROGENO A EMISSIONI ZERO DI CO₂
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2[3] TEXT BLOCK 3  x0.76  h=182/EN 189  lines=3/3  Geogrotesque-Rg,Geogrotesque-SmBd,Geogrotesque-Rg
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2|2|TEXT BLOCK 4|2|2|98.0|153.1|LA GAMMA OEM SPECIFIC HD SODDISFA ENTRAMBE LE ESIGENZE
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_2[2] TEXT BLOCK 4  x0.64  h=98/EN 153  lines=2/2  Geogrotesque-SmBd,Geogrotesque-Rg,Geogrotesque-SmBd
+      [widen] BUILT FOR THE NEXT GENER  box 1021 -> 1378
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS[2] BUILT FOR THE NEXT GENERAT  x1.00  h=571/EN 571  Geogrotesque-SmBdIt,Geogrotesque-SmBdIt
+      [widen] key benefits  box 1021 -> 1498
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS[3] key benefits  x1.00  h=285/EN 317  Geogrotesque-SmBdIt
+      [accent-leading] Keeps fleets ahead of ti  1 row(s) opened, block +9 pt at x1.00
+      [boxfit] shrunk to x0.88 (below floor by mandate) -- whole text inside the EN design's space
+ROWWARN|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5|6|4|3|132|87|Keeps fleets ahead of tightening emissio
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5|6|Keeps fleets ahead of tightening emissions rules and decarbonisation goals|4|3|132.5|87.4|DI ANTICIPARE LE NORME SEMPRE PIÙ SEVERE IN MATERIA DI EMISSIONI E GLI OBIETTIVI DI DECARBONIZZAZIONE
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5[6] Keeps fleets ahead of tigh  x0.88  h=132/EN 87  lines=4/3  Geogrotesque-SmBd
+      [widen] Meets the requirements o  box 1014 -> 1233
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5[4] Meets the requirements of   x1.00  h=42/EN 42  Geogrotesque-SmBd
+  NOTE unlocked EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5[2] key benefits
+      [widen] key benefits  box 1524 -> 2005
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_5[2] key benefits  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6[4] Highly advanced base oil  x0.84  h=38/EN 46  Geogrotesque-SmBd
+      [accent-leading]   ➡ hydrogen combustion   1 row(s) opened, block +3 pt at x1.00
+      [FRAMEWARN]   ➡ hydrogen combustion   widening could not fit the frame (edge 1877 > 1853), reverted to the master box 1255
+      [boxfit] shrunk to x0.88 -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6[5]   ➡ hydrogen combustion ch  x0.88  h=163/EN 210  Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg+EmojiOneColor+Geogrotesque-Rg
+      [widen] key benefits 2  box 1524 -> 2005
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_6[3] key benefits 2  x1.00  h=157/EN 157  Geogrotesque-LtIt
+      [accent-leading] Suitable for   1 row(s) opened, block +27 pt at x1.00
+      [widen] Suitable for   box 939 -> 989
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7[3] Suitable for   x1.00  h=80/EN 53  Geogrotesque-SmBd
+      [accent-leading] no last-minute sourcing  1 row(s) opened, block +14 pt at x1.00
+      [widen] no last-minute sourcing  box 898 -> 1474
+      [boxfit] shrunk to x0.64 (below floor by mandate) -- whole text inside the EN design's space
+OVERFLOW|EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7|5|no last-minute sourcing|1|1|42.8|52.6|NECESSITÀ DI APPROVVIGIONAMENTO DELL’ULTIMO MINUTO
+  OVER  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7[5] no last-minute sourcing  x0.64  h=43/EN 53  lines=1/1  Geogrotesque-SmBd
+      [widen]  Engineered for hydrogen  box 1090 -> 1230
+      [boxfit] shrunk to x0.72 (below floor by mandate) -- whole text inside the EN design's space
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7[4]  Engineered for hydrogen-f  x0.72  h=63/EN 95  Geogrotesque-Rg
+      [widen] key benefits 2  box 1524 -> 2005
+  EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_7[2] key benefits 2  x1.00  h=157/EN 157  Geogrotesque-LtIt
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_3-ESSENTIALS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_7  one size x0.88 across 2 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 UHPD_9-SPECS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_1-PURPOSE  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_3-ESSENTIALS  one size x1.00 across 1 part(s)
+  [chapter] EN_CH_OEM SPECIFIC 5W-30 HYDRO HD_4-KEYBENEFITS  one size x1.00 across 1 part(s)
+  harmonized 11 layer(s) down to their screen cohort's shrink factor
+  cleared 4 stale render-queue item(s)
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_Product_Engine_oil_HD_IT__fit.aep  exists=true
+SUMMARY applied=43 missed=0 shrunk=7 overflow=15 font-substituted=0 row-mismatch=1 row-forced=1 box-clipped=0 shape-wide=0 frame-clipped=0 word-broken=0 paint-failed=0 paint-swapped=0 chapter-uniform=4 frame-deep-shrunk=0 accent-leading=11 row-gap=0
+ROWWARN 1 layer(s) do not occupy the EN design's rows -- see ROWWARN| lines above.  Do not ship this output.

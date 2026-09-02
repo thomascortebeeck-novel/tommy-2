@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# ae_start.sh -- bring After Effects up and PROVE it is really up.
+#
+# After AE has been force-killed (a stopped batch, a hung localize) the next
+# launch frequently wedges BEFORE creating any window: the process sits at
+# ~2 s CPU with 19 threads and zero windows, forever. `Adobe Crash Processor`
+# surviving the kill is what does it. Killing that plus any AfterFX remnant and
+# relaunching clears it - this has now been the fix twice.
+#
+# The tell for a healthy launch is a non-empty MainWindowTitle. CPU alone lies:
+# a wedged AE also "responds". Never send a script to AE before this returns 0,
+# because AfterFX.exe -r against a wedged instance simply hangs too.
+set -u
+TRIES="${1:-3}"
+
+running_title() {
+  powershell -NoProfile -Command \
+    "if ((Get-Process AfterFX -EA SilentlyContinue | Where-Object {\$_.MainWindowTitle -ne ''}).Count -gt 0) { exit 0 } else { exit 1 }"
+}
+
+if running_title; then echo "AE already up"; exit 0; fi
+
+for try in $(seq 1 "$TRIES"); do
+  echo "[ae_start] attempt $try/$TRIES"
+  powershell -NoProfile -Command "
+    taskkill /F /IM AfterFX.exe 2>&1 | Out-Null
+    taskkill /F /IM 'AfterFX.com' 2>&1 | Out-Null
+    taskkill /F /IM 'Adobe Crash Processor.exe' 2>&1 | Out-Null
+    taskkill /F /IM AdobeCrashReport.exe 2>&1 | Out-Null" >/dev/null 2>&1
+  sleep 4
+  powershell -NoProfile -Command \
+    "Start-Process 'C:\Program Files\Adobe\Adobe After Effects 2026\Support Files\AfterFX.exe'"
+  for _i in $(seq 1 40); do          # up to ~5 min; a good launch takes ~2
+    sleep 8
+    if running_title; then
+      echo "[ae_start] up after attempt $try"
+      exit 0
+    fi
+  done
+  echo "[ae_start] attempt $try wedged (no window) - killing and retrying"
+done
+
+echo "[ae_start] FAILED - After Effects will not start; needs a human look"
+exit 1

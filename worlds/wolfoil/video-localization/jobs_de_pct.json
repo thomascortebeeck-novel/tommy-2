@@ -1,0 +1,21 @@
+{
+ "languages": [
+  "DE"
+ ],
+ "num_jobs": 1,
+ "jobs": [
+  {
+   "project": "CH_Product_Coolant_Gear",
+   "aep": "C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep",
+   "comp": "EN_CH_COOLANT_8",
+   "lang": "DE",
+   "width": 1920,
+   "height": 1707,
+   "duration": 10.56,
+   "fps": 25,
+   "frames": 264,
+   "est_seconds": 119.4,
+   "state": "pending"
+  }
+ ]
+}

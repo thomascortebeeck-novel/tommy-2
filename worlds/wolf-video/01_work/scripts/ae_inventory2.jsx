@@ -1,0 +1,167 @@
+// Inventory v2: full layer graph (incl. precomp nesting), text details, render queue.
+// Job config ae_inventory2_job.json: {"jobs": [{"project": "...", "out": "..."}]}
+(function () {
+    var JOB_PATH = "/Users/thomascortebeeck/wolf-oil/01_work/ae_inventory2_job.json";
+
+    function readFile(path) {
+        var f = new File(path); f.encoding = "UTF-8"; f.open("r");
+        var s = f.read(); f.close(); return s;
+    }
+    function jsonEscape(s) {
+        if (s === null || s === undefined) return "null";
+        s = String(s); var out = "";
+        for (var i = 0; i < s.length; i++) {
+            var c = s.charAt(i), code = s.charCodeAt(i);
+            if (c === '"') out += '\\"';
+            else if (c === "\\") out += "\\\\";
+            else if (c === "\n") out += "\\n";
+            else if (c === "\r") out += "\\r";
+            else if (c === "\t") out += "\\t";
+            else if (code < 32) out += "\\u" + ("0000" + code.toString(16)).slice(-4);
+            else out += c;
+        }
+        return '"' + out + '"';
+    }
+    function J(v) {
+        if (v === null || v === undefined) return "null";
+        if (typeof v === "number") return isFinite(v) ? String(Math.round(v * 1000) / 1000) : "null";
+        if (typeof v === "boolean") return String(v);
+        if (typeof v === "string") return jsonEscape(v);
+        if (v instanceof Array) {
+            var p = []; for (var i = 0; i < v.length; i++) p.push(J(v[i]));
+            return "[" + p.join(",") + "]";
+        }
+        var kv = [];
+        for (var k in v) if (v.hasOwnProperty(k)) kv.push(jsonEscape(k) + ":" + J(v[k]));
+        return "{" + kv.join(",") + "}";
+    }
+    function folderPath(item) {
+        var parts = [], f = item.parentFolder;
+        while (f && f !== app.project.rootFolder) { parts.unshift(f.name); f = f.parentFolder; }
+        return parts.join("/");
+    }
+    function justName(j) {
+        var m = {};
+        m[ParagraphJustification.LEFT_JUSTIFY] = "LEFT";
+        m[ParagraphJustification.RIGHT_JUSTIFY] = "RIGHT";
+        m[ParagraphJustification.CENTER_JUSTIFY] = "CENTER";
+        return m[j] || ("?" + j);
+    }
+
+    function textLayerDetail(layer, comp) {
+        var stProp = layer.property("Source Text");
+        var td = stProp.value;
+        var t = Math.max(layer.inPoint, Math.min(layer.outPoint, comp.duration) - 0.3);
+        if (t < 0) t = 0;
+        if (t >= comp.duration) t = Math.max(0, comp.duration - 0.01);
+        var rec = { text: null, font: null, fontFamily: null, fontStyle: null, isSubstitute: null,
+                    fontSize: null, boxText: null, boxSize: null, justification: null,
+                    leading: null, tracking: null, pos: null, anchor: null, scale: null,
+                    rectLate: null, hasSourceExpr: false, numAnimators: 0, styleRuns: null,
+                    fillColor: null };
+        try { rec.text = td.text; } catch (e) {}
+        try { rec.font = td.font; } catch (e) {}
+        try { rec.fontSize = td.fontSize; } catch (e) {}
+        try { rec.boxText = td.boxText; } catch (e) {}
+        try { if (td.boxText) rec.boxSize = [td.boxTextSize[0], td.boxTextSize[1]]; } catch (e) {}
+        try { rec.justification = justName(td.justification); } catch (e) {}
+        try { rec.leading = td.autoLeading ? "auto" : td.leading; } catch (e) {}
+        try { rec.tracking = td.tracking; } catch (e) {}
+        try { var fo = td.fontObject; rec.fontFamily = fo.familyName; rec.fontStyle = fo.styleName; rec.isSubstitute = fo.isSubstitute === true; } catch (e) {}
+        try { rec.fillColor = td.fillColor; } catch (e) {}
+        try { rec.pos = layer.property("Position").value; } catch (e) {}
+        try { rec.anchor = layer.property("Anchor Point").value; } catch (e) {}
+        try { rec.scale = layer.property("Scale").value; } catch (e) {}
+        try {
+            var r = layer.sourceRectAtTime(t, false);
+            rec.rectLate = { t: t, top: r.top, left: r.left, width: r.width, height: r.height };
+        } catch (e) {}
+        try { rec.hasSourceExpr = stProp.expression !== "" && stProp.expression !== null; } catch (e) {}
+        try { rec.numAnimators = layer.property("ADBE Text Properties").property("ADBE Text Animators").numProperties; } catch (e) {}
+        try {
+            var runs = [], n = td.text.length, cur = null;
+            for (var ci = 0; ci < n; ci++) {
+                var cr = td.characterRange(ci, ci + 1);
+                var key = cr.fontObject.postScriptName + "|" + cr.fontSize;
+                if (cur && cur.key === key) { cur.e = ci + 1; }
+                else { if (cur) runs.push(cur); cur = { key: key, s: ci, e: ci + 1, font: cr.fontObject.postScriptName, size: cr.fontSize }; }
+            }
+            if (cur) runs.push(cur);
+            for (var ri = 0; ri < runs.length; ri++) delete runs[ri].key;
+            rec.styleRuns = runs;
+        } catch (e) { rec.styleRuns = null; }
+        return rec;
+    }
+
+    function dumpProject(projPath, outPath) {
+        app.beginSuppressDialogs();
+        try { app.project.close(CloseOptions.DO_NOT_SAVE_CHANGES); } catch (e) {}
+        app.open(new File(projPath));
+
+        var proj = app.project;
+        var comps = [];
+        for (var i = 1; i <= proj.numItems; i++) {
+            var item = proj.item(i);
+            if (!(item instanceof CompItem)) continue;
+            var comp = { name: item.name, id: item.id, folder: folderPath(item),
+                         width: item.width, height: item.height, duration: item.duration,
+                         frameRate: item.frameRate, bg: item.bgColor, layers: [] };
+            for (var li = 1; li <= item.numLayers; li++) {
+                var layer = item.layer(li);
+                var lrec = { index: li, name: layer.name, enabled: layer.enabled,
+                             inPoint: layer.inPoint, outPoint: layer.outPoint,
+                             type: "other", sourceComp: null, sourceFootage: null,
+                             parentLayer: layer.parent ? layer.parent.name : null,
+                             isGuide: layer.guideLayer === true, text: null };
+                var isText = false;
+                try { isText = layer.property("Source Text") !== null && layer instanceof TextLayer; } catch (e) {}
+                if (isText) {
+                    lrec.type = "text";
+                    try { lrec.text = textLayerDetail(layer, item); } catch (eT) { lrec.text = null; }
+                } else if (layer instanceof AVLayer && layer.source) {
+                    if (layer.source instanceof CompItem) {
+                        lrec.type = "precomp"; lrec.sourceComp = layer.source.name;
+                    } else {
+                        lrec.type = "footage";
+                        try { lrec.sourceFootage = layer.source.name; } catch (e) {}
+                    }
+                } else if (layer instanceof ShapeLayer) lrec.type = "shape";
+                else if (layer instanceof CameraLayer) lrec.type = "camera";
+                else if (layer instanceof LightLayer) lrec.type = "light";
+                comp.layers.push(lrec);
+            }
+            comps.push(comp);
+        }
+
+        var rq = [];
+        try {
+            for (var qi = 1; qi <= proj.renderQueue.numItems; qi++) {
+                var it = proj.renderQueue.item(qi);
+                var om = null, omFile = null, omName = null;
+                try { om = it.outputModule(1); omName = om.name; omFile = om.file ? om.file.fsName : null; } catch (e) {}
+                rq.push({ comp: it.comp ? it.comp.name : null, status: String(it.status),
+                          outputModule: omName, file: omFile,
+                          timeSpanStart: it.timeSpanStart, timeSpanDuration: it.timeSpanDuration });
+            }
+        } catch (e) {}
+
+        var templates = [];
+        try {
+            var tmpItem = proj.renderQueue.numItems > 0 ? proj.renderQueue.item(1) : null;
+            if (tmpItem) templates = tmpItem.outputModule(1).templates;
+        } catch (e) {}
+
+        var result = { aeVersion: app.version, project: projPath, comps: comps,
+                       renderQueue: rq, omTemplates: templates };
+        var out = new File(outPath);
+        out.encoding = "UTF-8"; out.open("w"); out.write(J(result)); out.close();
+        app.endSuppressDialogs(false);
+    }
+
+    var job = eval("(" + readFile(JOB_PATH) + ")");
+    for (var ji = 0; ji < job.jobs.length; ji++) {
+        dumpProject(job.jobs[ji].project, job.jobs[ji].out);
+    }
+    var done = new File("/Users/thomascortebeeck/wolf-oil/01_work/ae_inventory2_done.txt");
+    done.open("w"); done.write("done " + new Date().toString()); done.close();
+})();

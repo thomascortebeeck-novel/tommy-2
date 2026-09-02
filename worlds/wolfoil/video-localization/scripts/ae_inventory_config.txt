@@ -1,0 +1,65 @@
+# Projects to inventory.  Format:  slug|absolute path to .aep
+# The slug becomes inventory/<slug>.json and the project column in the workbooks.
+#
+# Working copies first (footage resolved via ae-work/Assets) -- these are what
+# the pilots were produced from and what the regression test re-produces.
+WL_Connect_pillar|C:/Users/ThomasCortebeeck/wolfoil/video-localization/ae-work/WL_Connect_pillar_LINKED.aep
+
+# Four Champion product projects ADOPTED 17 Aug from Peter's "Final Packages"
+# drop (Thomas: "make sure to use these").  Moved to the short C:/wolfpkg root
+# because the deepest footage path in the packages is 180 chars below the
+# package folder -- under packages/_incoming_17aug_newaep/ that was 344 total,
+# 84 past the Windows 260 limit, the exact 360Tree footage-invisible trap.
+# Inventory-diffed before adoption (run-logs/new17_diff.json): Coolant_Gear,
+# Engine_oil_HD and Pro_Racing are content-identical to the 12-Aug sources;
+# e_pulse has two nudged TEXT BLOCK 2 rects.  e_pulse moves off the LINKED
+# working copy onto the self-contained package.
+CH_e_pulse|C:/wolfpkg/ch17/epulse/CH_AMF_2026_Product Display_Motion graphics_e pulse.aep
+
+# The two 360 Tree projects now come from the Collect Files packages Wolf Oil
+# shared on 10 Aug -- dated builds, not auto-saves, and with their artwork
+# alongside, so these supersede the Downloads copies.  Footage resolves
+# relative to the .aep (rule 4), which is why the package layout is kept
+# exactly as sent.  `Assets/Video footage` is deliberately absent: see
+# manifests/dropbox_2026-08-10_*.tsv.
+#
+# THEY LIVE OUTSIDE THE WORKSPACE ON PURPOSE.  Collect Files nests an imported
+# project's own package inside the parent's, so the deepest asset sits 224
+# characters below the package root -- `(Footage)/Imported comps/<a>.aep/
+# Imported comps/<b>.aep/_PreComps/Icons/Animated NAV icons/<c> Layers/<c>.ai`.
+# Under `video-localization/packages/EN_CH_..._Package/` (107 chars) that is 337,
+# and Windows stops at 260: AE reported 63 items missing while they sat on disk,
+# indistinguishable from artwork the client never sent.  A short root is the
+# whole fix -- keep any replacement under 35 characters.
+WL_360Tree_Connect_pillar|C:/wolfpkg/WL_360Tree/WL_AMF_2026_360 Tree_Connect pillar.aep
+CH_360Tree_Connect_pillar|C:/wolfpkg/CH_360Tree/CH_AMF_2026_360 Tree_Connect pillar.aep
+
+# Four product projects ADOPTED 13 Aug from the designer's re-sent 12-Aug
+# package (Julissa's "Pro Racing fixed exports" drop) -- dated builds with
+# their Assets/ sibling in the package, superseding the Downloads copies.
+# Verified before adoption: root-comp coverage is identical to the old
+# inventories except Coolant_Gear, where the designer RENAMED the ten
+# "EN_CH_OEM SPECIFIC 80W90_*" comps to "EN_CH_PRO MTF 80W90_*" (the EN
+# master names) -- nothing was dropped.  The package also carries the
+# "EN_CH_OEM SPECIFIC 5W30  C2/C3_*" comps (slash in the comp name where the
+# EN master file name has an underscore).  See run-logs/adoption_report.json.
+CH_Product_Pro_Racing|C:/wolfpkg/ch17/proracing/CH_AMF_2026_Product Display_Motion graphics_Pro Racing.aep
+CH_Product_Coolant_Gear|C:/wolfpkg/ch17/coolant/CH_AMF_2026_Product Display_Motion graphics_Coolant_Gear oil_IDLE.aep
+CH_Product_Motion_graphics|C:/Users/ThomasCortebeeck/Downloads/CH_AMF_2026_Product Display_Motion graphics auto-save 30.aep
+
+# The two named product projects.  Their absence is why the client's decks
+# showed 44 "no composition" rows across the Engine Oil HD and OEM Specific
+# sheets -- those products were never inventoried, only the generic
+# "Motion graphics auto-save 30" file was.  Nothing was missing from the
+# client's side.
+CH_Product_Engine_oil_HD|C:/wolfpkg/ch17/enginehd/CH_AMF_2026_Product Display_Motion graphics_Engine oil HD.aep
+
+# OEM Specific DELIBERATELY stays on the 12-Aug source.  Thomas, 17 Aug: the
+# EN_CH_OEM SPECIFIC 0W-30 and 5W30 C2/C3 decks are in front of Wolf for
+# approval and are frozen -- and the 17 Aug package would actually CHANGE
+# C2/C3_8 (three layers removed) besides adding a 51-comp "0W-30 MS-S-DH1_*"
+# rebuild that nothing has told us to produce.  UHPD and HYDRO HD show no
+# comp/layer/text/geometry difference between the two saves (inventory diff),
+# so staying here loses nothing.
+# The new package sits at C:/wolfpkg/ch17/oem/ for the day it is adopted.
+CH_Product_OEM_Specific|C:/Users/ThomasCortebeeck/wolfoil/video-localization/packages/Motion/Assets/_refetch-proracing-12aug/CH_AMF_2026_Product Display_Motion graphics_OEM Specific.aep

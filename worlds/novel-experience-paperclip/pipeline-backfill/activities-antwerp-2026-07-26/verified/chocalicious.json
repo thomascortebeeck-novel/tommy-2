@@ -1,0 +1,26 @@
+{
+  "name": "Chocalicious",
+  "groupSize": {
+    "couplesOk": true,
+    "capacityMin": 2,
+    "capacityMax": null,
+    "note": "Base private workshops require min 8 (some formules min 6); joining an existing group is explicitly NOT possible. A party of 2 can ONLY book via the single monthly 'individueel aansluiten' Sunday session (11:00-13:00), which itself only runs if 6+ total sign up. So couplesOk is true only through that one scheduled session, not the base experience."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": 168,
+    "shortNoticeOk": false,
+    "note": "No online booking widget - reservation by email only (chocaliciousworkshop@gmail.com), welcome after confirmation. The only couples-accessible session runs on fixed monthly Sundays; next date 13/09/2026 is ~7 weeks out from 2026-07-26. Not bookable within 48h."
+  },
+  "availability": {
+    "type": "scheduled_sessions",
+    "sessionCalendarUrl": "https://chocalicious.be/sluit-aan/",
+    "upcomingSessions": [
+      { "date": "2026-09-13", "time": "11:00-13:00", "language": "nl", "pricePerPerson": 55, "minParticipants": 6 },
+      { "date": "2026-10-11", "time": "11:00-13:00", "language": "nl", "pricePerPerson": 55, "minParticipants": 6 },
+      { "date": "2026-11-08", "time": "11:00-13:00", "language": "nl", "pricePerPerson": 55, "minParticipants": 6 }
+    ],
+    "note": "Private/group workshops are on-demand for groups of 8+ (or 6+). The ONLY pair/individual-accessible format is a once-a-month fixed-date Sunday workshop on the calendar above."
+  },
+  "verdict": "drop",
+  "reason": "No pair-accessible spontaneous booking: base workshops need 6-8 people and no joining allowed; the only couples option is one email-booked fixed Sunday per month (next ~7 weeks out), so not short-notice and not bookable online without upfront email confirmation."
+}

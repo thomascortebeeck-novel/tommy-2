@@ -1,0 +1,65 @@
+/* ==========================================================================
+   TechWolf — Typography tokens
+   Display/UI: General Sans (Fontshare) — clean geometric neo-grotesque,
+   the closest free match to TechWolf's wordmark & headings.
+   ⚠ SUBSTITUTION: see readme. Replace with the licensed brand font if supplied.
+   ========================================================================== */
+
+@import url("https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap");
+
+:root {
+  /* ---- Families -------------------------------------------------------- */
+  --tw-font-sans: "General Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --tw-font-display: var(--tw-font-sans);
+  --tw-font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* ---- Weights --------------------------------------------------------- */
+  --tw-weight-regular: 400;
+  --tw-weight-medium:  500;
+  --tw-weight-semibold:600;
+  --tw-weight-bold:    700;
+
+  /* ---- Type scale (px) — 1920/desktop reference ------------------------ */
+  --tw-text-display-xl: 72px;  /* hero headline                            */
+  --tw-text-display-lg: 56px;  /* section opener                          */
+  --tw-text-display-md: 44px;  /* big statement                           */
+  --tw-text-h1: 36px;
+  --tw-text-h2: 28px;
+  --tw-text-h3: 22px;
+  --tw-text-h4: 18px;
+  --tw-text-body-lg: 18px;
+  --tw-text-body: 16px;
+  --tw-text-body-sm: 14px;
+  --tw-text-caption: 13px;
+  --tw-text-overline: 12px;    /* uppercase eyebrow labels                 */
+
+  /* ---- Line heights ---------------------------------------------------- */
+  --tw-leading-tight: 1.04;    /* display                                  */
+  --tw-leading-snug: 1.18;     /* headings                                 */
+  --tw-leading-normal: 1.5;    /* body                                     */
+  --tw-leading-relaxed: 1.65;
+
+  /* ---- Letter spacing -------------------------------------------------- */
+  --tw-tracking-display: -0.022em; /* tight on large display               */
+  --tw-tracking-heading: -0.012em;
+  --tw-tracking-normal: 0em;
+  --tw-tracking-wide: 0.04em;
+  --tw-tracking-overline: 0.14em;  /* eyebrows / wordmark                  */
+}
+
+/* ---- Optional helper classes (tokens are the source of truth) --------- */
+.tw-display-xl { font: var(--tw-weight-semibold) var(--tw-text-display-xl)/var(--tw-leading-tight) var(--tw-font-display); letter-spacing: var(--tw-tracking-display); }
+.tw-display-lg { font: var(--tw-weight-semibold) var(--tw-text-display-lg)/var(--tw-leading-tight) var(--tw-font-display); letter-spacing: var(--tw-tracking-display); }
+.tw-display-md { font: var(--tw-weight-semibold) var(--tw-text-display-md)/1.1 var(--tw-font-display); letter-spacing: var(--tw-tracking-display); }
+.tw-h1 { font: var(--tw-weight-semibold) var(--tw-text-h1)/var(--tw-leading-snug) var(--tw-font-display); letter-spacing: var(--tw-tracking-heading); }
+.tw-h2 { font: var(--tw-weight-semibold) var(--tw-text-h2)/var(--tw-leading-snug) var(--tw-font-display); letter-spacing: var(--tw-tracking-heading); }
+.tw-h3 { font: var(--tw-weight-medium) var(--tw-text-h3)/var(--tw-leading-snug) var(--tw-font-display); }
+.tw-body-lg { font: var(--tw-weight-regular) var(--tw-text-body-lg)/var(--tw-leading-normal) var(--tw-font-sans); }
+.tw-body { font: var(--tw-weight-regular) var(--tw-text-body)/var(--tw-leading-normal) var(--tw-font-sans); }
+.tw-body-sm { font: var(--tw-weight-regular) var(--tw-text-body-sm)/var(--tw-leading-normal) var(--tw-font-sans); }
+.tw-overline {
+  font: var(--tw-weight-semibold) var(--tw-text-overline)/1.2 var(--tw-font-sans);
+  letter-spacing: var(--tw-tracking-overline);
+  text-transform: uppercase;
+}

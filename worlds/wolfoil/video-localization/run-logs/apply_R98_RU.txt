@@ -1,0 +1,5 @@
+project                      lang applied  missed overflow  subst
+CH_Product_OEM_Specific      RU        44       0       25      0   116s
+
+1 project-languages ready
+totals: accent-leading=34, applied=44, box-clipped=0, chapter-uniform=2, font-substituted=0, frame-clipped=0, frame-deep-shrunk=0, missed=0, overflow=25, overflow_lines=25, paint-failed=0, paint-swapped=0, row-forced=0, row-gap=0, row-mismatch=0, shape-wide=0, shrunk=12, word-broken=0

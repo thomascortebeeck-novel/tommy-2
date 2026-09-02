@@ -1,0 +1,57 @@
+{
+  "company": "Bank of America",
+  "slug": "bank-of-america",
+  "headlineStat": "36.0% of Bank of America's workforce tasks are augmentable by AI — 36.4% of roles AI-transformed",
+  "layers": {
+    "market": {
+      "summary": "Risk-first transformation: Risk Management grew from 17.1% to 31.1% of skill demand (+14.0pp, 2021–22 → 2024–25), the single largest shift in the dataset. Combined AI+ML share stands at 1.1% vs JPMorgan's 5.4% — different strategies, not a deficit. Compliance hiring directionally below market average (8.1% vs 14.2%, −6.0pp). Automation over-indexes the market (+1.5pp), consistent with efficiency-first operating model.",
+      "hookStat": "Risk Management: 17.1% → 31.1% of skill demand (+14.0pp)",
+      "peerGap": "JPMorgan combined AI+ML: 5.4% vs BoA 1.1% (directional — different strategic bets)",
+      "source": "data/bank-of-america-market-intelligence.md",
+      "confidence": "robust (52,367 postings, 2024–25 base; ±0.2pp)"
+    },
+    "work": {
+      "summary": "Work Intelligence Index scores 100,000 investigated jobs. 36.4% of roles AI-transformed; 36.0% of tasks augmentable; 0.4% automatable; 63.6% human. Task automation touches 17.4% of work. Upskilling opportunity: 79.9%. Highest-exposure roles: Market Risk Analyst (55.0% automatable), Fraud Analyst (50.0% automatable), Quantitative Analyst (47.6% augmentable + 19.0% automatable). Asset Management department above industry average (+2.5pp AI impact).",
+      "workforceSplit": {
+        "human": 0.636,
+        "augmentable": 0.360,
+        "automatable": 0.004
+      },
+      "jobsTransformed": 0.364,
+      "taskAutomation": 0.174,
+      "upskillOpportunity": 0.799,
+      "topExposedRoles": [
+        { "title": "Market Risk Analyst", "automatable": 0.55, "augmentable": 0.20, "human": 0.25 },
+        { "title": "Fraud Analyst", "automatable": 0.50, "augmentable": 0.15, "human": 0.35 },
+        { "title": "Quantitative Analyst", "automatable": 0.19, "augmentable": 0.476, "human": 0.333 },
+        { "title": "Data Engineer", "automatable": 0.375, "augmentable": 0.175, "human": 0.45 }
+      ],
+      "indexUrl": "https://work-intelligence.demo.techwolf.ai/onboarding?company=Bank%20of%20America&step=1",
+      "source": "data/bank-of-america-work-intelligence.md"
+    },
+    "skills": {
+      "summary": "The Work Intelligence Index scores what AI does to each role. It cannot reveal what skills Bank of America's workforce actually holds, or where the gaps are between transformation requirements and current capability. With 79.9% flagged as an upskilling opportunity and the highest-exposed roles sitting inside BoA's core risk and analytics functions, the skills question is the critical unknown. TechWolf's Skills Intelligence maps actual skill signatures against the transformation the Index has scored — that is the reason to talk.",
+      "cta": "Which people are ready to work alongside AI in BoA's most-exposed roles? Which need reskilling? Skills Intelligence answers this.",
+      "ctaLink": "/talk-to-us"
+    }
+  },
+  "ctas": [
+    {
+      "label": "Let's talk",
+      "url": "/talk-to-us",
+      "engagementPoints": 120,
+      "note": "Primary CTA — contact form submission"
+    },
+    {
+      "label": "View the Work Intelligence profile",
+      "url": "https://work-intelligence.demo.techwolf.ai/onboarding?company=Bank%20of%20America&step=1",
+      "engagementPoints": 25,
+      "note": "Index page visit"
+    }
+  ],
+  "sources": {
+    "market": "data/bank-of-america-market-intelligence.md",
+    "work": "data/bank-of-america-work-intelligence.md"
+  },
+  "generatedAt": "2026-06-22T13:24:00.000Z"
+}

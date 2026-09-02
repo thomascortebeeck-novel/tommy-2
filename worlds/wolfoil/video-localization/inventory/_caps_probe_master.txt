@@ -1,0 +1,9 @@
+text: borates above 0.3% |and 2-EHA (2-ethylhexanoic acid)|compoun
+enum ALL=11014 SMALL=11013 NORMAL=11012
+ch 0 'b' size=60 caps=11014 font=Geogrotesque-SmBd
+ch 5 'e' size=60 caps=11014 font=Geogrotesque-SmBd
+ch 20 'a' size=60 caps=11014 font=Geogrotesque-Rg
+ch 30 '(' size=40 caps=11014 font=Geogrotesque-Rg
+ch 40 'x' size=40 caps=11014 font=Geogrotesque-Rg
+ch 60 'd' size=60 caps=11014 font=Geogrotesque-Rg
+ch 80 'm' size=60 caps=11014 font=Geogrotesque-SmBd

@@ -1,0 +1,189 @@
+{
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 0W-30_0|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 0W-30_0",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 0W-30_0_RU.mp4",
+  "qc": "reference",
+  "seconds": 129.3,
+  "awake_seconds": 129.3
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 0W-30_1-PURPOSE_RU.mp4",
+  "qc": "reference",
+  "seconds": 133.6,
+  "awake_seconds": 133.6
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 0W-30_2|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 0W-30_2",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 0W-30_2_RU.mp4",
+  "qc": "reference",
+  "seconds": 123.9,
+  "awake_seconds": 123.9
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 0W-30_3-ESSENTIALS_RU.mp4",
+  "qc": "reference",
+  "seconds": 161.7,
+  "awake_seconds": 161.7
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 0W-30_5|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 0W-30_5",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 0W-30_5_RU.mp4",
+  "qc": "reference",
+  "seconds": 167.1,
+  "awake_seconds": 167.1
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 0W-30_6|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 0W-30_6",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 0W-30_6_RU.mp4",
+  "qc": "reference",
+  "seconds": 179.4,
+  "awake_seconds": 179.4
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 0W-30_7|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 0W-30_7",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 0W-30_7_RU.mp4",
+  "qc": "reference",
+  "seconds": 189.8,
+  "awake_seconds": 189.8
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 0W-30_8-SPECS|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 0W-30_8-SPECS",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 0W-30_8-SPECS_RU.mp4",
+  "qc": "reference",
+  "seconds": 125.3,
+  "awake_seconds": 125.3
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_0|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_0",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_0_RU.mp4",
+  "qc": "reference",
+  "seconds": 123.0,
+  "awake_seconds": 123.0
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_1-PURPOSE",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_1-PURPOSE_RU.mp4",
+  "qc": "reference",
+  "seconds": 101.3,
+  "awake_seconds": 101.3
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_2|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_2",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_2_RU.mp4",
+  "qc": "reference",
+  "seconds": 105.1,
+  "awake_seconds": 105.1
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_3-ESSENTIALS",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_3-ESSENTIALS_RU.mp4",
+  "qc": "reference",
+  "seconds": 158.5,
+  "awake_seconds": 158.5
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_5|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_5",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_5_RU.mp4",
+  "qc": "reference",
+  "seconds": 194.1,
+  "awake_seconds": 194.1
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_6|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_6",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_6_RU.mp4",
+  "qc": "reference",
+  "seconds": 302.5,
+  "awake_seconds": 302.5
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_7|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_7",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 300,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_7_RU.mp4",
+  "qc": "reference",
+  "seconds": 169.6,
+  "awake_seconds": 169.6
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_8|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_8",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 458,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_8_RU.mp4",
+  "qc": "reference",
+  "seconds": 229.9,
+  "awake_seconds": 229.8
+ },
+ "CH_Product_OEM_Specific|EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS|RU": {
+  "comp": "EN_CH_OEM SPECIFIC 5W30  C2/C3_9-SPECS",
+  "lang": "RU",
+  "project": "CH_Product_OEM_Specific",
+  "state": "done",
+  "frames": 500,
+  "output": "C:\\Users\\ThomasCortebeeck\\wolfoil\\video-localization\\output\\batch\\RU\\EN_CH_OEM SPECIFIC 5W30  C2_C3_9-SPECS_RU.mp4",
+  "qc": "reference",
+  "seconds": 135.5,
+  "awake_seconds": 135.9
+ }
+}

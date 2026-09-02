@@ -1,0 +1,12 @@
+{"comp":"CH_E-PULSE_5_TITLE",
+"enLayers":[{"index":1,"name":"PROPER ELECTRICAL CHARACTERISTICS Outlines","masks":11,"verts":122,"l":135.4,"t":473.85,"r":681.29,"b":586,"w":545.89,"h":112.15},
+{"index":2,"name":"PROPER ELECTRICAL CHARACTERISTICS Outlines","masks":12,"verts":175,"l":135.56,"t":633.85,"r":924.96,"b":746,"w":789.4,"h":112.15},
+{"index":3,"name":"PROPER ELECTRICAL CHARACTERISTICS Outlines","masks":19,"verts":312,"l":136.2,"t":793.85,"r":1375.97,"b":906,"w":1239.77,"h":112.15}],
+"enBounds":{"l":135.4,"t":473.85,"r":1375.97,"b":906,"w":1240.57,"h":432.15},
+"recoveredWords":"PROPER ELECTRICAL CHARACTERISTICS",
+"candidateText":"PROPER\u000dELECTRICAL\u000dCHARACTERISTICS",
+"candidateFont":"Geogrotesque-SmBdIt","candidateSize":160,
+"textRect":{"l":135.4,"t":473.85,"w":1235.94,"h":432.15},
+"outlineCommandMadeLayers":1,
+"generated":{"name":"PROPER ELECTRICAL CHARACTERISTICS Outlines","masks":42,"verts":609,"l":135.72,"t":473.85,"r":1371.33,"b":906,"w":1235.61,"h":432.15},
+"delta":{"dl":0.32,"dt":0,"dw":-4.96,"dh":0,"sizeForExactWidth":160.64}}

@@ -1,0 +1,67 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Camino",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.osaka-camino-tapout.com/camino",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": { "provider": "zenchef" }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Camino",
+      "phone": "+3232899197",
+      "website": "https://www.caminoantwerp.com",
+      "description": "Casual Asian small-plates restaurant in central Antwerp serving small and large sharing dishes with Korean/Vietnamese influences; lively no-nonsense atmosphere and a large summer terrace. Part of the Osaka / Camino / Tap Out group.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": { "provider": "zenchef" }
+    },
+    "restaurant": {
+      "name": "Camino",
+      "lat": 51.2170851,
+      "lng": 4.3968516,
+      "priceTier": 2,
+      "address": "Muntstraat 4, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Toegankelijk Aziatisch deelrestaurant in het centrum van Antwerpen. De chefs serveren kleine en grote deelgerechten met Koreaanse en Vietnamese invloeden. Levendige, ongedwongen sfeer en een groot zonneterras in de zomer.",
+      "descriptionEn": "Camino's chefs serve a variety of small and large sharing plates with Korean/Vietnamese influences. Expect a lively no-nonsense atmosphere and a large sun-bathed terrace during the summer months. Vegan options available.",
+      "foodTypes": ["asian", "vietnamese", "korean", "vegan"],
+      "themeTags": ["lively", "casual", "terrace", "sharing"]
+    },
+    "imageSourceUrls": [
+      "https://weur-cdn.menukaart.menu/storage/media/company_images/61256661/conversions/thumbnail.jpg"
+    ],
+    "funFact": "Camino is one of a trio of Antwerp venues from the same operators, sitting alongside natural-wine bar Osaka and Tap Out.",
+    "priceBand": "€€",
+    "openingHours": {
+      "tue": "12:00-15:00,17:00-21:00",
+      "wed": "12:00-15:00,17:00-21:00",
+      "thu": "12:00-15:00,17:00-21:00",
+      "fri": "12:00-15:00,18:00-22:00",
+      "sat": "12:00-15:00,18:00-22:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Cucumber salad", "dietary": ["vegan"] },
+        { "name": "Crudo" }
+      ],
+      "main": [
+        { "name": "Banh mi with tofu", "dietary": ["vegetarian"] },
+        { "name": "Banh mi with pork" },
+        { "name": "Rijst yaki" }
+      ],
+      "dessert": []
+    },
+    "googleRating": { "value": 4.4, "count": 883 },
+    "notes": "PREMISE MISMATCH: operator listed Camino under 'Spanish/tapas' but the real venue at Muntstraat 4 is ASIAN (Korean/Vietnamese) small plates + natural wine (confirmed osaka-camino-tapout.com, Yelp, RestaurantGuru). foodTypes reflect actual cuisine. Booking via Zenchef web widget (group-wide); Camino's exact rid/bookingUrl not confirmed. capacityMax + accessibility flags omitted (unconfirmed)."
+  },
+  "axisScores": {
+    "active_calm": { "value": -0.3, "confidence": 0.6, "rationale": "lively, casual, no-nonsense spot with buzzy terrace; leans active but not high-energy" },
+    "handson_spectator": { "value": 0.6, "confidence": 0.7, "rationale": "food is served; diner is a spectator, no participation" },
+    "novelty_comfort": { "value": -0.2, "confidence": 0.5, "rationale": "Asian fusion small plates, mildly novel but approachable and familiar in format" },
+    "heady_sensory": { "value": 0.5, "confidence": 0.6, "rationale": "flavour-forward, fresh, indulgent sharing plates; sensory over cerebral" },
+    "lively_intimate": { "value": -0.5, "confidence": 0.7, "rationale": "described as lively with a large social terrace; loud/buzzy rather than intimate" }
+  }
+}

@@ -1,0 +1,255 @@
+name: Playwright Monitor
+
+on:
+  schedule:
+    - cron: '0 6 * * *'   # daily 06:00 UTC
+  workflow_dispatch:
+    inputs:
+      triggered_by:
+        description: 'Who triggered this run (shown in Slack alert)'
+        required: false
+        default: 'manual'
+
+permissions:
+  contents: read
+  id-token: write   # required for Workload Identity → Secret Manager
+
+env:
+  PROJECT_ID: kidsnovel-6080e
+  WORKLOAD_IDENTITY_PROVIDER: projects/633811229890/locations/global/workloadIdentityPools/github-pool/providers/github-provider
+  SERVICE_ACCOUNT: github-actions@kidsnovel-6080e.iam.gserviceaccount.com
+
+jobs:
+  test-prod:
+    name: Smoke tests — prod
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CI: true
+    steps:
+      - uses: actions/checkout@v5
+
+      - id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ env.WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ env.SERVICE_ACCOUNT }}
+
+      - id: secrets
+        uses: google-github-actions/get-secretmanager-secrets@v2
+        with:
+          secrets: |-
+            PLAYWRIGHT_TEST_EMAIL:projects/${{ env.PROJECT_ID }}/secrets/PLAYWRIGHT_TEST_EMAIL/versions/latest
+            PLAYWRIGHT_TEST_PASSWORD:projects/${{ env.PROJECT_ID }}/secrets/PLAYWRIGHT_TEST_PASSWORD/versions/latest
+            MONITORING_API_SECRET:projects/${{ env.PROJECT_ID }}/secrets/MONITORING_API_SECRET/versions/latest
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --prefer-offline
+
+      - name: Install Playwright browsers
+        run: npx playwright install chromium --with-deps
+
+      - name: Run Playwright (prod)
+        id: pw-prod
+        env:
+          PLAYWRIGHT_TEST_EMAIL: ${{ steps.secrets.outputs.PLAYWRIGHT_TEST_EMAIL }}
+          PLAYWRIGHT_TEST_PASSWORD: ${{ steps.secrets.outputs.PLAYWRIGHT_TEST_PASSWORD }}
+        run: |
+          npx playwright test \
+            --config=tests/playwright/playwright.config.ts \
+            --project=prod \
+            --reporter=list,json \
+            2>&1 | tee pw-prod.log
+          echo "exit_code=${PIPESTATUS[0]}" >> $GITHUB_OUTPUT
+        continue-on-error: true
+
+      - name: Parse results and post to monitoring API
+        if: always()
+        env:
+          MONITORING_API_SECRET: ${{ steps.secrets.outputs.MONITORING_API_SECRET }}
+          TRIGGERED_BY: ${{ github.event.inputs.triggered_by || 'cron' }}
+        run: |
+          node -e "
+            const fs = require('fs');
+            const raw = fs.existsSync('playwright-results.json') ? JSON.parse(fs.readFileSync('playwright-results.json', 'utf8')) : null;
+
+            let tests = [];
+            let passed = 0;
+            let failed = 0;
+            let duration_ms = 0;
+
+            if (raw && raw.suites) {
+              const flatten = (suites) => {
+                for (const s of suites) {
+                  for (const spec of (s.specs || [])) {
+                    for (const t of (spec.tests || [])) {
+                      const ok = t.results?.every(r => r.status === 'passed');
+                      const result = t.results?.[0];
+                      tests.push({
+                        name: (s.title ? s.title + ' > ' : '') + spec.title,
+                        passed: !!ok,
+                        duration_ms: result?.duration || 0,
+                        error: ok ? undefined : (result?.error?.message || result?.errorMessage || 'Failed'),
+                      });
+                      if (ok) passed++; else failed++;
+                      duration_ms += result?.duration || 0;
+                    }
+                  }
+                  if (s.suites) flatten(s.suites);
+                }
+              };
+              flatten(raw.suites);
+            }
+
+            const status = failed === 0 ? 'pass' : passed === 0 ? 'fail' : 'partial';
+            const payload = {
+              environment: 'prod',
+              triggered_by: process.env.TRIGGERED_BY || 'cron',
+              status, tests, passed, failed, duration_ms,
+            };
+
+            fetch('https://kidsnovel-gateway-633811229890.europe-west1.run.app/api/admin/monitoring/runs', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'X-Monitoring-Secret': process.env.MONITORING_API_SECRET,
+              },
+              body: JSON.stringify(payload),
+            }).then(r => r.json()).then(d => {
+              console.log('Posted prod results:', JSON.stringify(d));
+              process.exit(0);
+            }).catch(e => {
+              console.error('Failed to post prod results:', e.message);
+              process.exit(0);
+            });
+          "
+
+      - name: Upload Playwright report (prod)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-prod
+          path: playwright-report/
+          retention-days: 7
+
+  test-dev:
+    name: Smoke tests — dev
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CI: true
+    steps:
+      - uses: actions/checkout@v5
+
+      - id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ env.WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ env.SERVICE_ACCOUNT }}
+
+      - id: secrets
+        uses: google-github-actions/get-secretmanager-secrets@v2
+        with:
+          secrets: |-
+            PLAYWRIGHT_TEST_EMAIL:projects/${{ env.PROJECT_ID }}/secrets/PLAYWRIGHT_TEST_EMAIL/versions/latest
+            PLAYWRIGHT_TEST_PASSWORD:projects/${{ env.PROJECT_ID }}/secrets/PLAYWRIGHT_TEST_PASSWORD/versions/latest
+            MONITORING_API_SECRET:projects/${{ env.PROJECT_ID }}/secrets/MONITORING_API_SECRET/versions/latest
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --prefer-offline
+
+      - name: Install Playwright browsers
+        run: npx playwright install chromium --with-deps
+
+      - name: Run Playwright (dev)
+        id: pw-dev
+        env:
+          PLAYWRIGHT_TEST_EMAIL: ${{ steps.secrets.outputs.PLAYWRIGHT_TEST_EMAIL }}
+          PLAYWRIGHT_TEST_PASSWORD: ${{ steps.secrets.outputs.PLAYWRIGHT_TEST_PASSWORD }}
+        run: |
+          npx playwright test \
+            --config=tests/playwright/playwright.config.ts \
+            --project=dev \
+            --reporter=list,json \
+            2>&1 | tee pw-dev.log
+          echo "exit_code=${PIPESTATUS[0]}" >> $GITHUB_OUTPUT
+        continue-on-error: true
+
+      - name: Parse results and post to monitoring API
+        if: always()
+        env:
+          MONITORING_API_SECRET: ${{ steps.secrets.outputs.MONITORING_API_SECRET }}
+          TRIGGERED_BY: ${{ github.event.inputs.triggered_by || 'cron' }}
+        run: |
+          node -e "
+            const fs = require('fs');
+            const raw = fs.existsSync('playwright-results.json') ? JSON.parse(fs.readFileSync('playwright-results.json', 'utf8')) : null;
+
+            let tests = [];
+            let passed = 0;
+            let failed = 0;
+            let duration_ms = 0;
+
+            if (raw && raw.suites) {
+              const flatten = (suites) => {
+                for (const s of suites) {
+                  for (const spec of (s.specs || [])) {
+                    for (const t of (spec.tests || [])) {
+                      const ok = t.results?.every(r => r.status === 'passed');
+                      const result = t.results?.[0];
+                      tests.push({
+                        name: (s.title ? s.title + ' > ' : '') + spec.title,
+                        passed: !!ok,
+                        duration_ms: result?.duration || 0,
+                        error: ok ? undefined : (result?.error?.message || result?.errorMessage || 'Failed'),
+                      });
+                      if (ok) passed++; else failed++;
+                      duration_ms += result?.duration || 0;
+                    }
+                  }
+                  if (s.suites) flatten(s.suites);
+                }
+              };
+              flatten(raw.suites);
+            }
+
+            const status = failed === 0 ? 'pass' : passed === 0 ? 'fail' : 'partial';
+            const payload = {
+              environment: 'dev',
+              triggered_by: process.env.TRIGGERED_BY || 'cron',
+              status, tests, passed, failed, duration_ms,
+            };
+
+            fetch('https://kidsnovel-gateway-633811229890.europe-west1.run.app/api/admin/monitoring/runs', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'X-Monitoring-Secret': process.env.MONITORING_API_SECRET,
+              },
+              body: JSON.stringify(payload),
+            }).then(r => r.json()).then(d => {
+              console.log('Posted dev results:', JSON.stringify(d));
+              process.exit(0);
+            }).catch(e => {
+              console.error('Failed to post dev results:', e.message);
+              process.exit(0);
+            });
+          "
+
+      - name: Upload Playwright report (dev)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-dev
+          path: playwright-report/
+          retention-days: 7

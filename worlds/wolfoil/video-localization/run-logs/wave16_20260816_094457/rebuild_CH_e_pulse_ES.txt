@@ -1,0 +1,74 @@
+REBUILD C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_ES.aep
+  CH_E-PULSE_9_TITLE [id 8428]: 1 outline solid(s) held at opacity 0 -- not rows, not rebuilt
+  outline-art comps: 10
+  CH_E-PULSE_5_TITLE  solids=3  words='PROPER ELECTRICAL CHARACTERISTICS'  EN box 135.4,473.9 1240.6x432.1
+      embedded in: EN_CH_E-PULSE LC COOLANT_5, EN_CH_E-PULSE MULTI E-ATF FLUID_5   [comp id 7403]
+      SKIP one shared title precomp serves 2 products whose ES copy differs (EN_CH_E-PULSE LC COOLANT_5: LAS CARACTERÍSTICAS ELÉCTRICAS ADECUADAS  vs  EN_CH_E-PULSE MULTI E-ATF FLUID_5: LAS CARACTERÍSTICAS)
+  CH_E-PULSE_6_TITLE  solids=3  words='GREAT
+CORROSION
+PROTECTION'  EN box 135.4,473.9 846.7x432.1
+      embedded in: EN_CH_E-PULSE LC COOLANT_6   [comp id 7425]
+      copy OVERRIDE from the sidecar (ES): 'PROTECCIÓN SUPERIOR CONTRA LA CORROSIÓN' -> 'EXCELENTE PROTECCIÓN CONTRA LA CORROSIÓN'
+      copy from 'outline_heading_copy.json :: EN_CH_E-PULSE LC COOLANT_6' :: EXCELENTE / PROTECCIÓN CONTRA / LA CORROSIÓN
+      style: font=Geogrotesque-SmBdIt size=147.199996948242 lead=175.167999267578 track=0
+      frame fit: 147 -> 147 pt   edge 1570/1912
+      rebuilt: masks=51 verts=700 effects=3  box 135.7,473.9 1318.7x453.5   dL=0.30 dT=0.00 dW=471.95 dH=21.36
+  CH_E-PULSE_7_TITLE  solids=3  words='EFFECTIVE THERMAL MANAGEMENT'  EN box 135.4,473.9 951.3x432.1
+      embedded in: EN_CH_E-PULSE LC COOLANT_7   [comp id 7447]
+      copy from 'EN_CH_E-PULSE LC COOLANT_7' :: GESTIÓN / TÉRMICA EFICAZ
+      style: font=Geogrotesque-SmBdIt size=140.800003051758 lead=167.552001953125 track=0
+      frame fit: 141 -> 141 pt   edge 1208/1912
+      rebuilt: masks=26 verts=398 effects=3  box 135.4,473.9 957.2x293.2   dL=0.00 dT=0.00 dW=5.91 dH=-138.96
+  CH_E-PULSE_8_TITLE  solids=2  words='MATERIAL COMPATIBILITY'  EN box 135.4,635.2 1034.4x270.9
+      embedded in: EN_CH_E-PULSE LC COOLANT_8   [comp id 7469]
+      copy from 'EN_CH_E-PULSE LC COOLANT_8' :: COMPATIBILIDAD DE MATERIALES
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1595/1912
+      rebuilt: masks=38 verts=465 effects=3  box 135.7,635.2 1343.7x272.1   dL=0.32 dT=-0.00 dW=309.36 dH=1.29
+  CH_E-PULSE_9_TITLE  solids=3  words='SMOOTH FRICTION PERFORMANCE'  EN box 133.8,473.9 1020.9x432.1
+      embedded in: EN_CH_E-PULSE LC COOLANT_9   [comp id 7490]
+      copy from 'EN_CH_E-PULSE LC COOLANT_9' :: EXCELENTE COMPORTAMIENTO / FRENTE A LA FRICCIÓN
+      style: font=Geogrotesque-SmBdIt size=121.599998474121 lead=121.599998474121 track=0
+      frame fit: 122 -> 122 pt   edge 1805/1912
+      rebuilt: masks=52 verts=746 effects=3  box 134.0,473.9 1555.7x206.8   dL=0.24 dT=0.00 dW=534.86 dH=-225.32
+  CH_E-PULSE_5_TITLE  solids=3  words='PROPER ELECTRICAL CHARACTERISTICS'  EN box 135.4,473.9 1240.6x432.1
+      embedded in: (nothing)   [comp id 8293]
+      SKIP no editable copy for this heading anywhere -- the importer must bind it first (needs a text layer + workbook row)
+  CH_E-PULSE_6_TITLE  solids=3  words='SUPERIOR CORROSION PROTECTION'  EN box 133.8,473.9 848.3x432.1
+      embedded in: EN_CH_E-PULSE MULTI E-ATF FLUID_6   [comp id 8327]
+      copy from the sidecar (ES), split over 3 row(s): PROTECCIÓN / SUPERIOR CONTRA / LA CORROSIÓN
+      copy from 'outline_heading_copy.json :: EN_CH_E-PULSE MULTI E-ATF FLUID_6' :: PROTECCIÓN / SUPERIOR CONTRA / LA CORROSIÓN
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1513/1912
+      rebuilt: masks=54 verts=693 effects=3  box 133.8,473.9 1263.7x462.8   dL=0.00 dT=0.00 dW=415.42 dH=30.62
+  CH_E-PULSE_7_TITLE  solids=3  words='EFFECTIVE THERMAL MANAGEMENT'  EN box 135.4,473.9 951.3x432.1
+      embedded in: EN_CH_E-PULSE MULTI E-ATF FLUID_7   [comp id 8361]
+      copy from 'EN_CH_E-PULSE MULTI E-ATF FLUID_7' :: GESTIÓN / TÉRMICA EFICAZ
+      style: font=Geogrotesque-SmBdIt size=140.800003051758 lead=167.552001953125 track=0
+      frame fit: 141 -> 141 pt   edge 1208/1912
+      rebuilt: masks=26 verts=398 effects=3  box 135.4,473.9 957.2x293.2   dL=0.00 dT=0.00 dW=5.91 dH=-138.96
+  CH_E-PULSE_8_TITLE  solids=2  words='MATERIAL COMPATIBILITY'  EN box 135.4,635.2 1034.4x270.9
+      embedded in: EN_CH_E-PULSE MULTI E-ATF FLUID_8   [comp id 8395]
+      copy from 'EN_CH_E-PULSE MULTI E-ATF FLUID_8' :: COMPATIBILIDAD DE MATERIALES
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1595/1912
+      rebuilt: masks=38 verts=465 effects=3  box 135.7,635.2 1343.7x272.1   dL=0.32 dT=-0.00 dW=309.36 dH=1.29
+  CH_E-PULSE_9_TITLE  solids=2  words='SMOOTH FRICTION PERFORMANCE'  EN box 135.4,633.9 1019.3x272.1
+      embedded in: EN_CH_E-PULSE MULTI E-ATF FLUID_9   [comp id 8428]
+      copy from the sidecar (ES), split over 2 row(s): COMPORTAMIENTO / FRENTE A LA FRICCIÓN
+      copy from 'outline_heading_copy.json :: EN_CH_E-PULSE MULTI E-ATF FLUID_9' :: COMPORTAMIENTO / FRENTE A LA FRICCIÓN
+      style: font=Geogrotesque-SmBdIt size=160 lead=160 track=0
+      frame fit: 160 -> 160 pt   edge 1746/1912
+      rebuilt: masks=43 verts=577 effects=3  box 135.7,633.9 1494.7x272.1   dL=0.32 dT=0.00 dW=475.46 dH=0.00
+SAVED C:\Users\ThomasCortebeeck\wolfoil\video-localization\ae-work\CH_e_pulse_ES__rebuild.aep  exists=true
+REBUILD-SKIP|CH_E-PULSE_5_TITLE|shared precomp, conflicting copy|one shared title precomp serves 2 products whose ES copy differs (EN_CH_E-PULSE LC COOLANT_5: LAS CARACTERÍSTICAS ELÉCTRICAS ADECUADAS  vs  EN_CH_E-PULSE MULTI E-ATF FLUID_5: LAS CARACTERÍSTICAS)
+REBUILT|CH_E-PULSE_6_TITLE|51|700|3|0.30|0.00|471.95|21.36|EXCELENTE / PROTECCIÓN CONTRA / LA CORROSIÓN|EN_CH_E-PULSE LC COOLANT_6|sidecar
+REBUILT|CH_E-PULSE_7_TITLE|26|398|3|0.00|0.00|5.91|-138.96|GESTIÓN / TÉRMICA EFICAZ|EN_CH_E-PULSE LC COOLANT_7|bound
+REBUILT|CH_E-PULSE_8_TITLE|38|465|3|0.32|-0.00|309.36|1.29|COMPATIBILIDAD DE MATERIALES|EN_CH_E-PULSE LC COOLANT_8|bound
+REBUILT|CH_E-PULSE_9_TITLE|52|746|3|0.24|0.00|534.86|-225.32|EXCELENTE COMPORTAMIENTO / FRENTE A LA FRICCIÓN|EN_CH_E-PULSE LC COOLANT_9|bound
+REBUILD-SKIP|CH_E-PULSE_5_TITLE|no bound copy|PROPER ELECTRICAL CHARACTERISTICS
+REBUILT|CH_E-PULSE_6_TITLE|54|693|3|0.00|0.00|415.42|30.62|PROTECCIÓN / SUPERIOR CONTRA / LA CORROSIÓN|EN_CH_E-PULSE MULTI E-ATF FLUID_6|sidecar
+REBUILT|CH_E-PULSE_7_TITLE|26|398|3|0.00|0.00|5.91|-138.96|GESTIÓN / TÉRMICA EFICAZ|EN_CH_E-PULSE MULTI E-ATF FLUID_7|bound
+REBUILT|CH_E-PULSE_8_TITLE|38|465|3|0.32|-0.00|309.36|1.29|COMPATIBILIDAD DE MATERIALES|EN_CH_E-PULSE MULTI E-ATF FLUID_8|bound
+REBUILT|CH_E-PULSE_9_TITLE|43|577|3|0.32|0.00|475.46|0.00|COMPORTAMIENTO / FRENTE A LA FRICCIÓN|EN_CH_E-PULSE MULTI E-ATF FLUID_9|sidecar
+SUMMARY rebuilt=8 failed=0 skipped=2

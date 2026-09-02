@@ -1,0 +1,75 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Finch",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.thefinch.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "zenchef",
+      "bookingUrl": "https://bookings.zenchef.com/results?rid=381565&pid=1001"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "The Finch Antwerpen",
+      "phone": "+32 3 544 84 82",
+      "website": "https://www.thefinch.be/",
+      "description": "Contemporary Antwerp restaurant serving an eclectic, vegetable-forward menu of Asian- and Middle-Eastern-inspired small plates designed for sharing, with a relaxed industrial-chic interior and a terrace.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "zenchef",
+        "bookingUrl": "https://bookings.zenchef.com/results?rid=381565&pid=1001"
+      }
+    },
+    "restaurant": {
+      "name": "Finch",
+      "lat": 51.2066,
+      "lng": 4.4297,
+      "priceTier": 3,
+      "address": "Vinkenstraat 1, 2018 Antwerp",
+      "descriptionEn": "Contemporary restaurant with a fresh, eclectic and innovative kitchen leaning heavily on vegetables. The menu blends Asian and Middle-Eastern influences and is built around a sharing concept so guests taste several dishes. Plenty of vegetarian options. The interior is industrial-chic and approachable, with a terrace.",
+      "foodTypes": ["asian", "middle_eastern", "vegetarian"],
+      "themeTags": ["sharing", "cozy"]
+    },
+    "imageSourceUrls": [
+      "https://www.thefinch.be/images/index_01.jpg",
+      "https://www.thefinch.be/images/index_03.jpg",
+      "https://www.thefinch.be/images/index_05.jpg"
+    ],
+    "funFact": "The restaurant sits on Vinkenstraat, which is literally 'Finch Street' in Dutch (a 'vink' is a finch) - the almost-certain origin of the name Finch.",
+    "priceBand": "€€€",
+    "openingHours": {},
+    "notes": "Booking: Zenchef web widget (rid=381565) linked on official site and Gault&Millau; standard Zenchef reservations take no upfront payment, so bookableOnline=true / upfrontPayment=false - but a card guarantee on peak slots was not verifiable, admin to confirm. Cuisine: Asian + Middle-Eastern fusion sharing concept, vegetable-forward, many vegetarian options; 'middle_eastern' is a NEW food_types cuisine token (not in existing vocab list) - admin verify/normalize. priceTier=3 / priceBand=€€€ inferred from Gault&Millau a-la-carte menus of €40 and €60; no exact per-dish average confirmed. Hours: Gault&Millau lists Tue-Sat Lunch & Dinner, Mon & Sun Closed, but exact clock times were not published (official site is image-based) - openingHours left empty, admin to fill times. lat/lng are APPROXIMATE for Vinkenstraat 1, 2018 Antwerp (Zurenborg) - verify/geocode. Rating: Tripadvisor ~4.4/5 (ranked ~#337 of 1,432 Antwerp); no confirmed Google rating value+count, googleRating omitted. gameMenu omitted - no specific Finch dish names could be confirmed from public sources. No accessibility_flags confirmed - omitted. Email not published publicly."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.2,
+      "confidence": 0.5,
+      "rationale": "Described as relaxed, cozy and approachable dining rather than high-energy; sharing format keeps it social but not loud/active."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Full-service restaurant; food is prepared and served, no guest participation."
+    },
+    "novelty_comfort": {
+      "value": -0.4,
+      "confidence": 0.55,
+      "rationale": "Eclectic, innovative Asian/Middle-Eastern fusion sharing menu leans experimental rather than familiar comfort food."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.55,
+      "rationale": "Flavour-forward, vegetable-driven sharing plates emphasise taste and indulgence over cerebral experience."
+    },
+    "lively_intimate": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Social sharing concept with a terrace and 'everyone welcome' vibe leans mildly lively, tempered by a cozy interior."
+    }
+  }
+}

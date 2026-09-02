@@ -1,0 +1,19 @@
+{
+  "ad_account_id": "TEST_ACCOUNT",
+  "page_id": "TEST_PAGE",
+  "instagram_user_id": "TEST_IG",
+  "default_objective": "OUTCOME_TRAFFIC",
+  "default_optimization_goal": "LANDING_PAGE_VIEWS",
+  "default_billing_event": "IMPRESSIONS",
+  "campaign_daily_budget_cents": 5000,
+  "default_targeting": {
+    "geo_locations": {"countries": ["BE"]},
+    "locales": [5, 19],
+    "age_min": 28,
+    "age_max": 45
+  },
+  "default_special_ad_categories": [],
+  "campaign_id": null,
+  "ad_set_id": null,
+  "bootstrapped_at": null
+}

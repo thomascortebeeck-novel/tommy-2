@@ -1,0 +1,11 @@
+=== BASELINE: old 8px margin ===
+CH_Product_Coolant_Gear      DE        80       0       29      0   214s
+totals: accent-leading=40, applied=80, box-clipped=0, chapter-uniform=3, font-substituted=0, frame-clipped=0, frame-deep-shrunk=0, missed=0, overflow=29, overflow_lines=29, paint-failed=0, paint-swapped=0, row-forced=4, row-gap=0, row-mismatch=8, shape-wide=0, shrunk=9, word-broken=0
+1 PROBLEM(S) -- do not render until these are answered:
+  CH_Product_Coolant_Gear DE: 8 layers do not occupy the EN design's rows
+
+=== RESTORE: new 3.5% margin ===
+CH_Product_Coolant_Gear      DE        80       0       29      0   173s
+totals: accent-leading=40, applied=80, box-clipped=0, chapter-uniform=3, font-substituted=0, frame-clipped=0, frame-deep-shrunk=0, missed=0, overflow=29, overflow_lines=29, paint-failed=0, paint-swapped=0, row-forced=3, row-gap=0, row-mismatch=8, shape-wide=0, shrunk=11, word-broken=0
+1 PROBLEM(S) -- do not render until these are answered:
+  CH_Product_Coolant_Gear DE: 8 layers do not occupy the EN design's rows
