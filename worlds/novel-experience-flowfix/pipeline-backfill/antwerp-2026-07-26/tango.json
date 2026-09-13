@@ -1,0 +1,46 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Tango",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://tangoantwerp.com/restaurant/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "zenchef",
+      "bookingUrl": "https://bookings.zenchef.com/shop?rid=372019"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Tango",
+      "website": "https://tangoantwerp.com",
+      "description": "Neighborhood restaurant and bar sharing a neoclassical corner on Antwerp's Sint-Paulusplaats. Seasonal, produce-led 'less is more' cooking (hand-rolled pasta, fire-touched vegetables) with an in-house bakery and a low-intervention, high-character wine list. The bar next door serves fresh-ingredient cocktails.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "zenchef",
+        "bookingUrl": "https://bookings.zenchef.com/shop?rid=372019"
+      }
+    },
+    "restaurant": {
+      "name": "Tango",
+      "lat": 51.2249538,
+      "lng": 4.4007023,
+      "address": "Sint-Paulusplaats, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Buurtrestaurant en bar op de neoklassieke hoek van het Antwerpse Sint-Paulusplaats. Seizoensgebonden, productgedreven keuken volgens het 'less is more'-principe: handgerolde pasta, gegrilde groenten en verse ingredienten, met een eigen bakkerij en een low-intervention wijnkaart. De bar ernaast schenkt cocktails met verse ingredienten.",
+      "descriptionEn": "Neighborhood restaurant and bar on the neoclassical corner of Antwerp's Sint-Paulusplaats. Seasonal, produce-led 'less is more' cooking: hand-rolled pasta, fire-touched vegetables and salt-kissed ingredients, backed by an in-house bakery and a low-intervention wine list. The adjoining bar mixes fresh-ingredient cocktails.",
+      "themeTags": ["seasonal", "neighborhood", "bar", "natural-wine", "bakery"]
+    },
+    "priceBand": "€€",
+    "notes": "PREMISE MISMATCH: operator labelled Tango as 'Argentinian/steak' but the real, currently-operating venue at Sint-Paulusplaats (tangoantwerp.com) is a seasonal produce-led neighborhood restaurant + cocktail bar with in-house bakery and natural wine (confirmed via tangoantwerp.com, Le Fooding). No steak/parrilla/Argentinian signal found. Opened by Sebastien De Boeck (ex-Le Pristine Cafe) and Aram Mondt (ex-Osaka). foodTypes OMITTED: actual cuisine (seasonal European/Italian-leaning pasta) has no exact skill-vocab cuisine token; do not guess. accessibilityFlags omitted (unconfirmed). Address = Sint-Paulusplaats (Le Fooding lists no. 26 for the bar side; restaurant sits side-by-side; exact restaurant house number not confirmed). lat/lng from Le Fooding (bar entrance, approximate). priceBand estimated. Opening hours not reliably confirmed (reportedly Wed-Sat) -> omitted. Booking confirmed = Zenchef web widget (rid=372019, sdk.zenchef.com) on the /restaurant page; standard Zenchef flow takes no upfront payment. Note: a separate US 'Tango Argentinian Steakhouse' (tangorest.com) and a Hong Kong Bistrochat listing exist but are NOT this Antwerp venue. If the operator truly meant an Argentinian steakhouse, the closest Antwerp match is the unrelated 'Argentinian Steakhouse', De Keyserlei 47 - needs human confirmation of intended venue."
+  },
+  "axisScores": {
+    "active_calm": { "value": 0.2, "confidence": 0.4, "rationale": "described as low-pressure neighborhood dining; leans calm/relaxed but adjoining bar adds some energy" },
+    "handson_spectator": { "value": 0.6, "confidence": 0.7, "rationale": "food and drinks are served; diner is a spectator, no participation" },
+    "novelty_comfort": { "value": -0.1, "confidence": 0.4, "rationale": "seasonal 'less is more' cooking and natural wine are mildly distinctive but approachable and familiar in format" },
+    "heady_sensory": { "value": 0.4, "confidence": 0.5, "rationale": "produce-led, flavour- and ingredient-forward cooking; sensory over cerebral" },
+    "lively_intimate": { "value": -0.2, "confidence": 0.4, "rationale": "buzzy corner spot with a cocktail bar next door, but restaurant framed as low-pressure; mildly lively" }
+  }
+}

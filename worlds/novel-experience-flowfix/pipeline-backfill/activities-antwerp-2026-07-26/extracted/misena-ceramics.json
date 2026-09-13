@@ -1,0 +1,107 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "Misena Ceramics",
+    "city": "Antwerpen",
+    "sourceUrl": "https://misena-ceramics.com/pages/keramiekworkshops",
+    "status": "needs_review",
+    "bookableOnline": true,
+    "upfrontPayment": true,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "shopify",
+      "bookingUrl": "https://misena-ceramics.com/collections/workshop"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Misena Ceramics",
+      "phone": "+32479187607",
+      "whatsapp": "+32479187607",
+      "email": "misenaceramics@gmail.com",
+      "website": "https://misena-ceramics.com",
+      "description": "Keramiekatelier in Antwerpen (Deurne) met open pottenbak-workshops op de draaischijf, lessenreeksen, privéworkshops en een eigen collectie.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "shopify",
+        "bookingUrl": "https://misena-ceramics.com/collections/workshop"
+      }
+    },
+    "activity": {
+      "name": "Workshop Draaien - Initiatie Pottenbakken (2u)",
+      "lat": 51.2287906,
+      "lng": 4.4492408,
+      "priceTier": 3,
+      "durationMin": 120,
+      "capacityMin": 1,
+      "capacityMax": 6,
+      "indoorOutdoor": "indoor",
+      "weatherSensitive": false,
+      "language": "nl",
+      "address": "Van Rossumstraat 25, 2100 Antwerpen (Deurne-Noord)",
+      "descriptionNl": "Tijdens deze introductieworkshop van 2 uur zet je de eerste stappen als pottenbakker. In een kleine en gezellige groep van maximaal 6 personen krijg je persoonlijke begeleiding en leer je de basis van het draaien op de draaischijf, van het centreren van de klei tot het vormen van je eerste kommetje of kopje. Inclusief 2 handgemaakte stuks (klaar na 6 à 8 weken), warme dranken en een kleine versnapering bij aankomst.",
+      "descriptionEn": "In this 2-hour introductory workshop you take your first steps as a potter. In a small, cosy group of maximum 6 people you get personal guidance and learn the basics of throwing on the wheel, from centring the clay to shaping your first bowl or cup. Includes 2 handmade pieces (ready in 6-8 weeks), hot drinks and a small snack on arrival.",
+      "accessibilityFlags": [],
+      "themeTags": ["cozy", "creative", "craft"],
+      "categories": [
+        { "category": "pottery", "weight": 1.0 },
+        { "category": "arts_crafts", "weight": 0.8 },
+        { "category": "workshop", "weight": 0.7 }
+      ]
+    },
+    "imageSourceUrls": [
+      "https://cdn.shopify.com/s/files/1/0523/8259/7301/files/workshop-draaien-2u-deposit-6539706.jpg",
+      "https://cdn.shopify.com/s/files/1/0523/8259/7301/files/workshop-draaien-2u-deposit-7716362.jpg",
+      "https://cdn.shopify.com/s/files/1/0523/8259/7301/files/workshop-draaien-2u-deposit-2416643.jpg"
+    ],
+    "funFact": "Je twee handgemaakte stukken gaan na de workshop de oven in en zijn pas 6 à 8 weken later klaar om op te halen - pottenbakken vraagt geduld.",
+    "priceBand": "€€€",
+    "openingHours": {},
+    "googleRating": null,
+    "phobiaAttributes": [],
+    "groupSize": {
+      "min": 1,
+      "max": 6,
+      "couplesOk": true,
+      "note": "Per-persoon online geboekt (€75 pp); een duo van 2 past probleemloos in een open sessie. Max 6 per workshop; let op resterende plaatsen voor je meerdere personen toevoegt."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 24,
+      "shortNoticeOk": true,
+      "note": "Boek een van de aangeboden sessiedata online; populaire data (bestseller) raken op, dus vroeg boeken aangeraden."
+    },
+    "availability": {
+      "type": "scheduled_sessions",
+      "sessionCalendarUrl": "https://misena-ceramics.com/collections/workshop",
+      "note": "Elke sessie is een aparte Shopify-listing met een vaste datum en een beperkt aantal plaatsen als voorraad. Open workshops in de catalogus: Workshop Draaien 2u €75, Draaien met donkere klei 2u €75, Ontwerp je eigen mok 2,5u €65, Masterclass Porselein 2u €85 (uitverkocht), Kids & Clay. Lessenreeksen: 3 sessies €195, Draaien & schilderen 2x2u €105. Concrete datums niet als vaste lijst geëxtraheerd - staan per product op de collectiepagina."
+    },
+    "notes": "Booking = Shopify checkout, dus VOORAF BETALEN (upfrontPayment: true) - bevestig of dit binnen het geen-vooruitbetaling-criterium valt; beeldbestandsnamen bevatten 'deposit' wat op een aanbetaling kan wijzen. Taal: alle communicatie in het Nederlands (language: nl); Engelstalige begeleiding niet bevestigd op de site. Google-rating niet gevonden op de site (ze vragen wel actief om Google-reviews) - laten verifiëren. accessibilityFlags weggelaten: rolstoeltoegankelijkheid niet vermeld; wel opmerking dat parkeren in omliggende straten max 2u is. Privéworkshops (verjaardag/teambuilding) 2-4p €115pp, 5-6p €95pp, of €450 voor 2u; op weekavonden/weekends €450 of €75pp bij groep van 6 - deze lopen via mail, niet online. Categories/themeTags zijn afgeleid (geen expliciete vocab-lijst in taak)."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Draaien op de schijf is rustig, meditatief en repetitief; kleine begeleide groep, geen fysieke intensiteit."
+    },
+    "handson_spectator": {
+      "value": -0.9,
+      "confidence": 0.9,
+      "rationale": "Volledig participatief: je centreert en vormt zelf de klei met eigen handen, tastbaar resultaat mee naar huis."
+    },
+    "novelty_comfort": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Nieuw ambacht voor de meeste beginners en een ongewone doe-ervaring, maar in een laagdrempelig introductieformaat."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Sterk tactiel en zintuiglijk: natte klei, textuur, hands-on maken boven cerebrale inhoud."
+    },
+    "lively_intimate": {
+      "value": 0.7,
+      "confidence": 0.8,
+      "rationale": "Kleine, gezellige groep van max 6 met persoonlijke begeleiding; intiem atelier, niet druk of luidruchtig."
+    }
+  }
+}

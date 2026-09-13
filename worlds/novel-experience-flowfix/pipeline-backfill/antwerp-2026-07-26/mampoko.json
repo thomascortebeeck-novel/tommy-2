@@ -1,0 +1,96 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Mampoko",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://mampoko.be",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "phone": "+3232577710",
+      "email": "mampokoantwerpen@gmail.com",
+      "reservationUrl": "https://mampoko.be/contact-reservatie",
+      "note": "Official reservation page (Squarespace) shows no online booking widget in fetched markup; it directs parties >6 to phone and otherwise implies walk-in/phone. A JS-embedded widget cannot be fully ruled out from static fetch."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Mampoko",
+      "phone": "+3232577710",
+      "email": "mampokoantwerpen@gmail.com",
+      "website": "https://mampoko.be",
+      "description": "Belgian brasserie on the Amerikalei serving breakfast, lunch and dinner continuously all day, with a warm interior decorated in Congolese culture and African artwork.",
+      "bookingChannel": "phone",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://mampoko.be/contact-reservatie"
+      }
+    },
+    "restaurant": {
+      "name": "Mampoko",
+      "lat": 51.2090472,
+      "lng": 4.4019774,
+      "priceTier": 2,
+      "address": "Amerikalei 8, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Belgische brasserie aan de Amerikalei, dagelijks en doorlopend open voor ontbijt, lunch en diner, met een warm interieur in Congolese sfeer.",
+      "descriptionEn": "Belgian all-day brasserie on the Amerikalei serving breakfast, lunch and dinner, with a cozy interior themed around Congolese culture and African art.",
+      "foodTypes": ["belgian", "vegetarian"],
+      "themeTags": ["cozy", "congolese-culture", "african-art", "brasserie", "all-day"]
+    },
+    "funFact": "Named and themed after Congolese culture, Mampoko decorates its walls with African artwork - a nod to the Belgian-Congolese heritage - while the kitchen serves classic Belgian brasserie fare.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "10:00-22:00",
+      "tue": "10:00-22:00",
+      "wed": "10:00-22:00",
+      "thu": "10:00-22:00",
+      "fri": "10:00-22:00",
+      "sat": "09:00-22:30",
+      "sun": "09:00-21:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Kaaskroketten (cheese croquettes)" },
+        { "name": "Garnaalkroketten (shrimp croquettes)" }
+      ],
+      "main": [
+        { "name": "Mosselen (mussels)" },
+        { "name": "Filet americain" },
+        { "name": "Steak met pepersaus (steak with peppercorn sauce)" }
+      ],
+      "dessert": []
+    },
+    "googleRating": { "value": 4.3, "count": 10906 },
+    "notes": "Cuisine is Belgian brasserie (breakfast/lunch/dinner: croquettes, mussels, steak, filet americain); the 'Congolese/African' angle is decor and cultural theme, not the food - no African/Congolese dishes confirmed, so no such food_type token added. Dishes in gameMenu are inferred from aggregator reviews (RestaurantGuru/Wheree), not an official menu - human should verify against mampoko.be/ontbijt, /lunch, /diner; dessert left empty (unconfirmed). Vegetarian options confirmed; venue states it accommodates allergies/dietary restrictions on request. Indoor only, no outdoor seating (Wheree FAQ). Wheelchair/accessibility not confirmed - omitted. Rating conflicts across sources: menuweb 4.3 (10906), RestaurantGuru ~4.8 (2364 votes); used 4.3/10906 as likely Google figure - verify. Booking: no online booking channel found (see bookingChannelDetails); >6 pax must phone; treat as phone-only until a widget is confirmed. GPS from official Google Maps link on mampoko.be."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.2,
+      "confidence": 0.5,
+      "rationale": "Relaxed all-day brasserie with a warm, inviting sit-down atmosphere; leans calm but a busy, high-traffic venue (10k+ reviews) keeps energy up."
+    },
+    "handson_spectator": {
+      "value": 0.8,
+      "confidence": 0.8,
+      "rationale": "Fully served brasserie dining; guest is a diner, no participation or hands-on element."
+    },
+    "novelty_comfort": {
+      "value": 0.3,
+      "confidence": 0.6,
+      "rationale": "Familiar Belgian comfort classics (croquettes, mussels, steak, filet americain); Congolese decor adds mild novelty but the menu is comfort-forward."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.5,
+      "rationale": "Indulgent, flavour-forward comfort food and an artwork-rich cozy interior; experience is sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.1,
+      "confidence": 0.4,
+      "rationale": "Cozy warm interior reads intimate, but a large popular all-day brasserie with breakfast bustle tips slightly toward lively."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Peerdestal",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://depeerdestal.be/en/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "tablefever",
+      "bookingUrl": "https://depeerdestal.be/en/reservations/",
+      "widgetUrl": "https://widgetv2.tablefever.com/en/iframe?id=dlZW0"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Restaurant De Peerdestal (Joca BVBA)",
+      "phone": "+3232319503",
+      "email": "info@depeerdestal.be",
+      "website": "https://depeerdestal.be/en/",
+      "description": "Long-established Franco-Belgian restaurant near the Hendrik Conscienceplein and Grote Markt in central Antwerp, opened ~31 years ago by owner Mike. Known for dry-aged meats from its own ripening cabinets, its famous tender horse steak, and lobster/fish specialties, served in a warm, historic Parisian-style room with chandeliers and red leather seats.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "tablefever",
+        "bookingUrl": "https://depeerdestal.be/en/reservations/"
+      }
+    },
+    "restaurant": {
+      "name": "De Peerdestal",
+      "lat": 51.2214,
+      "lng": 4.4012,
+      "priceTier": 3,
+      "address": "Wijngaardstraat 8, 2000 Antwerp, Belgium",
+      "descriptionEn": "Franco-Belgian restaurant in a historic building in the centre of Antwerp, walking distance from the Grote Markt. Warm, cosy Parisian atmosphere with chandeliers, red leather seats and jazz. Specialities include dry-aged meats from the house ripening cabinet, the renowned tender horse steak, and daily-fresh lobster and fish.",
+      "foodTypes": ["french", "belgian", "seafood", "fine_dining"],
+      "themeTags": ["cozy", "historic", "romantic", "parisian"]
+    },
+    "imageSourceUrls": [
+      "https://depeerdestal.be/wp-content/uploads/2025/05/DSC9567_1-300x300.jpg",
+      "https://depeerdestal.be/wp-content/uploads/2025/05/DSC9917-300x300.jpg",
+      "https://depeerdestal.be/wp-content/uploads/2025/05/DSC9646.jpg",
+      "https://depeerdestal.be/wp-content/uploads/2019/02/peerdestal-voorkant-mike-vespa-1.jpg"
+    ],
+    "funFact": "Owner Mike took over De Peerdestal about 31 years ago; the restaurant keeps its own dry-aging cabinets on site and is 'famous in town' for its tender horse steak (paardensteak) sliced from the prime rib.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "11:30-14:00,17:00-21:30",
+      "tue": "11:30-14:00,17:00-21:30",
+      "wed": "11:30-14:00,17:00-21:30",
+      "thu": "11:30-14:00,17:00-21:30",
+      "fri": "11:30-14:00,17:00-21:30",
+      "sat": "11:30-14:00,17:00-21:30",
+      "sun": "11:30-15:00,17:00-21:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Shrimp croquettes with fried parsley and tartar sauce" },
+        { "name": "Baked scallops with green asparagus and balsamic syrup" },
+        { "name": "Scampis 'De Peerdestal' au gratin with soft shrimp sauce" },
+        { "name": "Shortly baked beef fillet carpaccio with parmesan, pesto and arugula" }
+      ],
+      "main": [
+        { "name": "Tender horse steak (paardensteak) with sauce of choice" },
+        { "name": "Cote a l'os from the grill with salad and bearnaise" },
+        { "name": "Sole baked in butter" },
+        { "name": "'Folle' salad with half lobster, foie gras, scallops, prawns and scampi" }
+      ],
+      "dessert": []
+    },
+    "googleRating": { "value": 4.3, "count": 1657 },
+    "notes": "Booking is via an embedded TableFever web widget (widgetv2.tablefever.com, id dlZW0) on /reservations/; phone booking also accepted. TableFever is not in the skill's named provider list but is a real Belgian reservation widget; recorded as bookingChannel=web_widget. No deposit/prepayment indicated for standard bookings (upfrontPayment=false) - not 100% confirmed, human should verify. lat/lng approximated from address Wijngaardstraat 8, 2000 Antwerp - verify geocode. priceTier 3 / band EUR EUR EUR inferred from a la carte (mains ~EUR 35-54, monthly menu EUR 72.50, avg ~EUR 65). capacityMax unknown (omitted). accessibility_flags omitted - no wheelchair/step info found for this historic building; needs confirmation. vegetarian/vegan capability not confirmed (asparagus dishes exist but no dedicated veg/vegan menu stated) so no dietary food_types added. Dessert candidates not captured (a la carte dessert section not retrieved) - left empty for human. Google rating 4.3 / ~1657 reviews per aggregator search, not read directly from Google."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.5,
+      "confidence": 0.7,
+      "rationale": "Relaxed sit-down dining; warm, cosy, jazzy Parisian room, not a high-energy venue."
+    },
+    "handson_spectator": {
+      "value": 0.8,
+      "confidence": 0.8,
+      "rationale": "Fully served classic restaurant with no guest participation in preparation."
+    },
+    "novelty_comfort": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Traditional Franco-Belgian steak-and-seafood menu (horse steak, sole, cote a l'os); familiar comfort rather than experimental, though dry-aged program adds mild distinctiveness."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Flavour-forward, indulgent food: dry-aged meats, lobster, foie gras; sensory over cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.4,
+      "confidence": 0.55,
+      "rationale": "Marketed as warm, cosy and candlelit with intimate Parisian ambiance, though it is a busy, well-known city-centre restaurant."
+    }
+  }
+}

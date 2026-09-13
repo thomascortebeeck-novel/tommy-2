@@ -35,6 +35,7 @@ World notes last re-synced from the machine: 2026-09-02.
 | korea | `~/korea` | `~/korea/CLAUDE.md` | Korea trip Oct 2026 — Office docs, not code |
 | momento | `~/momento` | `~/momento/CLAUDE.md` | Flutter + Firebase local-event discovery app |
 | aiwebatelier | `~/aiwebatelier` | `~/aiwebatelier/CLAUDE.md` | Next.js production code; brand/spec in `~/aiwebatelier-spec`; **active front** = `~/aiwebatelier-video-studio` (`CLAUDE.md` there) |
+| video-gen | `~/video-gen` | `~/video-gen/CLAUDE.md` | AI video generation studio — React/Vite + Cloud Functions, Firebase `aiwebatelier-spine`, live at aiwebatelier-spine.web.app. Public repo. Being folded into `~/aiwebatelier` as `services/video-studio` |
 | dbt (Streamz) | `~/dbt-job` | `~/dbt-job/CLAUDE.md` | Employer dbt work — canonical checkout on `main`; index at `~/dbt/CLAUDE.md`. Rule 4 applies |
 
 (`~` = `C:\Users\ThomasCortebeeck`)

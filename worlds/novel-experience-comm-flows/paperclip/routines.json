@@ -1,0 +1,27 @@
+{
+  "company": {
+    "name": "Novel Experience",
+    "issuePrefix": "NOV",
+    "boardGatedHiring": true,
+    "goal": "Build the Novel Experience app to the PRD's Definition of Done, entirely on the Claude Max plan.",
+    "llm": {
+      "mode": "claude_cli",
+      "apiKey": null,
+      "note": "ANTHROPIC_MODE=claude_cli; CLAUDE_CODE_OAUTH_TOKEN only; ANTHROPIC_API_KEY must stay unset (PRD §17)."
+    }
+  },
+  "agents": [
+    { "name": "ceo",       "role": "Plan, decompose, hire/assign, integrate, gate, report", "adapter": "claude_local", "model": "claude-opus-4-8",         "tokenBudget": 16000 },
+    { "name": "architect", "role": "Scaffold monorepo, tooling, ESLint pg ban",            "adapter": "claude_local", "model": "claude-opus-4-8",         "tokenBudget": 12000 },
+    { "name": "backend",   "role": "API + Worker routes, auth, matching, orchestration",   "adapter": "claude_local", "model": "claude-sonnet-4-6",       "tokenBudget": 12000 },
+    { "name": "data",      "role": "schema.sql, pool, seed, Antwerp fixtures",             "adapter": "claude_local", "model": "claude-sonnet-4-6",       "tokenBudget": 8000 },
+    { "name": "frontend",  "role": "pages, components, brand, i18n",                       "adapter": "claude_local", "model": "claude-sonnet-4-6",       "tokenBudget": 12000 },
+    { "name": "qa",        "role": "Vitest unit + integration; keep suite green",          "adapter": "claude_local", "model": "claude-sonnet-4-6",       "tokenBudget": 8000 },
+    { "name": "devops",    "role": "Docker, GitHub Actions, Terraform, WIF",               "adapter": "claude_local", "model": "claude-sonnet-4-6",       "tokenBudget": 8000 },
+    { "name": "security",  "role": "Audit §11/§15 invariants in code",                     "adapter": "claude_local", "model": "claude-opus-4-8",         "tokenBudget": 6000 },
+    { "name": "verifier",  "role": "Run pnpm lint/typecheck/test, report JSON",            "adapter": "process",      "verb": "pnpm verify",              "tokenBudget": 0 }
+  ],
+  "routines": [],
+  "_archived": "Paperclip ARCHIVED by operator 2026-07-12. Routines emptied so no cron/webhook fires even if the server is accidentally started. Do not re-add. See CLAUDE.md top banner + paperclip/PAUSED.",
+  "_driverNote": "Retired. Development is human-directed; no autonomous scheduler."
+}

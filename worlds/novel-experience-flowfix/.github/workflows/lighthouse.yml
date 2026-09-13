@@ -1,0 +1,61 @@
+name: Lighthouse
+
+# NOVA-20: performance + accessibility budgets and a hard bundle-size ceiling that
+# fail the build on regressions. Runs against the production build of the web app.
+
+on:
+  # Cost policy (2026-07-17): perf/a11y budgets drift slowly — nightly +
+  # on-demand replaces the per-push/per-PR runs. The hard bundle ceiling still
+  # gates every PR via ci.yml's bundle-size job.
+  #
+  # ⚠️ BROKEN AS OF 2026-08-06 — this nightly has NEVER fired. Scheduled
+  # workflows run from the DEFAULT branch's file, and the default branch is the
+  # stale `feat/novel-experience-initial-build`, not develop as assumed in
+  # 2026-07-17. With the PR/push triggers removed, Lighthouse currently runs
+  # ONLY via workflow_dispatch. FIX: repoint the default branch to develop.
+  schedule:
+    - cron: "30 3 * * *" # nightly 03:30 UTC — inert until the default branch is develop
+  workflow_dispatch:
+
+concurrency:
+  group: lighthouse-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    name: Lighthouse · perf + a11y + bundle budget
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build web
+        run: pnpm --filter @novel/web build
+
+      # Hard gate: deterministic raw bundle-size ceiling (fails on regression).
+      - name: Bundle-size budget
+        run: node apps/web/scripts/check-bundle-budget.mjs
+
+      # Lighthouse: accessibility budget is a hard gate (error); performance and
+      # resource/timing budgets surface as warnings (CI lab numbers are noisy).
+      - name: Lighthouse CI
+        working-directory: apps/web
+        run: npx --yes @lhci/cli@0.14.0 autorun
+
+      - name: Upload Lighthouse report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-report
+          path: apps/web/.lighthouseci/
+          retention-days: 7

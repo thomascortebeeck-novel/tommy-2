@@ -1,0 +1,22 @@
+{
+  "name": "Miraeus Cocktails - Cocktail Workshop & Spirit Tastings",
+  "groupSize": {
+    "min": null,
+    "max": null,
+    "couplesOk": "unknown",
+    "note": "Site states workshops are 'suitable for small and large groups' (grote als kleine groepen) but NO minimum party size is published on any own page. Fully private/tailored, priced per person (from 25-30 EUR pp). No open/join-in or fixed public sessions that take individuals or pairs. Whether a party of 2 is accepted must be confirmed with venue before publishing."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": null,
+    "shortNoticeOk": false,
+    "note": "No online/instant booking. Booked ahead via free custom quotation: 'Send us a message and we will provide a tailor-made quote as soon as possible - include location, number of participants, date and time' or call +32 470 52 58 59. Requires arranging a date via quote back-and-forth, not spontaneous/same-day. Exact lead time not stated."
+  },
+  "availability": {
+    "type": "on_demand",
+    "sessionCalendarUrl": null,
+    "upcomingSessions": null,
+    "note": "No scheduled public sessions, no fixed timeslots, no public calendar. Workshop runs on request at an agreed date/time, either at their Meir atelier in central Antwerp or on location (Antwerp/Ghent/Brussels/Hasselt/NL). Duration 1-2h depending on formula (2/3/4 cocktails). No published opening hours."
+  },
+  "verdict": "review",
+  "reason": "Venue operates but booking is quote-only/on-request with no published minimum; party-of-2 feasibility unconfirmed - admin must verify."
+}

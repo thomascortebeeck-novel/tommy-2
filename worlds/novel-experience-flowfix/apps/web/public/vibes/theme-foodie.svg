@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="foodie vibe">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9d174d"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.3" cy="0.2" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.82" cy="0.88" r="0.6">
+      <stop offset="0" stop-color="#f9a8d4" stop-opacity="0.5"/><stop offset="1" stop-color="#f9a8d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <rect width="300" height="400" fill="url(#glowA)"/>
+  <rect width="300" height="400" fill="url(#glowB)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+    <!-- plate -->
+    <ellipse cx="150" cy="238" rx="74" ry="26"/>
+    <ellipse cx="150" cy="234" rx="46" ry="15"/>
+    <!-- steam curls -->
+    <path d="M126 186 c-8 -14 8 -20 0 -34 c-7 -12 6 -18 2 -30"/>
+    <path d="M154 178 c-8 -14 8 -20 0 -34 c-7 -12 6 -18 2 -30"/>
+    <path d="M182 186 c-8 -14 8 -20 0 -34 c-7 -12 6 -18 2 -30"/>
+    <!-- fork -->
+    <path d="M64 296 v46"/>
+    <path d="M56 296 v16 M64 296 v16 M72 296 v16"/>
+    <!-- knife -->
+    <path d="M238 296 q10 12 0 46"/>
+  </g>
+  <g fill="#ffffff" opacity="0.42">
+    <circle cx="98" cy="330" r="4"/><circle cx="206" cy="336" r="4"/><circle cx="150" cy="352" r="5"/>
+  </g>
+</svg>

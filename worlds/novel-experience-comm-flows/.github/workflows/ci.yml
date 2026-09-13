@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  # PR branches are covered by the pull_request trigger alone — also running on
+  # every branch push doubled the billed minutes per PR push (2026-07-08).
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: ["**"]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: Lint · Typecheck · Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: i18n completeness (parity · undefined · orphaned keys)
+        run: pnpm --filter @novel/web i18n:check
+
+      - name: Test
+        run: pnpm test
+
+  bundle-size:
+    name: Bundle size budget
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build web
+        run: pnpm --filter @novel/web build
+
+      - name: Check bundle budget (landing entry ≤ 110 kB gzip, total JS ≤ 950 kB raw)
+        run: pnpm --filter @novel/web bundle:check

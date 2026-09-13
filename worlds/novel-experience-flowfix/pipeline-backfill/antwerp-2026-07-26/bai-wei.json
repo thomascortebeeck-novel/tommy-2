@@ -1,0 +1,83 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Bai-Wei",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.baiweichineserestaurant.be/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone"
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Bai-Wei Chinese Restaurant",
+      "phone": "+3232566393",
+      "whatsapp": "+32483093428",
+      "website": "https://www.baiweichineserestaurant.be/",
+      "description": "Family-run Chinese noodle bar in Antwerp's Chinatown, known for traditional hand-pulled noodles made on site, roast duck, dumplings and rich broths.",
+      "bookingChannel": "phone"
+    },
+    "restaurant": {
+      "name": "Bai-Wei",
+      "lat": 51.2181,
+      "lng": 4.4256,
+      "priceTier": 1,
+      "address": "Van Wesenbekestraat 21, 2060 Antwerpen, Belgium",
+      "descriptionNl": "Familiebedrijf in het hart van de Antwerpse Chinatown dat authentieke traditionele Chinese keuken brengt. Bekend om de verse, ter plaatse met de hand getrokken noedels, geroosterde eend, dumplings en rijke bouillons.",
+      "descriptionEn": "Family-run spot in the heart of Antwerp's Chinatown serving authentic traditional Chinese cuisine. Best known for fresh hand-pulled noodles made on site, roast duck, fried dumplings and rich broths.",
+      "foodTypes": ["chinese", "asian"],
+      "themeTags": ["casual", "authentic", "family-run"]
+    },
+    "imageSourceUrls": [
+      "https://www.baiweichineserestaurant.be/wp-content/uploads/2025/08/demonstration-1.jpg"
+    ],
+    "funFact": "The noodles are hand-pulled fresh in front of guests; Bai-Wei sits on Van Wesenbekestraat, the spine of Antwerp's small Chinatown just behind Antwerpen-Centraal station and marked by the city's ceremonial Chinese gate.",
+    "priceBand": "€",
+    "openingHours": {
+      "mon": "11:00-21:00",
+      "tue": "11:00-21:00",
+      "wed": "11:00-21:00",
+      "thu": "11:00-21:00",
+      "fri": "11:00-21:00",
+      "sat": "11:00-21:00"
+    },
+    "gameMenu": {
+      "starter": [{ "name": "Fried dumplings" }],
+      "main": [
+        { "name": "Hand-pulled noodle soup with seafood" },
+        { "name": "Roast duck" }
+      ],
+      "dessert": []
+    },
+    "googleRating": { "value": 4.8, "count": 1463 },
+    "notes": "Booking constraint: NOT bookable online — no reservation widget on official site or on resto.be listing (resto.be only offers a phone/contact + take-away link, footer 'online reservations' is a generic resto.be promo, not this venue). Reservations by phone (+32 3 256 63 93) or mobile/WhatsApp (+32 483 09 34 28); busy Chinatown noodle bar, largely walk-in. No upfront payment. Sunday hours uncertain: contact page implies Mon-Sat (closed Sunday) but some aggregators list open daily 11:00-21:00 — Sunday omitted pending confirmation. lat/lng approximate from street address (Van Wesenbekestraat 21) — verify. priceTier=1/€ inferred from budget noodle-bar reviews (~€15-20 pp). Rating 4.8/1463 is Restaurant Guru (aggregating Google); TripAdvisor lists ~4.3. Vegetarian/vegan and accessibility flags NOT confirmed — omitted. Also listed as 'Noodle Bar Bai Wei' / Chinese name 百位閣. capacityMax unknown — omitted."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.1,
+      "confidence": 0.5,
+      "rationale": "Casual sit-down eatery but bustling and fast-paced; jam-packed with families, quick turnover"
+    },
+    "handson_spectator": {
+      "value": 0.5,
+      "confidence": 0.55,
+      "rationale": "Food is cooked and served; mild spectacle of noodles hand-pulled in view, but no guest participation"
+    },
+    "novelty_comfort": {
+      "value": -0.1,
+      "confidence": 0.4,
+      "rationale": "Authentic Chinatown hand-pulled noodles and duck lean slightly novel/experiential, though Chinese food is broadly familiar"
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, aromatic broths and indulgent comfort food; a sensory eating experience, not cerebral"
+    },
+    "lively_intimate": {
+      "value": -0.6,
+      "confidence": 0.6,
+      "rationale": "Loud, busy, communal no-frills noodle bar packed with families — lively rather than intimate"
+    }
+  }
+}

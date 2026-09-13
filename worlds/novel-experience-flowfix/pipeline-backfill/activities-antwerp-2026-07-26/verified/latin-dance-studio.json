@@ -1,0 +1,37 @@
+{
+  "name": "Latin Dance Studio Antwerp - Salsa & Reggaeton",
+  "groupSize": {
+    "min": 2,
+    "max": null,
+    "couplesOk": true,
+    "note": "Couples welcome. Partnerwork uses a rotating-partner system; no fixed partner required. Each person registers on Momoyoga (one as leader, one as follower). Spots per role are limited to keep classes balanced; full role -> waiting list."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": 0,
+    "shortNoticeOk": true,
+    "note": "Short-notice drop-in ONLY for Solo classes, Introduction to Salsa, and open-level Workshops via a 1-Class Pass (100 EUR) or 4 Classes Pass (50 EUR, valid 8 weeks) booked per-class on Momoyoga. The core Partnerwork (PW) weekly classes are term/series enrolment: bought as a Full Series Pass (60 EUR), joined at the start of each new series on fixed dates - NOT drop-in."
+  },
+  "availability": {
+    "type": "fixed_timeslots",
+    "days": ["mon", "tue", "wed"],
+    "timeslots": {
+      "mon": [
+        "18:45 Salsa Beginner 1 (PW)",
+        "19:50 Salsa Beginner (Solo)",
+        "21:00 Salsa Beginner 2 (PW)"
+      ],
+      "tue": [
+        "18:45 Salsa Transition to Improver (PW)",
+        "19:50 Salsa Improver (PW)",
+        "21:00 Salsa Intermediate (PW)"
+      ],
+      "wed": [
+        "19:15 Introduction to Salsa"
+      ]
+    },
+    "sessionCalendarUrl": "https://www.momoyoga.com/latindancestudio/schedule",
+    "note": "Fixed weekly evening timeslots. PW classes run as multi-week series (e.g. 'Start of a new series 4 May' Mon, '5 May' Tue). Monthly themed Workshops (Lady Styling, Body movement, Afro-Cuban, Reggaeton choreography) also offered. Reserve/register via Momoyoga."
+  },
+  "verdict": "review",
+  "reason": "Partnerwork salsa is series/term enrolment only; couples can drop into Intro/Solo/open workshops short-notice via a 1-Class or 4 Classes Pass on Momoyoga. Bookable online, no upfront-prepayment gate beyond buying a pass. Admin should scope which class types to list (drop-in-eligible only)."
+}

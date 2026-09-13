@@ -1,0 +1,8 @@
+# Terraform local state + provider cache — NEVER commit.
+# State files can contain secrets (DB passwords, connection strings); the provider
+# cache is large downloaded binaries. Provider versions are pinned via .terraform.lock.hcl (tracked).
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log

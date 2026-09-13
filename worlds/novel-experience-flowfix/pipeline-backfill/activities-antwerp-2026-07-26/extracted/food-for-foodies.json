@@ -1,0 +1,98 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "Food For Foodies",
+    "city": "Antwerp",
+    "sourceUrl": "https://www.foodforfoodies.be/en/default.aspx",
+    "status": "needs_review",
+    "bookableOnline": true,
+    "upfrontPayment": null,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "activate.me",
+      "bookingUrl": "https://www.activate.me/foodforfoodies"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Food For Foodies",
+      "phone": "+32476839113",
+      "whatsapp": null,
+      "email": null,
+      "website": "https://www.foodforfoodies.be",
+      "description": "Multicultural cooking atelier in Antwerp-Noord offering per-seat scheduled cooking workshops (world cuisines) and walk & cook tours. Cooking classes run in an atelier with a common dining table; individuals and couples can sign up for scheduled sessions.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "activate.me",
+        "bookingUrl": "https://www.activate.me/foodforfoodies"
+      }
+    },
+    "activity": {
+      "name": "Food For Foodies",
+      "lat": 51.2212381,
+      "lng": 4.4205567,
+      "priceTier": 3,
+      "durationMin": 240,
+      "capacityMin": 1,
+      "capacityMax": null,
+      "indoorOutdoor": "indoor",
+      "weatherSensitive": false,
+      "language": "nl",
+      "address": "De Coninckplein 4, 2060 Antwerp",
+      "descriptionNl": "Multicultureel kookatelier op het De Coninckplein in Antwerpen-Noord. Op vaste momenten (dinsdagavond voor diner, weekend voor lunch) kan je individueel of als koppel inschrijven voor kookworkshops rond wereldkeukens. Je kookt met de nieuwste keukentechnologie en eet samen aan een gemeenschappelijke tafel. Naast kookworkshops zijn er ook walk & cook wandelingen door de buurt.",
+      "descriptionEn": "Multicultural cooking atelier on De Coninckplein in Antwerp's North district. On a scheduled program (Tuesday evenings for dinner, weekends for lunch) individuals and couples can sign up for hands-on cooking workshops themed around world cuisines. You cook with the latest kitchen technology and eat together at a common dining table. Walk & cook tours through the neighbourhood are also offered.",
+      "accessibilityFlags": [],
+      "themeTags": ["world_cuisine", "hands_on", "social_dining", "cooking_class", "market_neighbourhood"],
+      "categories": [
+        { "category": "food", "weight": 0.9 },
+        { "category": "creative", "weight": 0.5 },
+        { "category": "culture", "weight": 0.4 }
+      ]
+    },
+    "imageSourceUrls": [
+      "https://www.foodforfoodies.be/images/bnr/home/slide-01.jpg",
+      "https://www.foodforfoodies.be/images/bnr/home/slide-02.jpg",
+      "https://www.foodforfoodies.be/images/bnr/home/slide-03.jpg",
+      "https://www.foodforfoodies.be/images/upl.events/lores/2068.jpg",
+      "https://www.foodforfoodies.be/images/upl.events/lores/2069.jpg"
+    ],
+    "funFact": "The atelier sits on De Coninckplein in Antwerp-Noord, the city's most culturally diverse neighbourhood, where food shops and small markets bring together people and cuisines from every continent.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "tue": "18:30-22:30",
+      "sat": "10:00-14:00",
+      "sun": "10:00-14:00"
+    },
+    "googleRating": null,
+    "phobiaAttributes": [],
+    "groupSize": {
+      "min": 1,
+      "max": null,
+      "couplesOk": true,
+      "note": "Individuals and couples can sign up for scheduled sessions (Tuesday dinner, weekend lunch). The 8-person minimum applies ONLY to private/tailored events (team building, family & friends), not to the scheduled program. Atelier max capacity per session not published."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 24,
+      "maxAdvanceDays": null,
+      "shortNoticeOk": true,
+      "note": "Bookable online per dated session while spots remain; sessions are published weeks ahead (Sept sessions listed in late July)."
+    },
+    "availability": {
+      "type": "scheduled_sessions",
+      "sessionCalendarUrl": "https://www.foodforfoodies.be/en/program.aspx",
+      "upcomingSessions": [
+        { "start": "2026-09-01T18:30:00+02:00", "end": "2026-09-01T22:30:00+02:00", "spotsOpen": true },
+        { "start": "2026-09-05T10:00:00+02:00", "end": "2026-09-05T14:00:00+02:00", "spotsOpen": true }
+      ],
+      "note": "Individual program: Tuesday evenings (dinner) and every weekend (lunch). Upcoming examples: 'Authentic Thai' Tue 1 Sep 2026 18:30-22:30; 'Fantastic Korean' Sat 5 Sep 2026 10:00-14:00. Themes rotate by world cuisine."
+    },
+    "notes": "Price shown as $70 per person on the EN site but this is a Belgian venue — treat as EUR 70 pp (hence priceTier 3 / €€€); confirm currency. Duration 4h inferred from listed session times (18:30-22:30 and 10:00-14:00). No public email found on the contact page; phone +32 476 839 113 and address De Coninckplein 4, 2060 Antwerp confirmed. Booking routed through activate.me (activate.me/foodforfoodies) plus the on-site scheduled program page; UPFRONT PAYMENT UNCONFIRMED — per-seat scheduled sessions via a ticketing platform very likely require prepayment, so verify before publishing (left upfrontPayment=null). capacityMax / per-session atelier size not published (capacityMin=1 confirmed by individual sign-up). indoorOutdoor set 'indoor' for the cooking atelier; the separate 'walk & cook' tours include an outdoor neighbourhood walking segment (weather-relevant) — flag if those are catalogued as the same activity. Language set 'nl' (Antwerp local program); site is fully bilingual NL/EN and serves tourists, so English sessions likely available on request — confirm. googleRating omitted (not verified; Tripadvisor listing exists but no Google star/count captured). accessibilityFlags omitted (not confirmed)."
+  },
+  "axisScores": {
+    "active_calm": { "value": -0.3, "confidence": 0.6, "rationale": "On your feet cooking for ~4h — active-ish but not strenuous; ends with a relaxed shared meal." },
+    "handson_spectator": { "value": -0.8, "confidence": 0.9, "rationale": "Core format is a hands-on cooking workshop; participants shop, prep and cook the meal themselves." },
+    "novelty_comfort": { "value": -0.4, "confidence": 0.6, "rationale": "Rotating world-cuisine themes (Thai, Korean) and unfamiliar ingredients from a multicultural market neighbourhood lean novel." },
+    "heady_sensory": { "value": 0.5, "confidence": 0.7, "rationale": "Flavour-, aroma- and taste-forward; culminates in eating a full meal together — sensory and indulgent, with a light learning element." },
+    "lively_intimate": { "value": -0.4, "confidence": 0.6, "rationale": "Social group workshop around a common dining table; lively and communal rather than private, though session sizes are modest." }
+  }
+}

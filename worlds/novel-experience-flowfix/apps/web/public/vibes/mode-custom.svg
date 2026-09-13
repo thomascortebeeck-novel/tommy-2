@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="custom evening">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#db2777"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.25" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.85" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.45"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#g)"/>
+  <rect width="400" height="260" fill="url(#glowA)"/>
+  <rect width="400" height="260" fill="url(#glowB)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.5">
+    <!-- slot one: a ticket -->
+    <path d="M64 96a14 14 0 0 0 0 44v18h96v-18a14 14 0 0 0 0-44V78H64z"/>
+    <path d="M112 82v18M112 112v14M112 138v16"/>
+    <!-- plus: build it yourself -->
+    <path d="M200 108v40M180 128h40"/>
+    <!-- slot two: fork & knife -->
+    <path d="M262 78v40a12 12 0 0 0 12 12v48M250 78v26M274 78v26"/>
+    <path d="M322 78q-18 34 0 58v42"/>
+  </g>
+  <!-- sparkle accents -->
+  <g fill="#ffffff" opacity="0.4">
+    <circle cx="352" cy="52" r="5"/><circle cx="372" cy="70" r="3"/>
+    <circle cx="40" cy="206" r="4"/><circle cx="60" cy="222" r="3"/>
+  </g>
+</svg>

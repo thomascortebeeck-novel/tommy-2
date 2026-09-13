@@ -1,0 +1,122 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "The Playground - Board Game Café",
+    "city": "Antwerp",
+    "sourceUrl": "https://www.the-playground.be/",
+    "status": "needs_review",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://www.the-playground.be/reservaties/"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "The Playground",
+      "phone": "+32 3 336 03 05",
+      "email": "info@the-playground.be",
+      "website": "https://www.the-playground.be/",
+      "description": "Board game café and game shop in Antwerp's historic centre with a lending library of nearly 500 games; 6 euro pp for unlimited play (under-12s and members free), plus specialty coffee, tea and Belgian beers.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://www.the-playground.be/reservaties/"
+      }
+    },
+    "activity": {
+      "name": "The Playground - Board Game Café",
+      "lat": 51.2212431,
+      "lng": 4.4037378,
+      "priceTier": 2,
+      "durationMin": 180,
+      "capacityMin": 1,
+      "capacityMax": 30,
+      "indoorOutdoor": "indoor",
+      "weatherSensitive": false,
+      "language": "nl",
+      "address": "Hoofdkerkstraat 7, 2000 Antwerpen",
+      "descriptionNl": "Bordspelcafé en spellenwinkel in het historische centrum van Antwerpen met een spelbibliotheek van bijna 500 spellen. Voor 6 euro pp speel je onbeperkt; kinderen onder 12 jaar en leden spelen gratis. Geniet ondertussen van specialty koffie, thee en Belgische bieren. Per reservatie wordt ongeveer drie uur voorzien.",
+      "descriptionEn": "Board game café and shop in Antwerp's historic centre with a library of nearly 500 games. Play all you like for 6 euro pp (under-12s and members free), with specialty coffee, tea and Belgian beers on hand. Each reservation covers roughly three hours.",
+      "accessibilityFlags": [],
+      "themeTags": ["cozy", "social", "casual", "games", "family_friendly"],
+      "categories": [
+        { "category": "games", "weight": 1.0 },
+        { "category": "cafe", "weight": 0.6 },
+        { "category": "social", "weight": 0.5 }
+      ]
+    },
+    "imageSourceUrls": [],
+    "funFact": "Steps from Antwerp's Cathedral of Our Lady, The Playground keeps close to 500 board games on its shelves — and children under 12 (and members) play for free.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "14:00-22:00",
+      "wed": "14:00-00:00",
+      "thu": "14:00-00:00",
+      "fri": "14:00-01:00",
+      "sat": "14:00-01:00",
+      "sun": "14:00-22:00"
+    },
+    "googleRating": null,
+    "phobiaAttributes": {
+      "heights": false,
+      "water": false,
+      "darkness": false,
+      "crowds": false,
+      "enclosed_spaces": false,
+      "loud_noise": false
+    },
+    "groupSize": {
+      "min": 1,
+      "max": 30,
+      "couplesOk": true,
+      "note": "Walk-in and individuals welcome (party of 2 fine); larger groups bookable but reviewed/confirmed by email. capacityMax 30 is an estimate."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 0,
+      "shortNoticeOk": true,
+      "note": "Same-day online booking via the reservaties widget; reservations made after 13:30 on the day itself receive a confirmation email."
+    },
+    "availability": {
+      "type": "opening_hours",
+      "openHours": {
+        "mon": "14:00-22:00",
+        "wed": "14:00-00:00",
+        "thu": "14:00-00:00",
+        "fri": "14:00-01:00",
+        "sat": "14:00-01:00",
+        "sun": "14:00-22:00"
+      }
+    },
+    "notes": "Active venue = The Playground Hoofdkerk, Hoofdkerkstraat 7, 2000 Antwerpen (confirmed on official contact page). NOTE a second location, 'The Playground Station' at Pelikaanstraat 3/1270, shows as PERMANENTLY CLOSED on RestaurantGuru — do not confuse the two. Closed Tuesdays; open the other 6 days. Booking is via an on-site reservation widget on /reservaties/ (provider not identifiable from markup — set to 'direct'; verify whether it is Zenchef/other before publish). No upfront online payment; the 6 euro games-access fee is paid on site (kids <12 and members free; membership 40 euro / half year). googleRating omitted: the only Google rating found (4.7/5, 361) belongs to the permanently-closed Station location, not this venue. imageSourceUrls empty: homepage uses a JS slider and no usable og:image was exposed — pull hero images manually from the site slider or Instagram @theplaygroundgames. accessibilityFlags omitted (unconfirmed for the historic-centre building; the wheelchair-accessible flag on RestaurantGuru refers to the closed Station site). capacityMax (30) is an estimate. Serves drinks only (specialty coffee/tea, Belgian beers) — no food menu, so no gameMenu captured."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Seated, relaxed board-gaming over drinks; calm-leaning but with social buzz on busy evenings."
+    },
+    "handson_spectator": {
+      "value": -0.7,
+      "confidence": 0.8,
+      "rationale": "Core activity is actively playing games from a ~500-title library — fully participatory, not spectator."
+    },
+    "novelty_comfort": {
+      "value": 0.2,
+      "confidence": 0.5,
+      "rationale": "Board games are a familiar, comfortable pastime, though the large library invites trying unfamiliar titles."
+    },
+    "heady_sensory": {
+      "value": -0.4,
+      "confidence": 0.6,
+      "rationale": "Strategy and thinking games are cerebral/heady rather than sensory-indulgent."
+    },
+    "lively_intimate": {
+      "value": 0.3,
+      "confidence": 0.6,
+      "rationale": "Cozy café setting geared to small groups at a table; intimate-leaning, can get livelier when full."
+    }
+  }
+}

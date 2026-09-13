@@ -1,0 +1,68 @@
+name: Infra drift check
+
+on:
+  schedule:
+    - cron: "0 8 * * *" # daily, 08:00 UTC — catches out-of-band gcloud changes
+  workflow_dispatch: {}
+
+jobs:
+  check-cloud-run-config:
+    name: Verify Cloud Run scaling/throttling matches expected config
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Authenticate to GCP (WIF — prod, read-only)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.WIF_PROVIDER_PROD }}
+          service_account: ${{ secrets.WIF_SERVICE_ACCOUNT_PROD }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Check novel-api
+        run: |
+          set -euo pipefail
+          THROTTLE=$(gcloud run services describe novel-api --project ${{ secrets.GCP_PROJECT_ID_PROD }} \
+            --region ${{ secrets.GCP_REGION_PROD }} \
+            --format="value(spec.template.metadata.annotations['run.googleapis.com/cpu-throttling'])")
+          MIN=$(gcloud run services describe novel-api --project ${{ secrets.GCP_PROJECT_ID_PROD }} \
+            --region ${{ secrets.GCP_REGION_PROD }} \
+            --format="value(spec.template.metadata.annotations['autoscaling.knative.dev/minScale'])")
+          echo "novel-api: cpu-throttling=$THROTTLE minScale=$MIN"
+          if [ -z "$THROTTLE" ]; then
+            echo "::error::could not read novel-api's cpu-throttling annotation — describe call may have failed silently."
+            exit 1
+          fi
+          if [ "$THROTTLE" = "false" ]; then
+            echo "::error::novel-api has cpu-throttling disabled (always-allocated CPU) — this caused the 2026-07-20 cost incident. Investigate and revert with: gcloud run services update novel-api --cpu-throttling"
+            exit 1
+          fi
+          if [ -n "$MIN" ] && [ "$MIN" != "0" ]; then
+            echo "::error::novel-api has min-instances=$MIN (expected 0 / unset)."
+            exit 1
+          fi
+
+      - name: Check novel-worker
+        run: |
+          set -euo pipefail
+          THROTTLE=$(gcloud run services describe novel-worker --project ${{ secrets.GCP_PROJECT_ID_PROD }} \
+            --region ${{ secrets.GCP_REGION_PROD }} \
+            --format="value(spec.template.metadata.annotations['run.googleapis.com/cpu-throttling'])")
+          MIN=$(gcloud run services describe novel-worker --project ${{ secrets.GCP_PROJECT_ID_PROD }} \
+            --region ${{ secrets.GCP_REGION_PROD }} \
+            --format="value(spec.template.metadata.annotations['autoscaling.knative.dev/minScale'])")
+          echo "novel-worker: cpu-throttling=$THROTTLE minScale=$MIN"
+          if [ -z "$THROTTLE" ]; then
+            echo "::error::could not read novel-worker's cpu-throttling annotation — describe call may have failed silently."
+            exit 1
+          fi
+          if [ "$THROTTLE" = "false" ]; then
+            echo "::error::novel-worker has cpu-throttling disabled (always-allocated CPU) — this caused the 2026-07-20 cost incident. Investigate and revert with: gcloud run services update novel-worker --cpu-throttling"
+            exit 1
+          fi
+          if [ -n "$MIN" ] && [ "$MIN" != "0" ]; then
+            echo "::error::novel-worker has min-instances=$MIN (expected 0 / unset)."
+            exit 1
+          fi

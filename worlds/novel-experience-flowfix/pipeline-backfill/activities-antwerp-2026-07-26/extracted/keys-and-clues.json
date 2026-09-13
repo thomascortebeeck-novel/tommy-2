@@ -1,0 +1,126 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "Keys & Clues (Axe Throwing)",
+    "city": "Antwerp",
+    "sourceUrl": "https://keysandclues.be/en/axe-throwing/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "bookeo",
+      "bookingUrl": "https://www.antwerpaxethrowing.be/en/reserveren/"
+    },
+    "status": "needs_review"
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Keys & Clues Escape Room (Antwerp Axe Throwing)",
+      "phone": "+32 4 93 39 83 28",
+      "whatsapp": null,
+      "email": "info@antwerpaxethrowing.be",
+      "website": "https://www.antwerpaxethrowing.be/en/",
+      "description": "Antwerp Axe Throwing, run by Keys & Clues in the heart of Antwerp, is the first venue in Belgium with interactive projected axe-throwing games. After a short briefing from an 'axepert', guests throw axes at wooden targets onto which 14 different mini-games are projected (moving and non-moving, adjustable difficulty), started via a tablet. 3 lanes, up to 6 players per lane.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "bookeo",
+        "bookingUrl": "https://www.antwerpaxethrowing.be/en/reserveren/"
+      }
+    },
+    "activity": {
+      "name": "Antwerp Axe Throwing",
+      "lat": 51.2204467,
+      "lng": 4.411445,
+      "priceTier": 2,
+      "durationMin": 60,
+      "capacityMin": 2,
+      "capacityMax": 18,
+      "indoorOutdoor": "indoor",
+      "weatherSensitive": false,
+      "language": ["nl", "en"],
+      "address": "Sint-Jacobsmarkt 36, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Interactief bijlwerpen in hartje Antwerpen bij Antwerp Axe Throwing (Keys & Clues). Na een korte uitleg van onze axepert gooi je bijlen naar houten doelen waarop 14 verschillende interactieve mini-games worden geprojecteerd, te starten via een tablet. Bewegende en niet-bewegende spelletjes met aanpasbare moeilijkheidsgraad. 3 banen, max 6 spelers per baan. De eerste en enige in Belgie met geprojecteerde bijlwerp-games. Minimumleeftijd 18 jaar.",
+      "descriptionEn": "Interactive axe throwing in the heart of Antwerp at Antwerp Axe Throwing (Keys & Clues). After a short briefing from an 'axepert', you throw axes at wooden targets onto which 14 different interactive mini-games are projected, launched via a tablet. Moving and non-moving games with adjustable difficulty. 3 lanes, max 6 players per lane. The first and only venue in Belgium with projected axe-throwing games. Minimum age 18.",
+      "accessibilityFlags": [],
+      "themeTags": ["viking", "competitive", "adrenaline", "games", "group"],
+      "categories": [
+        { "category": "axe_throwing", "weight": 1.0 },
+        { "category": "active_sport", "weight": 0.7 },
+        { "category": "games", "weight": 0.6 },
+        { "category": "team_activity", "weight": 0.5 }
+      ]
+    },
+    "imageSourceUrls": [
+      "https://www.antwerpaxethrowing.be/en/",
+      "https://keysandclues.be/en/axe-throwing/"
+    ],
+    "funFact": "Antwerp Axe Throwing is the first and only venue in Belgium where you don't just throw at a plain wooden target: 14 interactive mini-games are projected onto the target (moving and non-moving, adjustable difficulty) and launched from a tablet, so every round plays differently. House motto: 'Axe Throwing is the bacon of hobbies.'",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "closed",
+      "tue": "10:00-22:00",
+      "wed": "10:00-22:00",
+      "thu": "10:00-22:00",
+      "fri": "10:00-22:00",
+      "sat": "10:00-22:00",
+      "sun": "10:00-22:00"
+    },
+    "googleRating": null,
+    "phobiaAttributes": ["loud_noise"],
+    "groupSize": {
+      "min": 2,
+      "max": 18,
+      "couplesOk": true,
+      "note": "Axe throwing explicitly takes a party of 2: 1 lane holds 2-6 people at EUR 25 pp/hour (EUR 30 pp if booking one of the last 2 daily timeslots for only 2 people). 2-6 = 1 lane, 7-12 = 2 lanes, 13-18 = 3 lanes; groups >18 must contact the venue first. NOTE: the escape rooms (separate product) need min 3 players + prepay, so couples are limited to axe throwing."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 24,
+      "shortNoticeOk": true,
+      "note": "Online booking via Bookeo widget for future dates in a few clicks; same-day/last-minute requires a phone call (+32 4 93 39 83 28) to check availability. Invoice/bank-transfer bookings must go via email instead of the widget."
+    },
+    "availability": {
+      "type": "fixed_timeslots",
+      "days": ["tue", "wed", "thu", "fri", "sat", "sun"],
+      "timeslots": ["hourly slots 10:00-22:00, by reservation"],
+      "openHours": {
+        "tue": "10:00-22:00",
+        "wed": "10:00-22:00",
+        "thu": "10:00-22:00",
+        "fri": "10:00-22:00",
+        "sat": "10:00-22:00",
+        "sun": "10:00-22:00"
+      },
+      "provider": "bookeo",
+      "sessionCalendarUrl": "https://www.antwerpaxethrowing.be/en/reserveren/",
+      "note": "Closed Mondays; open Tue-Sun 10:00-22:00 by reservation. Sold per 1-hour session; booked into fixed hourly Bookeo timeslots (choose lane, date, time). Exact per-slot start times are managed inside the Bookeo widget (account id 425587HXRLW18369E87403) and were not enumerated from static pages; the 'last 2 timeslots' pricing exception implies discrete hourly slots ending ~21:00-22:00."
+    },
+    "notes": "PRICE: EUR 25 per person per hour (throw as often as you like within the hour); EUR 30 pp only when booking one of the last 2 daily timeslots for a party of just 2 -> priceTier 2, band EUR EUR. AGE: strict minimum 18. BOOKING: no upfront online payment observed for axe throwing (pay on site; invoice option via email) -> upfrontPayment=false, but admin should confirm inside the Bookeo widget. SAFETY: staff-supervised, closed lanes, professional axes only; no high heels/sandals/open shoes; own axes not allowed. FOOD/DRINK: no food (only chips); beer allowed in moderation, no spirits. LAT/LNG (51.2204467, 4.411445) taken from the venue's own Google Maps embed on the contact page - verify exact pin. GOOGLE RATING: not confirmed for the axe-throwing entity specifically (Keys & Clues escape-room listing shows ~4.7-4.85 Google/Tripadvisor, but that is the escape room, so left null). accessibilityFlags omitted - stairs/wheelchair access not stated on venue pages; admin to confirm. themeTags/categories use descriptive tokens (no canonical activity-category vocabulary is defined in the extraction skill)."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.8,
+      "confidence": 0.9,
+      "rationale": "Physical, adrenaline-driven axe throwing marketed to 'release your inner viking' and shed work stress; high-energy, on your feet."
+    },
+    "handson_spectator": {
+      "value": -0.9,
+      "confidence": 0.9,
+      "rationale": "Fully participatory: everyone throws axes and plays the mini-games after a short briefing; nothing to spectate."
+    },
+    "novelty_comfort": {
+      "value": -0.7,
+      "confidence": 0.8,
+      "rationale": "Novel activity most people have never done, plus a Belgium-first twist of 14 interactive projected target games; not a familiar comfort outing."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Visceral, physical and sensory - the thunk of the axe, projected visuals, competition - rather than cerebral/analytical."
+    },
+    "lively_intimate": {
+      "value": -0.6,
+      "confidence": 0.75,
+      "rationale": "Loud, social, competitive group setting (lanes of up to 6, teams, cheering); energetic rather than quiet/intimate, though a couple can book one lane."
+    }
+  }
+}

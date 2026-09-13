@@ -1,0 +1,48 @@
+{
+  "name": "admin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node --import tsx/esm ./node_modules/next/dist/bin/next dev",
+    "build": "node scripts/build-workspace-deps.mjs && node --import tsx/esm ./node_modules/next/dist/bin/next build && node scripts/post-build.mjs",
+    "start": "node --import tsx/esm ./node_modules/next/dist/bin/next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@atelier/auth": "workspace:*",
+    "@atelier/db": "workspace:^",
+    "@atelier/shared": "workspace:*",
+    "@supabase/ssr": "^0.5.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "drizzle-orm": "^0.38.0",
+    "googleapis": "^171.4.0",
+    "lighthouse": "^13.2.0",
+    "marked": "^18.0.4",
+    "nanoid": "^5.1.11",
+    "next": "15.5.7",
+    "node-vibrant": "^4.0.4",
+    "playwright": "^1.59.1",
+    "postcss": "^8.4.49",
+    "postgres": "^3.4.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "winston": "^3.19.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-config-next": "15.5.7",
+    "vitest": "^2.1.0"
+  }
+}

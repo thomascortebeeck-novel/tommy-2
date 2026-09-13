@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "activity",
+    "name": "Experience Factory Antwerp (Indoor E-Karting)",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.experience-factory.com/antwerp/",
+    "bookableOnline": true,
+    "upfrontPayment": true,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-online-booking",
+      "bookingUrl": "https://www.experience-factory.com/antwerp/e-karting/"
+    },
+    "discoveryNotes": "Europe's longest indoor electric-kart circuit (1.1 km over 3 levels, Tony Kart fleet) plus 10 other activities under one roof in south Antwerp. On-theme high-adrenaline couples/date activity. A pair books individual race slots via the 'Online Booking' widget; single races take 2 drivers fine, no group minimum. Online race booking is prepaid (upfrontPayment true) - admin to confirm cancellation terms at review; quieter slots can also be walked in.",
+    "groupSize": "Party of 2 OK - individual drivers, no min-group; book 2 seats in an open race",
+    "bookingLeadTime": "Short-notice / same-day: open-race slots bookable online same day (~48h comfortably)",
+    "availability": "Open daily; race sessions run through the day within opening hours (see /antwerp/opening-hours). Timed race slots via online booking calendar."
+  },
+  {
+    "kind": "activity",
+    "name": "Gamestate Antwerpen (Interactive Darts)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://www.gamestate.com/en/antwerpen",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-online-booking",
+      "bookingUrl": "https://www.gamestate.com/en/antwerpen/interactive-darts"
+    },
+    "discoveryNotes": "Central Antwerp arcade/bowling hall with Sir-Winston/Flight-Club-style Interactive Darts: two high-tech boards, each 2-6 players (so a couple can take one board). Playful, competitive social-darts date. Priced per board per session: 30 min EUR 19.95, 60 min EUR 27.95, 90 min EUR 39.95, 120 min EUR 54.95. Reserve a board online ('Book Now') or walk in and pay on site, no prepaid ticket required.",
+    "groupSize": "Party of 2 OK - each dartboard seats 2-6 players; one board fits a couple",
+    "bookingLeadTime": "Short-notice / same-day: reserve a board online same day or walk in",
+    "availability": "Daily during hall opening hours (see plan-your-visit-antwerpen); 30/60/90/120-min darts sessions bookable back-to-back."
+  },
+  {
+    "kind": "activity",
+    "name": "Sportoase Groot Schijn (Year-round Ice Skating)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://www.sportoase.be/nl/groot-schijn/schaatsprogramma",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone",
+    "bookingChannelDetails": {
+      "provider": "public-session-walk-in",
+      "bookingUrl": "https://www.sportoase.be/nl/groot-schijn/schaatsprogramma"
+    },
+    "discoveryNotes": "Belgium's largest/most modern indoor ice rink in Deurne (Antwerp), open the WHOLE year including summer - rare for skating. Public-skating sessions ('publiek schaatsen') are drop-in: a couple just turns up, rents skates and pays entry at the desk, no reservation or online prepayment. On-theme active/playful winter-vibe date any month. Group/private ice-rental is on request by phone; couples use the public sessions.",
+    "groupSize": "Party of 2 OK - open public skating, no group minimum",
+    "bookingLeadTime": "Short-notice / same-day: walk-in to any public session, no advance booking",
+    "availability": "Public skating sessions run year-round (incl. summer) on the published weekly schaatsprogramma; check the schaatsprogramma page for that week's session times."
+  },
+  {
+    "kind": "activity",
+    "name": "De Kraakfabriek (Escape Rooms)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://kraakfabriek.be/EN/index.html",
+    "bookableOnline": true,
+    "upfrontPayment": true,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-online-booking",
+      "bookingUrl": "https://kraakfabriek.be/EN/booking.html"
+    },
+    "discoveryNotes": "Highly-rated escape-game venue in central Antwerp (rooms incl. The Heist, The Bunker). Explicitly couple-friendly: The Heist is min 2 / optimal 4 / max 6 players, 60-min game, EN or NL, flat EUR 130 per room regardless of party size. Pick room/date/timeslot online with instant email confirmation. NOT Keys & Clues. Payment is processed online in advance (upfrontPayment true); last-minute same-day slots often available - admin to confirm free-cancel terms at review.",
+    "groupSize": "Party of 2 OK - The Heist min 2 players; flat per-room price so a couple can play alone",
+    "bookingLeadTime": "Short-notice / same-day: online slots (and last-minute spots on request) within ~48h",
+    "availability": "Fixed daily timeslots shown live on the online booking page; out-of-hours slots on request via contact."
+  },
+  {
+    "kind": "activity",
+    "name": "Total Experience Wijnegem (Indoor Neon Mini-Golf)",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://totalexperience.be/indoor-neon-golf/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-online-booking",
+      "bookingUrl": "https://totalexperience.be/indoor-neon-golf/"
+    },
+    "discoveryNotes": "Blacklight/neon indoor mini-golf (glow course full of fluorescent obstacles) at the Total Experience leisure venue near Antwerp (Wijnegem), which also has VR, shuffleboard (Shuffly), lasershooting and karaoke. Playful all-weather couples activity; NOT Bowling Planet. Reserve a neon-golf slot online via their 'reserveren' widget; pay on site, no prepaid ticket. VR arrangements alongside from EUR 25 (min age 12) if the couple wants to combine.",
+    "groupSize": "Party of 2 OK - reserve a neon-golf slot for two, no group minimum",
+    "bookingLeadTime": "Short-notice / same-day: online slot reservation same day / within ~48h",
+    "availability": "Neon golf open Wed-Sun (Mon/Tue closed). Summer (Jul-Aug): Wed 12:30-20:00, Thu/Fri 12:30-20/21:00, Sat 11:00-22:00, Sun 11:00-22:00. Timeslots via the online reserveren widget."
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Villegas",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://villegas.be",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://villegas.be"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Villegas",
+      "phone": "+32 3 846 48 17",
+      "email": "info@villegas.be",
+      "website": "https://villegas.be",
+      "description": "Neighborhood all-day Belgian brasserie in the corner building opposite Villegaspark in Berchem (Antwerp), run by owners Yo and Sam. Concrete floors with a vintage interior, coffee, local produce and drinks; open from morning coffee to evening digestif.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://villegas.be"
+      }
+    },
+    "restaurant": {
+      "name": "Villegas",
+      "priceTier": 2,
+      "address": "Uitbreidingstraat 298, 2600 Berchem (Antwerp), Belgium",
+      "descriptionNl": "Buurtgericht all-day eethuis in het hoekpand tegenover het Villegaspark in Berchem. Klassieke Belgische brasseriegerechten met focus op vlees, burgers, stoofvlees en een vaste steakdag op maandag. Ontbijt, brunch, lunch en diner in een gezellige, sfeervolle setting met bar.",
+      "descriptionEn": "Casual all-day neighborhood brasserie opposite Villegaspark in Berchem. Belgian comfort classics with a meat focus: grilled steak-frites (Monday steak day), Flemish beef stew, burgers, salads and pasta. Serves breakfast, brunch, lunch and dinner in a cozy interior with a bar.",
+      "foodTypes": ["belgian"],
+      "themeTags": ["cozy", "casual", "neighborhood", "all_day"]
+    },
+    "funFact": "Villegas opened in the corner building directly across from Villegaspark in Berchem, from which it takes its name; it was started by locals Yo and Sam, one who grew up in Berchem and one who lives there.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "09:30-21:00",
+      "tue": "09:30-21:00",
+      "wed": "09:30-21:00",
+      "thu": "09:30-21:00",
+      "fri": "09:30-22:00",
+      "sat": "09:30-22:00",
+      "sun": "09:30-21:00"
+    },
+    "gameMenu": {
+      "starter": [{ "name": "Salade" }],
+      "main": [
+        { "name": "Steak met frieten" },
+        { "name": "Vlaams stoofvlees met frieten" },
+        { "name": "Kalfsblanquette" },
+        { "name": "Burger" }
+      ],
+      "dessert": []
+    },
+    "notes": "Hours shown are kitchen hours; venue is open daily from 09:30 until close. City given as Antwerp per request; official address is in the Berchem district (postcode 2600), part of the city of Antwerp. lat/lng omitted (not confirmed) - geocode Uitbreidingstraat 298, 2600 Berchem before publish. BOOKING: official site prominently invites reservations ('Reserveren? Zie pop-up menu', food-only) via an on-site pop-up on their own Duda website; no third-party reservation iframe/script (TheFork/Zenchef/Resengo/etc.) was detectable in static HTML, so provider is set to 'direct' and should be verified - the pop-up widget could not be inspected statically. upfrontPayment set false (casual walk-in-friendly brasserie; no prepayment evidence) but confirm. DIETARY: some third-party aggregators (everybody-wommelgem, restaurantguru summaries) claim vegan/vegetarian/halal options, but the meat-focused menu and official site do not confirm these; dietary food_types OMITTED pending confirmation (halal in particular is doubtful). Salads and pasta exist but are not labeled vegetarian. gameMenu dessert left empty - no specific desserts confirmed on public menu. Ratings (aggregators, not verified Google): ~4.4/5 (RestaurantGuru), 8.6/10 with 337 reviews (nonoresto); googleRating omitted as no confirmed Google figure. accessibilityFlags omitted (unconfirmed). Owners: Yo and Sam."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Relaxed, gezellig neighborhood all-day brasserie/cafe for coffee and unhurried meals; leans calm, though larger groups and the bar add some buzz."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.8,
+      "rationale": "Fully table-served brasserie dining; guests are seated and served with no participation."
+    },
+    "novelty_comfort": {
+      "value": 0.7,
+      "confidence": 0.8,
+      "rationale": "Familiar Belgian comfort classics - steak-frites, Flemish beef stew, burgers, day dishes; recognizable, unadventurous menu."
+    },
+    "heady_sensory": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Hearty, indulgent comfort food with generous portions; sensory/indulgent rather than cerebral, but not a high-concept tasting experience."
+    },
+    "lively_intimate": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "Described as cozy and warm (intimate), but a prominent bar, all-day traffic and frequent larger groups pull it toward lively; roughly neutral."
+    }
+  }
+}

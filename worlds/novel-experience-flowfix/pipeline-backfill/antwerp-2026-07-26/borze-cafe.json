@@ -1,0 +1,100 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Borze Cafe",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.borzecafe.be/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "phone": "+32 3 336 74 79",
+      "email": "info@borzecafe.be",
+      "note": "No online booking widget on official Wix site; reservations by phone (primary) or email. No prepayment required."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Borze Cafe",
+      "phone": "+32 3 336 74 79",
+      "email": "info@borzecafe.be",
+      "website": "https://www.borzecafe.be/",
+      "description": "Former brown bar in the dead-end Borzestraat, steps from the old stock exchange, recently converted into an atmospheric bistro with authentic preserved interior: gilded ceilings, olive-green walls, hardwood floors and polished wood tables.",
+      "bookingChannel": "phone",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "phone": "+32 3 336 74 79",
+        "email": "info@borzecafe.be"
+      }
+    },
+    "restaurant": {
+      "name": "Borze Cafe",
+      "lat": 51.2196,
+      "lng": 4.4008,
+      "priceTier": 2,
+      "address": "Borzestraat 30, 2000 Antwerpen, Belgium",
+      "descriptionEn": "Atmospheric Antwerp bistro in a former brown bar, serving comforting Belgian brasserie classics, artisan charcuterie and a strong beer/cider/cocktail selection.",
+      "descriptionNl": "Sfeervolle Antwerpse bistro in een voormalig bruin cafe, met Vlaamse brasserieklassiekers, artisanale charcuterie en een sterk aanbod bier, cider en cocktails.",
+      "foodTypes": ["belgian"],
+      "themeTags": ["cozy", "atmospheric", "historic"]
+    },
+    "imageSourceUrls": [
+      "https://static.wixstatic.com/media/962f75_5a0093e799e34886be2067369220cb0f~mv2.jpg",
+      "https://static.wixstatic.com/media/962f75_bc3c9d659e8846d983f8e83be549588f~mv2.jpg",
+      "https://static.wixstatic.com/media/962f75_51a44a71f2974c6597e0e54444a1bdae~mv2.jpg"
+    ],
+    "funFact": "The cafe and its dead-end street (Borzestraat) sit steps from Antwerp's historic Handelsbeurs, the city's old commodity exchange; 'Borze' echoes the old word for the bourse/stock exchange.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "16:00-close",
+      "tue": "16:00-close",
+      "wed": "16:00-close",
+      "thu": "16:00-close",
+      "fri": "16:00-close",
+      "sat": "14:00-close",
+      "sun": "14:00-close"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Artisan charcuterie (Les Monts de Lacaune) with crispy Domestic bakery bread" },
+        { "name": "Sardines served straight in the tin" }
+      ],
+      "main": [
+        { "name": "Carbonade flamande (Flemish beef stew)" },
+        { "name": "Vol-au-vent with fries and homemade mayonnaise" }
+      ],
+      "dessert": []
+    },
+    "googleRating": { "value": 4.6 },
+    "notes": "Booking constraint NOT met for online-with-no-prepayment: official Wix one-pager has no reservation widget (no TheFork/Zenchef/Resengo); reservations are by phone or email only, so bookableOnline=false, bookingChannel=phone (email also offered). Closing times not published (site only states 'from 16:00' Mon-Fri, 'from 14:00' Sat-Sun) - openingHours end marked 'close', needs human confirmation. lat/lng are approximate for Borzestraat 30, 2000 Antwerpen - verify. priceTier/priceBand inferred from reported mains ~EUR 18-23. Google rating 4.6 per RestaurantGuru/search; review count not confirmed (omitted). foodTypes limited to confirmed 'belgian' (brasserie/cafe not in vocab); no dietary or accessibility flags confirmed - omitted. No dessert items confirmed."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.4,
+      "confidence": 0.5,
+      "rationale": "Cozy bistro / former brown bar, relaxed sit-down dining leaning calm."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Served table meal, no guest participation."
+    },
+    "novelty_comfort": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Classic Flemish comfort food (carbonade, vol-au-vent) in a familiar brasserie format."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.5,
+      "rationale": "Flavour-forward comfort food and atmospheric, indulgent interior."
+    },
+    "lively_intimate": {
+      "value": 0.4,
+      "confidence": 0.5,
+      "rationale": "Small character-filled spot in a dead-end street, intimate; bar/cocktails add some buzz."
+    }
+  }
+}

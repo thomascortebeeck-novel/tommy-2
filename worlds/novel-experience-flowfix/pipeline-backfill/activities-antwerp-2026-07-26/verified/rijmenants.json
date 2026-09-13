@@ -1,0 +1,30 @@
+{
+  "name": "Rijmenants Bloemschik Workshop",
+  "groupSize": {
+    "min": null,
+    "max": null,
+    "couplesOk": true,
+    "note": "No minimum group stated on site; garden-center bloemschik workshops sell per-person seats, so a pair can normally book 2 spots. Not explicitly confirmed — needs human check."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": null,
+    "shortNoticeOk": false,
+    "note": "Page states you must reserve in advance on the website. Sessions run on fixed calendar dates, not on demand — so ~48h short-notice booking only works if a scheduled session happens to fall in the window."
+  },
+  "availability": {
+    "type": "scheduled_sessions",
+    "sessionCalendarUrl": "https://www.rijmenants.be/activiteiten",
+    "upcomingSessions": [],
+    "note": "Bloemschik (flower-arranging) workshop 'returns regularly' with seasonal themes (Easter / autumn / Christmas). As of 2026-07-26 the events calendar lists NO upcoming bloemschik session (only summer sale + a dog-food demo) — off-season. Workshops held at the garden centres, not on demand."
+  },
+  "verdict": "review",
+  "reason": "Real venue but NOT in Antwerp city — locations are Rijmenants Massenhoven & Wuustwezel (Antwerp province, ~15km+ out); the /workshop-antwerpen URL is an SEO landing page. Flower workshop is a seasonal scheduled session (Easter/autumn/Christmas), currently none scheduled, must reserve ahead — poor fit for spontaneous couple bookings. Group-size/couples confirmation missing. Needs human decision.",
+  "sourcePages": [
+    "https://www.rijmenants.be/workshop-antwerpen",
+    "https://www.rijmenants.be/activiteiten"
+  ],
+  "phone": {
+    "massenhoven": "+3234844484",
+    "wuustwezel": "+3236696024"
+  }
+}

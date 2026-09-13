@@ -1,0 +1,91 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Standard (PAKT)",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://standardpizza.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "resengo",
+      "bookingUrl": "https://reservatie.standardpizza.be/nl"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Standard (Standard Pizza) - PHG",
+      "phone": "+3232301341",
+      "website": "https://standardpizza.be/",
+      "description": "Wood-fired, full-Italian-style pizzeria on the PAKT site (Regine Beerplein / Groen Kwartier), operated by PHG. Sourdough base, open kitchen, works as much as possible with organic unsprayed vegetables and herbs from local farmers and the PAKT rooftop garden; seasonal menu.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "resengo",
+        "bookingUrl": "https://reservatie.standardpizza.be/nl"
+      }
+    },
+    "restaurant": {
+      "name": "Standard (PAKT)",
+      "lat": 51.2003,
+      "lng": 4.4126,
+      "priceTier": 2,
+      "address": "Regine Beerplein 1, 2018 Antwerpen, Belgium",
+      "descriptionNl": "Standard Pizza bakt pizza's in full Italian style: in de houtgestookte oven, gloeiend heet op de steen, in een open keuken. Zuurdesem als basis, en zoveel mogelijk biologische, onbespoten groenten en kruiden in samenwerking met lokale boeren. Gelegen op de PAKT-site in het Groen Kwartier, met grote terrassen. Reservatie enkel voor groepen vanaf 6 personen; met minder dan 6 is reserveren niet nodig.",
+      "descriptionEn": "Standard Pizza bakes full Italian-style pizzas in a wood-fired oven on hot stone, in an open kitchen. Sourdough base and, as much as possible, organic unsprayed vegetables and herbs sourced with local farmers. Set on the PAKT site in the Groen Kwartier with large terraces. Reservations only for groups of 6+; smaller parties walk in.",
+      "foodTypes": ["italian", "pizza", "vegetarian"],
+      "themeTags": ["industrial", "sustainable", "terrace", "casual", "wood_fired"]
+    },
+    "imageSourceUrls": [
+      "https://images.squarespace-cdn.com/content/v1/652eeb6d3d37b6785fa6b337/0e51f43b-5de8-4cac-a5cf-ad23a07e9845/Standard+Pizza.jpg",
+      "https://images.squarespace-cdn.com/content/v1/652eeb6d3d37b6785fa6b337/46971be6-42ca-46c8-b323-0c18d8e27c64/standard+-+4.jpeg"
+    ],
+    "funFact": "PAKT is an urban-agriculture hub: vegetables and herbs are grown on the rooftops of the old industrial warehouses, and Standard cooks with produce from that rooftop garden and local farmers.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "12:00-14:00,17:30-21:00",
+      "tue": "12:00-14:00,17:30-21:00",
+      "wed": "12:00-14:00,17:30-21:00",
+      "thu": "12:00-14:00,17:30-21:00",
+      "fri": "12:00-14:00,17:30-21:30",
+      "sat": "17:30-21:30",
+      "sun": "17:30-21:00"
+    },
+    "gameMenu": {
+      "starter": [{ "name": "Burrata / antipasti (seasonal)" }],
+      "main": [
+        { "name": "Pizza Margherita", "dietary": ["vegetarian"] },
+        { "name": "Seasonal vegetable pizza (rooftop / local produce)", "dietary": ["vegetarian"] }
+      ],
+      "dessert": [{ "name": "Tiramisu" }]
+    },
+    "notes": "Venue confirmed = 'Standard Pizza' on the PAKT site, Regine Beerplein 1, 2018 Antwerpen (Groen Kwartier), operated by PHG. Booking: online via Resengo widget at https://reservatie.standardpizza.be/nl (Resengo is migrating to Zenchef per resengo.com), no upfront payment. IMPORTANT: online reservation is only offered for groups of 6+; parties under 6 are walk-in (terraces + indoor). Also eat-in/take-out/delivery (Deliveroo, Uber Eats). foodTypes 'italian' and 'pizza' are new cuisine tokens (not in existing vocab) added for this pizzeria; 'vegetarian' inferred from standard pizzeria veg options - not individually verified. 'vegan'/'halal' not confirmed - omitted. Coordinates approximate for PAKT/Regine Beerplein 1 (~51.2003, 4.4126) - verify. Opening hours from listing aggregators (Mon-Fri lunch 12-14 + dinner 17:30-21:00, Fri to 21:30, Sat dinner only 17:30-21:30, Sun/holidays 17:30-21:00) - confirm against official site. capacityMax, accessibility flags (wheelchair/stairs), and googleRating not confirmed - omitted. gameMenu dishes are inferred typical items, not scraped from the live menu (menu.html not parsed)."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Casual buzzy pizzeria with open kitchen and large terraces; social and moderately energetic but relaxed, not high-intensity."
+    },
+    "handson_spectator": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Food is cooked and served; diners are spectators with no participation."
+    },
+    "novelty_comfort": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Pizza is familiar comfort food; sustainable/rooftop-sourcing angle adds mild novelty but the format is recognizable."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Wood-fired, flavour-forward, seasonal indulgent food; sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.4,
+      "confidence": 0.6,
+      "rationale": "Large converted-warehouse space with big terraces on a busy hub, family-friendly and social - leans lively over intimate."
+    }
+  }
+}

@@ -27,6 +27,12 @@ Brand folder is a mining source for the [[aiwebatelier]] voice overlay.
   `aiwebatelier-spec/docs/runbooks/apphosting-repo-link-broken.md` (2026-08-26).
 
 ## Log
+- 2026-09-13 — `~/aiwebatelier-video-studio` was an **empty gitlink** in tommy-2,
+  not the 9.5M the manifest claimed. Re-vendored from `aios` @ `8119a28` (476
+  files) — the commit this note records as its last. `aios` `main` has since
+  moved to `4e5fb735`, so the copy is a snapshot, not the head. Its
+  `services/video-studio` is the hardened successor to [[video-gen]], now also
+  vendored; the overlap is deliberate and measured in that note.
 - 2026-09-02 — machine re-survey. New sibling repo `~/aiwebatelier-video-studio`
   became the active front (last commit 2026-08-26, `fix(auth): keep @types/node
   in prod deps so the admin build survives --prod`; PRs #2/#3 merged 2026-08-25

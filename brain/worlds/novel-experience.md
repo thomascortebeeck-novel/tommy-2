@@ -28,6 +28,13 @@ Postgres, Zod, Tailwind/shadcn.
   StyleguidePage) — regenerate or revert; don't leave them drifting.
 
 ## Log
+- 2026-09-13 — both worktree copies (`comm-flows`, `flowfix`) were **empty
+  gitlinks** in tommy-2 rather than the 14M/16M the manifest claimed.
+  Re-vendored from `novel-experience-new` at the commits the pointers named:
+  `02cc9b2` (`docs/go-live-complete`, 553 files) and `0646b4e`
+  (`docs/claude-md-router`, 798 files). Both are still branch heads on the
+  remote. `apps/web/.env.e2e` is held out of both by the vault's
+  `worlds/**/.env.*` rule — test-only, no loss.
 - 2026-09-02 — machine re-survey: no commits in any of the three checkouts
   since 2026-08-10. Main repo and `flowfix` clean; `comm-flows` has 2 dirty
   snapshot files.

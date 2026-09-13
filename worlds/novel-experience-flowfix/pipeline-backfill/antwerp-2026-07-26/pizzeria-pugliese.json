@@ -1,0 +1,90 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Pizzeria Pugliese",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://restaurantguru.com/Pizzeria-Pugliese-Antwerp",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "phone": "+32488226754",
+      "whatsapp": "+32488226754",
+      "whatsappUrl": "https://wa.me/32488226754",
+      "note": "No self-serve online reservation widget found. Table booking is by phone or WhatsApp; both are no-upfront-payment. 'Booking' listed as a venue feature. WhatsApp is an online messaging channel but not a bookable web platform, so bookableOnline set false."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Ristorante Pizzeria Pugliese",
+      "phone": "+32488226754",
+      "whatsapp": "+32488226754",
+      "bookingChannel": "phone",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "phone": "+32488226754",
+        "whatsapp": "+32488226754"
+      }
+    },
+    "restaurant": {
+      "name": "Ristorante Pizzeria Pugliese",
+      "lat": 51.2063786,
+      "lng": 4.3884429,
+      "priceTier": 2,
+      "address": "Gijzelaarsstraat 58, 2000 Antwerpen, Belgium",
+      "descriptionEn": "A tiny, cosy traditional Italian pizzeria in Antwerp's Zuid (South) district, serving classic Puglia-style pizza, pasta and lasagna. Known for friendly service and authentic wood-fired pizzas.",
+      "descriptionNl": "Een klein, gezellig traditioneel Italiaans pizzeria in het Antwerpse Zuid, met klassieke pizza's, pasta en lasagne in Apulische stijl. Gekend voor vriendelijke bediening en authentieke pizza's.",
+      "foodTypes": ["italian", "pizza"],
+      "themeTags": ["cozy", "traditional"]
+    },
+    "funFact": "The name 'Pugliese' points to Puglia, the heel of Italy's boot, whose culinary tradition the kitchen draws on.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "12:00-14:30,18:00-21:30",
+      "tue": "closed",
+      "wed": "12:00-14:30,18:00-21:30",
+      "thu": "12:00-14:30,18:00-21:30",
+      "sun": "18:00-21:30"
+    },
+    "gameMenu": {
+      "main": [
+        { "name": "Pizza Margherita" },
+        { "name": "Lasagna" }
+      ],
+      "dessert": [
+        { "name": "Tiramisu" }
+      ]
+    },
+    "googleRating": { "value": 4.8, "count": 158 },
+    "notes": "Sources: RestaurantGuru (aggregate ~Google), web search. UNCERTAIN/UNCONFIRMED: (1) Friday & Saturday opening hours were truncated in the source - only Sun-Thu confirmed (Tue closed); Fri/Sat omitted, need verification. (2) googleRating 4.8/158 is RestaurantGuru's aggregate figure, likely mirroring Google but not directly confirmed on Google Maps. (3) No official website found; a Facebook page exists (facebook.com/p/Pizzeria-Pugliese-100039953841264). (4) capacityMax omitted - described repeatedly as 'tiny', so likely small (~20-30 covers) but not confirmed. (5) accessibility: source explicitly states 'Not wheelchair accessible', so NO wheelchair flag added (venue does not accommodate). (6) foodTypes: 'italian' not in canonical cuisine list but required; 'pizza' added as the defining category. (7) gameMenu starter omitted - no specific starter dish confirmed. Dishes confirmed from reviews/menu: pizza, pasta, lasagna, tiramisu. (8) Participates in Too Good To Go. (9) Booking is phone/WhatsApp only - no online reservation platform (no TheFork/Zenchef/Resengo widget), so does NOT meet 'bookable online' criterion."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.3,
+      "confidence": 0.5,
+      "rationale": "Small cosy sit-down pizzeria, relaxed dining rather than high-energy; leans mildly calm."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Food is cooked and served; diners are spectators, no participation."
+    },
+    "novelty_comfort": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Traditional, familiar Italian pizza/pasta menu; comfort-food experience, not experimental."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, indulgent wood-fired pizza and desserts; sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Repeatedly described as tiny and cosy; intimate small-room setting rather than buzzy."
+    }
+  }
+}

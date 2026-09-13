@@ -1,0 +1,263 @@
+/* AI Web Atelier — Design Tokens — Direction 03 "Studio Human"
+   Source of truth: aiwebatelier-spec/brand/design-system/
+   Warm sage + cream + a hug of terracotta. No pure black anywhere. */
+
+:root {
+  /* ── Studio Human palette ─────────────────────────────── */
+  --color-cream: #faf7ef;        /* ground / page background */
+  --color-paper: #ebe3d2;        /* cards / warm sand, a step darker */
+  --color-paper-hi: #fdfbf6;     /* elevated — inputs, inner cards, float */
+  --color-forest: #2f3b30;       /* primary text + logo strokes (not black) */
+  --color-forest-soft: #5c685a;  /* secondary text, captions */
+  --color-sage: #8aa08c;         /* labels, mid-tones, calm accents */
+  --color-sage-tint: #e5ebe2;    /* soft fills, pills, section blocks */
+  --color-accent: #c97b4a;       /* terracotta — accent, metrics, one CTA */
+  --color-accent-deep: #8a4f2b;  /* terracotta dark enough for AA links/small text */
+  --color-peach: #e6c7b2;        /* photo backers, warm highlights */
+  --color-line: #d9d2c0;         /* hairline borders, dividers */
+
+  /* ── Legacy aliases (keep blog/legal pages on-palette) ── */
+  --color-off-white: #efe9db;    /* alternating warm section band */
+  --color-white: var(--color-paper-hi);
+  --color-ink: var(--color-forest);
+  --color-ink-soft: var(--color-forest-soft);
+  --color-ink-muted: #8a8478;
+  --color-gold: var(--color-accent);
+  --color-gold-light: var(--color-peach);
+  --color-gold-dark: var(--color-accent-deep);
+  --color-border: var(--color-line);
+  --color-border-light: #e8e1d0;
+
+  /* ── Typography ───────────────────────────────────────── */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  /* legacy aliases */
+  --font-serif: var(--font-display);
+  --font-sans: var(--font-body);
+
+  /* Font sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  --text-7xl: 4.5rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Radius — friendlier, rounder than before */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 26px;
+  --radius-pill: 100px;
+
+  /* Shadows — warm (forest-tinted), never hard grey */
+  --shadow-sm: 0 1px 0 var(--color-line);
+  --shadow-md: 0 14px 34px -20px rgba(47, 59, 48, 0.32);
+  --shadow-lg: 0 24px 50px -28px rgba(47, 59, 48, 0.4);
+
+  /* Motion — softer + slower */
+  --ease: cubic-bezier(0.33, 1, 0.45, 1);
+
+  /* Max width */
+  --max-width: 1180px;
+  --max-width-text: 720px;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 400;
+  color: var(--color-forest);
+  background-color: var(--color-cream);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Utility */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-8);
+}
+
+/* ── Animations ───────────────────────────────────────────── */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(20px); filter: blur(8px); }
+  to   { opacity: 1; transform: none;             filter: blur(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Scroll-reveal: soft blur-fade up. Progressive enhancement via
+   scroll-driven animations; static (visible) where unsupported. */
+.reveal {
+  opacity: 1;
+}
+@supports (animation-timeline: view()) {
+  .reveal {
+    opacity: 0;
+    animation: fade-up 0.9s var(--ease) forwards;
+    animation-timeline: view();
+    animation-range: entry 0% entry 32%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal { opacity: 1 !important; }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Shared section helpers (used across multiple components).
+   ───────────────────────────────────────────────────────────── */
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-sage);
+  margin-bottom: var(--space-4);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(var(--text-3xl), 4.4vw, var(--text-5xl));
+  font-weight: 440;
+  letter-spacing: -0.02em;
+  color: var(--color-forest);
+  line-height: 1.06;
+  margin-bottom: var(--space-6);
+}
+
+.section-subtitle {
+  font-size: 16.5px;
+  color: var(--color-forest-soft);
+  line-height: 1.6;
+}
+
+/* Buttons (shared) — rounded pills, warm */
+.btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 16px 30px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.5s var(--ease), color 0.5s var(--ease),
+    border-color 0.4s, transform 0.5s var(--ease);
+  text-decoration: none;
+  border: 1.5px solid transparent;
+}
+
+.btn--primary {
+  background: var(--color-forest);
+  color: var(--color-cream);
+  border-color: var(--color-forest);
+}
+
+/* sheen sweep on hover */
+.btn--primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent 35%,
+    rgba(230, 199, 178, 0.45) 50%,
+    transparent 65%
+  );
+  transform: translateX(-130%);
+  transition: transform 0.8s var(--ease);
+}
+
+.btn--primary:hover:not(:disabled) {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  transform: translateY(-3px);
+}
+
+.btn--primary:hover:not(:disabled)::after {
+  transform: translateX(130%);
+}
+
+.btn--primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--color-forest);
+  border-color: var(--color-line);
+}
+
+.btn--ghost:hover {
+  border-color: var(--color-forest);
+  color: var(--color-accent);
+  transform: translateY(-2px);
+}

@@ -36,6 +36,10 @@ worlds/db/
 worlds/**/node_modules/
 worlds/**/dist/
 worlds/**/build/
+# ...but a Next.js app-router route can legitimately be named `build`.
+# That is source, not output. Negating the directory itself is required —
+# git will not descend into an excluded dir to re-include files under it.
+!worlds/**/app/**/build/
 worlds/**/.next/
 worlds/**/out/
 worlds/**/.venv/

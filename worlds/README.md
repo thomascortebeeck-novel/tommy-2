@@ -18,6 +18,18 @@ Nested `.git` directories are excluded on purpose: git would otherwise record
 each world as a submodule pointer instead of files, which is not what this tree
 is for. The consequence is that these copies have no history and cannot push.
 
+Excluding the `.git` folder did **not** achieve that for three worlds — they were
+committed as submodule pointers anyway, and cloned as empty folders, silently.
+`aiwebatelier-video-studio`, `novel-experience-comm-flows` and
+`novel-experience-flowfix` were repaired on 2026-09-13 by re-vendoring each from
+its remote at the exact commit the pointer named. If you add a world, copy it with
+`git archive <sha> | tar -x` rather than a filesystem copy: it emits tracked files
+only, so a nested `.git` cannot come along and no gitignored file can either.
+
+Five gitlinks remain, all under `.claude/worktrees/` in `kidsnovel` and `wolfoil`.
+Those point at local worktrees that never had a remote, so there is no content to
+recover — see `_VENDOR-MANIFEST.md`.
+
 **Do real work in `~/<world>`, not here.** The router in `../CLAUDE.md` still
 points every world at its canonical `~` path, and rule 1 still applies — read the
 project's own CLAUDE.md before working in it. This tree exists so the vault is
@@ -42,6 +54,12 @@ Streamz/employer material — `~/dbt-*`, `~/streamz-*`, `~/lambda_functions`,
 `~/db` — is excluded by rule 4 and never copied. `~/dbt-job`'s working tree
 currently holds third-party personal data; see `../brain/worlds/dbt.md`.
 
-Also not vendored: non-world repos in `~` (pricey, trader, taskmate, video-gen,
+Also not vendored: non-world repos in `~` (pricey, trader, taskmate,
 directory-sites, and similar). They were never in the router's world table. Add
 them there first if they should be carried along.
+
+`video-gen` joined the table on 2026-09-13 and is vendored. It is the one copy
+here taken from its GitHub remote rather than from `~`, so unlike its neighbours
+it matches a known commit (`main` @ `d8b3b28`) — see `_VENDOR-MANIFEST.md`. The
+warning above still holds: it has no history and cannot push, so real work still
+happens in `~/video-gen`.

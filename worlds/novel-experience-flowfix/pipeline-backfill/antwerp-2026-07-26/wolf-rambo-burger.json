@@ -1,0 +1,85 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Wolf Market: Rambo Burger",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://wolf.be/en/food-ant/rambo-smash-burgers/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "notes": "Food-market stall inside Wolf Sharing Food Market (Felix Pakhuis). Individual dining is walk-in only; you order at the kiosk (menu via orderbilly.com/rambo/rambo-menu) and take a seat among the market's 750 shared seats. No per-stall table reservation. Table/group reservations exist only at the Wolf market level via its events page (https://wolf.be/en/ant/evenements/evenements-prive/), not for Rambo specifically."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Rambo",
+      "website": "https://wolf.be/en/food-ant/rambo-smash-burgers/",
+      "description": "Belgium's first smash burger concept, originally from Brussels; opened at Wolf Antwerp in December 2024 as its first spot in Flanders.",
+      "bookingChannel": "walk_in"
+    },
+    "restaurant": {
+      "name": "Wolf Market: Rambo Burger",
+      "lat": 51.2296,
+      "lng": 4.4084,
+      "priceTier": 2,
+      "address": "Felix Pakhuis, Godefriduskaai 30, 2000 Antwerpen, Belgium",
+      "descriptionEn": "Belgium's first smash burger concept, a stall inside Wolf Sharing Food Market at the iconic Felix Pakhuis on Het Eilandje. Crispy smashed Black Angus patties on a shiny buttered potato bun (part of the flour replaced by potato), topped with a melting slice of cheese, pickles, onion, ketchup and mustard. Listed in the Fooding guide and Sabato's 100 Food.",
+      "foodTypes": ["burger", "american"]
+    },
+    "imageSourceUrls": [
+      "https://wolf.be/wp-content/uploads/2024/12/cover-website-ANT-3.png"
+    ],
+    "funFact": "Rambo is Belgium's first smash burger concept (started in Brussels); its December 2024 opening at Wolf's Felix Pakhuis was its first location in Flanders. The Felix Pakhuis is a historic 19th-century warehouse on Antwerp's Eilandje quarter.",
+    "priceBand": "€€",
+    "openingHours": {
+      "mon": "12:00-14:30,17:00-21:30",
+      "tue": "12:00-14:30,17:00-21:30",
+      "wed": "12:00-14:30,17:00-21:30",
+      "thu": "12:00-14:30,17:00-21:30",
+      "fri": "12:00-14:30,17:00-22:00",
+      "sat": "12:00-22:00",
+      "sun": "12:00-21:30"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Chicken nuggets" }
+      ],
+      "main": [
+        { "name": "Special burger" },
+        { "name": "In or out burger" }
+      ],
+      "dessert": []
+    },
+    "notes": "Opening hours are the Wolf Antwerp market hours (per Rambo's own page on wolf.be); Rambo follows market hours. Prices from a July 2025 social review: burgers ~€13-17.5, fries €3.5, nuggets €6/4pc, €8/6pc, €15/12pc - priceTier 2 / €€ inferred, not from an official menu. bookableOnline set false: a food-market stall is walk-in; orderbilly link is for ordering food, not reserving a table. Rambo does not serve desserts, so gameMenu.dessert left empty. Dietary flags (vegetarian/vegan) unconfirmed and omitted. No official phone/email for the stall found; lat/lng approximated from the Godefriduskaai 30 address. googleRating for the Rambo stall specifically not found (Wolf market overall is separately reviewed). accessibilityFlags and themeTags omitted (unconfirmed)."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Busy street-food market environment leans energetic, but eating a burger at a table is fairly relaxed; net mildly active."
+    },
+    "handson_spectator": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Food is prepared and served; the guest orders and eats with no participation or activity."
+    },
+    "novelty_comfort": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Smash burgers, fries and nuggets are familiar comfort food; the shared-market setting adds mild novelty."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.7,
+      "rationale": "Indulgent, flavour-forward smashed Black Angus burgers; a sensory, not cerebral, experience."
+    },
+    "lively_intimate": {
+      "value": -0.6,
+      "confidence": 0.7,
+      "rationale": "Large open food market with ~750 shared seats, multiple kiosks and bars; loud and social, not intimate."
+    }
+  }
+}

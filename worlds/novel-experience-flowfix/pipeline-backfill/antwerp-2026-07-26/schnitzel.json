@@ -1,0 +1,75 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Schnitzel",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.schnitzelantwerpen.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "tablebooker",
+      "bookingUrl": "https://www.schnitzelantwerpen.be/reservatie.html",
+      "notes": "Official 'Reserveer online' page embeds a Tablebooker widget; Tablebooker is migrating to Zenchef (tablebooker.com now redirects to the Zenchef app). Standard table reservation, no prepayment required. Gift cards (cadeaubon) are sold but not required to book."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Schnitzel",
+      "phone": "+32 477 85 32 29",
+      "website": "https://www.schnitzelantwerpen.be/",
+      "description": "Small Antwerp dinner restaurant on the Paardenmarkt serving refreshingly hearty, wholesome, flavour-forward food as 5-, 6- and 7-course menus. Bib Gourmand (MICHELIN Guide) and listed by Gault&Millau.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "tablebooker",
+        "bookingUrl": "https://www.schnitzelantwerpen.be/reservatie.html"
+      }
+    },
+    "restaurant": {
+      "name": "Schnitzel",
+      "lat": 51.2246,
+      "lng": 4.4065,
+      "priceTier": 3,
+      "address": "Paardenmarkt 53, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Klein avondrestaurant aan de Paardenmarkt in Antwerpen met verrassend hartelijke, smaakvolle gerechten in 5-, 6- en 7-gangenmenu's. Bib Gourmand (MICHELIN) en vermeld door Gault&Millau.",
+      "descriptionEn": "Small evening-only restaurant on Antwerp's Paardenmarkt serving refreshingly hearty, flavour-forward dishes in 5-, 6- and 7-course menus. Bib Gourmand (MICHELIN) and listed by Gault&Millau.",
+      "foodTypes": ["belgian"]
+    },
+    "priceBand": "€€€",
+    "openingHours": {
+      "wed": "18:00-21:30",
+      "thu": "18:00-21:30",
+      "fri": "18:00-21:30",
+      "sat": "18:00-21:30"
+    },
+    "notes": "NAME MISMATCH: intake described this as an Austrian/German schnitzel restaurant, but every public source (official site, MICHELIN Guide, Gault&Millau, RestaurantGuru) shows a Belgian bistronomy restaurant serving seasonal 5/6/7-course tasting menus — 'schnitzel' is the venue's name, not its cuisine. foodTypes set to ['belgian'] on that basis; did NOT add an 'austrian'/'german' token. Coordinates for Paardenmarkt 53 are approximate (geocoded from address, not verified against Google Business). Closing time 21:30 from MICHELIN listing; official site only states 'open Wed–Sat from 18:00' — Mon/Tue closed. priceTier 3 / €€€ inferred from Bib Gourmand multi-course menu format; exact per-cover price not confirmed. No image source URLs confirmed (menu is a Google Drive PDF, not a hero image). Google rating not captured (search rate-limited); omitted rather than guessed. gameMenu/funFact not available from sources reviewed. accessibilityFlags omitted — none confirmed."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Seated, evening-only multi-course dinner restaurant; relaxed dining rather than high-energy."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Fixed 5/6/7-course menus served to the table; guest is served, no participation."
+    },
+    "novelty_comfort": {
+      "value": -0.1,
+      "confidence": 0.4,
+      "rationale": "Chef-driven seasonal tasting menus lean slightly novel, but 'hearty, wholesome' Belgian food keeps it near familiar; low confidence without the actual menu."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Described as flavour-forward, hearty and indulgent multi-course dining; sensory over cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.3,
+      "confidence": 0.5,
+      "rationale": "Small evening-only bistro on the Paardenmarkt; reads intimate, though ambiance not directly confirmed."
+    }
+  }
+}

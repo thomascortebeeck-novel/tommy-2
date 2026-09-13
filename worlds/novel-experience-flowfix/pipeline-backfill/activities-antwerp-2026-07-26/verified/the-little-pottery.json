@@ -1,0 +1,39 @@
+{
+  "name": "The Little Pottery",
+  "groupSize": {
+    "min": 1,
+    "max": 8,
+    "couplesOk": true,
+    "note": "Private lessons (Prive les, cat 2) bookable online per-person via a quantity selector, so a party of 2 can book 2 spots. Group courses (cat 1) also take individuals/pairs. Clay workshops cap at 8 seats. Teambuilding (cat 8) is email/contact-only ('Neem contact op'), not self-serve."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": 696,
+    "shortNoticeOk": false,
+    "note": "Live SimplyBook widget auto-lands the Time step on the FIRST available date = 2026-08-24 for both private-lesson services (1hr 15:00, 2hr 14:00). Real current date verified as Sun 2026-07-26, so earliest online slot is ~29 days out, not ~48h. Caveat: single teacher (Kivi Spiro); the ~4-week gap may be summer/August-seasonal rather than the year-round norm."
+  },
+  "availability": {
+    "type": "scheduled_sessions",
+    "sessionCalendarUrl": "https://kivispottery.simplybook.it/v2/#book",
+    "openHours": {
+      "mon": "op afspraak",
+      "tue": "op afspraak",
+      "wed": "op afspraak",
+      "thu": "op afspraak",
+      "fri": "op afspraak",
+      "sat": "op afspraak",
+      "sun": "op afspraak"
+    },
+    "note": "Website opening hours are 'Op afspraak' (by appointment) every day. Booking runs through a SimplyBook.me widget (kivispottery.simplybook.it). Three online categories: (1) GROEPSCURSUSSEN - 6-session multi-week courses, EUR270/pp, fixed starts on Sun/Mon/Wed mornings+evenings, 2 of 3 shown VOLZET (full); (2) PRIVE LES - single by-appointment sessions, 1hr EUR55 / 2hr EUR98; (8) TEAMBUILDING & GROEPEN - custom, email-only. No standalone glaze/open-session ('Vrije Sessie') online booking category.",
+    "upcomingSessions": [
+      { "service": "Priveles - opbouw met kleilappen (1 uur, EUR55)", "date": "2026-08-24", "time": "15:00", "status": "beschikbaar" },
+      { "service": "Priveles - opbouw met kleilappen (2 uur, EUR98)", "date": "2026-08-24", "time": "14:00", "status": "beschikbaar" }
+    ]
+  },
+  "verdict": "review",
+  "reason": "Couples can book online (per-person qty), but earliest live slot is ~4 weeks out (2026-08-24), failing the ~48h short-notice criterion. Possibly August-seasonal given single teacher, so flagged for admin rather than an outright drop.",
+  "bookingChannel": "web_widget",
+  "bookingChannelDetails": { "provider": "simplybook", "bookingUrl": "https://kivispottery.simplybook.it/v2/#book" },
+  "source": "Verified 2026-07-26 against venue's own site (thelittlepottery.be) and its SimplyBook booking widget (kivispottery.simplybook.it). No pipeline API called.",
+  "address": "Lange Leemstraat 399, 2018 Antwerpen, BE",
+  "contact": { "phone": "+32479063891", "email": "kivi@thelittlepottery.be" }
+}

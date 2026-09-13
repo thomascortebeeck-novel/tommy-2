@@ -1,0 +1,86 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Fiskeskur",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://fiskeskur.be/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "notes": "Reservations explicitly not possible per official site and press (Barts Boekje) — walk-in only. No online booking widget. Only a DinnerGift gift-voucher link (https://www.dinnergift.be/nl/restaurant/fiskeskur) exists, which is a gift card, not a table booking. Contact info@fiskeskur.be. Fails the bookable-online-no-prepayment constraint: not bookable online at all."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Fiskeskur",
+      "email": "info@fiskeskur.be",
+      "website": "https://fiskeskur.be/",
+      "description": "Rock & roll seafood bar ('visbar') on Antwerp's Eilandje, in an old customs building on the Kattendijkdok. Open kitchen with an open wood fire and rocket stove. Menu is driven by the daily catch from organic fish and vegetable farmers, expanded with fermentation and pickling experiments. Chef Nikolaj Kovdal (also Ga Nord / Bar Noord). Waterfront terrace in summer and a greenhouse for winter.",
+      "bookingChannel": "walk_in",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": null,
+        "notes": "Walk-in only; no reservations."
+      }
+    },
+    "restaurant": {
+      "name": "Fiskeskur",
+      "lat": 51.2357,
+      "lng": 4.4128,
+      "priceTier": 3,
+      "address": "Kattendijkdok-Oostkaai 20b, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Rock-'n-roll visbar op 't Eilandje in een oud douanegebouw aan het Kattendijkdok. Open keuken met open vuur en rocket stove. Het menu volgt de dagverse vangst van biologische vis- en groentetelers, aangevuld met fermentatie en pickling. Terras aan het water in de zomer, serre in de winter. Reserveren kan niet.",
+      "descriptionEn": "Rock & roll seafood bar on the Eilandje in an old customs building on the Kattendijkdok. Open kitchen with an open fire and rocket stove; the menu follows the daily catch from organic fish and vegetable farmers, expanded with fermentation and pickling. Waterfront terrace in summer, greenhouse in winter. No reservations — walk-in only.",
+      "foodTypes": ["seafood"],
+      "themeTags": ["waterfront", "open_fire", "rock_and_roll", "sustainable", "terrace"]
+    },
+    "imageSourceUrls": [],
+    "funFact": "Housed in a former customs building ('douanegebouw') on the Kattendijkdok on Antwerp's Eilandje; cooking is done over an open wood fire and a rocket stove in the middle of the room, and no two menus are the same because the food follows whatever the day's catch and harvest bring.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "closed",
+      "tue": "closed",
+      "wed": "closed",
+      "thu": "18:00-22:00",
+      "fri": "12:00-22:00",
+      "sat": "12:00-22:00",
+      "sun": "12:00-22:00"
+    },
+    "gameMenu": {
+      "starter": [{ "name": "Oysters" }, { "name": "Grilled prawns" }],
+      "main": [{ "name": "Wood-fire grilled fish (daily catch, e.g. sea bream / salmon / sting ray)" }, { "name": "Grilled seasonal vegetables from Ferm (Hombeek)" }],
+      "dessert": []
+    },
+    "notes": "UNCERTAIN / needs human check: (1) Coordinates lat 51.2357 / lng 4.4128 are approximate for Kattendijkdok-Oostkaai 20b — verify on Maps. (2) priceTier 3 / priceBand EUREUREUR is an estimate (Gault&Millau HIP-listed, mid-upper seafood) — no explicit euro prices found on public sources; verify. (3) Opening hours derived from Gault&Millau: Mon-Wed closed, Thu 'Dinner', Fri/Sat/Sun 'All day'; site note 'Mei tot oktober open 7/7 - 12-22u' (May-Oct open 7 days, 12:00-22:00). Encoded Thu as dinner (18:00-22:00) and Fri-Sun as 12:00-22:00 as a best guess — confirm exact times and the summer 7/7 schedule. (4) gameMenu dishes inferred from press descriptions (open-fire prawns, sting ray, salmon, sea bream, oysters, seasonal veg from Ferm) — menu changes daily, so treat as examples, no dessert confirmed. (5) accessibilityFlags omitted — none confirmed (waterfront old customs building; wheelchair access not verified). (6) foodTypes limited to 'seafood'; Nordic/Scandinavian influence (Danish chef) has no matching vocab token, so omitted. (7) No phone number published — venue states it prefers not to answer the phone; email only. (8) BOOKING CONSTRAINT NOT MET: no online booking, walk-in only, so bookableOnline=false."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Rock & roll visbar with an open fire and buzzy vibe leans active, but the waterfront terrace and relaxed open-view lunch setting soften it toward the middle."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Food is cooked and served to guests; no participation. The central open kitchen offers spectator theatre but diners do not take part."
+    },
+    "novelty_comfort": {
+      "value": -0.5,
+      "confidence": 0.6,
+      "rationale": "No fixed menu — dishes follow the daily catch and harvest ('no one knows what you eat'), plus fermentation and pickling experiments; a genuinely novel, ever-changing offering."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, open-wood-fire grilled seafood and vegetables; an indulgent, sensory, produce-driven experience rather than a cerebral one."
+    },
+    "lively_intimate": {
+      "value": -0.5,
+      "confidence": 0.6,
+      "rationale": "Self-described rock & roll bar with a large greenhouse and waterfront terrace; social, buzzy and communal rather than quiet or intimate."
+    }
+  }
+}

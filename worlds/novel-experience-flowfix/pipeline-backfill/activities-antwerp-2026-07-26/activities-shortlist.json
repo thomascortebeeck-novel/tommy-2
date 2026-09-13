@@ -1,0 +1,342 @@
+[
+  {
+    "kind": "activity",
+    "name": "Chocalicious",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://chocalicious.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "email",
+      "bookingUrl": "https://chocalicious.be/contact-faqs/"
+    },
+    "discoveryNotes": "Dedicated professional chocolate atelier in hartje Antwerp (Sint-Andries) run by Carolien Krijnen; hands-on praline workshops (tempering, moulding, enrobing), keep everything you make. Booking is on-request by email (chocaliciousworkshop@gmail.com) for a date of your choice; there is also a fixed monthly individual/couple drop-in workshop. No prepayment to reserve. CONFIRMED no-prepay email booking.",
+    "status": "approved",
+    "_theme": "creative"
+  },
+  {
+    "kind": "activity",
+    "name": "Misena Ceramics",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://misena-ceramics.com/pages/keramiekworkshops",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "email",
+      "bookingUrl": "https://misena-ceramics.com/pages/keramiekworkshops"
+    },
+    "discoveryNotes": "Antwerp ceramics atelier offering potter's-wheel workshops and lesson series in small groups (max ~5-6). Private/couples workshop is booked by email: 'Contacteer ons via mail om samen een datum te kiezen' (contact us to pick a date together) — no upfront payment to reserve the private slot. CONFIRMED email booking for private workshops.",
+    "status": "approved",
+    "_theme": "creative"
+  },
+  {
+    "kind": "activity",
+    "name": "The Little Pottery",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://thelittlepottery.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "simplybook",
+      "bookingUrl": "https://thelittlepottery.be/"
+    },
+    "discoveryNotes": "Antwerp pottery studio, open workspace and workshops for hobbyists plus private/celebration bookings. Reservations run through a SimplyBook.me online booking widget (slot selection), which by default reserves without online payment (pay on site). Good hands-on couples/friends option.",
+    "status": "approved",
+    "_theme": "creative"
+  },
+  {
+    "kind": "activity",
+    "name": "Food For Foodies",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://www.foodforfoodies.be/en/default.aspx",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "email",
+      "bookingUrl": "https://www.foodforfoodies.be/en/events.aspx"
+    },
+    "discoveryNotes": "Cooking atelier in Antwerp's multicultural North district: hands-on cooking workshops plus 'walk & cook' market tours, cook together and eat at a communal table. Scheduled individual sessions and tailored/private events; private and couples bookings are arranged by contacting them directly ('Please contact us to arrange your bespoke event') — no upfront online payment to reserve.",
+    "status": "approved",
+    "_theme": "creative"
+  },
+  {
+    "kind": "activity",
+    "name": "Perfume Stories (Intensity Perfumes)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://parfumeur.be/perfume-atelier",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own_website",
+      "bookingUrl": "https://parfumeur.be/reserveer-nu"
+    },
+    "discoveryNotes": "Perfume Atelier in the antique Antwerp center (Lange Koepoortstraat 55): 1.5-2.5h scent-discovery experience with brunch or apero, explore the Intensity collection and take home a 50/100ml eau de parfum (EUR 75-110 pp). Booked via an online reservation form (/reserveer-nu); no prepayment stated. Note: group size from 4 persons, so better suited to a friends/small-group outing than a strict 2-person date.",
+    "status": "approved",
+    "_theme": "creative"
+  },
+  {
+    "kind": "activity",
+    "name": "Rijmenants Bloemschik Workshop",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://www.rijmenants.be/workshop-antwerpen",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own_website",
+      "bookingUrl": "https://www.rijmenants.be/activiteiten"
+    },
+    "discoveryNotes": "Popular seasonal flower-arranging (bloemschikken) workshops at the Rijmenants home & garden center serving Antwerp: make a floral piece with their florist and take it home, themed by season (Easter/autumn/Christmas). Reserve in advance on their own website events page; also free no-reservation demos. Register online / pay at the center — no ticketing-platform prepay.",
+    "status": "approved",
+    "_theme": "creative"
+  },
+  {
+    "kind": "activity",
+    "name": "Boulderzaal The Island",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://boulderzaaltheisland.be/en/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "toplogger",
+      "bookingUrl": "https://boulderzaaltheisland.be/en/first-time/"
+    },
+    "discoveryNotes": "One of Belgium's newest and largest bouldering gyms, creative relaxed vibe, great playful couples/friends activity. No special gear needed: you can walk in and start straight away, routes tracked in TopLogger. Reserve/register online (or just walk in) and pay the day pass at the desk, no upfront online payment.",
+    "status": "approved",
+    "_theme": "active"
+  },
+  {
+    "kind": "activity",
+    "name": "Klimzaal Wallstreet (Klimclub KAJOE)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://www.klimzaalwallstreet.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-contact-form",
+      "bookingUrl": "https://www.klimzaalwallstreet.be/"
+    },
+    "discoveryNotes": "Established Antwerp climbing/bouldering hall and club. Experienced climbers just come climb without reservation; beginners book a monitor or beginner course. Interesting for playful group/date climbing. Group bookings, birthdays and monitor sessions arranged online via the contact/booking form (request/email), paid on site, no upfront payment.",
+    "status": "approved",
+    "_theme": "active"
+  },
+  {
+    "kind": "activity",
+    "name": "Bowling Planet Ekeren (Glowgolf & Bowling)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://bowling-planet.be/black-light-minigolf/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-form",
+      "bookingUrl": "https://bowling-planet.be/black-light-minigolf/"
+    },
+    "discoveryNotes": "Blacklight glow mini-golf plus bowling, padel, squash and resto under one roof, north Antwerp. Playful all-weather group activity. Booking: reserve an arrangement online through their own form (or by email info.flash.smash@gmail.com); scorecard handed at the counter and paid on site, no prepaid ticket.",
+    "status": "approved",
+    "_theme": "active"
+  },
+  {
+    "kind": "activity",
+    "name": "City Golf Tours Antwerpen",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.city-golf.be/teambuilding-antwerpen.html",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-request-form",
+      "bookingUrl": "https://www.city-golf.be/"
+    },
+    "discoveryNotes": "Guided city-golf walking game (6 or 9 holes, ~2-3h) around 't Eilandje, Zuid, Center or Linkeroever, ~EUR 22 pp. Playful outdoor city game with a personal guide, ideal for couples/friends. Booked 'op aanvraag' (on request) via info@city-golf.be / website form, private groups, paid after, no upfront online payment.",
+    "status": "approved",
+    "_theme": "active"
+  },
+  {
+    "kind": "activity",
+    "name": "Keys & Clues (Axe Throwing & Escape Room)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://keysandclues.be/en/axe-throwing/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-booking",
+      "bookingUrl": "https://keysandclues.be/en/"
+    },
+    "discoveryNotes": "Axe throwing plus two escape rooms and a new Werewolf game at Sint-Jacobsmarkt 36, central. Interesting: combine axe throwing with an escape room for an active competitive date/friends night. Reserve a slot online ('Reserveer nu') or by phone 03 296 75 30; pay on site, no prepaid ticket needed.",
+    "status": "approved",
+    "_theme": "active"
+  },
+  {
+    "kind": "activity",
+    "name": "Antwerp by Bike (Guided City Bike Tours)",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.antwerpbybike.be/en/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site",
+      "bookingUrl": "https://www.antwerpbybike.be/en/"
+    },
+    "discoveryNotes": "Locally guided cycling tours (Highlights, Port, Beer culture, Zuid & Zurenborg, Parks), 2h from ~EUR 33 pp, 4.9/5 rated. Active outdoor way to see the city with a guide. Public tours on set days plus private/tailor-made; booked via the site and info@antwerpbybike.be as a request, no upfront online payment.",
+    "status": "approved",
+    "_theme": "active"
+  },
+  {
+    "kind": "activity",
+    "name": "Dobber SUP & Kajak",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://tripnatuur.be/suppen_antwerpen/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "dobber",
+      "bookingUrl": "https://www.dobber.life/"
+    },
+    "discoveryNotes": "SUP and kayak rental (from ~EUR 15) at Antwerp-area waterfronts, open daily, self-service friendly. On-theme active/outdoor water activity. Model: reserve online or just start on site, custom group/teambuilding formulas via contact; you can turn up and pay on site rather than prepaying a ticket.",
+    "status": "approved",
+    "_theme": "active"
+  },
+  {
+    "kind": "activity",
+    "name": "Brasserie Appelmans - Cocktail Workshop & Absinthe Tasting",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://www.brasserieappelmans.be/en/workshops/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site-contact-form",
+      "bookingUrl": "https://www.brasserieappelmans.be/en/workshops/"
+    },
+    "discoveryNotes": "Established Absinthbar in the city center runs a hands-on cocktail workshop plus absinthe tasting in its rustic Private Bar (cava + appetizers, ~5 classic cocktails demoed then you mix your own). Booked via contact form/email request for a chosen date/group; no online prepayment or ticketing - price settled directly with the venue.",
+    "status": "approved",
+    "_theme": "social"
+  },
+  {
+    "kind": "activity",
+    "name": "Miraeus Cocktails - Cocktail Workshop & Spirit Tastings",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.miraeus.com/en/cocktail-workshops/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site-quote-request",
+      "bookingUrl": "https://www.miraeus.com/en/cocktail-workshops/"
+    },
+    "discoveryNotes": "Mixologist-led cocktail workshops (from EUR 25pp, typically 3 cocktails / ~1.5h) and gin/rum/whisky spirit tastings at their Meir tasting room or your location. Booking is quote/request based via web form, email or phone - no prepaid ticket or deposit to reserve a date.",
+    "status": "approved",
+    "_theme": "social"
+  },
+  {
+    "kind": "activity",
+    "name": "Tensu Private Tastings (Whisky / Gin / Rum)",
+    "city": "Antwerp",
+    "sourceType": "curator",
+    "sourceUrl": "https://www.tensu.be/tastings/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "own-site-reservation-request",
+      "bookingUrl": "https://www.tensu.be/tastings/"
+    },
+    "discoveryNotes": "Specialist Antwerp spirits shop offering guided private and public whisky, gin-tonic and rum tastings under professional guidance - a strong tasting-theme pick. Tastings are arranged by reservation request (form/email/phone); no upfront online payment required to book.",
+    "status": "approved",
+    "_theme": "social"
+  },
+  {
+    "kind": "activity",
+    "name": "The Playground - Board Game Cafe",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://www.the-playground.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "walk-in / email-or-instagram-for-groups",
+      "bookingUrl": "https://www.the-playground.be/"
+    },
+    "discoveryNotes": "Board-game cafe with 600+ games in central Antwerp (Hoofdkerkstraat); low flat admission paid on site, walk-in friendly, table reservations for larger groups by email/Instagram. Classic social couples/friends activity with zero upfront online payment.",
+    "status": "approved",
+    "_theme": "social"
+  },
+  {
+    "kind": "activity",
+    "name": "Latin Dance Studio Antwerp - Salsa & Reggaeton Classes",
+    "city": "Antwerp",
+    "sourceType": "curator",
+    "sourceUrl": "https://latindancestudio.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "momoyoga",
+      "bookingUrl": "https://www.momoyoga.com/latindancestudio/register/"
+    },
+    "discoveryNotes": "Weekly salsa/reggaeton and partnerwork classes (rotating partners, no partner needed) at Meirbrug in central Antwerp - a lively social couples/friends activity. Reserve a spot online via the Momoyoga scheduling widget (register as leader/follower); no prepaid ticket required to hold a place.",
+    "status": "approved",
+    "_theme": "social"
+  },
+  {
+    "kind": "activity",
+    "name": "August Antwerp - Spa & Sauna Wellness",
+    "city": "Antwerp",
+    "sourceType": "press",
+    "sourceUrl": "https://www.august-antwerp.com/wellness/spa/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-site-form / phone / wellness@august-antwerp.com",
+      "bookingUrl": "https://www.august-antwerp.com/book-now/wellness/"
+    },
+    "discoveryNotes": "Design-hotel wellness (sauna, hammam, ice scrub, outdoor pond) in a converted convent, open to non-hotel guests by reservation - an upscale wellness pick for couples. Reserve online form, by phone, or by email; reservation required but no prepaid ticket to book a session.",
+    "status": "approved",
+    "_theme": "social"
+  },
+  {
+    "kind": "activity",
+    "name": "BeVirtual Antwerpen - Virtual Reality Arcade",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://www.bevirtual.be/en/reserve/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own-site-reserve-form / phone",
+      "bookingUrl": "https://www.bevirtual.be/en/reserve/"
+    },
+    "discoveryNotes": "8-station VR arcade (paintball, archery, ping-pong, ocean/plank experiences, high-score battles) with a lounge - a playful social activity for friends/couples. Reserve a session via the on-site reservation form or phone; pay on site, no prepaid ticketing like the free-roam VR competitors.",
+    "status": "approved",
+    "_theme": "social"
+  }
+]

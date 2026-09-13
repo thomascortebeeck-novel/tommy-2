@@ -1,0 +1,80 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Mission Masala",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://missionmasala.be/restaurant/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "zenchef",
+      "bookingUrl": "https://bookings.zenchef.com/results?rid=372298&pid=1001"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Mission Masala",
+      "phone": "+3235016010",
+      "email": "antwerpen@missionmasala.be",
+      "website": "https://missionmasala.be/",
+      "description": "Colourful Desi Indian soulfood restaurant and bar in Antwerp serving shared platters, curries and a broad range of vegetarian and vegan dishes.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "zenchef",
+        "bookingUrl": "https://bookings.zenchef.com/results?rid=372298&pid=1001"
+      }
+    },
+    "restaurant": {
+      "name": "Mission Masala",
+      "lat": 51.2075,
+      "lng": 4.4287,
+      "priceTier": 2,
+      "address": "Dendermondestraat 68, 2018 Antwerpen",
+      "descriptionEn": "Colourful Desi Indian soulfood spot at Troonplaats in Antwerp's Zurenborg district, serving bold shared platters and curries with many vegetarian and vegan options.",
+      "descriptionNl": "Kleurrijk Desi Indian soulfood-restaurant aan de Troonplaats in Antwerpen (Zurenborg), met deelplateaus en curries en veel vegetarische en vegan gerechten.",
+      "foodTypes": ["indian", "asian", "vegetarian", "vegan"],
+      "themeTags": ["colorful", "casual", "romantic"]
+    },
+    "imageSourceUrls": [
+      "https://missionmasala.be/wp-content/uploads/2023/06/Antwerp-facade-2.png"
+    ],
+    "priceBand": "€€",
+    "openingHours": {
+      "tue": "18:00-23:00",
+      "wed": "18:00-23:00",
+      "thu": "18:00-23:00",
+      "fri": "18:00-23:00",
+      "sat": "18:00-23:00"
+    },
+    "notes": "Booking: /restaurant/ page routes Antwerp 'BOOK NOW' to Zenchef widget (rid=372298, pid=1001) -> web_widget, standard table reservation with no upfront payment. NOTE: legacy /reservation/ page still embeds a Resengo widget (resengo.com CompanyID=1744118); admin should confirm which system is live before publish. Address: resto.be lists Dendermondestraat 68, 2018 Antwerpen (Brederode/Zurenborg); official site labels it 'Troonplaats, 2018 Antwerpen' (same corner). lat/lng are APPROXIMATE (street-level geocode, not verified) - verify before publish. Opening hours: Mon closed; Tue-Sat dinner 18:00-23:00 (from web search snippet). Sunday CONFLICT: resto.be and web snippet say closed Sunday, Gault&Millau lists Sunday dinner - omitted, needs human check. Menus (Gault&Millau): Vegi Menu EUR 35.50, Mission Menu EUR 36.50 -> priceTier 2 / band EUR EUR (resto.be Budget EUR EUR). foodTypes vegetarian+vegan confirmed via HappyCow (many vegan dishes) and Gault&Millau Vegi Menu. capacityMax, gameMenu, funFact and googleRating not confirmed - omitted."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Colourful, buzzy Indian restaurant-and-bar; lively dinner service leans active rather than calm."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Full-service seated dining; food is prepared and served, no guest participation."
+    },
+    "novelty_comfort": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "Indian cuisine is broadly familiar comfort food, though the 'Desi soulfood' framing adds a mild twist."
+    },
+    "heady_sensory": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Flavour-forward, indulgent shared plates and curries; strongly sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Colourful, social bar-restaurant reads lively; Gault&Millau also tags 'romantic', so partly mixed."
+    }
+  }
+}

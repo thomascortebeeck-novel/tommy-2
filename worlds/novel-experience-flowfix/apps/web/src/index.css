@@ -1,0 +1,554 @@
+@import "@novel/config/brand-tokens.css";
+
+/*
+ * Self-hosted Mystery typefaces (NOVA-61). Outfit (display/headlines) + Inter
+ * (body), latin/latin-ext woff2 subsets served from /public/fonts — no runtime
+ * Google Fonts round-trip for the two type pillars. `font-display: swap` avoids
+ * invisible text; the matched *-Fallback faces below (local Arial + capsize/
+ * fontaine metric overrides) hold each text box so the swap causes no layout
+ * shift on the gradient-clipped headline. The woff2 are variable across the full
+ * weight axis, so one file per subset serves Inter 400–700 and Outfit 700–800.
+ */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF,
+    U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/outfit-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/outfit-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF,
+    U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/*
+ * Metric-matched fallbacks (Arial, overrides from the real font's typo metrics
+ * via the capsize/fontaine formula — see scripts notes in the NOVA-61 commit).
+ * These keep the fallback's line box identical to the webfont's so swap-in
+ * produces ~0 CLS, especially on the bg-clip-text headline.
+ */
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial");
+  ascent-override: 90.31%;
+  descent-override: 22.49%;
+  line-gap-override: 0%;
+  size-adjust: 107.27%;
+}
+@font-face {
+  font-family: "Outfit Fallback";
+  src: local("Arial");
+  ascent-override: 97.21%;
+  descent-override: 25.28%;
+  line-gap-override: 0%;
+  size-adjust: 102.87%;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: var(--novel-font-sans);
+    color: var(--novel-ink);
+    background-color: var(--novel-cream);
+  }
+
+  body {
+    min-height: 100vh;
+  }
+}
+
+/*
+ * Gradient-clipped punch-word utility. Apply to any inline span or heading word
+ * that should carry the violet→magenta gradient. Falls back to solid violet on
+ * browsers that don't support background-clip:text (AA contrast). Motion: the
+ * animated gradient-position variant (novel-wordmark-shift) must always be gated
+ * at the call site with Tailwind's `motion-safe:` prefix.
+ *
+ * Deliberately OUTSIDE @layer components: Tailwind tree-shakes layered classes
+ * with no JSX usage, but this is a brand-token contract (brand-tokens e2e spec
+ * injects it at runtime) that must always ship.
+ */
+.text-novel-gradient {
+  color: var(--novel-periwinkle);
+}
+@supports (-webkit-background-clip: text) or (background-clip: text) {
+  .text-novel-gradient {
+    background-image: var(--novel-gradient-01);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@layer components {
+  /*
+   * Liquid-glass CTA (brief #6). A frosted, backdrop-blurred pill for the hero's
+   * primary action — where it sits over the aurora and the glass actually reads.
+   * A brand-tinted fill kept opaque enough for AA white large-text, a top gloss
+   * highlight (::before), and a specular streak that sweeps across on hover
+   * (::after). The label is z-raised at the call site so both decorative layers
+   * stay behind the text. The sweep is gated under prefers-reduced-motion below.
+   */
+  .novel-glass-cta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #fff;
+    background: linear-gradient(
+      135deg,
+      rgba(124, 58, 237, 0.88) 0%,
+      rgba(168, 85, 247, 0.82) 50%,
+      rgba(236, 72, 153, 0.86) 100%
+    );
+    -webkit-backdrop-filter: blur(10px) saturate(1.5);
+    backdrop-filter: blur(10px) saturate(1.5);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.55),
+      inset 0 -8px 20px -12px rgba(76, 29, 149, 0.6),
+      0 12px 32px -10px rgba(124, 58, 237, 0.5);
+    transition:
+      transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.25s ease;
+  }
+  .novel-glass-cta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0) 45%);
+    opacity: 0.85;
+    pointer-events: none;
+  }
+  .novel-glass-cta::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 45%;
+    transform: translateX(-180%) skewX(-18deg);
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.55) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    pointer-events: none;
+  }
+  .novel-glass-cta:hover,
+  .novel-glass-cta:focus-visible {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.65),
+      inset 0 -8px 20px -12px rgba(76, 29, 149, 0.6),
+      0 18px 40px -10px rgba(236, 72, 153, 0.55);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .novel-glass-cta:hover,
+    .novel-glass-cta:focus-visible {
+      transform: translateY(-2px);
+    }
+    .novel-glass-cta:hover::after,
+    .novel-glass-cta:focus-visible::after {
+      animation: novel-glass-sheen 0.9s ease-out;
+    }
+  }
+
+  .form-input {
+    @apply w-full px-4 py-3 rounded-novel border border-cream-deep bg-white text-ink focus:outline-none focus:ring-2 focus:ring-periwinkle transition;
+  }
+
+  .form-select {
+    @apply w-full px-4 py-3 rounded-novel border border-cream-deep bg-white text-ink focus:outline-none focus:ring-2 focus:ring-periwinkle transition;
+  }
+
+  /* Scroll without a visible scrollbar — for the swim-lanes, which have their own
+     arrow controls (and remain touch/trackpad scrollable). */
+  .no-scrollbar {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* legacy Edge/IE */
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none; /* WebKit/Blink */
+  }
+
+  /* PricingCards — the popular card's badge bobs gently (reference: 21st.dev
+     creative pricing). Centering translate lives in the keyframes because
+     animation transform would otherwise override -translate-x-1/2. */
+  .novel-badge-bob {
+    transform: translateX(-50%);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .novel-badge-bob {
+      animation: novel-badge-bob 2s ease-in-out infinite;
+    }
+  }
+
+  /* DoodleScale (onboarding) — spring crossfade between the authored crayon
+     scenes. States are stacked; only .on is visible. Motion is double-gated:
+     the .no-motion class (reducedMotion prop) and prefers-reduced-motion. */
+  .doodle-state {
+    opacity: 0;
+    transform: scale(0.84) translateY(8px);
+    transform-origin: 50% 82%;
+    pointer-events: none;
+  }
+  .doodle-state.on {
+    opacity: 1;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .doodle-state:not(.no-motion) {
+      transition:
+        opacity 0.3s ease,
+        transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+  }
+
+  /*
+   * Mystery skeleton placeholder. A cream-deep block with a soft light sweep so
+   * loading states read as "content arriving", not a dead grey box. Always sized
+   * to the real content it stands in for, so the swap-in causes no layout shift.
+   * The shimmer is purely decorative and is gated behind prefers-reduced-motion
+   * (see below) — reduced-motion users get a calm static block.
+   */
+  .skeleton {
+    @apply relative overflow-hidden bg-cream-deep;
+  }
+
+  .skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.55) 50%,
+      transparent 100%
+    );
+    animation: novel-shimmer 1.6s ease-in-out infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .skeleton::after {
+      display: none;
+      animation: none;
+    }
+  }
+
+  /*
+   * Scroll-reveal layer (useReveal hook). Base class sets the pre-animation
+   * hidden state (opacity/transform only — no layout shift). `is-revealed` class
+   * (added by the hook when the element enters the viewport) triggers the
+   * keyframe animation. Reduced-motion: base-class opacity/transform are
+   * immediately overridden to 1/none so content is always visible.
+   */
+  .novel-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    will-change: opacity, transform;
+  }
+
+  .novel-reveal.is-revealed {
+    animation: novel-reveal-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .novel-reveal {
+      opacity: 1;
+      transform: none;
+      will-change: auto;
+    }
+    .novel-reveal.is-revealed {
+      animation: none;
+    }
+  }
+
+  /*
+   * Stagger container (how-it-works grid). Direct children with `novel-stagger-child`
+   * start hidden and animate in with per-child delays once the container gets
+   * `is-revealed`. The container itself has no hidden state — only its children
+   * stagger, so the section kicker/heading above them stay always visible.
+   */
+  .novel-stagger-container > .novel-stagger-child {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  .novel-stagger-container.is-revealed > .novel-stagger-child {
+    animation: novel-reveal-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .novel-stagger-container.is-revealed > .novel-stagger-child:nth-child(1) {
+    animation-delay: 0ms;
+  }
+  .novel-stagger-container.is-revealed > .novel-stagger-child:nth-child(2) {
+    animation-delay: 80ms;
+  }
+  .novel-stagger-container.is-revealed > .novel-stagger-child:nth-child(3) {
+    animation-delay: 160ms;
+  }
+  .novel-stagger-container.is-revealed > .novel-stagger-child:nth-child(4) {
+    animation-delay: 240ms;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .novel-stagger-container > .novel-stagger-child {
+      opacity: 1;
+      transform: none;
+    }
+    .novel-stagger-container.is-revealed > .novel-stagger-child {
+      animation: none;
+    }
+  }
+
+  /*
+   * Lift micro-interaction for city chips, pill buttons, and cards.
+   * translateY(-3px) + shadow bump on hover/focus-visible. Transform-only
+   * (GPU-composited — no layout or paint). Reduced-motion: transition and
+   * transform both removed so the element stays still.
+   */
+  .novel-lift {
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    will-change: transform;
+  }
+
+  .novel-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--novel-shadow-lift);
+  }
+
+  .novel-lift:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: var(--novel-shadow-lift);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .novel-lift {
+      transition: none;
+      will-change: auto;
+    }
+    .novel-lift:hover,
+    .novel-lift:focus-visible {
+      transform: none;
+    }
+  }
+
+  /*
+   * Animated gradient for the hero keyword. Pairs with bg-clip-text + an inline
+   * gradient backgroundImage to slide the position across the violet→magenta
+   * range — a slow gooey morph feel for the headline punch-word. Reduced-motion:
+   * animation removed and background-size reset to static.
+   */
+  .novel-gradient-shift {
+    background-size: 200% 200%;
+    animation: novel-gradient-hero-shift 4s ease-in-out infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .novel-gradient-shift {
+      animation: none;
+      background-size: 100%;
+    }
+  }
+}
+
+@keyframes novel-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/*
+ * Hero aurora drift (NOVA-62). The decorative violet→magenta blobs behind the
+ * landing hero slowly translate + scale so the gradient feels alive. Transform-
+ * only (GPU-composited; no layout or paint) and gated at the call site behind
+ * Tailwind's `motion-safe:`, so prefers-reduced-motion visitors get a static wash.
+ */
+@keyframes novel-hero-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(4%, -3%, 0) scale(1.12);
+  }
+}
+
+/*
+ * Liquid-glass CTA sheen (brief #6). The specular streak on `.novel-glass-cta`
+ * sweeps left→right once per hover/focus. Transform-only; only ever attached
+ * inside a prefers-reduced-motion:no-preference block, so it never runs for
+ * reduced-motion visitors.
+ */
+@keyframes novel-glass-sheen {
+  from {
+    transform: translateX(-180%) skewX(-18deg);
+  }
+  to {
+    transform: translateX(320%) skewX(-18deg);
+  }
+}
+
+/*
+ * Wordmark gradient drift (NOVA-73). The violet→magenta clip on the auth-screen
+ * wordmark slowly slides its background-position so the gradient feels alive.
+ * Paint-only on a clipped span (cheap), and gated at the call site behind
+ * Tailwind's `motion-safe:`, so prefers-reduced-motion visitors get a still wordmark.
+ */
+@keyframes novel-wordmark-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes novel-badge-bob {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-4px);
+  }
+}
+
+/*
+ * Confirmed "on the way" status dot (NOVA-645). A live-indicator ripple for the
+ * confirmed booking state — a solid dot with a radiating ring that fades to
+ * transparent, signalling "your evening is locked in and ready". box-shadow
+ * only (GPU-composited, no layout/paint), gated behind `motion-safe:`.
+ */
+@keyframes novel-live-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(124, 58, 237, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(124, 58, 237, 0);
+  }
+}
+
+/*
+ * Mystery "?" breath (NOVA-645). The still-locked stops on the phone timeline
+ * gently breathe — a slow opacity + scale pulse — so the unrevealed `?` feels
+ * alive and teasing rather than frozen. Transform/opacity only (GPU-composited),
+ * staggered per stop via an inline animation-delay, and gated at the call site
+ * behind `motion-safe:` so prefers-reduced-motion gets a still `?`.
+ */
+@keyframes novel-mystery-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.78;
+  }
+}
+
+/*
+ * Stop reveal pop (NOVA-645). When a stop un-blurs, its node badge does a single
+ * soft scale-in so the reveal reads as a deliberate beat in the Activity → Dinner
+ * → Drinks → Dessert sequence. One-shot, transform/opacity only, gated behind
+ * `motion-safe:` so reduced-motion visitors just see the final badge.
+ */
+@keyframes novel-stop-pop {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.5;
+  }
+  60% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/*
+ * Gold micro-sparkle twinkle (NOVA-645). The single rare gold accent (gold lives
+ * ONLY as a sparkle, never a surface — DESIGN-TARGET) twinkles in once the whole
+ * arc is revealed. Paint-only, gated behind `motion-safe:`.
+ */
+@keyframes novel-twinkle {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.35) rotate(18deg);
+    opacity: 1;
+  }
+}
+
+/*
+ * Scroll-reveal fade-up (useReveal hook). Sections fade in from 20px below
+ * their final position — transform/opacity only so no layout shift is introduced.
+ */
+@keyframes novel-reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/*
+ * Hero keyword gradient shift. A slow background-position slide on the
+ * gradient-clipped headline word. background-size: 200% 200% is required on
+ * the target element (provided by .novel-gradient-shift) to give the position
+ * room to travel. Gated behind prefers-reduced-motion in .novel-gradient-shift.
+ */
+@keyframes novel-gradient-hero-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}

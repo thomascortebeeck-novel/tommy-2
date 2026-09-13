@@ -1,0 +1,55 @@
+name: Lighthouse
+
+# NOVA-20: performance + accessibility budgets and a hard bundle-size ceiling that
+# fail the build on regressions. Runs against the production build of the web app.
+
+on:
+  # PR branches are covered by the pull_request trigger alone — also running on
+  # every branch push doubled the billed minutes per PR push (2026-07-08).
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: ["**"]
+
+concurrency:
+  group: lighthouse-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    name: Lighthouse · perf + a11y + bundle budget
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build web
+        run: pnpm --filter @novel/web build
+
+      # Hard gate: deterministic raw bundle-size ceiling (fails on regression).
+      - name: Bundle-size budget
+        run: node apps/web/scripts/check-bundle-budget.mjs
+
+      # Lighthouse: accessibility budget is a hard gate (error); performance and
+      # resource/timing budgets surface as warnings (CI lab numbers are noisy).
+      - name: Lighthouse CI
+        working-directory: apps/web
+        run: npx --yes @lhci/cli@0.14.0 autorun
+
+      - name: Upload Lighthouse report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-report
+          path: apps/web/.lighthouseci/
+          retention-days: 7

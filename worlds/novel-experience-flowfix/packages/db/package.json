@@ -1,0 +1,33 @@
+{
+  "name": "@novel/db",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "seed": "tsx src/seed.ts",
+    "migrate:prod": "tsx src/sync/apply-migration-prod.ts",
+    "sync:pull": "tsx src/sync/pull-prod-to-local.ts",
+    "sync:push": "tsx src/sync/push-local-to-prod.ts"
+  },
+  "dependencies": {
+    "@novel/shared": "workspace:*",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.1",
+    "typescript": "^5.5.4",
+    "vitest": "^2.1.2"
+  }
+}

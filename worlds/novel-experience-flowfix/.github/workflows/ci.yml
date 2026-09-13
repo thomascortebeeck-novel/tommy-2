@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  # PR branches are covered by the pull_request trigger alone — also running on
+  # every branch push doubled the billed minutes per PR push (2026-07-08).
+  # Cost policy (2026-07-17): PRs into develop/main only — feature→feature PRs
+  # don't burn the full suite. workflow_dispatch for ad-hoc runs.
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: [develop, main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: Lint · Typecheck · Test
+    runs-on: ubuntu-latest
+    # Cost cap (2026-07-17): without this, a hung step bills GitHub's 360-min
+    # default. Normal runs finish in ~3 min.
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: i18n completeness (parity · undefined · orphaned keys)
+        run: pnpm --filter @novel/web i18n:check
+
+      - name: Test
+        run: pnpm test
+
+  bundle-size:
+    name: Bundle size budget
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build web
+        run: pnpm --filter @novel/web build
+
+      - name: Check bundle budget (landing entry ≤ 110 kB gzip, total JS ≤ 1400 kB raw)
+        run: pnpm --filter @novel/web bundle:check

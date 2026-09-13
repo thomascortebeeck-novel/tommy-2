@@ -1,0 +1,91 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Hiro",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.hiro-antwerp.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://www.hiro-antwerp.be/bookings"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "HIRO",
+      "phone": "+32 3 430 47 19",
+      "email": "hai@hiro-antwerp.be",
+      "website": "https://www.hiro-antwerp.be",
+      "description": "Informal Japanese izakaya (居酒屋) in Antwerp's Eilandje serving sushi, Japanese-inspired dishes, iconic wines and sakes, craft beers and signature cocktails, layered in loud raw music and a no-nonsense, personal approach. Guests choose the a-la-carte izakaya or a €125 (ex. drinks) omakase counter menu by chef Prakash Lamichhane.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://www.hiro-antwerp.be/bookings"
+      }
+    },
+    "restaurant": {
+      "name": "HIRO",
+      "lat": 51.2299177,
+      "lng": 4.4059127,
+      "priceTier": 4,
+      "address": "Napoleonkaai 1, 2000 Antwerp, Belgium",
+      "descriptionNl": "Informele Japanse izakaya aan het Eilandje met zicht op het MAS. Chef Prakash Lamichhane serveert sushi en Japans geinspireerde gerechten a la carte of als omakasemenu aan de houten toog: van stevig geknede sushi met inktvis, limoen en rode shiso tot een signatuurmaki met zalmeitjes, Belgische kaviaar en kwarteleigeel, gekorste zalm met erwtencreme en wasabi, en wagyu picanha met tsukemono. Uitgebreide selectie wijnen, sakes, craft beers en cocktails, met luide rauwe muziek.",
+      "descriptionEn": "Informal Japanese izakaya on Antwerp's Eilandje overlooking the MAS museum. Chef Prakash Lamichhane serves sushi and Japanese-inspired dishes either a la carte or as an omakase counter menu: firm-pressed squid sushi with lime and red shiso, a signature maki with salmon roe, Belgian caviar and quail-egg yolk, seared salmon with pea cream and wasabi, and wagyu picanha with tsukemono. Broad selection of wines, sakes, craft beers and cocktails, set to loud raw music.",
+      "foodTypes": ["japanese", "sushi", "vegetarian"],
+      "themeTags": ["counter-dining", "buzzy", "music", "waterfront", "omakase"]
+    },
+    "imageSourceUrls": [
+      "https://static.wixstatic.com/media/0d9271_bbf0234122804249adfd05651b81ea44~mv2.png"
+    ],
+    "funFact": "HIRO sits on the Napoleonkaai in Antwerp's Eilandje, the city's oldest dock quarter whose adjacent Bonapartedok was commissioned under Napoleon in the early 1800s; the venue's tagline is simply 'look for the rising sun' and the counter looks out over the MAS museum.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "wed": "12:00-00:00",
+      "thu": "12:00-00:00",
+      "fri": "12:00-00:00",
+      "sat": "12:00-00:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Squid sushi with lime and red shiso" },
+        { "name": "Smoked eel sushi glazed with sweet soy" }
+      ],
+      "main": [
+        { "name": "Seared salmon with pea cream and wasabi" },
+        { "name": "Wagyu picanha with tsukemono" }
+      ],
+      "dessert": []
+    },
+    "notes": "Hours parsed from site schema.org markup: open Wed-Sat 12:00 to ~midnight; Mon, Tue and Sun appear closed but this should be human-verified. Pricing: omakase is €125 pp excl. drinks (premium, hence priceTier 4 / €€€); the a-la-carte izakaya is more moderate, so exact tier is approximate. Booking uses the site's own (Wix-native) reservation widget at /bookings and /omakase - no TheFork/Zenchef/Resengo integration detected, so bookingChannel=web_widget provider=direct. Both izakaya and omakase require a reservation; cancellation allowed up to 48h in advance. upfrontPayment set false: izakaya table booking online shows no prepayment, but the €125 omakase MAY require a deposit or card guarantee - NOT confirmed, verify. Accessibility flags omitted (unconfirmed): venue has a terrace (dogs allowed on terrace only); no wheelchair/step info found. Dietary: vegetarian options available for izakaya (added as food_type); omakase is fish-focused, no vegan formula; gluten-free omakase possible on request (bring own soy sauce). 'sushi' added as a food_type token (not in canonical cuisine list) - reuse/confirm against vocabulary. Google rating value/count not reliably confirmed, so googleRating omitted. Dessert candidates unknown (dessert by Jeff Gillon but no dish documented). Founders: Bart Huybrechts, Thomas Van de Weyer, sushi master Prakash 'Cash' Lamichhane."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.2,
+      "confidence": 0.6,
+      "rationale": "Loud raw music and a buzzy izakaya energy, but seated/counter dining keeps it from being high-intensity."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Fully served; omakase counter means you watch the chef plate course after course, no guest participation."
+    },
+    "novelty_comfort": {
+      "value": -0.4,
+      "confidence": 0.6,
+      "rationale": "Creative, experimental omakase and fusion sushi (Belgian caviar maki, wagyu picanha) lean novel over familiar."
+    },
+    "heady_sensory": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Flavour-forward, indulgent tasting menu with sushi, wagyu, sakes and cocktails; strongly sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.5,
+      "confidence": 0.6,
+      "rationale": "Loud music and a bustling bar make it lively; the personal counter service adds some intimacy but overall buzzy."
+    }
+  }
+}

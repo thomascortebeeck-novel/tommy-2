@@ -1,0 +1,122 @@
+[
+  {
+    "kind": "activity",
+    "name": "Chocalicious",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://chocalicious.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "email",
+      "bookingUrl": "https://chocalicious.be/contact-faqs/"
+    },
+    "discoveryNotes": "Dedicated professional chocolate atelier in hartje Antwerp (Sint-Andries) run by Carolien Krijnen; hands-on praline workshops (tempering, moulding, enrobing), keep everything you make. Booking is on-request by email (chocaliciousworkshop@gmail.com) for a date of your choice; there is also a fixed monthly individual/couple drop-in workshop. No prepayment to reserve. CONFIRMED no-prepay email booking."
+  },
+  {
+    "kind": "activity",
+    "name": "Misena Ceramics",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://misena-ceramics.com/pages/keramiekworkshops",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "email",
+      "bookingUrl": "https://misena-ceramics.com/pages/keramiekworkshops"
+    },
+    "discoveryNotes": "Antwerp ceramics atelier offering potter's-wheel workshops and lesson series in small groups (max ~5-6). Private/couples workshop is booked by email: 'Contacteer ons via mail om samen een datum te kiezen' (contact us to pick a date together) — no upfront payment to reserve the private slot. CONFIRMED email booking for private workshops."
+  },
+  {
+    "kind": "activity",
+    "name": "The Little Pottery",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://thelittlepottery.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "simplybook",
+      "bookingUrl": "https://thelittlepottery.be/"
+    },
+    "discoveryNotes": "Antwerp pottery studio, open workspace and workshops for hobbyists plus private/celebration bookings. Reservations run through a SimplyBook.me online booking widget (slot selection), which by default reserves without online payment (pay on site). Good hands-on couples/friends option."
+  },
+  {
+    "kind": "activity",
+    "name": "Food For Foodies",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://www.foodforfoodies.be/en/default.aspx",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "email",
+      "bookingUrl": "https://www.foodforfoodies.be/en/events.aspx"
+    },
+    "discoveryNotes": "Cooking atelier in Antwerp's multicultural North district: hands-on cooking workshops plus 'walk & cook' market tours, cook together and eat at a communal table. Scheduled individual sessions and tailored/private events; private and couples bookings are arranged by contacting them directly ('Please contact us to arrange your bespoke event') — no upfront online payment to reserve."
+  },
+  {
+    "kind": "activity",
+    "name": "StudioFluo",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://studio-fluo.be/workshops/workshops-antwerpen/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "email",
+      "bookingUrl": "https://studio-fluo.be/workshops-op-aanvraag/"
+    },
+    "discoveryNotes": "Creative-workshop studio near Antwerp city center offering a rotating calendar of hands-on crafts (candle making, mosaic, brush lettering, flower-crown making, ceramics, jewellery, natural-cosmetics, photography). Workshops 'op aanvraag' (on request) and small-group sessions booked via the site / email (hallookes@studio-fluo.be); on-request bookings carry no upfront payment. Strong variety for a couples/friends creative outing."
+  },
+  {
+    "kind": "activity",
+    "name": "Perfume Stories (Intensity Perfumes)",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://parfumeur.be/perfume-atelier",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own_website",
+      "bookingUrl": "https://parfumeur.be/reserveer-nu"
+    },
+    "discoveryNotes": "Perfume Atelier in the antique Antwerp center (Lange Koepoortstraat 55): 1.5-2.5h scent-discovery experience with brunch or apero, explore the Intensity collection and take home a 50/100ml eau de parfum (EUR 75-110 pp). Booked via an online reservation form (/reserveer-nu); no prepayment stated. Note: group size from 4 persons, so better suited to a friends/small-group outing than a strict 2-person date."
+  },
+  {
+    "kind": "activity",
+    "name": "Rijmenants Bloemschik Workshop",
+    "city": "Antwerp",
+    "sourceType": "blog",
+    "sourceUrl": "https://www.rijmenants.be/workshop-antwerpen",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "own_website",
+      "bookingUrl": "https://www.rijmenants.be/activiteiten"
+    },
+    "discoveryNotes": "Popular seasonal flower-arranging (bloemschikken) workshops at the Rijmenants home & garden center serving Antwerp: make a floral piece with their florist and take it home, themed by season (Easter/autumn/Christmas). Reserve in advance on their own website events page; also free no-reservation demos. Register online / pay at the center — no ticketing-platform prepay."
+  },
+  {
+    "kind": "activity",
+    "name": "Ethos Ceramics",
+    "city": "Antwerp",
+    "sourceType": "maps",
+    "sourceUrl": "https://ethosceramics.com/en/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "email",
+    "bookingChannelDetails": {
+      "provider": "email",
+      "bookingUrl": "https://ethosceramics.com/en/"
+    },
+    "discoveryNotes": "Small handmade-ceramics studio in Antwerp teaching potter's-wheel pottery workshops and individual lessons (most pieces thrown on the wheel). Intimate hands-on setting suited to couples; bookings arranged via the studio directly (email/contact), no upfront online payment. Note: site TLS certificate was expired at time of discovery - verify site is live at extraction."
+  }
+]

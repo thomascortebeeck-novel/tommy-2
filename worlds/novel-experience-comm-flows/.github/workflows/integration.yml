@@ -1,0 +1,65 @@
+# State-machine integration gate. Runs the DB-backed booking state-machine tests
+# (services/api/src/__tests__/booking-state-machine.integration.test.ts) against a
+# real Postgres 15 service. This is intentionally a SEPARATE job from CI so that
+# the offline `pnpm verify` gate never needs a database.
+#
+# Covers: all 15 legal transitions, slot_inventory overbooking guard (NOVA-75),
+# billing_ledger refund idempotency (PRD §4.5), illegal-transition rejection,
+# and terminal-state exhaustion.
+name: Integration
+
+on:
+  # PR branches are covered by the pull_request trigger alone — also running on
+  # every branch push doubled the billed minutes per PR push (2026-07-08).
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: ["**"]
+
+concurrency:
+  group: integration-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  state-machine:
+    name: Booking state-machine · Postgres 15
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_USER: novel
+          POSTGRES_PASSWORD: novel
+          POSTGRES_DB: novel
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U novel"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    env:
+      DATABASE_URL: postgres://novel:novel@localhost:5432/novel
+      RUN_DB_TESTS: "1"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Apply DB schema
+        run: psql "$DATABASE_URL" -f services/api/src/db/schema.sql
+
+      - name: Run state-machine integration tests
+        run: pnpm --filter @novel/api test:integration

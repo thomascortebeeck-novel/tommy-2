@@ -1,0 +1,92 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Hotel Pillar",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.hotelpilar.be/foodbar",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "zenchef",
+      "bookingUrl": "https://bookings.zenchef.com/results?rid=380707",
+      "restaurantId": "380707",
+      "note": "Zenchef Widget SDK (sdk.zenchef.com) embedded on hotelpilar.be/foodbar; restaurant id 380707. Legacy Tablebooker listing (419291) now redirects to Zenchef. Standard table booking, no deposit/prepayment observed. Phone fallback +32 3 292 65 10."
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Hotel Pilar",
+      "phone": "+32 3 292 65 10",
+      "website": "https://www.hotelpilar.be/foodbar",
+      "description": "All-day foodbar and bar on the ground floor of boutique Hotel Pilar in Antwerp's Zuid district, overlooking the Royal Museum of Fine Arts (KMSKA). Seasonal, locally-sourced regional cuisine with Belgian beers and an extensive wine list; a place to sip coffee, work, read, wine and dine, with a large terrace on the square.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "zenchef",
+        "bookingUrl": "https://bookings.zenchef.com/results?rid=380707"
+      }
+    },
+    "restaurant": {
+      "name": "Hotel Pilar Foodbar",
+      "lat": 51.2071,
+      "lng": 4.3922,
+      "priceTier": 3,
+      "address": "Leopold de Waelplaats 34, 2000 Antwerp, Belgium",
+      "descriptionEn": "The ground-floor foodbar of Hotel Pilar overlooks a green square in front of the Royal Museum of Fine Arts. Built on quality products, local suppliers and seasonal produce, it serves good healthy food alongside 'guilty pleasures' - oysters, grey shrimp croquettes with aioli - plus Belgian beers, a wide wine range and cocktails at a concrete-topped bar, with a large terrace.",
+      "foodTypes": ["belgian", "seafood"],
+      "themeTags": ["cozy", "terrace", "hotel_bar"]
+    },
+    "imageSourceUrls": [
+      "https://static.wixstatic.com/media/8abe6e_61f1766ccda7427d912769408301abc4~mv2.jpg",
+      "https://static.wixstatic.com/media/8abe6e_2720d7a327cf4e90a2228944ea32892f~mv2.jpg"
+    ],
+    "funFact": "Hotel Pilar occupies a historic white corner manor overlooking the Royal Museum of Fine Arts in Antwerp's Zuid, renovated by architect Sam Peeters together with serial restaurateur Christophe Ysewyn. It is conceived as an 'eclectic platform' - hotel, foodbar, gallery, shop and workspace all in one building.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "closed",
+      "tue": "closed",
+      "wed": "09:00-23:00",
+      "thu": "09:00-23:00",
+      "fri": "09:00-23:00",
+      "sat": "09:00-23:00",
+      "sun": "09:00-18:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Geay n°2 oysters" },
+        { "name": "Grey shrimp croquettes with aioli" }
+      ],
+      "main": [],
+      "dessert": []
+    },
+    "notes": "UNCERTAIN / NEEDS HUMAN: (1) priceTier 3 / priceBand €€€ is an estimate from an upscale hotel-bar profile (oysters, cocktails); the seasonal menu PDF (https://www.hotelpilar.be/_files/ugd/8abe6e_5f4402ddf72d4ad9b252d561dac0f163.pdf) was not parsed - confirm actual prices. (2) Coordinates approximated from address Leopold de Waelplaats 34; verify exact lat/lng. (3) Kitchen service is in shifts: breakfast 09:00-11:30, lunch 12:00-15:00, dinner 18:00-22:00; bar bites & desserts all day; last drinks 1h before close - venue open hours listed above are broader than kitchen hours. (4) gameMenu: only two dishes confidently sourced (Le Fooding); menu is seasonal and rotates - main/dessert left empty, populate from the seasonal PDF. (5) No Google rating confirmed - omitted rather than guessed. (6) accessibilityFlags omitted: foodbar is ground-floor with indoor/outdoor seating (suggests step-free access) but wheelchair accommodation not explicitly confirmed - do not set the flag without verification. (7) Reservations run in 2-hour shifts; table released 30 min after booked arrival time. (8) Official brand spelling is 'Pilar' (one L); suggestion.name uses 'Hotel Pillar' per the extraction request."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.3,
+      "confidence": 0.5,
+      "rationale": "Relaxed all-day foodbar/cafe positioned for coffee, reading and working, though the espresso-martini bar and terrace add some buzz."
+    },
+    "handson_spectator": {
+      "value": 0.8,
+      "confidence": 0.85,
+      "rationale": "Fully served sit-down restaurant/bar; guest is a diner, no participation or activity element."
+    },
+    "novelty_comfort": {
+      "value": 0.2,
+      "confidence": 0.5,
+      "rationale": "Familiar seasonal Belgian brasserie fare (oysters, shrimp croquettes, healthy plates plus 'guilty pleasures') - comfortable rather than experimental."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward, indulgent offering - fresh seafood, cocktails, wine and desserts; sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.3,
+      "confidence": 0.5,
+      "rationale": "Social hotel bar with a large terrace on a public square skews lively, tempered by cozy indoor nooks for quieter moments."
+    }
+  }
+}

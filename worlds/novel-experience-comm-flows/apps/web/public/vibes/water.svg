@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="water vibe">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.28" cy="0.22" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.8" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.55"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <rect width="300" height="400" fill="url(#glowA)"/>
+  <rect width="300" height="400" fill="url(#glowB)"/>
+  <g fill="#ffffff" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" opacity="0.42">
+    <path d="M60 150c20-16 40-16 60 0s40 16 60 0 40-16 60 0" fill="none" stroke-width="5"/>
+      <path d="M60 182c20-16 40-16 60 0s40 16 60 0 40-16 60 0" fill="none" stroke-width="5"/>
+      <path d="M60 214c20-16 40-16 60 0s40 16 60 0 40-16 60 0" fill="none" stroke-width="5"/>
+      <path d="M210 96a34 34 0 1 0 22 44 26 26 0 1 1 -22 -44Z"/>
+  </g>
+</svg>

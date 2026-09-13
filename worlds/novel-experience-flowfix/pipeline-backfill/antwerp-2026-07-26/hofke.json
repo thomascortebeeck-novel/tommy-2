@@ -1,0 +1,87 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Hofke",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.thofke.com/en/welcome",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "Tablebooker",
+      "bookingUrl": "https://reservations.tablebooker.com?lang=en&restaurantId=51380515"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Restaurant 't Hofke",
+      "phone": "+3232338606",
+      "email": "info@thofke.com",
+      "website": "https://www.thofke.com",
+      "description": "Cosy Belgian-French bistrorant hidden down an old courtyard in the Vlaeykensgang, the oldest alley of Antwerp, near the Cathedral. Fine old-fashioned atmosphere with dark wood and bric-a-brac.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "Tablebooker",
+        "bookingUrl": "https://reservations.tablebooker.com?lang=en&restaurantId=51380515"
+      }
+    },
+    "restaurant": {
+      "name": "'t Hofke",
+      "lat": 51.2196,
+      "lng": 4.4008,
+      "priceTier": 3,
+      "address": "Oude Koornmarkt 16 (Vlaeykensgang), 2000 Antwerp, Belgium",
+      "descriptionEn": "A unique, idyllic and charming place of rest, the bistro 't Hofke is hidden down an old courtyard in the Vlaeykensgang, right in the middle of the city but away from the crowds and noise. It breathes a fine, old-fashioned atmosphere with a menu full of Belgian-French classics.",
+      "foodTypes": ["belgian", "french", "vegetarian"],
+      "themeTags": ["cozy", "romantic", "historic"]
+    },
+    "funFact": "'t Hofke sits in the Vlaeykensgang, the oldest surviving alley in Antwerp (dating from around 1591), a hidden medieval courtyard passage just steps from the Cathedral and Grote Markt.",
+    "priceBand": "€€€",
+    "gameMenu": {
+      "starter": [
+        { "name": "Burgundian snails with garlic" },
+        { "name": "Cheese croquettes", "dietary": ["vegetarian"] },
+        { "name": "Beef carpaccio, balsamico creme and parmesan" }
+      ],
+      "main": [
+        { "name": "Filet Stroganoff with fries" },
+        { "name": "Pot roast with dark beer and fries" },
+        { "name": "Pasta pesto with sun-dried tomatoes and parmesan", "dietary": ["vegetarian"] }
+      ],
+      "dessert": [
+        { "name": "Crème Brûlée", "dietary": ["vegetarian"] },
+        { "name": "Sweet sin 't Hofke", "dietary": ["vegetarian"] },
+        { "name": "Homemade chocolate pie", "dietary": ["vegetarian"] }
+      ]
+    },
+    "notes": "Booking is online with no upfront payment via Tablebooker widget (restaurantId 51380515); Tablebooker is migrating to Zenchef, so the provider/URL may change to Zenchef. Opening hours NOT confirmed from public sources — admin should verify (site 'Reservations' section only exposes the booking widget). Google rating NOT found (resto.be listing had no reviews) — omitted. priceTier/priceBand (€€€) inferred from menu (starters €13–‒21, mains ~€28.5, group dinner €58); resto.be showed a single '€' budget marker which conflicts — verify. Accessibility flags omitted: venue is hidden down an old cobblestone courtyard in a historic alley, so wheelchair access is doubtful but unconfirmed. 'vegetarian' added to foodTypes because the menu offers pasta pesto / 'Pasta veggie' and several meat-free dishes; vegan/halal/kosher NOT confirmed — omitted. lat/lng approximate (Oude Koornmarkt 16 entrance to Vlaeykensgang)."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Described across sources as a hidden 'oasis of calm', a place of rest away from the crowds and noise; sit-down cosy bistro."
+    },
+    "handson_spectator": {
+      "value": 0.8,
+      "confidence": 0.8,
+      "rationale": "Full-service restaurant; guests are served a plated meal with no participation."
+    },
+    "novelty_comfort": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Familiar Belgian-French bistro classics (snails, cheese croquettes, filet stroganoff, crème brûlée); comforting rather than experimental."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.55,
+      "rationale": "Flavour-forward, indulgent bistro fare and an atmospheric candle-lit courtyard setting; sensory rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Small, tucked-away courtyard bistro with an old-fashioned cosy atmosphere, away from noise — intimate and quiet, not buzzy."
+    }
+  }
+}

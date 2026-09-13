@@ -1,0 +1,22 @@
+{
+  "name": "Perfume Stories / Intensity Perfumes — Perfume Atelier",
+  "groupSize": {
+    "min": 4,
+    "max": 30,
+    "couplesOk": false,
+    "note": "Atelier page 'Practical information' states verbatim 'As from: 4 to 30 persons'. The reservation form's 'Number of persons' selector also starts at 4. No individual/pair or drop-in make-your-own-perfume option is advertised anywhere on the venue's own site — the only solo/pair activity mentioned is browsing the shop and getting expert advice (welcome page), which is NOT the atelier. Operator's tip that you can walk in alone or as a pair is NOT supported by the site text and would need direct email/phone confirmation."
+  },
+  "bookingLeadTime": {
+    "shortNoticeOk": "unknown",
+    "note": "No instant/online booking. Reservation form (/reserveer-nu) is a request: you submit a date, they confirm by email only if that date is still available, then email further info and ask your preferred start time, then send a final confirmation. This manual confirm-if-available loop makes short-notice booking uncertain."
+  },
+  "availability": {
+    "type": "by-appointment-reservation",
+    "openHours": "not published on site for the atelier",
+    "note": "Private request-based atelier lasting ~1.5 to 2.5 hours. Locations: Lange Koepoortstraat 55, 2000 Antwerp (and Michamps 9C, Bastogne). No fixed timeslots or public session calendar; date is proposed by requester and confirmed by email. Shop is walk-in for browsing, but the atelier requires advance booking."
+  },
+  "bookingChannel": "Online reservation form https://parfumeur.be/reserveer-nu; also myriam@parfumeur.be, +32 495 40 22 33, +32 3 288 53 88",
+  "upfrontPayment": "not stated on site (FLAG) — no prepayment terms published; price is 75 EUR pp (50ml) or 110 EUR pp (100ml), all included",
+  "verdict": "drop",
+  "reason": "Site and booking form both enforce min 4 persons; no pair/walk-in option in venue's own text"
+}

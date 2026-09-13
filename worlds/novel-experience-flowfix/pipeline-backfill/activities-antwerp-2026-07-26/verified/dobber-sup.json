@@ -1,0 +1,28 @@
+{
+  "name": "Dobber SUP & Kajak (via TripNatuur)",
+  "groupSize": {
+    "couplesOk": true,
+    "capacityMin": 1,
+    "capacityMax": 2,
+    "note": "Dobber offers SUP boards, solo kayaks and DUO (2-person) kayaks; Social Deal listings explicitly 'voor 1 of 2 personen'. Antwerp-province Dobber sites (Herentals Jachthaven, Kasterlee, Mol/Zilvermeerhaven, Turnhout) each stock duo kayaks — a party of 2 books trivially. Source: dobber.life/locaties + location pages."
+  },
+  "bookingLeadTime": {
+    "shortNoticeOk": true,
+    "minNoticeHours": 0,
+    "note": "Self-service online reservation up to ~1 minute in advance. Homepage: 'Binnen één minuut het water op', 'Direct het water op', 'Flexibele openingsuren'. Pickup via locker code, no staffed check-in — near-instant spontaneous booking."
+  },
+  "availability": {
+    "type": "opening_hours",
+    "seasonal": true,
+    "season": "Warm season (approx. spring–autumn); open-water SUP/kayak on canals/lakes, weather-dependent.",
+    "openHours": "Daily, sunrise to sunset ('Elke dag open', flexible hours) within season.",
+    "days": "every day (in season)",
+    "timeslots": "any slot within open hours via online availability calendar; NOT fixed class timeslots.",
+    "weatherSensitive": true,
+    "payOnSite": false,
+    "prepay": true,
+    "paymentNote": "Online prepayment required at reservation via dobber.life booking flow (no pay-on-site); locker-code self-access to gear."
+  },
+  "verdict": "keep",
+  "reason": "Party of 2 bookable (duo kayak/SUP), near-zero-notice self-service online booking, seasonal daily sunrise-to-sunset opening-hours availability. Caveats: online PREPAY (not pay-on-site); Dobber's 'Antwerpen' sites are province/Kempen (Herentals/Mol/Turnhout), not Antwerp city centre. tripnatuur.be aggregator page itself is geoblocked (403/'Country not allowed') — verified via operator Dobber's own pages instead."
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Keys & Clues (Axe Throwing & Escape Room)",
+  "groupSize": {
+    "min": 2,
+    "max": 18,
+    "couplesOk": true,
+    "note": "Axe throwing explicitly takes a party of 2 (1 lane, 2-6 persons, EUR 25 pp/hour; last 2 slots for 2 persons EUR 30 pp). Escape rooms require MIN 3 players (3-8, EUR 130 flat per room) - a couple cannot book the escape room, only axe throwing. Axe: 3 lanes x max 6 = up to 18. Age 18+."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": 24,
+    "shortNoticeOk": true,
+    "note": "Online booking via Bookeo widget for future dates in a few clicks; same-day booking requires a phone call (03 296 75 30). Booking two rooms at once requires email. Short-notice reasonable (next-day online, same-day by phone)."
+  },
+  "availability": {
+    "type": "fixed_timeslots",
+    "openHours": {
+      "tue": "10:00-22:00",
+      "wed": "10:00-22:00",
+      "thu": "10:00-22:00",
+      "fri": "10:00-22:00",
+      "sat": "10:00-22:00",
+      "sun": "10:00-22:00"
+    },
+    "provider": "bookeo",
+    "note": "Closed Mondays; open Tue-Sun 10:00-22:00. Booked into fixed session timeslots via Bookeo scheduling widget (choose room/lane, date, time). Escape room = 60 min game + ~15 min briefing; axe throwing sold per hour."
+  },
+  "verdict": "keep",
+  "reason": "Axe throwing bookable online for party of 2; fixed Bookeo timeslots Tue-Sun 10-22. Note: escape rooms min 3 players and prepay online, so couples limited to axe throwing."
+}

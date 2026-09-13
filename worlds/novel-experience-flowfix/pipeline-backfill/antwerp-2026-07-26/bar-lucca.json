@@ -1,0 +1,82 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Bar Lucca",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://www.instagram.com/_barluca/",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "phone"
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Bar Luca",
+      "phone": "+32 480 61 75 07",
+      "description": "Laid-back bar and restaurant on the renovated Moorkensplein in Borgerhout, serving seasonal tapas-style small plates for shared dining."
+    },
+    "restaurant": {
+      "name": "Bar Luca",
+      "lat": 51.213,
+      "lng": 4.438,
+      "priceTier": 2,
+      "address": "Moorkensplein 2, 2140 Antwerp (Borgerhout), Belgium",
+      "descriptionEn": "Bar Luca is a laid-back bar and restaurant right across from the Borgerhout district house on the newly renovated Moorkensplein. It serves around twenty seasonal, tapas-like small dishes (meat, fish and veggie) mixing Belgian, Asian and Middle-Eastern influences — shakshouka, hummus, baba ganoush, croquettes, butter chicken — designed for shared dining, plus cocktails and a large terrace.",
+      "foodTypes": ["belgian", "asian", "tapas", "middle_eastern", "vegetarian"],
+      "themeTags": ["shared_dining", "cocktails", "terrace", "casual"]
+    },
+    "imageSourceUrls": [
+      "https://www.spottedbylocals.com/wp-content/uploads/2024/09/img_20200713_181811-scaled-2.jpg"
+    ],
+    "funFact": "Bar Luca sits on Moorkensplein directly across from the historic Borgerhout district house (districtshuis), on a square that was recently renovated.",
+    "priceBand": "€€",
+    "openingHours": {
+      "wed": "17:00-23:00",
+      "thu": "17:00-23:00",
+      "fri": "17:00-23:00",
+      "sat": "17:00-23:00",
+      "sun": "17:00-23:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Hummus", "dietary": ["vegetarian"] },
+        { "name": "Baba ganoush", "dietary": ["vegetarian", "vegan"] },
+        { "name": "Feta croquettes", "dietary": ["vegetarian"] }
+      ],
+      "main": [
+        { "name": "Butter chicken" },
+        { "name": "Shakshouka", "dietary": ["vegetarian"] },
+        { "name": "Quinoa salad", "dietary": ["vegetarian"] }
+      ],
+      "dessert": []
+    },
+    "notes": "NAME/CUISINE MISMATCH — the task named the venue 'Bar Lucca' and guessed 'likely Italian', but the only matching Antwerp venue is 'Bar Luca' (single c), Moorkensplein 2, 2140 Borgerhout, and its cuisine is Belgian/Asian/Middle-Eastern tapas-style shared dining, NOT Italian. (A separate 'Bar Lucca' Italian restaurant exists in Conshohocken, USA — not this venue.) Human should confirm this is the intended venue. BOOKING: reservations are recommended and the venue is popular, but no instant online booking widget (Zenchef/TheFork/Resengo/Formitable/OpenTable) was confirmed; resto.be only exposes a 'send your question to the restaurant' request form, not confirmed instant booking. Set bookableOnline=false, channel=phone (+32 480 61 75 07) pending human check of the Instagram bio for a reservation link. No official website found; Instagram @_barluca is the main presence. LAT/LNG are approximate (Moorkensplein). 'middle_eastern' is a newly added food_types token (not in the existing cuisine list) — flag for vocabulary review. GOOGLE RATING not captured as a confirmed value; RestaurantGuru lists ~300+/500+ review votes; reviews are mixed (many 5/5 on food/service, some complaints of small portions for the price, ~€30-40 pp). Accessibility flags omitted (unconfirmed); large terrace present. priceTier/priceBand estimated from ~€30-40 pp reviews."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.1,
+      "confidence": 0.4,
+      "rationale": "Described as laid-back and chill, but a popular social bar with cocktails and a big terrace — relaxed yet not sleepy."
+    },
+    "handson_spectator": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Food is served; only interaction is sharing small plates — mostly spectator/served, no participation."
+    },
+    "novelty_comfort": {
+      "value": -0.1,
+      "confidence": 0.4,
+      "rationale": "Eclectic Belgian/Asian/Middle-Eastern fusion of small plates leans mildly novel, but built on familiar comfort dishes (butter chicken, hummus)."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward shared plates and cocktails; indulgent, sensory experience rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.4,
+      "confidence": 0.5,
+      "rationale": "Popular bar with cocktails, a shared-dining concept and a large terrace — social and lively rather than quiet/intimate."
+    }
+  }
+}

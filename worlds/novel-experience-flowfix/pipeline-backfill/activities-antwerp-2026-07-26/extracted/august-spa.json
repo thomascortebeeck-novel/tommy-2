@@ -1,0 +1,129 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "August Antwerp - Spa & Sauna",
+    "city": "Antwerp",
+    "sourceUrl": "https://www.august-antwerp.com/wellness/spa/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://www.august-antwerp.com/wellness/spa/"
+    },
+    "status": "needs_review"
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "August Antwerp",
+      "phone": "+32 3 500 80 80",
+      "whatsapp": null,
+      "email": "welcome@august-antwerp.com",
+      "website": "https://www.august-antwerp.com",
+      "description": "Design hotel in a converted 19th-century former military hospital and Augustinian convent in Antwerp's Green Quarter, with a private spa, bar, restaurant and gardens.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://www.august-antwerp.com/wellness/spa/"
+      }
+    },
+    "activity": {
+      "name": "August Antwerp - Spa & Sauna",
+      "lat": 51.2096,
+      "lng": 4.4247,
+      "priceTier": 4,
+      "durationMin": 120,
+      "capacityMin": 2,
+      "capacityMax": 4,
+      "indoorOutdoor": "indoor",
+      "weatherSensitive": false,
+      "language": ["nl", "en", "fr"],
+      "address": "Jules Bordetstraat 5, 2018 Antwerp, Belgium",
+      "descriptionNl": "Een private spa in hartje Antwerpen, verborgen in de tuinen van designhotel August. Bij reservatie krijg je exclusief toegang tot de volledige wellness: sauna, hammam, ijsscrubs, hot-stone, Cour Anglaise, buitendouche en een verwarmde buitenzwemvijver. Ideaal om samen tot rust te komen. 'Bliss for 2' (2 u) omvat privégebruik van de wellness, een fles bruisende wijn en gezonde hapjes.",
+      "descriptionEn": "A private spa hidden in the gardens of design hotel August in central Antwerp. Booking guarantees exclusive use of the full wellness area: sauna, hammam, fresh ice scrubs, hot-stone, Cour Anglaise, outdoor shower and a heated outdoor swimming pond. Perfect for unwinding together. The 'Bliss for 2' experience (2 hrs) includes private use of the facilities, a bottle of sparkling wine and healthy nibbles.",
+      "accessibilityFlags": [],
+      "themeTags": ["romantic", "relaxing", "intimate", "luxury", "wellness"],
+      "categories": [
+        { "category": "wellness", "weight": 1.0 },
+        { "category": "spa", "weight": 0.9 },
+        { "category": "romantic", "weight": 0.6 }
+      ]
+    },
+    "imageSourceUrls": [
+      "https://wp-assets-sh.imgix.net/sites/10902/2022/03/19-04-August-Antwerp-8229.jpg",
+      "https://wp-assets-sh.imgix.net/sites/10902/2022/03/19-04-August-Antwerp-8107.jpg"
+    ],
+    "funFact": "August occupies a converted 19th-century former military hospital and Augustinian convent chapel, redesigned by Belgian architect Vincent Van Duysen; the spa's outdoor swimming pond (10m long) sits in the property's historic walled garden.",
+    "priceBand": "€€€",
+    "openingHours": {
+      "mon": "09:00-22:00",
+      "tue": "09:00-22:00",
+      "wed": "09:00-22:00",
+      "thu": "09:00-22:00",
+      "fri": "09:00-22:00",
+      "sat": "09:00-22:00",
+      "sun": "09:00-22:00"
+    },
+    "googleRating": null,
+    "phobiaAttributes": {
+      "heights": false,
+      "water": true,
+      "darkness": false,
+      "crowds": false,
+      "enclosed_spaces": true,
+      "loud_noise": false
+    },
+    "groupSize": {
+      "min": 2,
+      "max": 4,
+      "couplesOk": true,
+      "note": "Private spa designed for couples/pairs; 'Bliss for 2' is the flagship 2-person experience. Outdoor swimming pond can be booked privately for up to 4 people in summer."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 0,
+      "shortNoticeOk": true,
+      "note": "Reservation required via the online form; book ahead for weekend slots. All reservations must be guaranteed with a credit card (no charge unless cancelled <24h before start)."
+    },
+    "availability": {
+      "type": "opening_hours",
+      "openHours": {
+        "mon": "09:00-22:00",
+        "tue": "09:00-22:00",
+        "wed": "09:00-22:00",
+        "thu": "09:00-22:00",
+        "fri": "09:00-22:00",
+        "sat": "09:00-22:00",
+        "sun": "09:00-22:00"
+      },
+      "note": "Private Spa open Mon-Sun 09:00-22:00 (treatments 09:00-19:00). Private booking of 1-3 hrs; reservation required."
+    },
+    "notes": "PREPAY CHECK: No upfront payment / prepayment required to book. Reservations must be guaranteed with a credit card ('Non-guaranteed reservations are not accepted') and are charged in full only if cancelled less than 24h before start. Treated as bookable-online-no-upfront-payment (upfrontPayment=false); admin should confirm the card-guarantee flow is acceptable. BOOKING: Booked via August's own online wellness form (bookingChannel=web_widget, provider=direct); no third-party OTA/widget provider identified. PRICING (all incl. VAT; official spa page): 'Bliss for 2' 2 hrs = €225 total for 2 (private wellness + bottle of sparkling wine + healthy nibbles). Full-day packages: August Blissful Day 3.5 hrs €265pp/€440 for 2; August De-Stress Day 3.5 hrs €285pp/€480 for 2; August Nurture Day 5 hrs €395pp/€700 for 2. A lower plain hourly private-access rate (~€70-75/hr referenced by third-party listings) was NOT confirmed on the official page, so priceTier/priceBand reflect the confirmed 'Bliss for 2' entry experience. FACILITIES: sauna, hammam, fresh ice scrubs, hot-stone, Cour Anglaise (cold plunge), outdoor shower, outdoor heated swimming pond (10m x 4m/2m, depth 1.5m). indoorOutdoor set to 'indoor' per brief although the pond and one shower are outdoor; weatherSensitive=false since core sauna/hammam are indoor. UNCONFIRMED (omitted, need human): accessibilityFlags (wheelchair/stairs access not stated), googleRating value/count, exact geo coordinates (approximated from Jules Bordetstraat 5, 2018 Antwerp), spoken languages (nl/en assumed for an international design hotel, fr likely). categories tokens ('wellness','spa','romantic') are best-guess; verify against the activity category vocabulary. Note: spa access is NOT included when booking standalone treatments."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.9,
+      "confidence": 0.9,
+      "rationale": "Private spa explicitly designed to deeply relax and revitalize; sauna/hammam/pond soaking, no physical exertion."
+    },
+    "handson_spectator": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Self-guided relaxation with the facilities served up privately; passive rather than participatory, but self-directed use keeps it off the fully-served extreme."
+    },
+    "novelty_comfort": {
+      "value": 0.3,
+      "confidence": 0.5,
+      "rationale": "Familiar spa/sauna format (comfort pole), with mild novelty from the hidden design-hotel setting and outdoor swimming pond."
+    },
+    "heady_sensory": {
+      "value": 0.85,
+      "confidence": 0.85,
+      "rationale": "Strongly sensory and indulgent: heat, water, ice scrubs, hot-stone, sparkling wine; body-led rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": 0.9,
+      "confidence": 0.9,
+      "rationale": "Exclusive private use for 2, quiet and secluded in the gardens; the opposite of a lively social venue."
+    }
+  }
+}

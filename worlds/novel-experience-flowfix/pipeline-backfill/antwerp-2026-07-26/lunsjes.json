@@ -1,0 +1,92 @@
+{
+  "suggestion": {
+    "kind": "restaurant",
+    "name": "Lunsjes",
+    "city": "Antwerp",
+    "sourceType": "manual",
+    "sourceUrl": "https://lunsjes.be/",
+    "bookableOnline": true,
+    "upfrontPayment": false,
+    "bookingChannel": "web_widget",
+    "bookingChannelDetails": {
+      "provider": "thefork",
+      "bookingUrl": "https://www.thefork.com/restaurant/lunsjes-r544941"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Lunsjes",
+      "website": "https://lunsjes.be/",
+      "description": "Chinese-Belgian (Eurasian) food-sharing restaurant in Antwerp Zuid run by Patrick Cludts and Likun Jiang. Dishes have a traditional East-Asian base finished with European ingredients or techniques, placed in the middle of the table to share.",
+      "bookingChannel": "web_widget",
+      "bookingChannelDetails": {
+        "provider": "thefork",
+        "bookingUrl": "https://www.thefork.com/restaurant/lunsjes-r544941"
+      }
+    },
+    "restaurant": {
+      "name": "Lunsjes",
+      "lat": 51.2111,
+      "lng": 4.4005,
+      "priceTier": 2,
+      "address": "Kasteelpleinstraat 71, 2000 Antwerpen, Belgium",
+      "descriptionNl": "Chinees-Belgisch food-sharing restaurant in het Antwerpse Zuid. De gerechten hebben een traditionele Oosterse basis, afgewerkt met Europese ingredienten of technieken, en worden in het midden van de tafel gedeeld. Het experience-menu is een dagverse selectie van de chef. Er wordt niet met shiften gewerkt zodat gasten in alle rust kunnen genieten.",
+      "descriptionEn": "Eurasian food-sharing restaurant in Antwerp's Zuid district. Dishes keep a traditional East-Asian base finished with European ingredients or techniques and are set in the middle of the table to share. The experience menu is a day-fresh, chef-curated selection; no seating shifts, so guests dine at a relaxed pace.",
+      "foodTypes": ["asian", "chinese", "vegetarian"],
+      "themeTags": ["cozy", "shared_plates", "chefs_menu", "tasting_menu"]
+    },
+    "imageSourceUrls": [
+      "https://www.lekkerantwerpen.be/wp-content/uploads/2024/08/MichelVdA-restaurant-Lunsjes-jiaozi-met-rode-biet-en-gekonfijte-eend-scaled.jpg",
+      "https://www.lekkerantwerpen.be/wp-content/uploads/2024/08/MichelVdA-restaurant-Lunsjes_2776-300x214.jpg"
+    ],
+    "funFact": "The name 'Lunsjes' is a diminutive of the Chinese term 'Lun Chi', meaning 'discussions about food' - reflecting the lively table talk the sharing concept invites. Amusingly, 'lunsj' is Norwegian for lunch, yet Lunsjes only serves dinner. Owners Patrick Cludts and his wife Likun Jiang prepare every bite fresh by hand during the day.",
+    "priceBand": "€€",
+    "openingHours": {
+      "fri": "18:00-23:00",
+      "sat": "18:00-23:00",
+      "sun": "18:00-23:00",
+      "mon": "18:00-23:00",
+      "tue": "18:00-23:00"
+    },
+    "gameMenu": {
+      "starter": [
+        { "name": "Huisgemaakte jiaozi (dumplings)", "dietary": [] },
+        { "name": "Vegetarische jiaozi met rode biet", "dietary": ["vegetarian"] },
+        { "name": "Tataki van Holstein rund" }
+      ],
+      "main": [
+        { "name": "Sichuan gambas met rode curry rijst" }
+      ],
+      "dessert": []
+    },
+    "notes": "Menu rotates fully every ~10 weeks, each cycle touring one of the Chinese regional cuisines (recent cycle was Sichuan; new menu launched 26 July 2026). gameMenu dishes are drawn from the prior Sichuan cycle and are illustrative only - the live menu changes. A five-course experience menu was ~49 EUR with an optional vegetarian variant; verify current pricing. priceTier/priceBand set to 2/EUR-EUR based on 'betaalbare prijs' positioning; climbs with wine/tea pairing. lat/lng are an approximate geocode of Kasteelpleinstraat 71, 2000 Antwerpen - confirm exact coordinates. Rated 4.8/5 on Tripadvisor (ranked #71 of 1,418 Antwerp restaurants); Google rating not separately confirmed, so googleRating omitted. Open Fri-Tue from 18:00 (dinner only), closed Wed/Thu; closing time 23:00 is an estimate. Reservations recommended; online booking available via TheFork and via Tablebooker which is migrating to Zenchef, so the eventual provider on lunsjes.be/reservatie may be Zenchef rather than TheFork. No upfront prepayment required for a table reservation (gift vouchers/cadeaubonnen are sold separately). accessibility_flags omitted - not confirmed.",
+    "googleRating": null
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "No seating shifts, explicitly designed so guests dine 'in alle rust'; relaxed sit-down dinner, low energy."
+    },
+    "handson_spectator": {
+      "value": 0.7,
+      "confidence": 0.7,
+      "rationale": "Chef-curated experience menu removes choice ('neemt jouw keuzestress over'); guests are served, no participation."
+    },
+    "novelty_comfort": {
+      "value": -0.6,
+      "confidence": 0.7,
+      "rationale": "Unique Eurasian concept, menu fully changes every 10 weeks touring different Chinese cuisines - novel and unfamiliar."
+    },
+    "heady_sensory": {
+      "value": 0.6,
+      "confidence": 0.6,
+      "rationale": "Flavour-forward shared plates, wine/tea pairings, indulgent multi-course tasting - a sensory experience."
+    },
+    "lively_intimate": {
+      "value": 0.4,
+      "confidence": 0.6,
+      "rationale": "Small, cozy restaurant built around relaxed table conversation; intimate rather than buzzy, though sharing encourages sociability."
+    }
+  }
+}

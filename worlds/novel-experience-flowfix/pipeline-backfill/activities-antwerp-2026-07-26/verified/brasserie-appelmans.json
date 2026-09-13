@@ -1,0 +1,22 @@
+{
+  "name": "Brasserie Appelmans - Cocktail Workshop & Absinthe Tasting",
+  "groupSize": {
+    "min": 10,
+    "max": 20,
+    "couplesOk": false,
+    "note": "Both the Cocktail workshop (EUR 44.50 pp) and the Absinthe tasting (EUR 47.50 pp) require minimum 10, maximum 20 people. No open/join-in sessions for pairs or individuals are offered. A party of 2 cannot book."
+  },
+  "bookingLeadTime": {
+    "minNoticeHours": null,
+    "shortNoticeOk": false,
+    "note": "Private group only, booked by request. Page states 'Timing to be determined after consultation and upon availability' — must arrange the date/time with the venue in advance; not spontaneously bookable."
+  },
+  "availability": {
+    "type": "on_demand",
+    "note": "No published schedule or public session calendar. Runs on request for private groups of 10-20; timing agreed after consultation with the venue. Held in the Private Bar (2nd floor). Duration ~2h.",
+    "sessionCalendarUrl": null,
+    "upcomingSessions": []
+  },
+  "verdict": "drop",
+  "reason": "Minimum 10 people for both workshop and tasting; no pair sessions, so a party of 2 cannot book — hard-gated out."
+}

@@ -1,0 +1,130 @@
+{
+  "suggestion": {
+    "kind": "activity",
+    "name": "Bowling Planet Ekeren (Blacklight Mini-golf & Bowling)",
+    "city": "Antwerp",
+    "sourceUrl": "https://bowling-planet.be/black-light-minigolf/",
+    "status": "needs_review",
+    "bookableOnline": false,
+    "upfrontPayment": false,
+    "bookingChannel": "walk_in",
+    "bookingChannelDetails": {
+      "provider": "direct",
+      "bookingUrl": "https://bowling-planet.be/black-light-minigolf/"
+    }
+  },
+  "extractedPayload": {
+    "partner": {
+      "companyName": "Bowling Planet Ekeren (Flash & Smash by Goolfy)",
+      "phone": "+32 3 665 15 35",
+      "email": "bowlingplanet@hotmail.be",
+      "website": "https://flash-smash.be/goolfy/",
+      "description": "Blacklight (glow) indoor mini-golf and bowling venue in Ekeren, north of Antwerp. Its 18-hole 'Glowgolf' course is airbrushed and lit in blacklight so a jungle of banks, plants, animals and holes comes to life; the site also has bowling lanes, squash/padel, a bar and a steengrill restaurant. Walk-in for pairs and small groups; reservation only required from 10 people.",
+      "bookingChannel": "walk_in",
+      "bookingChannelDetails": {
+        "provider": "direct",
+        "bookingUrl": "https://bowling-planet.be/black-light-minigolf/"
+      }
+    },
+    "activity": {
+      "name": "Bowling Planet Ekeren (Blacklight Mini-golf & Bowling)",
+      "lat": 51.2984748,
+      "lng": 4.4022739,
+      "priceTier": 1,
+      "durationMin": 60,
+      "capacityMin": 2,
+      "capacityMax": 9,
+      "indoorOutdoor": "indoor",
+      "weatherSensitive": false,
+      "language": "nl",
+      "address": "Slijkweg 5, 2180 Ekeren, Belgium",
+      "descriptionNl": "Blacklight (glow) minigolf en bowling in Ekeren. In de betoverende blacklight-omgeving lijken de 18 airbrush-holes, planten en dieren tot leven te komen terwijl je met zo min mogelijk slagen het balletje probeert te 'smashen'. Ideaal met vrienden, familie of op date; de verliezer trakteert op een tournee general. Op dezelfde locatie vind je ook bowling, squash/padel, een bar en steengrill. Reserveren is niet nodig voor kleine groepen; enkel verplicht vanaf 10 personen.",
+      "descriptionEn": "Blacklight (glow) mini-golf and bowling in Ekeren, just north of Antwerp. In the magical blacklight setting the 18 airbrushed holes, plants and animals come to life while you try to 'smash' the ball in as few strokes as possible. Great with friends, family or on a date — the loser buys a round. The same venue also has bowling, squash/padel, a bar and a steengrill restaurant. No reservation needed for small groups; only required from 10 people.",
+      "accessibilityFlags": [],
+      "themeTags": ["blacklight", "glow", "playful", "jungle", "games", "date_night"],
+      "categories": [
+        { "category": "minigolf", "weight": 1.0 },
+        { "category": "games", "weight": 0.8 },
+        { "category": "social", "weight": 0.5 }
+      ]
+    },
+    "imageSourceUrls": [
+      "https://flash-smash.be/wp/wp-content/uploads/2022/03/wa1-640x400.jpg"
+    ],
+    "funFact": "The 18-hole blacklight jungle course ends at a giant King Kong 'podium', and house rule says the round's loser buys the tournee general — even if you cheated on your own scorecard.",
+    "priceBand": "€",
+    "openingHours": {
+      "mon": "12:00-23:00",
+      "tue": "12:00-23:00",
+      "wed": "12:00-23:00",
+      "thu": "12:00-23:00",
+      "fri": "12:00-23:30",
+      "sat": "10:00-23:30",
+      "sun": "10:00-19:00",
+      "holidays": "12:00-19:00"
+    },
+    "googleRating": null,
+    "phobiaAttributes": {
+      "heights": false,
+      "water": false,
+      "darkness": true,
+      "crowds": false,
+      "enclosed_spaces": false,
+      "loud_noise": false
+    },
+    "groupSize": {
+      "min": 2,
+      "max": 9,
+      "couplesOk": true,
+      "note": "Explicit 2-person price listed for minigolf (~€21 for 2, €10,50 pp); 'reserveren is niet nodig' for pairs. Reservation only mandatory from 10 people, so capacityMax 9 reflects the walk-in path; larger groups can be hosted with a phone/email reservation. Age from ~4/5."
+    },
+    "bookingLeadTime": {
+      "minNoticeHours": 0,
+      "shortNoticeOk": true,
+      "note": "Walk-in / drop-in for pairs and small groups within opening hours — no reservation needed under 10 people. Groups of 10+ or bowling lanes: call 03/665.15.35 or mail bowlingplanet@hotmail.be (handled Mon-Fri until 16:00)."
+    },
+    "availability": {
+      "type": "opening_hours",
+      "openHours": {
+        "mon": "12:00-23:00",
+        "tue": "12:00-23:00",
+        "wed": "12:00-23:00",
+        "thu": "12:00-23:00",
+        "fri": "12:00-23:30",
+        "sat": "10:00-23:30",
+        "sun": "10:00-19:00",
+        "holidays": "12:00-19:00"
+      },
+      "closedDates": ["24/12", "25/12", "31/12", "01/01"],
+      "note": "Bowling Planet Ekeren general opening hours; blacklight minigolf is drop-in any time within these. One round takes ~1 hour. Kitchen/steengrill has separate hours (not relevant to the minigolf activity)."
+    },
+    "notes": "Glowgolf is operated on-site as 'Flash & Smash by Goolfy' (flash-smash.be/goolfy) at Bowling Planet Ekeren, Slijkweg 5, 2180 Ekeren. 18-hole blacklight/airbrush course, indoor with airco; +16 extra obstacles added April 2024. Price €10,50 pp for minigolf (non-playing supervisors €5); package arrangements exist (Minigolf+steengrill €38, Bowling+Minigolf+steengrill €43, Karaoke+Minigolf+steengrill €46) but those are group/party formulas, not the walk-in pair path. priceTier 1 / priceBand € reflects the ~€10,50 pp drop-in play. lat/lng from Nominatim geocode of Slijkweg 5, 2180 Ekeren (51.2984748, 4.4022739) — verify against Google Maps before publish. bookableOnline=false: no online booking widget for walk-in minigolf; the app path is walk-in (no reservation needed for parties under 10), upfrontPayment=false (pay on site). durationMin ~60 (one round). capacityMax 9 reflects the no-reservation walk-in cap (reservation required from 10); bowling is max 6 children per lane. phobiaAttributes.darkness=true — the whole experience is played in a dark blacklight room; loud_noise left false (music present but not confirmed loud). accessibilityFlags omitted (wheelchair access not confirmed for the minigolf course). googleRating null: no reliable Google rating captured — third-party sources show Foursquare 5.7/10 (56), TripAdvisor 3.5/5 (4), Facebook 88% (224); confirm the Google Business rating before publish. imageSourceUrls: one hero from the Goolfy page; pull more manually from the site/Facebook. Second contact mail on the Goolfy page: info.flash.smash@gmail.com. No food menu captured for the activity (steengrill is a separate package), so no gameMenu."
+  },
+  "axisScores": {
+    "active_calm": {
+      "value": -0.4,
+      "confidence": 0.6,
+      "rationale": "Walking an 18-hole course, swinging and competing in a lively glow room — active and playful rather than calm/seated."
+    },
+    "handson_spectator": {
+      "value": -0.8,
+      "confidence": 0.85,
+      "rationale": "Fully participatory — every player putts their own ball and keeps score; no spectator element."
+    },
+    "novelty_comfort": {
+      "value": -0.2,
+      "confidence": 0.5,
+      "rationale": "Mini-golf itself is familiar, but the immersive blacklight/airbrush jungle setting makes it a novel, out-of-the-ordinary version."
+    },
+    "heady_sensory": {
+      "value": 0.5,
+      "confidence": 0.6,
+      "rationale": "Glowing UV-lit visuals, jungle theming and music make it a sensory, immersive experience rather than cerebral."
+    },
+    "lively_intimate": {
+      "value": -0.4,
+      "confidence": 0.6,
+      "rationale": "Buzzy, social glow-golf environment shared with other groups; lively-leaning, though a pair can still make it a fun date."
+    }
+  }
+}

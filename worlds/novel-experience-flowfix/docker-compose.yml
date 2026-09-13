@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:15
+    container_name: novel-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: novel
+      POSTGRES_PASSWORD: novel
+      POSTGRES_DB: novel
+    ports:
+      - "5432:5432"
+    volumes:
+      - novel-pgdata:/var/lib/postgresql/data
+      - ./services/api/src/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U novel -d novel"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  novel-pgdata:

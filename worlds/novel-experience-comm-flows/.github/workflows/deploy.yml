@@ -1,0 +1,226 @@
+# IMPORTANT (hard rails §24): Prod merges are human-only (GitHub UI).
+# - Dev is fully local now — this workflow never deploys dev to the cloud.
+# - Prod deploys ONLY via workflow_dispatch (never automatic); the 'production'
+#   GitHub Environment (Settings → Environments → production → Required reviewers)
+#   provides the human approval gate before any prod job runs.
+# - No push ever triggers a deploy automatically.
+# - All GCP auth uses Workload Identity Federation — no long-lived SA keys.
+# - Single GCP project: novel-experience-c405f.
+#
+# OPERATOR SETUP REQUIRED before prod deploy works:
+#   1. Create GitHub Environment 'production' with required reviewers.
+#   2. Add GitHub secrets:
+#        WIF_PROVIDER_PROD, WIF_SERVICE_ACCOUNT_PROD,
+#        GCP_PROJECT_ID_PROD, GCP_REGION_PROD
+#      (values for the single novel-experience-c405f GCP project, after terraform apply).
+
+name: Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Target environment. 'prod' requires human approval via GitHub Environment protection."
+        required: true
+        type: choice
+        options:
+          - prod
+        default: prod
+
+concurrency:
+  group: deploy-${{ github.ref_name }}-${{ inputs.environment }}
+  cancel-in-progress: false   # never cancel in-flight deploys
+
+env:
+  FIREBASE_PROJECT_ID: novel-experience-c405f
+
+jobs:
+  # ╔══════════════════════════════════════════════════════════════════════════╗
+  # ║  PROD — MANUAL ONLY via workflow_dispatch (never automatic)             ║
+  # ║  Requires 'production' GitHub Environment with required reviewers.      ║
+  # ║  Requires prod GCP infra: terraform apply -var env=prod ...             ║
+  # ╚══════════════════════════════════════════════════════════════════════════╝
+
+  deploy-web-prod:
+    name: Deploy web → Firebase Hosting (prod — MANUAL)
+    if: github.event_name == 'workflow_dispatch' && inputs.environment == 'prod'
+    runs-on: ubuntu-latest
+    environment: production   # ← human approval gate (Settings → Environments → production)
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build web
+        run: pnpm --filter @novel/web build
+        env:
+          NODE_ENV: production
+          # marketing-attribution-gtm: the public GTM container id read by
+          # gtm.ts (`import.meta.env.VITE_GTM_ID`). Without it the consent-gated
+          # loader has no container and never injects gtm.js — so GTM must be
+          # baked into the build here. Public value (it ships in the page).
+          VITE_GTM_ID: GTM-PG93XKCC
+          # NOVA-313 (web push): the public Firebase Web Push (VAPID) certificate
+          # used for FCM token registration. Public value, not a secret; when
+          # unset the push opt-in simply yields no token (push stays disabled).
+          VITE_FIREBASE_VAPID_KEY: ${{ secrets.VITE_FIREBASE_VAPID_KEY }}
+          # Backend origin the SPA calls (apps/web/src/lib/api.ts). Without it the
+          # build falls back to http://localhost:3000 and the live site can't reach
+          # the API. Stable Cloud Run URL; switch to https://api.novel-experience.com
+          # once that domain's CNAME + managed cert are live.
+          VITE_API_BASE_URL: https://novel-api-76bcmmaxva-ew.a.run.app
+          VITE_SITE_URL: https://app.novel-experience.com
+          # Firebase web config (public — ships in the client bundle). Required for
+          # auth/login; without these isFirebaseConfigured is false and sign-in
+          # is dead. Only the AIza apiKey is a repo secret (avoids push-protection).
+          VITE_FIREBASE_API_KEY: ${{ secrets.VITE_FIREBASE_API_KEY }}
+          VITE_FIREBASE_AUTH_DOMAIN: novel-experience-c405f.firebaseapp.com
+          VITE_FIREBASE_PROJECT_ID: novel-experience-c405f
+          VITE_FIREBASE_STORAGE_BUCKET: novel-experience-c405f.firebasestorage.app
+          VITE_FIREBASE_MESSAGING_SENDER_ID: "462692375085"
+          VITE_FIREBASE_APP_ID: "1:462692375085:web:6b6158d9960fe692bb36a4"
+
+      - name: Authenticate to GCP (WIF — prod)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.WIF_PROVIDER_PROD }}
+          service_account: ${{ secrets.WIF_SERVICE_ACCOUNT_PROD }}
+
+      - name: Install Firebase CLI
+        run: npm install -g firebase-tools
+
+      - name: Deploy to Firebase Hosting live channel (prod)
+        run: firebase deploy --only hosting --project ${{ env.FIREBASE_PROJECT_ID }} --non-interactive
+
+  deploy-api-prod:
+    name: Deploy api → Cloud Run (prod — MANUAL)
+    if: github.event_name == 'workflow_dispatch' && inputs.environment == 'prod'
+    runs-on: ubuntu-latest
+    environment: production
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Authenticate to GCP (WIF — prod)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.WIF_PROVIDER_PROD }}
+          service_account: ${{ secrets.WIF_SERVICE_ACCOUNT_PROD }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Configure Docker for Artifact Registry (prod)
+        run: gcloud auth configure-docker ${{ secrets.GCP_REGION_PROD }}-docker.pkg.dev --quiet
+
+      - name: Build & push API image
+        run: |
+          IMAGE="${{ secrets.GCP_REGION_PROD }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID_PROD }}/novel-images/api:${{ github.sha }}"
+          docker build -t "$IMAGE" -f services/api/Dockerfile .
+          docker push "$IMAGE"
+
+      - name: Resolve worker URL (prod)
+        run: |
+          WORKER_URL=$(gcloud run services describe novel-worker \
+            --region ${{ secrets.GCP_REGION_PROD }} --project ${{ secrets.GCP_PROJECT_ID_PROD }} \
+            --format='value(status.url)' 2>/dev/null || true)
+          echo "WORKER_URL=$WORKER_URL" >> "$GITHUB_ENV"
+
+      - name: Deploy API to Cloud Run (novel-api)
+        uses: google-github-actions/deploy-cloudrun@v2
+        with:
+          service: novel-api
+          image: ${{ secrets.GCP_REGION_PROD }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID_PROD }}/novel-images/api:${{ github.sha }}
+          region: ${{ secrets.GCP_REGION_PROD }}
+          project_id: ${{ secrets.GCP_PROJECT_ID_PROD }}
+          # Same secret names as dev, in the PROD project's Secret Manager.
+          # whatsapp-app-secret is CRITICAL: without it the webhook silently
+          # acks and drops every inbound customer message.
+          # NOVA-310 (marketing email): resend-webhook-secret and
+          # unsubscribe-secret MUST exist in Secret Manager before this job
+          # runs — go-live checklist in infra/README.md.
+          secrets: |-
+            WORKER_SHARED_SECRET=worker-shared-secret:latest
+            DATABASE_URL=database-url:latest
+            WHATSAPP_APP_SECRET=whatsapp-app-secret:latest
+            WHATSAPP_VERIFY_TOKEN=whatsapp-verify-token:latest
+            WHATSAPP_API_TOKEN=whatsapp-api-token:latest
+            WHATSAPP_PHONE_ID=whatsapp-phone-id:latest
+            RESEND_WEBHOOK_SECRET=resend-webhook-secret:latest
+            UNSUBSCRIBE_SECRET=unsubscribe-secret:latest
+          env_vars: |-
+            GOOGLE_CLOUD_PROJECT=novel-experience-c405f
+            WORKER_URL=${{ env.WORKER_URL }}
+            WORKER_OIDC_AUDIENCE=${{ env.WORKER_URL }}
+            API_BASE_URL=https://api.novel-experience.com
+          flags: "--port=8080 --allow-unauthenticated --add-cloudsql-instances=${{ secrets.GCP_PROJECT_ID_PROD }}:${{ secrets.GCP_REGION_PROD }}:novel-pg"
+
+  deploy-worker-prod:
+    name: Deploy worker → Cloud Run (prod — MANUAL)
+    if: github.event_name == 'workflow_dispatch' && inputs.environment == 'prod'
+    runs-on: ubuntu-latest
+    environment: production
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Authenticate to GCP (WIF — prod)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.WIF_PROVIDER_PROD }}
+          service_account: ${{ secrets.WIF_SERVICE_ACCOUNT_PROD }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Configure Docker for Artifact Registry (prod)
+        run: gcloud auth configure-docker ${{ secrets.GCP_REGION_PROD }}-docker.pkg.dev --quiet
+
+      - name: Build & push worker image
+        run: |
+          IMAGE="${{ secrets.GCP_REGION_PROD }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID_PROD }}/novel-images/worker:${{ github.sha }}"
+          docker build -t "$IMAGE" -f services/worker/Dockerfile .
+          docker push "$IMAGE"
+
+      - name: Deploy worker to Cloud Run (novel-worker)
+        uses: google-github-actions/deploy-cloudrun@v2
+        with:
+          service: novel-worker
+          image: ${{ secrets.GCP_REGION_PROD }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID_PROD }}/novel-images/worker:${{ github.sha }}
+          region: ${{ secrets.GCP_REGION_PROD }}
+          project_id: ${{ secrets.GCP_PROJECT_ID_PROD }}
+          # NO WHATSAPP_TRANSPORT here: creds present + no override = REAL
+          # sends. This is the ONLY service allowed to message customers.
+          # MAIL_TRANSPORT=resend below (NOVA-310): creds present + explicit
+          # override = REAL email sends. This is the ONLY service allowed to
+          # send marketing email to customers. resend-api-key MUST exist in
+          # Secret Manager before this job runs — go-live checklist in
+          # infra/README.md.
+          # PUSH_TRANSPORT=fcm below (NOVA-313): the prod worker sends REAL web
+          # push via FCM HTTP v1. fcm-service-account MUST exist in Secret
+          # Manager before this runs; capture stays the only guard everywhere else.
+          secrets: |-
+            WORKER_SHARED_SECRET=worker-shared-secret:latest
+            DATABASE_URL=database-url:latest
+            WHATSAPP_API_TOKEN=whatsapp-api-token:latest
+            WHATSAPP_PHONE_ID=whatsapp-phone-id:latest
+            RESEND_API_KEY=resend-api-key:latest
+            FCM_SERVICE_ACCOUNT=fcm-service-account:latest
+          env_vars: |-
+            RESEND_FROM=novel? <hello@novel-experience.com>
+            MAIL_TRANSPORT=resend
+            PUSH_TRANSPORT=fcm
+          flags: "--port=8081 --no-allow-unauthenticated --add-cloudsql-instances=${{ secrets.GCP_PROJECT_ID_PROD }}:${{ secrets.GCP_REGION_PROD }}:novel-pg"
