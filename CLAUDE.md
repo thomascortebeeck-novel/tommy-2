@@ -6,7 +6,8 @@ Calendar, Drive, Slack, Notion connectors; workspace-mcp for multi-account).
 Morning briefing: scheduled task "morning-briefing", daily ~07:00 →
 `brain/daily/YYYY-MM-DD.md` (day plan from both accounts + top-5 AI radar).
 Build status: phases 0–3 done · next: voice mining (4) → GitHub push (7).
-World notes last re-synced from the machine: 2026-09-02.
+World notes last re-synced from the machine: 2026-09-02; `worlds/` repaired and
+`video-gen` added 2026-09-13.
 
 ## Prime rules
 
@@ -38,7 +39,12 @@ World notes last re-synced from the machine: 2026-09-02.
 | video-gen | `~/video-gen` | `~/video-gen/CLAUDE.md` | AI video generation studio — React/Vite + Cloud Functions, Firebase `aiwebatelier-spine`, live at aiwebatelier-spine.web.app. Public repo. Being folded into `~/aiwebatelier` as `services/video-studio` |
 | dbt (Streamz) | `~/dbt-job` | `~/dbt-job/CLAUDE.md` | Employer dbt work — canonical checkout on `main`; index at `~/dbt/CLAUDE.md`. Rule 4 applies |
 
-(`~` = `C:\Users\ThomasCortebeeck`)
+(`~` = `C:\Users\ThomasCortebeeck` — Windows. **On the Mac clone almost none
+of these paths exist; only `~/video-gen` is checked out.** Reference copies of
+every world live in `worlds/<name>` — readable anywhere, but no history and
+cannot push, so real work still happens in the canonical path. Re-vendor with
+`git archive <sha> | tar -x`, never a filesystem copy: that is what left three
+worlds as empty gitlinks until 2026-09-13. See `worlds/README.md`.)
 
 ## Do NOT use — stale copies
 
